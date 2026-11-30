@@ -75,7 +75,7 @@ const scenarios = [
   {
     scenario: "Switching insurers — new insurer requires inspection",
     when: "When moving to a new insurance provider, particularly if the property is older or coverage has lapsed.",
-    whatWeDeliver: "Independent inspection report from InterNACHI-certified inspector. Not affiliated with any insurer or brokerage.",
+    whatWeDeliver: "Independent inspection report from an inspector following InterNACHI Standards of Practice. Not affiliated with any insurer or brokerage.",
   },
 ];
 
@@ -211,7 +211,7 @@ export default function InsuranceInspection() {
             {[
               { icon: FileText, label: "Written narrative report", desc: "Full condition report in PDF format — not a checkbox form. Plain language, photographed findings, suitable for insurer and broker submission." },
               { icon: Clock, label: "Same-day delivery", desc: "Report emailed within 4–6 hours of inspection completion. If your insurer has a deadline, we can accommodate urgent timelines." },
-              { icon: Shield, label: "Independent certified inspector", desc: "InterNACHI-certified, E&O insured. No affiliation with any insurer, broker, or remediation contractor. Our report reflects the actual condition." },
+              { icon: Shield, label: "Independent inspector", desc: "E&O insured, follows InterNACHI Standards of Practice. No affiliation with any insurer, broker, or remediation contractor. Our report reflects the actual condition." },
               { icon: CheckCircle, label: "All systems documented", desc: "Electrical, plumbing, roof, heating, structure, and exterior — the full scope insurers require. Includes thermal imaging for moisture and electrical." },
               { icon: Phone, label: "Inspector available for broker questions", desc: "If your broker needs clarification on any finding, our inspector is available by phone after report delivery." },
               { icon: FileText, label: "WETT inspection available", desc: "If your property has a wood stove or fireplace insert, WETT inspection can be completed in the same visit. Most Ontario insurers require it." },

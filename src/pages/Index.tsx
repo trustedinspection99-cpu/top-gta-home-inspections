@@ -37,7 +37,7 @@ const homepageFaqs = [
   },
   {
     question: "How do I book a certified home inspector in Toronto?",
-    answer: "Book online instantly at asads.ca/booking for Toronto and GTA. Our InterNACHI-certified inspectors are available 7 days a week with same-day booking options for urgent pre-purchase inspections throughout Ontario.",
+    answer: "Book online instantly at asads.ca/booking for Toronto and GTA. Our experienced inspectors are available 7 days a week with same-day booking options for urgent pre-purchase inspections throughout Ontario.",
   },
   {
     question: "Do you offer WETT inspections for wood stoves in Ontario?",
@@ -121,7 +121,7 @@ const localBusinessSchema = {
   "url": SITE_URL,
   "telephone": "+16478019311",
   "priceRange": "$400-$600",
-  "description": "Certified home inspector in Toronto, GTA & Ontario. InterNACHI-certified with 14 specialty inspection services including radon, mold, WETT & asbestos testing. Same-day digital reports.",
+  "description": "Certified home inspector in Toronto, GTA & Ontario. Following InterNACHI Standards of Practice, with 14 specialty inspection services including radon, mold, WETT & asbestos testing. Same-day digital reports.",
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "45 Duckworth Rd",
@@ -179,10 +179,10 @@ const Index = () => {
       <Helmet>
         <link rel="canonical" href="https://www.asads.ca/" />
         <title>Home Inspector Ontario | Home Inspection | ASADS</title>
-        <meta name="description" content="Certified home inspection across Ontario from $399. InterNACHI certified inspectors, same-day digital reports, 106 cities. Radon, mold, WETT & asbestos. Book online 24/7." />
+        <meta name="description" content="Certified home inspection across Ontario from $399. Inspections follow InterNACHI Standards of Practice, same-day digital reports, 106 cities. Radon, mold, WETT & asbestos. Book online 24/7." />
         {/* Open Graph */}
         <meta property="og:title" content="Home Inspection Ontario | Certified Inspector | ASADS" />
-        <meta property="og:description" content="Certified home inspection across Ontario from $399. InterNACHI certified, same-day reports, 106 cities. Radon, mold, WETT & asbestos. Book online 24/7." />
+        <meta property="og:description" content="Certified home inspection across Ontario from $399. InterNACHI Standards of Practice, same-day reports, 106 cities. Radon, mold, WETT & asbestos. Book online 24/7." />
         <meta property="og:url" content={SITE_URL} />
         <meta property="og:type" content="website" />
         <meta property="og:locale" content="en_CA" />
@@ -196,7 +196,7 @@ const Index = () => {
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:site" content="@AsadsInspection" />
         <meta name="twitter:title" content="Home Inspection Ontario | Certified Inspector | ASADS" />
-        <meta name="twitter:description" content="Certified home inspection across Ontario from $399. InterNACHI certified, same-day reports, 106 cities. Radon, mold, WETT & asbestos. Book 24/7." />
+        <meta name="twitter:description" content="Certified home inspection across Ontario from $399. InterNACHI Standards of Practice, same-day reports, 106 cities. Radon, mold, WETT & asbestos. Book 24/7." />
         <meta name="twitter:image" content={`${SITE_URL}/images/og-default.jpg`} />
         
         {/* Additional Meta Tags */}
@@ -225,7 +225,7 @@ const Index = () => {
             <div>
               <div className="inline-flex items-center gap-2 bg-blue-700/30 backdrop-blur-sm px-4 py-2 rounded-full mb-5 border border-blue-600">
                 <Award className="h-4 w-4" />
-                <span className="text-sm font-medium">InterNACHI Certified • Serving Ontario Since 2009</span>
+                <span className="text-sm font-medium">InterNACHI Standards of Practice • Serving Ontario Since 2009</span>
               </div>
               <h1 className="text-4xl md:text-6xl font-bold mb-5 tracking-tight leading-tight">
                 Home Inspection Ontario
@@ -239,7 +239,7 @@ const Index = () => {
                   ))}
                 </div>
                 <span className="font-bold text-white text-lg">4.9</span>
-                <span className="text-blue-200 text-sm">· 1,500+ verified client reviews · InterNACHI certified</span>
+                <span className="text-blue-200 text-sm">· 1,500+ verified client reviews · InterNACHI Standards of Practice</span>
               </div>
 
               <p className="text-lg mb-7 opacity-95 leading-relaxed">
@@ -461,7 +461,7 @@ const Index = () => {
               { value: "2,000+", label: "Inspections Completed" },
               { value: "15+", label: "Years in Ontario" },
               { value: "106", label: "Cities Served" },
-              { value: "InterNACHI", label: "Certified" },
+              { value: "InterNACHI", label: "Standards of Practice" },
               { value: "Intact Insured", label: "Fully Covered" },
             ].map((item, i) => (
               <div key={i} className="text-center">
@@ -599,7 +599,7 @@ const Index = () => {
             {/* Content */}
             <div className="bg-gray-900 text-white p-10 flex flex-col justify-center">
               <div className="inline-flex items-center gap-2 bg-white/10 text-white text-sm font-bold px-3 py-1.5 rounded-full mb-5 w-fit">
-                <HardHat className="h-4 w-4" /> InterNACHI Certified Inspector
+                <HardHat className="h-4 w-4" /> Follows InterNACHI Standards of Practice
               </div>
               <h2 className="text-3xl font-bold mb-4 leading-tight">
                 What Happens During Your Inspection?
@@ -650,14 +650,14 @@ const Index = () => {
                 As one of the <strong>best home inspection companies near me</strong> for GTA residents, ASADS offers same-day bookings 7 days a week, comprehensive digital reports delivered within 24 hours, and 14 specialty services under one roof. No matter which Ontario city you're in, you can reach us at <a href="tel:6478019311" className="text-blue-700 font-semibold hover:underline">(647) 801-9311</a> or <a href="/booking" className="text-blue-700 font-semibold hover:underline">book online instantly</a>.
               </p>
               <p>
-                Looking for a <strong>top home inspection company near me</strong> with verified reviews? ASADS has completed over 2,000 inspections across Ontario with a 4.9-star rating and 1,500+ verified client reviews. Our InterNACHI-certified inspectors carry full Intact insurance and use professional-grade equipment including thermal imaging cameras, moisture meters, and gas detectors on every inspection — not just on request.
+                Looking for a <strong>top home inspection company near me</strong> with verified reviews? ASADS has completed over 2,000 inspections across Ontario with a 4.9-star rating and 1,500+ verified client reviews. Our experienced inspectors carry full Intact insurance and use professional-grade equipment including thermal imaging cameras, moisture meters, and gas detectors on every inspection — not just on request.
               </p>
             </div>
             <div className="mt-8 grid sm:grid-cols-3 gap-4">
               {[
                 { label: "Same-Day Booking", desc: "Available 7 days a week across Ontario" },
                 { label: "24-Hr Digital Report", desc: "Detailed photos, findings & recommendations" },
-                { label: "InterNACHI Certified", desc: "Fully insured — Intact Insurance" },
+                { label: "InterNACHI Standards of Practice", desc: "Fully insured — Intact Insurance" },
               ].map((item, i) => (
                 <div key={i} className="bg-blue-50 rounded-xl p-5 border border-blue-100">
                   <div className="font-bold text-gray-900 mb-1">{item.label}</div>
@@ -693,7 +693,7 @@ const Index = () => {
             </div>
             <div className="grid md:grid-cols-2 gap-6">
               {[
-                { title: "InterNACHI Certified Inspectors", desc: "Certified through InterNACHI, which requires training, exams and ongoing education, and every inspection follows the OAHI/CAHPI Standards of Practice." },
+                { title: "InterNACHI Standards of Practice", desc: "Certified through InterNACHI, which requires training, exams and ongoing education, and every inspection follows the OAHI/CAHPI Standards of Practice." },
                 { title: "Intact Insurance Coverage", desc: "Full Intact and liability coverage protects you if something is missed or misidentified during the inspection." },
                 { title: "15+ Years in Ontario", desc: "Over a decade of inspecting Ontario homes means we know exactly what to look for in every property type and era." },
                 { title: "200+ Point Inspection", desc: "Comprehensive evaluation of every major system and component including structure, electrical, plumbing, HVAC, and envelope." },
@@ -739,7 +739,7 @@ const Index = () => {
                 {
                   step: "02",
                   title: "The Inspection Day (2.5 – 4 Hours)",
-                  desc: "Your InterNACHI-certified inspector arrives on time and conducts a thorough top-to-bottom evaluation of the property. We inspect the roof, attic, foundation, structure, electrical panel, plumbing, HVAC, insulation, windows, doors, and all accessible areas. Thermal imaging and moisture scanning are included on every inspection. We encourage clients to attend — it's the best way to understand your future home."
+                  desc: "Your experienced inspector arrives on time and conducts a thorough top-to-bottom evaluation of the property. We inspect the roof, attic, foundation, structure, electrical panel, plumbing, HVAC, insulation, windows, doors, and all accessible areas. Thermal imaging and moisture scanning are included on every inspection. We encourage clients to attend — it's the best way to understand your future home."
                 },
                 {
                   step: "03",
@@ -943,7 +943,7 @@ const Index = () => {
           <div className="mt-12 flex flex-wrap justify-center gap-8 text-sm">
             <div className="flex items-center gap-2">
               <CheckCircle2 className="h-5 w-5 text-green-400" />
-              <span>InterNACHI Certified Inspectors</span>
+              <span>InterNACHI Standards of Practice</span>
             </div>
             <div className="flex items-center gap-2">
               <CheckCircle2 className="h-5 w-5 text-green-400" />

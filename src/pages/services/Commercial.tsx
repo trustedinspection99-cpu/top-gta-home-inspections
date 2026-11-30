@@ -77,7 +77,7 @@ const features = [
 const benefits = [
   "Identifies undisclosed deferred maintenance and structural liabilities",
   "Detailed 20-year Capital Reserve forecasting for accurate financial planning",
-  "Led by InterNACHI-certified inspectors, with a licensed Professional Engineer (P.Eng) on the team",
+  "Inspections follow InterNACHI Standards of Practice, with a licensed Professional Engineer (P.Eng) on the team",
   "Expedited executive summaries for rapid negotiations",
   "Comprehensive reports with high-resolution evidence, annotations, and lifecycle analysis",
   "Integrated PCA & Phase 1 ESA for combined physical and environmental risk assessment",
@@ -108,7 +108,7 @@ const faqs = [
   },
   {
     question: "What qualifications do your commercial inspectors have?",
-    answer: "Our commercial inspectors hold multiple certifications including InterNACHI certification, infrared thermography certification, and specialized training in ASTM E2018-15 standards. Many have backgrounds in construction, engineering, and facilities management, providing practical expertise beyond standard inspection training."
+    answer: "Our commercial inspectors hold multiple certifications including infrared thermography certification, and specialized training in ASTM E2018-15 standards. Many have backgrounds in construction, engineering, and facilities management, providing practical expertise beyond standard inspection training."
   }
 ];
 

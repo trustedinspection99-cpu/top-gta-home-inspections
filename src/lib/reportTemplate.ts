@@ -614,7 +614,7 @@ export function buildReportHtml(
       <div class="cover-logo-icon">🔍</div>
       <div>
         <div class="cover-logo-text">ASADS Home Inspection</div>
-        <div class="cover-logo-sub">InterNACHI Certified · OAHI/CAHPI Standards · Intact Insurance</div>
+        <div class="cover-logo-sub">InterNACHI Standards of Practice · OAHI/CAHPI Standards · Intact Insurance</div>
       </div>
     </div>
     <div class="cover-cert">
@@ -744,7 +744,7 @@ ${notInspectedHtml}
         <div class="sig-name">${getInspectorName(job.inspector)}</div>
         <div class="sig-creds">
           Home Inspector · ASADS Home Inspection<br>
-          InterNACHI Certified Inspector<br>
+          Follows InterNACHI Standards of Practice<br>
           Licensed under the <strong>Ontario Home Inspection Act, 2017</strong><br>
           OAHI · CAHPI National Standards Compliant<br>
           Insured by Intact Insurance (E&amp;O &amp; General Liability)<br>
@@ -797,7 +797,7 @@ ${notInspectedHtml}
   <div style="text-align:center;padding:20px 0 8px;font-size:11px;color:var(--gray);border-top:1px solid var(--border);margin-top:24px;line-height:1.9;">
     <strong style="color:var(--blue);font-size:13px;">ASADS Home Inspection</strong><br>
     (647) 801-9311 &nbsp;·&nbsp; info@asads.ca &nbsp;·&nbsp; asads.ca<br>
-    InterNACHI Certified · Insured by Intact Insurance<br>
+    InterNACHI Standards of Practice · Insured by Intact Insurance<br>
     Report Reference: <strong>${getReportRef(job.inspectionDate, job.city)}</strong> &nbsp;·&nbsp; © ${new Date().getFullYear()} ASADS Home Inspection. All rights reserved.
   </div>
 </div>

@@ -226,7 +226,7 @@ export default function Services() {
 
       {/* 1. HERO */}
       <HeroBookingSection
-        badge="InterNACHI Certified · 14 Services · 106 Cities"
+        badge="InterNACHI Standards of Practice · 14 Services · 106 Cities"
         title="Home Inspection Services in Ontario"
         subtitle={
           <>
@@ -260,7 +260,7 @@ export default function Services() {
               { value: "14",    label: "Inspection Services" },
               { value: "106",   label: "Cities Served" },
               { value: "2,000+",label: "Inspections Done" },
-              { value: "InterNACHI", label: "Certified" },
+              { value: "InterNACHI", label: "Standards of Practice" },
               { value: "Intact",  label: "Insured" },
             ].map((item, i) => (
               <div key={i} className="text-center">
@@ -549,7 +549,7 @@ export default function Services() {
                   "Same-day availability 7 days a week",
                   "Confirmed instantly — no waiting on callbacks",
                   "Same-day digital report with every inspection",
-                  "Fully insured · InterNACHI certified",
+                  "Fully insured · InterNACHI Standards of Practice",
                 ].map(item => (
                   <li key={item} className="flex items-center gap-3 text-blue-100 text-sm">
                     <CheckCircle className="h-5 w-5 text-green-400 flex-shrink-0" />

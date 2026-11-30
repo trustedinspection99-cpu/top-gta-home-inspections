@@ -122,12 +122,12 @@ export default function OurPromise() {
           <div className="grid sm:grid-cols-2 gap-5">
             {[
               {
-                credential: "InterNACHI Certified",
-                detail: "International Association of Certified Home Inspectors — the largest inspector certifying body in North America. Requires passing exams, maintaining continuing education, and adhering to the InterNACHI Code of Ethics.",
+                credential: "InterNACHI Standards of Practice",
+                detail: "Every inspection follows the InterNACHI Standards of Practice and Code of Ethics, the most widely used inspection standard in North America, together with the OAHI/CAHPI Standards of Practice.",
               },
               {
                 credential: "Errors & Omissions Insurance",
-                detail: "Professional liability insurance covering claims arising from missed deficiencies. Required by InterNACHI certification. Protects clients if an inspector fails to identify a material defect.",
+                detail: "Professional liability insurance covering claims arising from missed deficiencies. Protects clients if an inspector fails to identify a material defect.",
               },
               {
                 credential: "General Liability Insurance",

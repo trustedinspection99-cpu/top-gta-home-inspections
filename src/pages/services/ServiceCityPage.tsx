@@ -26,7 +26,7 @@ function fill(template: string, city: string) {
 }
 
 const BENEFITS = [
-  "InterNACHI certified inspectors",
+  "Inspections follow InterNACHI Standards of Practice",
   "Same-day digital report delivery",
   "400-point inspection checklist",
   "Thermal imaging available as add-on",
@@ -161,7 +161,7 @@ export default function ServiceCityPage() {
 
       {/* Hero with inline booking form */}
       <HeroBookingSection
-        badge={`ASADS Inspection Services · InterNACHI Certified · ${city}, Ontario`}
+        badge={`ASADS Inspection Services · InterNACHI Standards of Practice · ${city}, Ontario`}
         title={heroTitle}
         subtitle={
           <>
