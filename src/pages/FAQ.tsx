@@ -43,11 +43,11 @@ const faqCategories = [
       },
       {
         question: "How do I find a qualified home inspector in Ontario?",
-        answer: "In Ontario, home inspectors must be licensed under the Home Inspection Act, 2017, which came into force in 2023. Look for inspectors who hold additional credentials from OAHI (Ontario Association of Home Inspectors) or InterNACHI. ASADS inspectors are licensed, InterNACHI-certified, and carry full WSIB and errors-and-omissions insurance.",
+        answer: "Ontario's Home Inspection Act, 2017 has not been brought into force, so there is no provincial licence yet. Look for inspectors who hold a recognized credential such as InterNACHI certification, carry errors-and-omissions insurance, and follow a published Standard of Practice. ASADS inspectors are InterNACHI-certified and carry full WSIB and errors-and-omissions insurance.",
       },
       {
         question: "What qualifications should a home inspector have in Ontario?",
-        answer: "Ontario home inspectors must be licensed by the province, carry errors-and-omissions insurance, and follow the Ontario Standards of Practice. Top inspectors also hold designations like RHI (Registered Home Inspector) from OAHI or Certified Inspector (CI) from InterNACHI, which require ongoing education and adherence to a code of ethics.",
+        answer: "Ontario does not yet license home inspectors (the Home Inspection Act, 2017 has not been brought into force), so look for inspectors who carry errors-and-omissions insurance and follow a recognized Standard of Practice such as OAHI/CAHPI or InterNACHI. Top inspectors also hold designations like RHI (Registered Home Inspector) from OAHI or Certified Inspector (CI) from InterNACHI, which require ongoing education and adherence to a code of ethics.",
       },
       {
         question: "What is the difference between a home inspection and an appraisal?",
@@ -99,7 +99,7 @@ const faqCategories = [
       },
       {
         question: "How is an Ontario home inspection different from a US home inspection?",
-        answer: "Ontario home inspectors are now licensed under provincial law (Home Inspection Act, 2017), whereas US licensing varies dramatically by state. Ontario Standards of Practice align with InterNACHI but have specific provincial requirements. Some issues are also Ontario-specific - KITEC plumbing, knob-and-tube wiring insurance requirements, and radon prevalence in certain regions are examples.",
+        answer: "Ontario does not yet license home inspectors (the Home Inspection Act, 2017 has not been brought into force), whereas US licensing varies dramatically by state. Ontario Standards of Practice align with InterNACHI but have specific provincial requirements. Some issues are also Ontario-specific - KITEC plumbing, knob-and-tube wiring insurance requirements, and radon prevalence in certain regions are examples.",
       },
     ],
   },
@@ -395,7 +395,7 @@ const faqCategories = [
       },
       {
         question: "What should I ask a home inspector before hiring them?",
-        answer: "Ask: Are you licensed under Ontario\'s Home Inspection Act? Do you carry E&O insurance and WSIB? How many inspections have you done? What certifications do you hold (OAHI, InterNACHI)? What is included in the report? How long will the inspection take? When will I receive the report? Can I attend? ASADS inspectors are happy to answer all of these.",
+        answer: "Ask: Do you carry E&O insurance and WSIB? How many inspections have you done? What certifications do you hold (OAHI, InterNACHI)? What is included in the report? How long will the inspection take? When will I receive the report? Can I attend? ASADS inspectors are happy to answer all of these.",
       },
       {
         question: "Can a home inspector recommend specific contractors for repairs?",
@@ -1059,7 +1059,7 @@ const faqCategories = [
       },
       {
         question: "Does ASADS offer WETT inspections?",
-        answer: "Yes. ASADS has WETT-certified inspectors who can perform Level 1 and Level 2 WETT inspections for insurance, real estate transactions, and general safety assessments. WETT inspections can be combined with your standard home inspection for efficiency. Call (647) 801-9311 to book a WETT inspection.",
+        answer: "Yes. ASADS arranges Level 1 and Level 2 WETT inspections, carried out by WETT-certified technicians, for insurance, real estate transactions, and general safety assessments. WETT inspections can be combined with your standard home inspection for efficiency. Call (647) 801-9311 to book a WETT inspection.",
       },
       {
         question: "How much does a WETT inspection cost in Ontario?",
@@ -1388,7 +1388,7 @@ export default function FAQ() {
               </p>
               <ul className="space-y-3 mb-8">
                 {[
-                  "OAHI & InterNACHI certified inspectors",
+                  "InterNACHI certified inspectors",
                   "Same-day digital reports with photos",
                   "Available 7 days a week",
                   "Fully insured — Intact · $2M liability",

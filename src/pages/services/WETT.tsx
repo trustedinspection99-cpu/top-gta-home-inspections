@@ -193,14 +193,14 @@ export default function WETT() {
         },
       ]}
       benefits={[
-        "WETT Certified Technicians",
+        "Performed by WETT-Certified Technicians",
         "All Insurance Providers Accepted",
         "Thermal Imaging Included",
         "50-Point Safety Checklist",
         "Same-Day PDF Reporting",
         "Emergency 24/7 Booking",
         "Clear Remediation Steps",
-        "Master Inspector Oversight",
+        "CSA B365 & WETT Standards",
       ]}
       faqs={[
         {

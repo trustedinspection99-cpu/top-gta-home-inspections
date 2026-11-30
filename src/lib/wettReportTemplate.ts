@@ -340,7 +340,7 @@ export function buildWettReportHtml(d: WettFormData): string {
       </div>
       <div style="text-align:right">
         <div style="background:rgba(255,255,255,0.15);border-radius:8px;padding:10px 16px;font-size:12px">
-          <div style="font-weight:700;font-size:14px;margin-bottom:2px">WETT Certified</div>
+          <div style="font-weight:700;font-size:14px;margin-bottom:2px">WETT Technician</div>
           <div style="opacity:0.9">Cert #: ${val(d.wettCertNumber, 'Pending')}</div>
           <div style="opacity:0.9">(647) 801-9311</div>
           <div style="opacity:0.9">info@asads.ca</div>

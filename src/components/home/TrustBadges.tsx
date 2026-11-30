@@ -9,8 +9,8 @@ const badges = [
   },
   { 
     icon: Award, 
-    label: "Master Inspector", 
-    sublabel: "OAHI & InterNACHI Certified"
+    label: "Certified Inspector", 
+    sublabel: "InterNACHI Certified"
   },
   { 
     icon: CheckCircle, 

@@ -53,7 +53,7 @@ const localBusinessSchema = {
   email: "info@asads.ca",
   priceRange: "$350-$650",
   currenciesAccepted: "CAD",
-  paymentAccepted: "Cash, Credit Card, Debit Card, E-Transfer",
+  paymentAccepted: "Cash, E-Transfer, Direct Deposit",
   address: {
     "@type": "PostalAddress",
     streetAddress: "45 Duckworth Rd",

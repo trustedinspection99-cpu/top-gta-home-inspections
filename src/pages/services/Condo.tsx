@@ -51,7 +51,7 @@ const benefits = [
   "Reduce insurance and financing risk",
   "Protect against unit-to-unit liability",
   "Same-day digital inspection reports",
-  "Licensed & Certified Master Inspector",
+  "InterNACHI-certified inspector",
   "Ontario-wide condo inspection coverage",
   "Evening & weekend availability"
 ];

@@ -29,7 +29,7 @@ const organizationSchema = {
     "@type": "Person",
     "@id": "https://www.asads.ca/#haroon-choudhry",
     "name": "Haroon Choudhry",
-    "jobTitle": "Founder & Master Inspector"
+    "jobTitle": "Founder & Lead Inspector"
   },
   "numberOfEmployees": {
     "@type": "QuantitativeValue",
@@ -113,8 +113,8 @@ const haroonSchema = {
   "@type": "Person",
   "@id": "https://www.asads.ca/#haroon-choudhry",
   "name": "Haroon Choudhry",
-  "jobTitle": "Master Home Inspector & Founder",
-  "description": "Founder of ASADS Home Inspection. 15+ years experience as a certified home inspector in Ontario. OAHI member, InterNACHI Certified Professional Inspector, WETT Certified Technician. Former principal contractor at Aro Construction Inc.",
+  "jobTitle": "Lead Home Inspector & Founder",
+  "description": "Founder of ASADS Home Inspection. 15+ years experience as a certified home inspector in Ontario. InterNACHI Certified Professional Inspector. Former principal contractor at Aro Construction Inc.",
   "worksFor": {
     "@type": "Organization",
     "@id": "https://www.asads.ca/#organization"
@@ -122,21 +122,9 @@ const haroonSchema = {
   "hasCredential": [
     {
       "@type": "EducationalOccupationalCredential",
-      "name": "OAHI Member",
-      "credentialCategory": "Professional Membership",
-      "recognizedBy": { "@type": "Organization", "name": "Ontario Association of Home Inspectors (OAHI)" }
-    },
-    {
-      "@type": "EducationalOccupationalCredential",
       "name": "InterNACHI Certified Professional Inspector (CPI)",
       "credentialCategory": "Professional Certification",
       "recognizedBy": { "@type": "Organization", "name": "International Association of Certified Home Inspectors (InterNACHI)" }
-    },
-    {
-      "@type": "EducationalOccupationalCredential",
-      "name": "WETT Certified Technician",
-      "credentialCategory": "Professional Certification",
-      "recognizedBy": { "@type": "Organization", "name": "Wood Energy Technology Transfer Inc. (WETT)" }
     },
     {
       "@type": "EducationalOccupationalCredential",
@@ -171,9 +159,7 @@ const haroonSchema = {
 };
 
 const certifications = [
-  "Ontario Association of Home Inspectors (OAHI)",
   "InterNACHI Certified Professional Inspector",
-  "WETT Certified Technician",
   "Thermography Certified",
   "Radon Measurement Professional",
   "Mold Assessment Technician",
@@ -183,9 +169,9 @@ const certifications = [
 const team = [
   {
     name: "Haroon Choudhry",
-    role: "Master Inspector & Founder",
+    role: "Lead Inspector & Founder",
     experience: "15+ Years Experience",
-    certs: ["OAHI", "InterNACHI", "WETT", "Thermography"],
+    certs: ["InterNACHI", "Thermography"],
     bio: "Haroon founded ASADS with a mission to provide GTA homeowners with unmatched expertise. Having completed over 2,000 inspections, he leverages his background in structural restoration and general contracting to identify issues others miss.",
     founder: true,
   },
@@ -193,7 +179,7 @@ const team = [
     name: "Kapil Sharma",
     role: "Senior Inspector",
     experience: "10+ Years Experience",
-    certs: ["OAHI", "Thermal Imaging", "Mold Certified"],
+    certs: ["Thermal Imaging", "Mold Certified"],
     bio: "Kapil specializes in thermal imaging and advanced moisture detection, with a mold certification that brings extra rigour to every moisture and air quality assessment. His meticulous approach has helped countless clients avoid costly structural repairs.",
     founder: false,
   },
@@ -205,34 +191,26 @@ const team = [
     bio: "Rashid leads our commercial division and brings a rare depth of structural knowledge as a licensed Professional Engineer (P.Eng) with a civil engineering background. He specializes in multi-unit residential and commercial facility assessments, applying engineering-level analysis to every inspection.",
     founder: false,
   },
-  {
-    name: "Prince Badwal",
-    role: "Inspector",
-    experience: "1 Year Experience",
-    certs: ["WETT Certified", "Thermal Imaging", "Termite Certified"],
-    bio: "Prince brings specialized expertise in WETT inspections, thermal imaging, and termite detection. His certification across three disciplines makes him a strong asset on solid fuel heating, moisture, and wood-destroying pest assessments.",
-    founder: false,
-  },
 ];
 
 export default function About() {
   return (
     <Layout>
       <Helmet>
-        <title>Home Inspector Ontario | OAHI &amp; InterNACHI Certified | ASADS</title>
-        <meta name="description" content="Certified home inspector in Ontario — ASADS. OAHI & InterNACHI certified, 2,000+ inspections across 106 cities. Same-day digital reports. Call (647) 801-9311." />
+        <title>Home Inspector Ontario | InterNACHI Certified | ASADS</title>
+        <meta name="description" content="Certified home inspector in Ontario — ASADS. InterNACHI certified, 2,000+ inspections across 106 cities. Same-day digital reports. Call (647) 801-9311." />
         <link rel="canonical" href="https://www.asads.ca/about" />
         <meta property="og:site_name" content="ASADS Home Inspection" />
         <meta property="og:type" content="website" />
-        <meta property="og:title" content="Home Inspector Ontario | OAHI &amp; InterNACHI Certified | ASADS" />
-        <meta property="og:description" content="Certified home inspector in Ontario — ASADS. OAHI & InterNACHI certified, 2,000+ inspections across 106 cities. Same-day digital reports." />
+        <meta property="og:title" content="Home Inspector Ontario | InterNACHI Certified | ASADS" />
+        <meta property="og:description" content="Certified home inspector in Ontario — ASADS. InterNACHI certified, 2,000+ inspections across 106 cities. Same-day digital reports." />
         <meta property="og:url" content="https://www.asads.ca/about" />
         <meta property="og:image" content="https://www.asads.ca/images/og-default.jpg" />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="630" />
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Home Inspector Ontario | OAHI &amp; InterNACHI Certified | ASADS" />
-        <meta name="twitter:description" content="Certified home inspector in Ontario — ASADS. OAHI & InterNACHI certified, 2,000+ inspections across 106 cities. Same-day digital reports." />
+        <meta name="twitter:title" content="Home Inspector Ontario | InterNACHI Certified | ASADS" />
+        <meta name="twitter:description" content="Certified home inspector in Ontario — ASADS. InterNACHI certified, 2,000+ inspections across 106 cities. Same-day digital reports." />
         <meta name="twitter:image" content="https://www.asads.ca/images/og-default.jpg" />
         <script type="application/ld+json">{JSON.stringify(organizationSchema)}</script>
         <script type="application/ld+json">{JSON.stringify(breadcrumbSchema)}</script>
@@ -248,7 +226,7 @@ export default function About() {
         </div>
         <div className="container mx-auto px-4 max-w-3xl text-center relative z-10">
           <div className="inline-flex items-center gap-2 bg-blue-700/40 backdrop-blur-sm px-4 py-2 rounded-full mb-5 border border-blue-600/50 text-sm font-medium">
-            OAHI & InterNACHI Certified · Founded 2009 · 2,000+ Inspections
+            InterNACHI Certified · Founded 2009 · 2,000+ Inspections
           </div>
           <h1 className="text-4xl md:text-5xl font-extrabold mb-5 tracking-tight leading-tight">
             Certified Home Inspector in Ontario
@@ -298,7 +276,7 @@ export default function About() {
                   With a professional foundation as the former Owner and Principal Contractor of <strong>Aro Construction Inc.</strong>, Haroon provides a rare "inside-out" perspective. His background in <strong>structural restorations</strong> and general contracting allows him to identify critical mechanical and structural issues that standard inspections often overlook.
                 </p>
                 <p>
-                  We specialize in high-detail <strong>residential and commercial inspections</strong>, following the OAHI and InterNACHI Standards of Practice. Haroon's construction background means he understands how buildings are built — and how they fail — giving every inspection a depth that goes beyond a standard visual assessment.
+                  We specialize in high-detail <strong>residential and commercial inspections</strong>, following the OAHI/CAHPI and InterNACHI Standards of Practice. Haroon's construction background means he understands how buildings are built — and how they fail — giving every inspection a depth that goes beyond a standard visual assessment.
                 </p>
                 <p>
                   With a proven track record of over <strong>2,000 comprehensive property assessments</strong>, Haroon delivers technical clarity and actionable insights through professional, photographic reporting.
@@ -320,12 +298,10 @@ export default function About() {
                   <GraduationCap className="h-8 w-8" />
                 </div>
                 <h3 className="font-bold text-lg text-foreground mb-1">Haroon Choudhry</h3>
-                <p className="text-primary text-sm font-semibold uppercase tracking-wide mb-5">Master Inspector & Founder</p>
+                <p className="text-primary text-sm font-semibold uppercase tracking-wide mb-5">Lead Inspector & Founder</p>
                 <ul className="space-y-3">
                   {[
-                    "OAHI Member — Ontario Association of Home Inspectors",
                     "InterNACHI Certified Professional Inspector",
-                    "WETT Certified Technician",
                     "Former Principal Contractor — Aro Construction Inc.",
                     "Thermography & Radon Certified",
                     "15+ years in structural restoration & contracting",
@@ -358,7 +334,7 @@ export default function About() {
               { icon: ShieldCheck, title: "Structural & MEP Expertise", desc: "Leveraging 15+ years of general contracting experience to identify critical structural, electrical, and plumbing issues." },
               { icon: Search,      title: "OAHI & InterNACHI Standards", desc: "Every inspection follows OAHI and InterNACHI Standards of Practice — the two most recognized inspection frameworks in Ontario." },
               { icon: FileText,    title: "Photographic Reporting",     desc: "Delivering high-quality, technical reports with actionable insights to empower your investment decisions." },
-              { icon: UserCheck,   title: "Master Inspector Lead",      desc: "As a Master Inspector, our loyalty is to your safety. We move beyond surface-level observations to protect your asset." },
+              { icon: UserCheck,   title: "Founder-Led Inspections",      desc: "As the inspector who owns the company, our loyalty is to your safety. We move beyond surface-level observations to protect your asset." },
             ].map(item => {
               const Icon = item.icon;
               return (
@@ -385,7 +361,7 @@ export default function About() {
               Serving Ontario Buyers, Sellers & Investors
             </h2>
             <p className="text-lg text-muted-foreground">
-              Our certified Master Inspectors bring decades of structural and technical experience to every property assessment.
+              Our certified inspectors bring decades of structural and technical experience to every property assessment.
             </p>
           </div>
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
@@ -488,7 +464,7 @@ export default function About() {
             </h2>
             <div className="prose prose-lg max-w-none text-muted-foreground space-y-5">
               <p>
-                Hiring a certified home inspector in Ontario is one of the most important steps in any real estate transaction. Under Ontario's <strong>Home Inspection Act, 2017</strong>, home inspectors must be licensed through <strong>TICO-regulated associations</strong> such as the <strong>Ontario Association of Home Inspectors (OAHI)</strong> and follow a strict Code of Ethics. ASADS inspectors hold active OAHI and <strong>InterNACHI</strong> certifications — the two most recognized credentials for home inspectors in Ontario.
+                Hiring a certified home inspector in Ontario is one of the most important steps in any real estate transaction. Look for an inspector who holds a recognized certification such as <strong>InterNACHI</strong>, carries insurance, and follows a published Standard of Practice and Code of Ethics. ASADS is <strong>InterNACHI certified</strong>, and every inspection follows the <strong>OAHI/CAHPI Standards of Practice</strong> used across Ontario.
               </p>
               <p>
                 A qualified <strong>home inspector Ontario</strong> property buyers rely on should cover all major systems: <strong>roof</strong>, <strong>foundation</strong>, <strong>HVAC</strong>, <strong>electrical</strong>, <strong>plumbing</strong>, <strong>attic</strong>, <strong>basement</strong>, and <strong>exterior envelope</strong>. At ASADS, our 400-point checklist ensures nothing is overlooked. Every inspection comes with a <strong>same-day digital report</strong> — photo-rich, easy to read, and actionable.
@@ -498,7 +474,7 @@ export default function About() {
               </p>
               <div className="grid sm:grid-cols-2 gap-4 my-6 not-prose">
                 {[
-                  { title: "Licensed & Certified", body: "OAHI member + InterNACHI certified. Fully compliant with Ontario's Home Inspection Act, 2017." },
+                  { title: "Certified & Insured", body: "InterNACHI certified, fully insured, and every inspection follows the OAHI/CAHPI Standards of Practice." },
                   { title: "400-Point Checklist", body: "Every major system and structure assessed — structural, MEP, envelope, and environmental." },
                   { title: "Same-Day Reports", body: "Photo-rich digital reports delivered the same day as the inspection, every time." },
                   { title: "106 Cities Served", body: "From Toronto and the GTA to Kitchener, Hamilton, Barrie, and all of Southern Ontario." },
@@ -540,7 +516,7 @@ export default function About() {
               </p>
               <ul className="space-y-3 mb-8">
                 {[
-                  "OAHI & InterNACHI certified inspectors",
+                  "InterNACHI certified inspectors",
                   "Same-day digital reports with photos",
                   "Available 7 days a week",
                   "Fully insured — Intact · $2M liability",

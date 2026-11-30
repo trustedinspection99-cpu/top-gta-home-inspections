@@ -152,7 +152,7 @@ export default function AgreementPage() {
 
                 <h3 style={{ color: '#1e293b', fontSize: 14, marginTop: 20, marginBottom: 8 }}>4. Payment</h3>
                 <p style={{ color: '#475569', fontSize: 13, lineHeight: 1.7 }}>
-                  Payment is due on or before the day of the inspection. Accepted methods: credit/debit card (online payment link provided), e-transfer to Haroon4951@hotmail.com, or cash. A receipt will be provided upon payment.
+                  Payment is due on or before the day of the inspection. Accepted methods: Interac e-Transfer to Haroon4951@hotmail.com, direct deposit, or cash. A receipt will be provided upon payment.
                 </p>
 
                 <h3 style={{ color: '#1e293b', fontSize: 14, marginTop: 20, marginBottom: 8 }}>5. Limitation of Liability</h3>

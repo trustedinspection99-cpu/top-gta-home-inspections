@@ -228,7 +228,7 @@ export default function SampleReport() {
               <div><p className="text-slate-400 text-xs uppercase tracking-wide mb-0.5">Inspection Date</p><p className="font-semibold">Sample report</p></div>
               <div><p className="text-slate-400 text-xs uppercase tracking-wide mb-0.5">Duration on site</p><p className="font-semibold">3 hrs 10 min</p></div>
               <div><p className="text-slate-400 text-xs uppercase tracking-wide mb-0.5">Report delivered</p><p className="font-semibold">Same day, 4:22 PM</p></div>
-              <div><p className="text-slate-400 text-xs uppercase tracking-wide mb-0.5">Inspector</p><p className="font-semibold">CMI® — ASADS</p></div>
+              <div><p className="text-slate-400 text-xs uppercase tracking-wide mb-0.5">Inspector</p><p className="font-semibold">ASADS — InterNACHI Certified</p></div>
             </div>
             {/* Priority summary badges */}
             <div className="grid grid-cols-4 gap-3 pt-4 border-t">
@@ -431,7 +431,7 @@ export default function SampleReport() {
               <div>
                 <p className="font-bold text-lg">ASADS Home Inspection Inspector</p>
                 <p className="text-sm text-slate-600 mt-1 leading-relaxed">
-                  CMI® — Certified Master Inspector<br />
+                  InterNACHI Certified Inspector<br />
                   Licensed under the Ontario Home Inspection Act, 2017<br />
                   OAHI/CAHPI 2023 National Standards Compliant<br />
                   Insured by Intact Insurance (E&O &amp; General Liability)<br />
@@ -483,7 +483,7 @@ export default function SampleReport() {
       <section className="py-12 bg-primary text-white">
         <div className="container mx-auto px-4 max-w-3xl text-center">
           <h2 className="text-2xl font-bold mb-3">Book Your Inspection — Report Delivered the Same Day</h2>
-          <p className="text-white/80 mb-6">CMI® certified. E&O insured. Thermal imaging included. Serving the GTA and all of Ontario.</p>
+          <p className="text-white/80 mb-6">InterNACHI certified. E&O insured. Thermal imaging included. Serving the GTA and all of Ontario.</p>
           <div className="flex flex-wrap gap-4 justify-center">
             <Link to="/booking" className="bg-white text-primary font-semibold px-6 py-3 rounded-lg hover:bg-slate-100 transition-colors">Book Online</Link>
             <a href="tel:+16478019311" className="flex items-center gap-2 border-2 border-white text-white font-semibold px-6 py-3 rounded-lg hover:bg-white/10 transition-colors">

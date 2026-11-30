@@ -291,7 +291,7 @@ export function LocationPageTemplate({
 
       {/* Hero with inline booking form */}
       <HeroBookingSection
-        badge={`Top Rated Home Inspector in ${city} · OAHI & InterNACHI Certified`}
+        badge={`Top Rated Home Inspector in ${city} · InterNACHI Certified`}
         title={`${city} Home Inspector`}
         subtitle={
           <>

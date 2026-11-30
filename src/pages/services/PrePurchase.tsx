@@ -308,7 +308,7 @@
        "longitude": -80.3271
      },
      "url": serviceUrl,
-     "paymentAccepted": "Cash, Credit Card, Debit, E-Transfer",
+     "paymentAccepted": "Cash, E-Transfer, Direct Deposit",
      "openingHours": "Mo-Su 07:00-22:00",
      "review": [
        {
@@ -447,7 +447,7 @@
        </Helmet>
  
              <HeroBookingSection
-        badge="ASADS Inspection Services · OAHI &amp; InterNACHI Certified"
+        badge="ASADS Inspection Services · InterNACHI Certified"
         title="Pre-Purchase Home Inspection Ontario"
         subtitle="Know exactly what you're buying before you sign. Comprehensive pre-purchase home inspection — from $399, same-day digital reports."
         priceCards={[

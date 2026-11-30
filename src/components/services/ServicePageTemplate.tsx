@@ -175,7 +175,7 @@ export function ServicePageTemplate({
 
       {/* Hero with inline booking form */}
       <HeroBookingSection
-        badge="ASADS Inspection Services · OAHI & InterNACHI Certified"
+        badge="ASADS Inspection Services · InterNACHI Certified"
         title={heroTitle}
         subtitle={
           <>

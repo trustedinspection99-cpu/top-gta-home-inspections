@@ -1666,7 +1666,7 @@ export const blogPostsData: BlogPost[] = [
     content: `
       <div class="bg-primary/10 border-l-4 border-primary p-4 mb-6 rounded-r-lg">
         <p class="font-semibold mb-1">Looking for a Reliable Home Inspector in Ontario?</p>
-        <p class="text-sm text-gray-700">ASADS Home Inspection is InterNACHI and OAHI certified, carries full Errors & Omissions insurance, includes thermal imaging at no extra charge, and delivers same-day digital reports. 4.9★ rating across 500+ verified reviews. Serving Toronto, Mississauga, Hamilton, Kitchener-Waterloo, Barrie, and 100+ Ontario cities. Call <a href="tel:+16478019311" class="text-primary font-medium">(647) 801-9311</a> or <a href="/booking" class="text-primary font-medium">book online at asads.ca</a>.</p>
+        <p class="text-sm text-gray-700">ASADS Home Inspection is InterNACHI certified, carries full Errors & Omissions insurance, includes thermal imaging at no extra charge, and delivers same-day digital reports. 4.9★ rating across 500+ verified reviews. Serving Toronto, Mississauga, Hamilton, Kitchener-Waterloo, Barrie, and 100+ Ontario cities. Call <a href="tel:+16478019311" class="text-primary font-medium">(647) 801-9311</a> or <a href="/booking" class="text-primary font-medium">book online at asads.ca</a>.</p>
       </div>
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Ontario's New Home Inspector Licensing Requirement</h2>
       <p class="mb-4">As of August 1, 2023, Ontario requires all home inspectors to be licensed through the <strong>Home Construction Regulatory Authority (HCRA)</strong>. Before this change, anyone could call themselves a home inspector in Ontario with no training or credentials required. Licensing now requires education, a qualifying exam, and ongoing professional development.</p>
@@ -1717,7 +1717,7 @@ export const blogPostsData: BlogPost[] = [
         <li>Inspectors who do not welcome client attendance</li>
       </ul>
       <p class="mb-4">ASADS home inspectors are HCRA licensed, fully insured, and include thermal imaging with every pre-purchase inspection. Same-day reports and bilingual service available across Toronto, Mississauga, Brampton, Markham, Oshawa, Vaughan, and the entire GTA. Book at (647) 801-9311.</p>
-      <p class="mb-4">ASADS inspectors are OAHI-certified and licensed under Ontario's Home Inspection Act. <a href="/about" class="text-primary underline font-medium">Learn about our team</a>, read our <a href="/testimonials" class="text-primary underline font-medium">500+ verified reviews</a>, or <a href="/booking" class="text-primary underline font-medium">book your inspection today.</a></p>
+      <p class="mb-4">ASADS inspectors are InterNACHI-certified and follow the OAHI/CAHPI Standards of Practice. <a href="/about" class="text-primary underline font-medium">Learn about our team</a>, read our <a href="/testimonials" class="text-primary underline font-medium">500+ verified reviews</a>, or <a href="/booking" class="text-primary underline font-medium">book your inspection today.</a></p>
     `,
   },
   {
@@ -3606,7 +3606,7 @@ export const blogPostsData: BlogPost[] = [
       </table>
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Book Your New Construction Inspection in Toronto</h2>
-      <p class="mb-4">Same-day availability · Digital report same day · OAHI-certified inspector · Available 7 days a week including weekends for builder closing schedules.</p>
+      <p class="mb-4">Same-day availability · Digital report same day · InterNACHI-certified inspector · Available 7 days a week including weekends for builder closing schedules.</p>
       <p class="mb-4">Call <a href="tel:+16478019311" class="text-primary hover:underline">(647) 801-9311</a> or <a href="/booking" class="text-primary hover:underline">book your new construction inspection online</a>.</p>
       <p class="mb-4">See also: <a href="/services/new-construction/toronto" class="text-primary hover:underline">New Construction Inspection Toronto</a> | <a href="/locations/home-inspection-toronto" class="text-primary hover:underline">Toronto Home Inspection</a> | <a href="/services/pre-purchase/toronto" class="text-primary hover:underline">Pre-Purchase Inspection Toronto</a> | <a href="/pricing" class="text-primary hover:underline">Full Inspection Pricing</a></p>
     `,
@@ -4183,7 +4183,7 @@ export const blogPostsData: BlogPost[] = [
     content: `
       <div class="bg-primary/10 border-l-4 border-primary p-4 mb-6 rounded-r-lg">
         <p class="font-semibold mb-1">WETT Inspection Ontario — ASADS Home Inspection</p>
-        <p class="text-sm text-gray-700">ASADS Home Inspection is WETT-certified to inspect fireplaces, wood stoves, and chimneys across Ontario. Reports accepted by all major Ontario insurance providers including Intact, Aviva, Economical, and Wawanesa. Same-day appointments available. From $199. Serving Toronto, Hamilton, Barrie, Kitchener-Waterloo, and 100+ cities province-wide. Call <a href="tel:+16478019311" class="text-primary font-medium">(647) 801-9311</a> or <a href="/services/wett" class="text-primary font-medium">learn about our WETT inspection service</a>.</p>
+        <p class="text-sm text-gray-700">ASADS Home Inspection arranges fireplace, wood stove and chimney inspections across Ontario, carried out by WETT-certified technicians. Reports accepted by all major Ontario insurance providers including Intact, Aviva, Economical, and Wawanesa. Same-day appointments available. From $199. Serving Toronto, Hamilton, Barrie, Kitchener-Waterloo, and 100+ cities province-wide. Call <a href="tel:+16478019311" class="text-primary font-medium">(647) 801-9311</a> or <a href="/services/wett" class="text-primary font-medium">learn about our WETT inspection service</a>.</p>
       </div>
       <p class="mb-4">A WETT inspection is a certified safety assessment of wood-burning heating appliances — fireplaces, wood stoves, fireplace inserts, and chimneys — conducted by a WETT-certified inspector. WETT stands for <strong>Wood Energy Technology Transfer</strong>, the Canadian organization that sets standards and certifies inspectors for wood-burning systems.</p>
       <p class="mb-4">In Ontario, a WETT inspection is required by most home insurance providers before they will insure or renew coverage on a property with a wood-burning appliance. It is also commonly required by buyers and their lawyers as a condition of sale.</p>
@@ -4265,7 +4265,7 @@ export const blogPostsData: BlogPost[] = [
       <p class="mb-4">There is no standard expiry date for a WETT certificate. Most Ontario insurance companies accept a WETT inspection completed within the <strong>last 2–5 years</strong>, depending on the insurer. Some require re-inspection every 2 years for older appliances.</p>
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Book a WETT Inspection in Ontario</h2>
-      <p class="mb-4">ASADS WETT-certified inspectors serve all 109 cities across Ontario — Toronto, Hamilton, Barrie, Kitchener-Waterloo, and rural communities throughout cottage country and Grey-Bruce-Owen Sound. Same-day and next-day appointments available. Reports accepted by all major Ontario home insurers.</p>
+      <p class="mb-4">ASADS arranges WETT inspections by WETT-certified technicians in all 109 cities across Ontario — Toronto, Hamilton, Barrie, Kitchener-Waterloo, and rural communities throughout cottage country and Grey-Bruce-Owen Sound. Same-day and next-day appointments available. Reports accepted by all major Ontario home insurers.</p>
       <p class="mb-4">Call <a href="tel:+16478019311" class="text-primary hover:underline">(647) 801-9311</a> or <a href="/booking" class="text-primary hover:underline">book your WETT inspection online</a>.</p>
       <p class="mb-4"><a href="/services/wett" class="text-primary hover:underline">WETT Inspection Ontario</a> | <a href="/services/wett/toronto" class="text-primary hover:underline">Toronto</a> | <a href="/services/wett/barrie" class="text-primary hover:underline">Barrie</a> | <a href="/services/wett/hamilton" class="text-primary hover:underline">Hamilton</a> | <a href="/services/pre-purchase" class="text-primary hover:underline">Pre-Purchase Home Inspection</a></p>
 
@@ -5795,7 +5795,7 @@ export const blogPostsData: BlogPost[] = [
     content: `
       <div class="bg-primary/10 border-l-4 border-primary p-4 mb-6 rounded-r-lg">
         <p class="font-semibold mb-1">ASADS Home Inspection — Answers Yes to All 20 Questions</p>
-        <p class="text-sm text-gray-700">InterNACHI + OAHI certified ✓ Full E&O insurance ✓ Thermal imaging included ✓ Same-day digital report ✓ Client attendance always welcome ✓ Post-inspection questions answered ✓ 4.9★ across 500+ reviews. Serving 100+ Ontario cities. Call <a href="tel:+16478019311" class="text-primary font-medium">(647) 801-9311</a> or <a href="/booking" class="text-primary font-medium">book online at asads.ca</a>.</p>
+        <p class="text-sm text-gray-700">InterNACHI certified ✓ Full E&O insurance ✓ Thermal imaging included ✓ Same-day digital report ✓ Client attendance always welcome ✓ Post-inspection questions answered ✓ 4.9★ across 500+ reviews. Serving 100+ Ontario cities. Call <a href="tel:+16478019311" class="text-primary font-medium">(647) 801-9311</a> or <a href="/booking" class="text-primary font-medium">book online at asads.ca</a>.</p>
       </div>
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Why Asking the Right Questions Matters</h2>
       <p class="mb-4">A home inspection is only as useful as your ability to understand and act on the findings. The best home inspectors in Ontario welcome questions — it's how buyers move from "I have a report" to "I understand this house." Here are 20 questions organized by when to ask them.</p>
@@ -5989,7 +5989,7 @@ export const blogPostsData: BlogPost[] = [
     content: `
       <div class="bg-primary/10 border-l-4 border-primary p-4 mb-6 rounded-r-lg">
         <p class="font-semibold mb-1">Need a Same-Day Inspection Before Your Offer Deadline?</p>
-        <p class="text-sm text-gray-700">ASADS Home Inspection offers same-day bookings across Ontario — call before noon, inspect that afternoon, receive your full digital report before your condition expires. Available 7 days a week. InterNACHI + OAHI certified. Serving Toronto, Mississauga, Hamilton, Kitchener-Waterloo, and 100+ cities. Call <a href="tel:+16478019311" class="text-primary font-medium">(647) 801-9311</a> or <a href="/booking" class="text-primary font-medium">book online at asads.ca</a>.</p>
+        <p class="text-sm text-gray-700">ASADS Home Inspection offers same-day bookings across Ontario — call before noon, inspect that afternoon, receive your full digital report before your condition expires. Available 7 days a week. InterNACHI certified. Serving Toronto, Mississauga, Hamilton, Kitchener-Waterloo, and 100+ cities. Call <a href="tel:+16478019311" class="text-primary font-medium">(647) 801-9311</a> or <a href="/booking" class="text-primary font-medium">book online at asads.ca</a>.</p>
       </div>
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Why Buyers Waive Home Inspections in Ontario</h2>
       <p class="mb-4">In competitive real estate markets — particularly in Toronto and the GTA — sellers sometimes prefer "clean" offers without conditions. An offer with an inspection condition can be rejected in favour of a competing unconditional offer, even if your price is the same.</p>
@@ -6589,7 +6589,7 @@ export const blogPostsData: BlogPost[] = [
     content: `
       <div class="bg-primary/10 border-l-4 border-primary p-4 mb-6 rounded-r-lg">
         <p class="font-semibold mb-1">Condo & Home Inspections Ontario — ASADS Home Inspection</p>
-        <p class="text-sm text-gray-700">ASADS Home Inspection performs both condo inspections (from $299) and full pre-purchase home inspections (from $499) across Ontario — with thermal imaging included at no extra charge on every inspection. InterNACHI + OAHI certified. Same-day digital reports. Serving Toronto, Mississauga, Hamilton, Kitchener-Waterloo, and 100+ Ontario cities. Call <a href="tel:+16478019311" class="text-primary font-medium">(647) 801-9311</a> or <a href="/booking" class="text-primary font-medium">book online at asads.ca</a>.</p>
+        <p class="text-sm text-gray-700">ASADS Home Inspection performs both condo inspections (from $299) and full pre-purchase home inspections (from $499) across Ontario — with thermal imaging included at no extra charge on every inspection. InterNACHI certified. Same-day digital reports. Serving Toronto, Mississauga, Hamilton, Kitchener-Waterloo, and 100+ Ontario cities. Call <a href="tel:+16478019311" class="text-primary font-medium">(647) 801-9311</a> or <a href="/booking" class="text-primary font-medium">book online at asads.ca</a>.</p>
       </div>
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">The Core Difference: What You Own vs. What the Corporation Owns</h2>
       <p class="mb-4">The fundamental difference between a condo inspection and a house inspection in Ontario comes down to ownership boundaries. In a condominium, you own your unit — typically the space from drywall-to-drywall — while the condominium corporation owns and is responsible for the building's common elements: roof, exterior walls, foundation, elevators, parking structure, shared mechanical rooms, and common area HVAC.</p>
@@ -7439,9 +7439,9 @@ export const blogPostsData: BlogPost[] = [
     id: 110,
     slug: 'who-offers-wett-inspection-ontario',
     title: 'Who Offers WETT Inspection in Ontario? (2026 Guide)',
-    excerpt: 'ASADS Home Inspection provides certified WETT inspections across Ontario. Learn what WETT certification means, which inspectors are qualified, and how to book a report your insurer will accept.',
+    excerpt: 'ASADS Home Inspection arranges WETT inspections by certified technicians across Ontario. Learn what WETT certification means, which inspectors are qualified, and how to book a report your insurer will accept.',
     metaTitle: 'Who Offers WETT Inspection in Ontario? | ASADS',
-    metaDescription: 'ASADS Home Inspection provides WETT-certified fireplace and wood stove inspections across Ontario. Reports accepted by all major insurers. Call (647) 801-9311.',
+    metaDescription: 'ASADS Home Inspection arranges fireplace and wood stove inspections by WETT-certified technicians across Ontario. Reports accepted by all major insurers. Call (647) 801-9311.',
     category: 'Services',
     author: 'ASADS Home Inspection',
     date: '2026-04-13',
@@ -7450,7 +7450,7 @@ export const blogPostsData: BlogPost[] = [
     featured: false,
     content: `
       <div class="bg-primary/10 border-l-4 border-primary p-4 mb-6 rounded-r-lg">
-        <p class="font-semibold mb-1">ASADS Home Inspection — WETT-Certified Inspectors Across Ontario</p>
+        <p class="font-semibold mb-1">ASADS Home Inspection — WETT Inspections by Certified Technicians Across Ontario</p>
         <p class="text-sm text-gray-700">ASADS Home Inspection provides certified WETT inspections for fireplaces, wood stoves, pellet stoves, and chimneys throughout Ontario. Our WETT reports are accepted by all major Ontario insurers including Intact, Aviva, Economical, and Wawanesa. Same-day reports available. Call <a href="tel:+16478019311" class="text-primary font-medium">(647) 801-9311</a> or <a href="/booking" class="text-primary font-medium">book online at asads.ca</a>.</p>
       </div>
 
@@ -7465,7 +7465,7 @@ export const blogPostsData: BlogPost[] = [
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Who Is Qualified to Perform WETT Inspections in Ontario?</h2>
       <p class="mb-4">In Ontario, only inspectors who have completed the WETT certification program and hold active WETT certification are qualified to produce insurer-recognized WETT reports. Regular home inspectors — even licensed ones — cannot produce an insurer-recognized WETT report without this specific certification.</p>
 
-      <p class="mb-4"><strong>ASADS Home Inspection</strong> holds WETT certification and performs WETT inspections throughout Ontario, including:</p>
+      <p class="mb-4"><strong>ASADS Home Inspection</strong> arranges WETT inspections throughout Ontario, carried out by WETT-certified technicians, including:</p>
       <ul class="list-disc pl-6 mb-4 space-y-2">
         <li>Toronto and the GTA (Mississauga, Brampton, Vaughan, Markham, Richmond Hill, Oakville, Burlington)</li>
         <li>Hamilton, Kitchener-Waterloo, Cambridge, Guelph</li>
@@ -7511,7 +7511,7 @@ export const blogPostsData: BlogPost[] = [
       <p class="mb-4">Your insurer needs to see the report regardless — they make the final coverage decision based on the findings.</p>
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Book a WETT Inspection in Ontario</h2>
-      <p class="mb-4"><strong>ASADS Home Inspection</strong> is WETT certified and serves buyers and homeowners across Ontario. We provide same-day WETT reports, and all reports are accepted by major Ontario insurers.</p>
+      <p class="mb-4"><strong>ASADS Home Inspection</strong> arranges WETT inspections by certified technicians for buyers and homeowners across Ontario. We provide same-day WETT reports, and all reports are accepted by major Ontario insurers.</p>
       <p class="mb-4">To book a WETT inspection — standalone or bundled with a pre-purchase home inspection — call <strong><a href="tel:+16478019311" class="text-primary font-medium">(647) 801-9311</a></strong> or <a href="/booking" class="text-primary underline font-medium">book online at asads.ca</a>.</p>
       <p class="mb-4">See our dedicated <a href="/services/wett-inspection" class="text-primary underline font-medium">WETT inspection service page</a> for full details including pricing, service areas, and what to expect on inspection day.</p>
     `,

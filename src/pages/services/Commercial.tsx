@@ -77,7 +77,7 @@ const features = [
 const benefits = [
   "Identifies undisclosed deferred maintenance and structural liabilities",
   "Detailed 20-year Capital Reserve forecasting for accurate financial planning",
-  "Led by InterNACHI & Certified Master Inspector (CMI®) professionals",
+  "Led by InterNACHI-certified inspectors, with a licensed Professional Engineer (P.Eng) on the team",
   "Expedited executive summaries for rapid negotiations",
   "Comprehensive reports with high-resolution evidence, annotations, and lifecycle analysis",
   "Integrated PCA & Phase 1 ESA for combined physical and environmental risk assessment",
@@ -108,7 +108,7 @@ const faqs = [
   },
   {
     question: "What qualifications do your commercial inspectors have?",
-    answer: "Our commercial inspectors hold multiple certifications including Certified Master Inspector (CMI®), Level 1 Infrared Thermography Certification, and specialized training in ASTM E2018-15 standards. Many have backgrounds in construction, engineering, and facilities management, providing practical expertise beyond standard inspection training."
+    answer: "Our commercial inspectors hold multiple certifications including InterNACHI certification, infrared thermography certification, and specialized training in ASTM E2018-15 standards. Many have backgrounds in construction, engineering, and facilities management, providing practical expertise beyond standard inspection training."
   }
 ];
 
@@ -322,7 +322,7 @@ export default function Commercial() {
       "longitude": -80.3271
     },
     "url": serviceUrl,
-    "paymentAccepted": "Cash, Credit Card, Debit, E-Transfer, Corporate Billing",
+    "paymentAccepted": "Cash, E-Transfer, Direct Deposit, Corporate Billing",
     "openingHours": "Mo-Su 07:00-22:00",
     "hasOfferCatalog": {
       "@type": "OfferCatalog",
