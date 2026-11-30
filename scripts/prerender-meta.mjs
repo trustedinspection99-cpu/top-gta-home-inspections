@@ -115,7 +115,7 @@ const staticPages = [
   { path: '/for-first-time-buyers',    title: 'First-Time Home Buyer Inspection Ontario | ASADS',            desc: 'First home in Ontario? ASADS walks first-time buyers through every step — what we check, what findings mean, and what to ask. Same-day GTA booking.' },
   { path: '/environmental-screening',  title: 'Environmental Home Inspection Ontario | Mold Asbestos Radon', desc: 'ASADS screens for mold, asbestos, radon, and air quality during Ontario home inspections. We test and refer to accredited labs — no conflict of interest.' },
   { path: '/bundled-inspection',       title: 'Bundled Home Inspection Ontario | Mold Radon Asbestos',       desc: 'Book your home inspection plus mold, radon, asbestos, or air quality testing in one visit. ASADS bundles specialty tests with every inspection across Ontario.' },
-  { path: '/ultimate-home-health-inspection', title: 'Ultimate Home Health Inspection Ontario | ASADS', desc: 'Home inspection, air quality, asbestos and well water testing in one visit. Fixed package price from $1,795 + HST across Ontario. Call (647) 801-9311.' },
+  { path: '/ultimate-home-health-inspection', title: 'Home Inspection Package | Mold, Asbestos & Water | ASADS', desc: 'Home inspection package with mold, air quality, asbestos and well water testing in one visit. From $1,795 + HST across Ontario. Call (647) 801-9311.' },
   { path: '/what-we-find',             title: 'What Home Inspectors Find in Ontario | ASADS Data',            desc: 'What do Ontario home inspectors actually find? ASADS data on common deficiencies by home era, property type, and region. Real findings, real frequency.' },
   { path: '/services/insurance-home-inspection', title: 'Insurance Home Inspection Ontario | Insurer Required', desc: 'Ontario insurer requiring a home inspection before coverage? ASADS provides insurance-compliant inspections for older homes. Same-day report. Call (647) 801-9311.' },
   { path: '/services/termite-inspection', title: 'Termite Inspection Ontario | Wood-Destroying Pest Inspection', desc: 'Termite and wood-destroying insect inspection in Ontario. Certified WDI inspector, same-day report. No pest control affiliation. Call (647) 801-9311.' },
@@ -514,6 +514,19 @@ for (const page of pages) {
     const cSlug = parts[1].replace(/^home-inspection-/, '');
     const cName = allCityNames[cSlug] || cSlug;
     faqSchema = buildFaqSchema(locationPageFaqs, cName);
+  }
+  if (page.path === '/ultimate-home-health-inspection') {
+    const pkgFaqs = [
+      { q: 'What does the Ultimate Home Health Inspection include?', a: 'A full home inspection with thermal imaging and moisture readings, air quality testing with two indoor samples and one outdoor comparison sample, and an asbestos survey with up to six laboratory samples, all in one visit and one report. The rural package adds a well water test for bacteria and metals.' },
+      { q: 'Is this an environmental home inspection?', a: 'Yes. It combines a standard home inspection with the most common environmental tests for a house: mold and indoor air quality testing, asbestos testing of building materials and, for rural homes, well water testing. Everything is done in one visit and reported together.' },
+      { q: 'How much does it cost?', a: '$1,795 + HST for homes on municipal water and $2,295 + HST with well water testing, for homes up to 2,000 sq ft. Larger homes add $50 + HST for every additional 500 sq ft. Booked separately, the same services cost $2,260 and $2,860.' },
+      { q: 'What if my home needs more asbestos or air samples?', a: 'Some homes have more suspect materials or more areas of concern. We explain on site before taking any extra samples, and extra samples are billed at our standard rates: $110 + HST per asbestos sample and $150 + HST per air sample. You decide before anything is added.' },
+      { q: 'How long until I get the results?', a: 'The inspection findings are available right after the visit. Lab results usually take 3 to 7 business days depending on the test, and the combined report is sent once all results are in.' },
+    ];
+    faqSchema = buildFaqSchema(pkgFaqs, null);
+    const svc = { '@context': 'https://schema.org', '@type': 'Service', 'name': 'Ultimate Home Health Inspection', 'serviceType': 'Home inspection with mold, air quality, asbestos and well water testing', 'provider': { '@type': 'LocalBusiness', 'name': 'ASADS Home Inspection', 'telephone': '+16478019311', 'url': BASE_URL }, 'areaServed': { '@type': 'AdministrativeArea', 'name': 'Ontario, Canada' }, 'url': canonical, 'offers': [ { '@type': 'Offer', 'name': 'Ultimate Home Health Inspection', 'price': '1795', 'priceCurrency': 'CAD' }, { '@type': 'Offer', 'name': 'Ultimate Home Health Inspection + Well Water', 'price': '2295', 'priceCurrency': 'CAD' } ] };
+    const crumbs = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [ { '@type': 'ListItem', 'position': 1, 'name': 'Home', 'item': BASE_URL + '/' }, { '@type': 'ListItem', 'position': 2, 'name': 'Ultimate Home Health Inspection', 'item': canonical } ] };
+    html = html.replace('</head>', () => `<script type="application/ld+json">${JSON.stringify(svc)}</script>\n<script type="application/ld+json">${JSON.stringify(crumbs)}</script>\n</head>`);
   }
   if (faqSchema) {
     html = html.replace('</head>', () => `${faqSchema}\n</head>`);

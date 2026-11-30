@@ -8,9 +8,9 @@ import {
 } from "lucide-react";
 
 // Owner-approved 2026-11-30. Prices are + HST. Keep in sync with memory/asads-rate-card.md.
-const metaTitle = "Ultimate Home Health Inspection Ontario | ASADS";
+const metaTitle = "Home Inspection Package | Mold, Asbestos & Water | ASADS";
 const metaDescription =
-  "Home inspection, air quality, asbestos and well water testing in one visit. Fixed package price from $1,795 + HST across Ontario. Call (647) 801-9311.";
+  "Home inspection package with mold, air quality, asbestos and well water testing in one visit. From $1,795 + HST across Ontario. Call (647) 801-9311.";
 
 const packages = [
   {
@@ -65,6 +65,10 @@ const faqs = [
     a: "A full home inspection with thermal imaging and moisture readings, air quality testing with two indoor samples and one outdoor comparison sample, and an asbestos survey with up to six laboratory samples, all in one visit and one report. The rural package adds a well water test for bacteria and metals.",
   },
   {
+    q: "Is this an environmental home inspection?",
+    a: "Yes. It combines a standard home inspection with the most common environmental tests for a house: mold and indoor air quality testing, asbestos testing of building materials and, for rural homes, well water testing. Everything is done in one visit and reported together.",
+  },
+  {
     q: "How much does it cost?",
     a: "$1,795 + HST for homes on municipal water and $2,295 + HST with well water testing, for homes up to 2,000 sq ft. Larger homes add $50 + HST for every additional 500 sq ft. Booked separately, the same services cost $2,260 and $2,860.",
   },
@@ -101,24 +105,6 @@ export default function UltimateHomeHealthInspection() {
         <meta property="og:url" content={canonical} />
         <meta name="twitter:title" content={metaTitle} />
         <meta name="twitter:description" content={metaDescription} />
-        <script type="application/ld+json">{JSON.stringify({
-          "@context": "https://schema.org",
-          "@type": "Service",
-          "name": "Ultimate Home Health Inspection",
-          "serviceType": "Home inspection with air quality, asbestos and well water testing",
-          "provider": { "@type": "LocalBusiness", "name": "ASADS Home Inspection", "telephone": "+16478019311", "url": "https://www.asads.ca" },
-          "areaServed": "Ontario, Canada",
-          "description": metaDescription,
-          "offers": [
-            { "@type": "Offer", "name": "Ultimate Home Health Inspection", "price": "1795", "priceCurrency": "CAD" },
-            { "@type": "Offer", "name": "Ultimate Home Health Inspection + Well Water", "price": "2295", "priceCurrency": "CAD" },
-          ],
-        })}</script>
-        <script type="application/ld+json">{JSON.stringify({
-          "@context": "https://schema.org",
-          "@type": "FAQPage",
-          "mainEntity": faqs.map(f => ({ "@type": "Question", "name": f.q, "acceptedAnswer": { "@type": "Answer", "text": f.a } })),
-        })}</script>
       </Helmet>
 
       {/* Hero */}
@@ -129,9 +115,10 @@ export default function UltimateHomeHealthInspection() {
             <ChevronRight className="w-4 h-4" />
             <span>Ultimate Home Health Inspection</span>
           </div>
+          <p className="text-emerald-300 font-semibold uppercase tracking-wide text-sm mb-2">Home inspection package · Ontario</p>
           <h1 className="text-3xl md:text-5xl font-bold mb-4">Ultimate Home Health Inspection</h1>
           <p className="text-lg md:text-xl text-slate-200 max-w-3xl">
-            The house, the air, the building materials and the water, checked in one visit. A full home inspection plus air quality, asbestos and well water testing, with one fixed price and one report.
+            The house, the air, the building materials and the water, checked in one visit. A full home inspection plus mold and air quality testing, asbestos testing and well water testing across Ontario, with one fixed price and one report.
           </p>
           <div className="flex flex-wrap gap-3 mt-8">
             <Link to="/booking" className="flex items-center gap-2 bg-emerald-500 hover:bg-emerald-400 text-white font-bold px-6 py-3 rounded-lg transition-colors">
@@ -211,7 +198,7 @@ export default function UltimateHomeHealthInspection() {
       {/* What happens */}
       <section className="py-12 bg-slate-50">
         <div className="container mx-auto px-4 max-w-5xl">
-          <h2 className="text-2xl font-bold mb-8">What Happens During the Visit</h2>
+          <h2 className="text-2xl font-bold mb-8">What Happens During the Visit: Inspection and Environmental Testing</h2>
           <div className="grid md:grid-cols-3 gap-5">
             {steps.map((s) => {
               const Icon = s.icon;
