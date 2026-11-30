@@ -102,6 +102,7 @@ const UrgentInspection = lazy(() => import('./pages/UrgentInspection'));
 const ForFirstTimeBuyers = lazy(() => import('./pages/ForFirstTimeBuyers'));
 const EnvironmentalScreening = lazy(() => import('./pages/EnvironmentalScreening'));
 const BundledInspection = lazy(() => import('./pages/BundledInspection'));
+const UltimateHomeHealthInspection = lazy(() => import('./pages/UltimateHomeHealthInspection'));
 const WhatWeFind = lazy(() => import('./pages/WhatWeFind'));
 const InsuranceInspection = lazy(() => import('./pages/services/InsuranceInspection'));
 const TermiteInspection = lazy(() => import('./pages/services/TermiteInspection'));
@@ -166,6 +167,7 @@ export const routes: RouteObject[] = [
       { path: 'for-first-time-buyers', element: <ForFirstTimeBuyers /> },
       { path: 'environmental-screening', element: <EnvironmentalScreening /> },
       { path: 'bundled-inspection', element: <BundledInspection /> },
+      { path: 'ultimate-home-health-inspection', element: <UltimateHomeHealthInspection /> },
       { path: 'what-we-find', element: <WhatWeFind /> },
 
       // Portal routes

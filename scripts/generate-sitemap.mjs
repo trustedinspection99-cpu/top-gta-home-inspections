@@ -75,6 +75,7 @@ lines.push(url('/booking', '0.9'));
 lines.push(url('/contact', '0.8'));
 lines.push(url('/sitemap', '0.4'));
 // Pages that exist and are indexable but were missing (Ahrefs audit 2026-11-08)
+lines.push(url('/ultimate-home-health-inspection', '0.8'));
 ['/what-we-find', '/our-promise', '/sample-report', '/for-first-time-buyers', '/trusted-realtors'].forEach(p => lines.push(url(p, '0.6')));
 // /privacy-policy and /terms are noindex — excluded from sitemap intentionally
 lines.push('');
