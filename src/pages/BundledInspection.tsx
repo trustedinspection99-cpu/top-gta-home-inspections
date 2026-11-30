@@ -68,7 +68,7 @@ const addOns = [
     included: false,
     price: "From $99",
     time: "Swab tests conducted during inspection · Results same or next day",
-    what: "XRF screening or swab testing of painted surfaces in homes built before 1978. Common locations: window trim, baseboards, doors, exterior painted surfaces.",
+    what: "On-site swab screening and lab-analyzed paint chip samples of painted surfaces in homes built before 1978. Common locations: window trim, baseboards, doors, exterior painted surfaces.",
     why: "Required disclosure in Ontario for homes built before 1978. Essential if renovation work is planned — disturbing lead paint without proper precautions creates serious exposure risk.",
     link: "/services/lead-paint-testing",
   },

@@ -1108,7 +1108,7 @@ const faqCategories = [
       },
       {
         question: "What is a lead paint test and when do I need one?",
-        answer: "Lead paint was banned in Canada in 1976 but may be present in layers beneath newer paint in homes built before the 1980s. Lead-based paint that is intact poses minimal risk; deteriorating or disturbed lead paint releases lead dust which is highly toxic, especially to children. Testing is done by a certified inspector using an XRF analyzer or swab test kit.",
+        answer: "Lead paint was banned in Canada in 1976 but may be present in layers beneath newer paint in homes built before the 1980s. Lead-based paint that is intact poses minimal risk; deteriorating or disturbed lead paint releases lead dust which is highly toxic, especially to children. Testing is done with paint chip samples analyzed by an accredited laboratory, often after on-site swab screening.",
       },
       {
         question: "What is an energy audit and how is it related to a home inspection?",

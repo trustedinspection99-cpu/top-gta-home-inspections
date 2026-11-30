@@ -1724,7 +1724,7 @@ export const blogPostsData: BlogPost[] = [
     id: 28,
     slug: "lead-paint-pre-1980-toronto-homes",
     title: "Lead Paint in Pre-1980 Toronto Homes: Testing, Health Risks & Your Legal Rights",
-    metaTitle: "Lead Paint Testing Ontario | Pre-1980 Homes | XRF | ASADS",
+    metaTitle: "Lead Paint Testing Ontario | Pre-1980 Homes | ASADS",
     metaDescription: "Lead paint was banned in 1976 but remains in thousands of pre-1980 GTA homes. Learn health risks, how XRF testing works, and seller disclosure obligations.",
     excerpt: "Lead paint was banned in Canada in 1976 but it still exists in thousands of older Toronto and GTA homes. Learn the health risks, how to test for it, and what your rights are as a buyer.",
     category: "Asbestos & Hazardous Materials",
@@ -1764,7 +1764,7 @@ export const blogPostsData: BlogPost[] = [
 
       <h3 class="font-heading text-xl font-semibold mt-6 mb-3">Paint Chip (Laboratory) Analysis</h3>
       <p class="mb-4">Small paint chip samples are collected from various surfaces and sent to an accredited laboratory for chemical analysis. This method is destructive (small areas of paint are removed) but provides quantitative results with low detection limits. It is appropriate for confirming XRF readings or for surfaces where XRF cannot be accurately deployed.</p>
-      <p class="mb-4">ASADS uses XRF testing for residential lead paint assessments across Toronto and the GTA. Results are available immediately on-site, with a written report documenting all tested surfaces, lead levels detected, and risk assessment for each area.</p>
+      <p class="mb-4">ASADS tests residential lead paint with on-site swab screening and paint chip samples analyzed by an accredited laboratory, across Toronto and the GTA. The written report lists each sampled surface, the lead level found, and recommendations for safe handling. We do not offer XRF scanning.</p>
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Seller Disclosure Obligations in Ontario</h2>
       <p class="mb-4">Ontario's Seller Property Information Statement (SPIS) — if completed — includes questions about known environmental hazards including lead paint. However, completion of the SPIS is voluntary in Ontario. Sellers are not required to complete it.</p>
@@ -1778,7 +1778,7 @@ export const blogPostsData: BlogPost[] = [
         <li><strong>Deteriorating lead paint</strong> (chipping, peeling): requires remediation before occupancy with children</li>
         <li><strong>Lead paint in areas of planned renovation:</strong> requires lead-safe work practices (wet methods, HEPA vacuum, containment) and proper disposal under Ontario regulations</li>
       </ul>
-      <p class="mb-4">Book a lead paint XRF assessment with ASADS across Toronto, Mississauga, Brampton, Etobicoke, and the GTA. Call (647) 801-9311.</p>
+      <p class="mb-4">Book lead paint testing with ASADS across Toronto, Mississauga, Brampton, Etobicoke, and the GTA. Call (647) 801-9311.</p>
       <p class="mb-4">Buying a pre-1980 Toronto home? Book certified <a href="/services/lead-paint-testing" class="text-primary underline font-medium">lead paint testing</a> with accredited lab analysis. Add it to any <a href="/services/pre-purchase" class="text-primary underline font-medium">pre-purchase inspection</a>. <a href="/booking" class="text-primary underline font-medium">Book today.</a></p>
     `,
   },
@@ -3296,7 +3296,7 @@ export const blogPostsData: BlogPost[] = [
       <p class="mb-4">The residential streets around Uptown Waterloo — Willis Way, Dorset Street, and the heritage blocks north of King Street — contain housing from the 1900s through 1940s. These are among the most charming properties in the region, and they come with inspection priorities specific to their age:</p>
 
       <h3 class="font-heading text-xl font-semibold mt-6 mb-3">Lead Paint</h3>
-      <p class="mb-4">Lead-based paint is present on virtually every unpainted interior and exterior surface in Uptown Waterloo's unrestored heritage homes. Window sills, door frames, trim, and exterior siding all carry lead risk. For families with children under six or pregnant occupants, lead paint testing before renovation — or before moving in — is strongly recommended. Our XRF non-destructive screening identifies all lead-containing surfaces without removing samples.</p>
+      <p class="mb-4">Lead-based paint is present on virtually every unpainted interior and exterior surface in Uptown Waterloo's unrestored heritage homes. Window sills, door frames, trim, and exterior siding all carry lead risk. For families with children under six or pregnant occupants, lead paint testing before renovation — or before moving in — is strongly recommended. Our lead paint testing uses paint chip samples analyzed by an accredited laboratory.</p>
 
       <h3 class="font-heading text-xl font-semibold mt-6 mb-3">Electrical Systems</h3>
       <p class="mb-4">The oldest Uptown Waterloo homes may retain active knob-and-tube wiring — the cloth-insulated wiring system from the early 20th century that is now largely uninsurable in Ontario without a documented professional inspection confirming its condition. Even homes that appear to have been updated may have cosmetic panel replacements with original knob-and-tube branch circuits still running through walls and attics. Our inspectors use thermal imaging to identify active knob-and-tube circuits that aren't visible to the eye.</p>

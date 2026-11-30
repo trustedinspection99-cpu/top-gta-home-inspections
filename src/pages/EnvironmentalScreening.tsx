@@ -46,7 +46,7 @@ const screeningItems = [
   },
   {
     issue: "Lead Paint",
-    howWeFind: "XRF screening and/or swab testing for lead-based paint in homes built before 1978. Common in trim, windows, doors, and older interior finishes.",
+    howWeFind: "On-site swab screening and lab-analyzed paint chip samples for lead-based paint in homes built before 1978. Common in trim, windows, doors, and older interior finishes.",
     whenWeRefer: "If abatement is required, refer to licensed contractors experienced in lead paint removal protocols.",
     risk: "Neurological risk. Material disclosure requirement. Renovation permit requirement if disturbed.",
     serviceLink: "/services/lead-paint-testing",
