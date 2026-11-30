@@ -78,7 +78,7 @@ const faqs = [
   },
   {
     q: "Who analyzes the samples?",
-    a: "All samples go to an independent accredited laboratory with a chain of custody. The lab results are included in your report exactly as the laboratory issues them. ASADS is an inspection and testing company and does not perform remediation work.",
+    a: "All samples go to an independent accredited laboratory with a chain of custody. The lab results are included in your report exactly as the laboratory issues them. ASADS is an inspection and testing company and does not perform remediation or repair work. If repairs are needed, we can recommend qualified contractors, and the choice of contractor is always yours.",
   },
   {
     q: "How long until I get the results?",
@@ -239,7 +239,7 @@ export default function UltimateHomeHealthInspection() {
                 <li>• Asbestos materials are sampled following Ontario Regulation 278/05, so a "no asbestos" result can be relied on.</li>
                 <li>• Every air test includes an outdoor comparison sample.</li>
                 <li>• All samples go to an independent accredited laboratory with a chain of custody.</li>
-                <li>• ASADS is an inspection and testing company. We do not perform remediation work.</li>
+                <li>• ASADS is an inspection and testing company. We do not perform remediation or repair work ourselves. If repairs are needed, we can recommend qualified contractors.</li>
               </ul>
             </div>
           </div>
