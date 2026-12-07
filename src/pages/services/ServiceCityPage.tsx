@@ -10,6 +10,7 @@ import { locationData } from "@/data/locationData";
 import titleOverrides from "@/data/serviceCityTitleOverrides.json";
 import locationOnlySlugs from "@/data/locationOnlySlugs.json";
 import { getCityExtra } from "@/data/serviceCityExtras";
+import { nearestCities } from "@/lib/nearbyCities";
 import { getCanonicalUrl, SITE_URL } from "@/lib/seo";
 import {
   CheckCircle,
@@ -400,6 +401,31 @@ export default function ServiceCityPage() {
       {/* Service Areas — same service, other cities */}
       <section className="py-12 bg-muted/30">
         <div className="container">
+          {/* Nearest cities first, then this city's home inspection page (owner request 2026-12-07) */}
+          <div className="text-center mb-10">
+            <h2 className="font-heading text-2xl font-bold text-foreground mb-4">
+              {service.shortName} Near {city}
+            </h2>
+            <div className="flex flex-wrap justify-center gap-2">
+              {nearestCities(citySlug!, 8).map((n) => (
+                <Link
+                  key={n.citySlug}
+                  to={`/services/${service.slug}/${n.citySlug}`}
+                  className="flex items-center gap-2 px-3 py-2 rounded-lg bg-background border border-border/50 hover:border-primary/50 hover:bg-primary/5 transition-colors text-sm text-foreground"
+                >
+                  <MapPin className="h-4 w-4 text-primary flex-shrink-0" />
+                  {n.city}
+                </Link>
+              ))}
+            </div>
+            <Link
+              to={`/locations/${location.slug}`}
+              className="mt-4 text-primary hover:underline text-sm font-medium inline-flex items-center gap-1"
+            >
+              Home inspection in {city}
+              <ArrowRight className="h-4 w-4" />
+            </Link>
+          </div>
           <div className="text-center mb-8">
             <h2 className="font-heading text-2xl font-bold text-foreground mb-2">
               {service.shortName} Available Across Ontario

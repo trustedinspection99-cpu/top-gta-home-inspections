@@ -1,6 +1,7 @@
 import { buildLocalExpertise } from "@/lib/localExpertise";
 import type { AreaLinks } from "@/data/locationAreaLinks";
 import locationOnlySlugs from "@/data/locationOnlySlugs.json";
+import { nearestCities } from "@/lib/nearbyCities";
 import React, { useMemo } from "react";
 import { Helmet } from "react-helmet-async";
 import { Link, useLocation } from "react-router-dom";
@@ -550,6 +551,25 @@ export function LocationPageTemplate({
                     >
                       <ArrowRight className="h-4 w-4 text-primary flex-shrink-0" aria-hidden="true" />
                       <span className="text-foreground">{service.name}</span>
+                    </Link>
+                  ))}
+                </div>
+              </div>
+
+              {/* Nearby towns (owner request 2026-12-07): town pages link to their neighbours */}
+              <div className="mt-12">
+                <h2 className="font-heading text-2xl font-bold text-foreground mb-6">
+                  Home Inspections Near {city}
+                </h2>
+                <div className="grid grid-cols-2 md:grid-cols-3 gap-3">
+                  {nearestCities(locationSlug.replace(/^home-inspection-/, ""), 6).map((n) => (
+                    <Link
+                      key={n.citySlug}
+                      to={`/locations/home-inspection-${n.citySlug}`}
+                      className="flex items-center gap-2 p-3 rounded-lg bg-muted/50 hover:bg-primary/10 border border-border/50 hover:border-primary/50 transition-colors text-sm"
+                    >
+                      <ArrowRight className="h-4 w-4 text-primary flex-shrink-0" aria-hidden="true" />
+                      <span className="text-foreground">{n.city}</span>
                     </Link>
                   ))}
                 </div>
