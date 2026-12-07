@@ -66,6 +66,8 @@ const ALSO_SERVING: [string, string][] = [
   ["Collingwood", "collingwood"],
   ["Peterborough", "peterborough"],
   ["Brantford", "brantford"],
+  ["Woodstock", "woodstock"], // added 2026-12-07 (owner: more western jobs)
+  ["London", "london-ontario"], // added 2026-12-07 (owner: more western jobs)
   ["St. Catharines", "st-catharines"],
   ["Niagara Falls", "niagara-falls"],
 ];
