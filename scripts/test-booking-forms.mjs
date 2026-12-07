@@ -51,7 +51,7 @@ async function fillNativeForm(page, formHandle) {
         if (pick) { set(el, pick.value); filled.push(`${el.name || 'select'}=${pick.value}`); }
       } else if (el.type === 'email' || key.includes('email')) { set(el, email); filled.push('email'); }
       else if (el.type === 'tel' || key.includes('phone')) { set(el, '6478019311'); filled.push('phone'); }
-      else if (el.type === 'date' || key.includes('date')) { set(el, process.env.TEST_DATE || '2026-12-03'); filled.push('date'); }
+      else if (el.type === 'date' || key.includes('date')) { set(el, new Date(Date.now() + 21 * 864e5).toISOString().slice(0, 10)); filled.push('date'); }
       else if (key.includes('last')) { set(el, last); filled.push('last'); }
       else if (key.includes('first') || key.includes('name')) { set(el, key.includes('first') ? first : `${first} ${last}`); filled.push('name'); }
       else if (key.includes('city')) { set(el, 'Toronto'); filled.push('city'); }

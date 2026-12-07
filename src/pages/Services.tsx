@@ -358,6 +358,12 @@ export default function Services() {
                   </li>
                 ))}
               </ul>
+              <Link
+                to="/ultimate-home-health-inspection"
+                className="mb-5 inline-flex items-center gap-1.5 text-sm font-semibold text-white underline underline-offset-4 hover:text-blue-100"
+              >
+                See the Ultimate Home Health Inspection package <ArrowRight className="h-4 w-4" />
+              </Link>
               <div className="mt-auto">
                 <p className="text-blue-200 text-xs mb-2">Call for bundle pricing</p>
                 <a
