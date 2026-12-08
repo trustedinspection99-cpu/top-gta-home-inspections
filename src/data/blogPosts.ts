@@ -1515,8 +1515,8 @@ export const blogPostsData: BlogPost[] = [
     slug: "designated-substance-survey-ontario-renovations",
     title: "What Is a Designated Substance Survey (DSS) and When Do You Need One in Ontario?",
     metaTitle: "Designated Substance Survey Ontario | ASADS",
-    metaDescription: "A Designated Substance Survey is legally required before demolition of pre-1990 Ontario buildings. Learn what's covered, who needs one, and what it costs.",
-    excerpt: "Ontario's Occupational Health and Safety Act requires a Designated Substance Survey before renovation or demolition of pre-1990 buildings. Learn what's involved and when it applies to you.",
+    metaDescription: "A Designated Substance Survey tells contractors which hazardous materials are present before a renovation or demolition in Ontario. What it covers and costs.",
+    excerpt: "Ontario's Occupational Health and Safety Act expects project owners to tell contractors which designated substances are present before work starts. Learn what a DSS involves and when it applies to you.",
     category: "Asbestos & Hazardous Materials",
     author: "ASADS Team",
     date: "2025-02-05",
@@ -1526,7 +1526,7 @@ export const blogPostsData: BlogPost[] = [
     content: `
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">What Is a Designated Substance Survey?</h2>
       <p class="mb-4">A Designated Substance Survey (DSS) is a systematic inspection of a building to identify the presence and location of hazardous materials — known as "designated substances" — before any renovation, demolition, or construction work is carried out. In Ontario, the requirement for a DSS is established under the <strong>Occupational Health and Safety Act (OHSA)</strong> and Ontario Regulation 278/05 (Designated Substance — Asbestos on Construction Projects and in Buildings and Repair Operations).</p>
-      <p class="mb-4">The survey must be completed by a qualified person — in practice, a WSIB-certified inspector with training in designated substance assessment — before the work begins. The results must be provided to contractors, sub-contractors, and workers who will be involved in the project.</p>
+      <p class="mb-4">The survey should be completed before the work begins by a qualified person with training in designated substance assessment. The results are given to the contractors, sub-contractors and workers who will be involved in the project.</p>
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">What Substances Are Covered?</h2>
       <p class="mb-4">Ontario's OHSA designates 11 substances as requiring special handling due to their health risks. All are assessed in a comprehensive DSS:</p>
@@ -1546,19 +1546,19 @@ export const blogPostsData: BlogPost[] = [
       <p class="mb-4">In residential and light commercial pre-purchase contexts, asbestos and lead are by far the most common findings. The DSS documents their locations, extent, condition (friable vs. non-friable for asbestos), and the recommended handling method for each area of work.</p>
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">When Is a DSS Legally Required in Ontario?</h2>
-      <p class="mb-4">Under O.Reg 278/05, an asbestos survey (a component of a full DSS) is mandatory before:</p>
+      <p class="mb-4">Under Ontario's Occupational Health and Safety Act and <a href="/blog/ontario-reg-278-05-asbestos-explained" class="text-primary underline font-medium">O. Reg 278/05</a>, the designated substances at a project, including asbestos, must be identified before work begins, for example before:</p>
       <ul class="list-disc pl-6 mb-4 space-y-2">
         <li>Any demolition of a building or structure constructed before 1990</li>
         <li>Any renovation, alteration, or repair that will disturb materials that may contain asbestos in a pre-1990 building</li>
         <li>Any work on pipes, insulation, floor tiles, ceiling materials, or other building components that could contain designated substances</li>
       </ul>
-      <p class="mb-4">This applies to owners, contractors, and sub-contractors. A contractor who begins demolition or renovation work without a DSS being provided to them by the building owner is in violation of OHSA. Fines under OHSA can reach $100,000 for individuals and $1.5 million for corporations.</p>
+      <p class="mb-4">This applies to project owners, contractors and sub-contractors on construction projects. It does not apply to a homeowner doing work on their own home, but once you hire a contractor, the contractor needs to know what is there before starting. Contractors who skip this step risk orders and fines under the Act, which is why many will not quote older buildings without a survey.</p>
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">DSS vs. Pre-Purchase Asbestos Testing: What's the Difference?</h2>
       <p class="mb-4">These are related but distinct services:</p>
       <ul class="list-disc pl-6 mb-4 space-y-2">
         <li><strong>Pre-purchase asbestos inspection:</strong> identifies suspect materials and collects samples for lab analysis to confirm presence/absence of asbestos. Used for buyer due diligence before purchasing a property. Informs purchase decision and price negotiation.</li>
-        <li><strong>Designated Substance Survey:</strong> a more comprehensive document that lists all designated substances throughout the building by location, material type, condition, and recommended handling. This is the document contractors need before beginning work. Required by law before renovation or demolition.</li>
+        <li><strong>Designated Substance Survey:</strong> a more comprehensive document that lists all designated substances throughout the building by location, material type, condition, and recommended handling. This is the document contractors usually ask for before beginning work on a renovation or demolition.</li>
       </ul>
       <p class="mb-4">If you are buying a pre-1990 building and planning renovations, you will need both: the pre-purchase inspection to inform your buying decision, and a full DSS before your contractor begins any work that disturbs building materials.</p>
 
@@ -1580,7 +1580,7 @@ export const blogPostsData: BlogPost[] = [
         <li>Full DSS covering all 11 designated substances: $500–$1,500 for residential; $1,500–$5,000+ for commercial properties</li>
       </ul>
       <p class="mb-4">The cost of a DSS is trivial relative to the fines, liability, and worker compensation claims that can result from proceeding without one. Contact ASADS at (647) 801-9311 to arrange a designated substance assessment for your renovation or demolition project anywhere in the GTA.</p>
-      <p class="mb-4">Planning a renovation? Book a certified <a href="/services/asbestos-testing" class="text-primary underline font-medium">asbestos inspection and designated substance survey</a> before work begins. O.Reg 278/05 compliant reports across Ontario. <a href="/booking" class="text-primary underline font-medium">Schedule today.</a></p>
+      <p class="mb-4">Planning a renovation? Book an <a href="/services/asbestos-testing" class="text-primary underline font-medium">asbestos inspection and designated substance survey</a> before work begins. O.Reg 278/05 compliant reports across Ontario. <a href="/booking" class="text-primary underline font-medium">Schedule today.</a></p>
     `,
   },
   {
@@ -4981,7 +4981,7 @@ export const blogPostsData: BlogPost[] = [
     author: "ASADS Home Inspection",
     date: "2026-04-13",
     readTime: "8 min read",
-    image: "/blog/asbestos-ontario-homes.jpg",
+    image: "https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=800&h=500&fit=crop",
     featured: false,
     content: `
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Why Asbestos Was Used So Widely in Canadian Construction</h2>
@@ -7962,6 +7962,77 @@ export const blogPostsData: BlogPost[] = [
       <p class="mb-4">Barns, sheds and detached garages can be added to the inspection on request. Older rural homes and outbuildings sometimes have outdated or amateur wiring, and homes built or renovated before about 1990 may contain asbestos, for example in vermiculite insulation.</p>
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Areas We Serve</h2>
       <p class="mb-4">ASADS inspects rural properties across southern Ontario, including <a href="/locations/home-inspection-flamborough" class="text-primary underline font-medium">Flamborough</a>, Oro-Medonte, Grey Highlands, Ramara, Listowel, Pefferlaw, <a href="/locations/home-inspection-caledon" class="text-primary underline font-medium">Caledon</a> and <a href="/locations/home-inspection-king-city" class="text-primary underline font-medium">King</a>. Call (647) 801-9311 to book.</p>
+    `,
+  },
+  {
+    id: 121,
+    slug: "ontario-reg-278-05-asbestos-explained",
+    title: "Ontario Reg 278/05 Explained: Asbestos Rules for Homeowners and Renovations",
+    metaTitle: "O. Reg 278/05 Explained for Ontario Homeowners | ASADS",
+    metaDescription: "Ontario Regulation 278/05 in plain English: who it applies to, the 0.5% rule, the 3-5-7 sampling rule, Type 1, 2 and 3 work, and what homeowners should do.",
+    excerpt: "Ontario's asbestos regulation in plain English: who it covers, what counts as asbestos-containing, how many samples are needed, the three types of asbestos work, and what to do before a renovation.",
+    category: "Asbestos & Hazardous Materials",
+    author: "ASADS Home Inspection",
+    date: "2026-12-07",
+    readTime: "8 min read",
+    image: "https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=800&h=500&fit=crop",
+    featured: false,
+    content: `
+      <p class="mb-4"><strong>Short answer:</strong> Ontario Regulation 278/05 is the province's asbestos regulation under the Occupational Health and Safety Act. It sets out how asbestos must be identified, sampled and handled when workers renovate, repair or demolish buildings. It applies to contractors, employers and building owners who employ workers. It does not apply to a homeowner doing work on their own home, but as soon as you hire a contractor, the job has to follow it.</p>
+      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">What Is O. Reg 278/05?</h2>
+      <p class="mb-4">Its full title is <em>Designated Substance &mdash; Asbestos on Construction Projects and in Buildings and Repair Operations</em>. Asbestos is one of Ontario's eleven "designated substances", and this regulation is the one that controls asbestos work. It covers four main things: how to tell whether a material contains asbestos, how many samples to take, how risky each kind of work is (Type 1, 2 or 3), and what precautions each type needs.</p>
+      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Who Does It Apply To?</h2>
+      <ul class="list-disc pl-6 mb-4 space-y-2">
+        <li><strong>Contractors and employers</strong> whose workers renovate, repair or demolish anything that may contain asbestos. This includes renovation work in houses.</li>
+        <li><strong>Owners of buildings where people work</strong>, such as offices, stores and apartment buildings. If the building has friable asbestos, the owner needs an asbestos management program and records of where the asbestos is.</li>
+        <li><strong>Not homeowners working on their own home.</strong> Ontario's Occupational Health and Safety Act does not cover work done by the owner or occupant of a private residence. The health risk is the same, though, so testing before you disturb older materials is still strongly advised.</li>
+      </ul>
+      <p class="mb-4">When you hire a contractor, the Act also expects the owner of a project to tell contractors which designated substances are present before they bid. That is why many contractors ask for an asbestos survey, or a full <a href="/blog/designated-substance-survey-ontario-renovations" class="text-primary underline font-medium">designated substance survey</a>, before a larger renovation or demolition.</p>
+      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">What Counts as an Asbestos-Containing Material?</h2>
+      <p class="mb-4">Under the regulation, a material is asbestos-containing if it has <strong>0.5 percent or more asbestos by dry weight</strong>. The test is done by an accredited laboratory, usually by polarized light microscopy (PLM). Vermiculite insulation is a special case: the asbestos in it is spread unevenly, so Health Canada advises treating vermiculite as if it contains asbestos. Read more about <a href="/blog/asbestos-vermiculite-insulation-ontario-homes" class="text-primary underline font-medium">vermiculite in Ontario homes</a>.</p>
+      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">How Many Samples Are Needed? (The 3-5-7 Rule)</h2>
+      <p class="mb-4">A suspect material can either be treated as asbestos-containing, or sampled. If it is sampled, the regulation sets a minimum number of samples for each kind of material, based on how much of it there is:</p>
+      <ul class="list-disc pl-6 mb-4 space-y-2">
+        <li><strong>Less than 90 square metres</strong> (about 970 sq ft): at least 3 samples</li>
+        <li><strong>90 to 450 square metres</strong>: at least 5 samples</li>
+        <li><strong>More than 450 square metres</strong>: at least 7 samples</li>
+      </ul>
+      <p class="mb-4">If any one sample of a material contains asbestos, the whole material is treated as asbestos-containing. Samples should take in every layer of the material, such as drywall, tape, joint compound and paint, because the asbestos is often in one layer only.</p>
+      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Type 1, Type 2 and Type 3 Asbestos Work</h2>
+      <p class="mb-4">The regulation groups asbestos work by risk. The higher the type, the stricter the precautions.</p>
+      <ul class="list-disc pl-6 mb-4 space-y-2">
+        <li><strong>Type 1 (low risk):</strong> work with non-friable materials that keeps them intact or only lightly disturbs them, for example removing undamaged asbestos ceiling tiles over a small area, or cutting non-friable material with wetted hand tools. Basic precautions apply: wetting, protective equipment and clean-up.</li>
+        <li><strong>Type 2 (moderate risk):</strong> for example removing a small amount (1 square metre or less) of friable material, removing pipe insulation with a glove bag, or using power tools on non-friable material with a HEPA dust collector. The work area is isolated and workers wear respirators.</li>
+        <li><strong>Type 3 (high risk):</strong> for example removing or disturbing more than 1 square metre of friable material, such as sprayed insulation or a large popcorn ceiling. This needs a sealed enclosure under negative air pressure, decontamination facilities, trained and certified asbestos workers, written notice to the Ministry of Labour before work starts, and air testing that shows the area is clean before the enclosure comes down.</li>
+      </ul>
+      <p class="mb-4">Whether a material is friable or non-friable makes a big difference to the type of work. See <a href="/blog/friable-vs-non-friable-asbestos" class="text-primary underline font-medium">friable vs non-friable asbestos</a>.</p>
+      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">What Has to Happen Before Work Starts</h2>
+      <ul class="list-disc pl-6 mb-4 space-y-2">
+        <li>Suspect materials in the work area are identified: either sampled and tested, or treated as asbestos-containing.</li>
+        <li>The results go to the contractor, so the work can be classed as Type 1, 2 or 3 and priced properly.</li>
+        <li>For Type 3 work, the Ministry of Labour is notified before the work begins.</li>
+        <li>Asbestos waste is double-bagged, labelled and taken to a site that is allowed to accept it.</li>
+      </ul>
+      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">What This Means for Homeowners</h2>
+      <ul class="list-disc pl-6 mb-4 space-y-2">
+        <li><strong>Homes built before about 1990</strong> may have asbestos in popcorn ceilings, drywall joint compound, plaster, vinyl floor tiles, pipe and duct wrap, and vermiculite insulation.</li>
+        <li><strong>Test before you renovate,</strong> not after the walls are open. Results usually take a few business days.</li>
+        <li><strong>Give the lab report to every contractor</strong> who quotes the job. It lets them quote the right type of work and avoids surprises halfway through.</li>
+        <li><strong>Doing it yourself is not covered by the regulation,</strong> but the risk to your family is the same. Health authorities advise leaving the removal of asbestos-containing materials to trained people.</li>
+        <li><strong>Buying a home?</strong> A lab report shows which materials contain asbestos and their condition, which helps with pricing and negotiations.</li>
+      </ul>
+      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Frequently Asked Questions</h2>
+      <h3 class="font-heading text-xl font-semibold mt-6 mb-2">Does O. Reg 278/05 apply to my house?</h3>
+      <p class="mb-4">It applies to the work when contractors or their workers do it, including in houses. It does not apply to a homeowner working on their own home.</p>
+      <h3 class="font-heading text-xl font-semibold mt-6 mb-2">Do I need an asbestos test before a kitchen or basement renovation?</h3>
+      <p class="mb-4">If the home was built before about 1990 and the work will disturb drywall, plaster, flooring or ceilings, yes. It is the safe and usual step, and many contractors ask for it before they quote.</p>
+      <h3 class="font-heading text-xl font-semibold mt-6 mb-2">What percentage makes a material asbestos-containing in Ontario?</h3>
+      <p class="mb-4">0.5 percent or more asbestos by dry weight, as measured by an accredited laboratory.</p>
+      <h3 class="font-heading text-xl font-semibold mt-6 mb-2">Who can take asbestos samples?</h3>
+      <p class="mb-4">Samples should be taken by a trained professional who wets the material, uses protective equipment and seals each sample, so fibres are not spread through the home.</p>
+      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">How ASADS Can Help</h2>
+      <p class="mb-4">ASADS samples suspect materials following the regulation's sampling rules, sends them to an independent accredited laboratory, and gives you a written report listing each material, where it is, whether it contains asbestos, and its condition. You can share the report with your contractor before work starts. Learn more about our <a href="/services/asbestos-testing" class="text-primary underline font-medium">asbestos testing</a> service, or call (647) 801-9311 to book.</p>
+      <p class="mb-4 text-sm text-muted-foreground">This guide explains the regulation in plain language and is not legal advice. For the exact wording, see Ontario Regulation 278/05 on Ontario's e-Laws website.</p>
     `,
   },
 ];
