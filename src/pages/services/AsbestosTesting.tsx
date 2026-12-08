@@ -273,9 +273,30 @@ export default function AsbestosTesting() {
         "Same-Day Emergency Service Across GTA",
       ]}
       faqs={[
+        // Added 2026-12-07 (owner approved step 2): direct answers to Google's "People also ask" questions
+        {
+          question: "What is the 3-5-7 rule for asbestos sampling?",
+          answer: "It is the minimum number of samples for each type of material, based on how much of it there is. Ontario Regulation 278/05 requires at least 3 samples of a material that covers less than 90 square metres (about 970 sq ft), 5 samples for 90 to 450 square metres, and 7 samples for more than 450 square metres. The same 3-5-7 pattern is used in the U.S. EPA's AHERA rule. If any one sample contains asbestos, the whole material is treated as asbestos-containing."
+        },
+        {
+          question: "Would a house built in 1976 have asbestos in Canada?",
+          answer: "Quite possibly. Asbestos was common in Canadian homes built before about 1990, and a 1976 house falls right in that period. Common places are vermiculite attic insulation, popcorn or stipple ceilings, drywall joint compound, plaster, vinyl floor tiles and their glue, and pipe or duct wrap. You cannot tell by looking; only a lab test of a sample confirms it. Materials that are intact and left alone are generally low risk."
+        },
+        {
+          question: "When did they stop using asbestos in popcorn ceilings?",
+          answer: "Asbestos was largely phased out of spray-on popcorn and stipple ceilings in Canada by the mid-1980s, but older stock was still used for some years after, and asbestos products were only fully banned in Canada on December 30, 2018. A popcorn ceiling from before about 1990 should be tested before you scrape, sand or drill it."
+        },
+        {
+          question: "How can I tell if drywall has asbestos?",
+          answer: "Not by looking at it. In Canadian homes the asbestos is usually in the drywall joint compound and textured finishes rather than the gypsum board itself, mostly in homes built before about 1990. A sample has to include every layer (board, tape, compound and paint) and be analysed by an accredited lab. Have it sampled before you cut or sand walls during a renovation."
+        },
+        {
+          question: "Can you sell a house with asbestos in Canada?",
+          answer: "Yes. No law in Ontario requires asbestos to be removed before a sale, and it is legal to sell a home that contains it. Sellers should not hide known problems, so if you know asbestos is present, talk to your realtor or lawyer about disclosing it. For buyers, a lab report shows exactly which materials contain asbestos and their condition, which helps with pricing and repair negotiations."
+        },
         {
           question: "When is asbestos testing legally required in Ontario?",
-          answer: "Testing is mandatory under O.Reg 278/05 before any renovation, demolition, or repair of pre-1990 buildings. Applies to residential and commercial properties."
+          answer: "O.Reg 278/05 applies when contractors or employers do renovation, repair or demolition work: before work that may disturb suspected asbestos, the material must be identified, usually by lab testing. Homeowners doing their own work are not covered by the regulation, but testing first is still strongly advised."
         },
         {
           question: "How do I identify 'Zonolite' vermiculite?",

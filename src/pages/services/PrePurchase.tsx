@@ -72,6 +72,23 @@
  ];
  
  const faqs = [
+   // Added 2026-12-07 (owner approved step 2): direct answers to Google's "People also ask" questions
+   {
+     question: "Who pays for a home inspection in Ontario?",
+     answer: "The buyer usually pays for a pre-purchase home inspection, because it is done for the buyer's protection and is often a condition of the offer. Sellers sometimes pay for their own pre-listing inspection before the home goes on the market, so buyers can see the findings up front."
+   },
+   {
+     question: "What do home inspectors check in Ontario?",
+     answer: "A home inspector checks the visible and accessible parts of the home: roof and attic, exterior, foundation and structure, drainage, electrical panel and wiring, plumbing and water heater, heating and air conditioning, insulation and ventilation, windows, doors and interior finishes. It is a visual, non-invasive inspection. Walls are not opened, and lab tests for asbestos, mould, radon or water are separate services."
+   },
+   {
+     question: "What is the biggest red flag in a home inspection?",
+     answer: "The most expensive findings are usually signs of foundation or structural movement, active leaks or basement water entry (often with mould), a roof near the end of its life, outdated or unsafe wiring such as knob-and-tube or aluminum, problem plumbing such as Poly-B or Kitec, and, in older homes, possible asbestos or vermiculite. Any of these is worth a repair estimate before your condition deadline."
+   },
+   {
+     question: "Does a home inspection check for mold?",
+     answer: "A home inspection looks for visible mould and the moisture problems that cause it, such as leaks, condensation and poor ventilation, using a moisture meter, with thermal imaging available as an add-on. Confirming hidden mould or measuring mould spores in the air needs separate mould or air quality testing with lab analysis, which can be added to your inspection."
+   },
    {
      question: "How long does a pre-purchase home inspection take?",
      answer: "A thorough pre-purchase inspection typically requires two to four hours depending on property size, age, and complexity. Larger homes with finished basements, multiple HVAC systems, or older construction often need additional time to properly evaluate all components and systems."
