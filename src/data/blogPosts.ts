@@ -791,68 +791,6 @@ export const blogPostsData: BlogPost[] = [
     `,
   },
   {
-    id: 13,
-    slug: "wett-inspection-wood-burning",
-    title: "WETT Inspections: Essential for Wood-Burning Appliances",
-    metaTitle: "WETT Inspection Guide Toronto | ASADS",
-    metaDescription: "Planning to buy a home with a fireplace or wood stove? Learn why WETT inspections are crucial for safety and insurance compliance.",
-    excerpt: "Planning to buy a home with a fireplace or wood stove? Learn why WETT inspections are crucial for safety and insurance compliance.",
-    category: "Inspection Insights",
-    author: "ASADS Team",
-    date: "2023-11-05",
-    readTime: "5 min read",
-    image: "https://images.unsplash.com/photo-1543076447-215ad9ba6923?w=800&h=500&fit=crop",
-    featured: false,
-    content: `
-      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">What is WETT?</h2>
-      <p class="mb-4">WETT stands for Wood Energy Technology Transfer, a non-profit organization that sets standards for safe installation and operation of wood-burning appliances in Canada. A WETT inspection evaluates wood stoves, fireplaces, pellet stoves, and their chimneys for safety compliance.</p>
-      
-      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Why WETT Inspections Matter</h2>
-      <p class="mb-4">Improperly installed or maintained wood-burning appliances are a leading cause of house fires. A WETT inspection identifies safety hazards including:</p>
-      <ul class="list-disc pl-6 mb-4 space-y-2">
-        <li>Inadequate clearances to combustibles</li>
-        <li>Damaged or deteriorated chimneys</li>
-        <li>Improper installation</li>
-        <li>Creosote buildup</li>
-        <li>Missing or damaged components</li>
-      </ul>
-      
-      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Insurance Requirements</h2>
-      <p class="mb-4">Many insurance companies require a WETT inspection before they'll provide coverage for homes with wood-burning appliances. Even if not required, passing a WETT inspection can reduce your insurance premiums and provides peace of mind.</p>
-      
-      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Types of WETT Inspections</h2>
-      
-      <h3 class="font-heading text-xl font-semibold mt-6 mb-3">Level 1 - Basic Inspection</h3>
-      <p class="mb-4">Visual inspection of readily accessible areas. Suitable for regularly used appliances with no known problems.</p>
-      
-      <h3 class="font-heading text-xl font-semibold mt-6 mb-3">Level 2 - Detailed Inspection</h3>
-      <p class="mb-4">More comprehensive inspection including accessible attic and crawl spaces. Required for real estate transactions or after events that may have damaged the system.</p>
-      
-      <h3 class="font-heading text-xl font-semibold mt-6 mb-3">Level 3 - Specialty Inspection</h3>
-      <p class="mb-4">Includes removal of components to access hidden areas. Required when Level 2 findings suggest hidden hazards.</p>
-      
-      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Common Issues Found</h2>
-      <ul class="list-disc pl-6 mb-4 space-y-2">
-        <li>Insufficient clearance between stovepipe and combustibles</li>
-        <li>Missing or improper floor protection</li>
-        <li>Chimney liner damage</li>
-        <li>Creosote accumulation</li>
-        <li>Improper connections</li>
-        <li>Missing rain caps</li>
-      </ul>
-      
-      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">When to Get a WETT Inspection</h2>
-      <ul class="list-disc pl-6 mb-4 space-y-2">
-        <li>Before purchasing a home with wood-burning appliances</li>
-        <li>When required by your insurance company</li>
-        <li>After installing a new wood stove or fireplace insert</li>
-        <li>Before selling your home</li>
-        <li>If you haven't had one in several years</li>
-      </ul>
-      <p class="mb-4">Book a certified <a href="/services/wett" class="text-primary underline font-medium">WETT inspection in Ontario</a> with ASADS, or add it to your <a href="/services/pre-purchase" class="text-primary underline font-medium">pre-purchase home inspection</a>. <a href="/booking" class="text-primary underline font-medium">Schedule online today.</a></p>
-    `,
-  },
-  {
     id: 14,
     slug: "negotiating-after-inspection",
     title: "How to Negotiate After a Home Inspection: A Buyer's Guide",
@@ -1626,7 +1564,6 @@ export const blogPostsData: BlogPost[] = [
         <li><strong>Mold inspection and air sampling:</strong> $300–$450 including lab analysis</li>
         <li><strong>Asbestos sampling:</strong> $299+ (1–3 samples with lab results)</li>
         <li><strong>Sewer scope inspection:</strong> $299–$400 for CCTV camera inspection</li>
-        <li><strong>WETT inspection (wood stove/fireplace):</strong> $200–$300</li>
         <li><strong>Thermal imaging:</strong> often included by better inspectors; standalone $150–$300</li>
         <li><strong>Well water testing:</strong> $250–$450 depending on number of parameters tested</li>
       </ul>
@@ -2005,7 +1942,7 @@ export const blogPostsData: BlogPost[] = [
       <p class="mb-4">Optional add-ons that high-value Toronto sellers commonly pair with a pre-listing inspection:</p>
       <ul class="list-disc pl-6 mb-4 space-y-2">
         <li>Radon testing (particularly important for older homes with basements)</li>
-        <li>WETT inspection if the home has a wood-burning fireplace or insert (required by most buyers' insurers)</li>
+        <li>A wood-burning fireplace or insert inspection by a qualified wood-burning appliance technician (required by most buyers' insurers)</li>
         <li>Asbestos sampling if pre-1990 construction</li>
         <li>Sewer scope if a clay tile or older cast iron sewer is suspected</li>
       </ul>
@@ -2133,7 +2070,7 @@ export const blogPostsData: BlogPost[] = [
       <p class="mb-4">Mississauga's rapid growth through the late 1990s and early 2000s coincided exactly with the KITEC era. The pipe was approved as a cost-effective alternative to copper, and developers used it extensively. Class action settlements have since been reached, but most homeowners received only partial compensation. Today, the presence of KITEC is a material defect that every Mississauga home inspector should flag. ASADS inspectors visually identify KITEC at exposed locations—under sinks, in mechanical rooms, and at water heater connections—and document findings clearly in the report.</p>
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Additional Testing Services for Mississauga Buyers</h2>
-      <p class="mb-4">Depending on the age and location of your Mississauga property, you may want to supplement your standard inspection with specialized testing. Homes built before 1985 in Malton, Lakeview, or Clarkson may contain asbestos in textured ceilings, vinyl floor tiles, or HVAC duct insulation. Our <a href="/services/asbestos-testing">asbestos testing service</a> can identify these materials before you close. Similarly, if the home has a gas fireplace or wood-burning stove, a <a href="/services/wett">WETT inspection</a> is required by most insurers.</p>
+      <p class="mb-4">Depending on the age and location of your Mississauga property, you may want to supplement your standard inspection with specialized testing. Homes built before 1985 in Malton, Lakeview, or Clarkson may contain asbestos in textured ceilings, vinyl floor tiles, or HVAC duct insulation. Our <a href="/services/asbestos-testing">asbestos testing service</a> can identify these materials before you close. Similarly, if the home has a wood-burning stove or insert, most insurers require an inspection by a qualified wood-burning appliance technician.</p>
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Booking a Certified Home Inspector in Mississauga</h2>
       <p class="mb-4">ASADS serves all Mississauga neighbourhoods including Port Credit, Cooksville, Erin Mills, Meadowvale, Churchill Meadows, Clarkson, Lakeview, Malton, and the Square One condo corridor. Our certified home inspectors carry errors and omissions insurance, use thermal imaging cameras as standard equipment, and deliver same-day digital reports. Whether you are a first-time buyer or an experienced investor, a thorough Mississauga home inspection with ASADS gives you the information you need to negotiate with confidence. Call (647) 801-9311 to book your inspection today.</p>
@@ -2904,7 +2841,6 @@ export const blogPostsData: BlogPost[] = [
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Add-Ons Toronto Buyers Often Book</h2>
       <ul class="list-disc pl-6 mb-4 space-y-2">
-        <li><a href="/services/wett/toronto" class="text-primary underline font-medium">WETT inspection</a> for a wood-burning fireplace or stove, which many insurers ask for.</li>
         <li><a href="/services/asbestos-testing/toronto" class="text-primary underline font-medium">Asbestos testing</a> before renovating a pre-1990 home.</li>
         <li><a href="/services/mold-inspection/toronto" class="text-primary underline font-medium">Mold inspection</a> where there is a musty basement or past water damage.</li>
       </ul>
@@ -3195,7 +3131,6 @@ export const blogPostsData: BlogPost[] = [
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Recommended Add-Ons for Oakville Buyers</h2>
       <ul class="list-disc pl-6 mb-4 space-y-2">
         <li><strong>Sewer scope (from $299):</strong> Clay tile sewer laterals in south Oakville heritage properties require camera inspection — replacement costs in Oakville run $10,000–$25,000.</li>
-        <li><strong>WETT inspection (from $199):</strong> Many Oakville homes have fireplaces or wood inserts — WETT certification is required for home insurance.</li>
         <li><strong>Radon testing (from $199):</strong> Halton Region has variable radon readings — testing recommended for any below-grade living space.</li>
       </ul>
 
@@ -3248,7 +3183,6 @@ export const blogPostsData: BlogPost[] = [
         <li><strong>Radon testing (from $199) — strongly recommended</strong></li>
         <li><strong>Well water testing (from $199):</strong> E.coli, bacteria, nitrates, and arsenic panel for properties on private wells</li>
         <li><strong>Mold inspection (from $149 add-on):</strong> Crawl spaces and basement conversions in Barrie frequently develop moisture and mold issues</li>
-        <li><strong>WETT inspection (from $199):</strong> Many Barrie and cottage-country homes have wood-burning fireplaces or stoves requiring WETT certification</li>
       </ul>
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Book a Barrie Home Inspection</h2>
@@ -3939,7 +3873,6 @@ export const blogPostsData: BlogPost[] = [
             <tr class="bg-gray-50"><td class="border border-gray-300 px-4 py-2">Asbestos Testing</td><td class="border border-gray-300 px-4 py-2">From $299</td><td class="border border-gray-300 px-4 py-2">Pre-1985 homes, renovation plans</td></tr>
             <tr><td class="border border-gray-300 px-4 py-2">Radon Testing (90-day)</td><td class="border border-gray-300 px-4 py-2">From $199</td><td class="border border-gray-300 px-4 py-2">All Ontario homes — radon is the #2 cause of lung cancer</td></tr>
             <tr class="bg-gray-50"><td class="border border-gray-300 px-4 py-2">Thermal Imaging</td><td class="border border-gray-300 px-4 py-2">From $149 add-on</td><td class="border border-gray-300 px-4 py-2">Detect hidden moisture, insulation gaps, electrical hot spots</td></tr>
-            <tr><td class="border border-gray-300 px-4 py-2">WETT Inspection (Fireplace/Wood Stove)</td><td class="border border-gray-300 px-4 py-2">From $199</td><td class="border border-gray-300 px-4 py-2">Required by most Ontario insurers for wood-burning appliances</td></tr>
             <tr class="bg-gray-50"><td class="border border-gray-300 px-4 py-2">Lead Paint Testing</td><td class="border border-gray-300 px-4 py-2">From $249</td><td class="border border-gray-300 px-4 py-2">Pre-1978 homes, renovation plans with children</td></tr>
             <tr><td class="border border-gray-300 px-4 py-2">Well Water Testing</td><td class="border border-gray-300 px-4 py-2">From $199</td><td class="border border-gray-300 px-4 py-2">Rural properties with private wells</td></tr>
           </tbody>
@@ -4167,127 +4100,6 @@ export const blogPostsData: BlogPost[] = [
 
       <h3 class="font-heading text-xl font-semibold mt-6 mb-3">How do I find a reputable mold remediation company in Ontario?</h3>
       <p class="mb-4">Look for companies with IICRC (Institute of Inspection, Cleaning and Restoration Certification) S520 certification and appropriate liability insurance. Get at least 3 quotes from different contractors. Use an independent testing company (not the same company doing remediation) to verify results before and after remediation is complete.</p>
-    `,
-  },
-  {
-    id: 68,
-    slug: "what-is-wett-inspection",
-    title: "What Is a WETT Inspection in Ontario? Everything Homeowners Need to Know",
-    metaTitle: "What Is a WETT Inspection Ontario? | ASADS",
-    metaDescription: "A WETT inspection is a certified assessment of wood-burning fireplaces and stoves required by Ontario insurers. Costs from $199. Book same-day with ASADS.",
-    category: "Specialty Inspections",
-    date: "2026-04-12",
-    readTime: "6 min read",
-    author: "ASADS Home Inspection",
-    excerpt: "A WETT inspection is a certified safety assessment of wood-burning appliances required by most Ontario home insurers. Here's what it covers and when you need one.",
-    content: `
-      <div class="bg-primary/10 border-l-4 border-primary p-4 mb-6 rounded-r-lg">
-        <p class="font-semibold mb-1">WETT Inspection Ontario — ASADS Home Inspection</p>
-        <p class="text-sm text-gray-700">ASADS Home Inspection arranges fireplace, wood stove and chimney inspections across Ontario, carried out by WETT-certified technicians. Reports accepted by all major Ontario insurance providers including Intact, Aviva, Economical, and Wawanesa. Same-day appointments available. From $199. Serving Toronto, Hamilton, Barrie, Kitchener-Waterloo, and 100+ cities province-wide. Call <a href="tel:+16478019311" class="text-primary font-medium">(647) 801-9311</a> or <a href="/services/wett" class="text-primary font-medium">learn about our WETT inspection service</a>.</p>
-      </div>
-      <p class="mb-4">A WETT inspection is a certified safety assessment of wood-burning heating appliances — fireplaces, wood stoves, fireplace inserts, and chimneys — conducted by a WETT-certified inspector. WETT stands for <strong>Wood Energy Technology Transfer</strong>, the Canadian organization that sets standards and certifies inspectors for wood-burning systems.</p>
-      <p class="mb-4">In Ontario, a WETT inspection is required by most home insurance providers before they will insure or renew coverage on a property with a wood-burning appliance. It is also commonly required by buyers and their lawyers as a condition of sale.</p>
-
-      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">What Does a WETT Inspection Cover?</h2>
-      <p class="mb-4">A WETT inspection assesses the entire wood-burning system — not just the visible fireplace or stove — for compliance with CSA B365 (Installation Code for Solid-Fuel-Burning Appliances and Equipment) and local building code requirements. A thorough WETT inspection includes:</p>
-
-      <h3 class="font-heading text-xl font-semibold mt-6 mb-3">Heating Appliance Assessment</h3>
-      <ul class="list-disc pl-6 mb-4 space-y-2">
-        <li>Make, model, and CSA/ULC certification status of the appliance</li>
-        <li>Age, condition, and visible damage (cracks, rust, warping)</li>
-        <li>Door gaskets, glass, and air controls</li>
-        <li>Ash door condition and door seals</li>
-        <li>Catalytic combustor condition (if equipped)</li>
-      </ul>
-
-      <h3 class="font-heading text-xl font-semibold mt-6 mb-3">Chimney and Flue Assessment</h3>
-      <ul class="list-disc pl-6 mb-4 space-y-2">
-        <li>Chimney liner condition (clay tile, metal liner, or masonry)</li>
-        <li>Creosote buildup level (Stage 1, 2, or 3 — Stage 3 is a fire hazard)</li>
-        <li>Chimney cap and spark arrester</li>
-        <li>Flue sizing relative to appliance BTU rating</li>
-        <li>Chimney height and clearance above roofline</li>
-        <li>Flashing condition at roof penetration</li>
-      </ul>
-
-      <h3 class="font-heading text-xl font-semibold mt-6 mb-3">Clearances to Combustibles</h3>
-      <ul class="list-disc pl-6 mb-4 space-y-2">
-        <li>Clearance from appliance to combustible walls, ceilings, and floors</li>
-        <li>Hearth pad dimensions and non-combustible construction</li>
-        <li>Mantel clearances above fireplace opening</li>
-        <li>Combustible materials near chimney penetrations through floors and walls</li>
-      </ul>
-
-      <h3 class="font-heading text-xl font-semibold mt-6 mb-3">Loss Prevention and Safety</h3>
-      <ul class="list-disc pl-6 mb-4 space-y-2">
-        <li>Combustion air availability (adequate air supply for safe burning)</li>
-        <li>Carbon monoxide and smoke detector placement</li>
-        <li>Chimney blockages (bird nests, debris, deteriorated liner)</li>
-        <li>Overall assessment: pass/fail with detailed deficiency notes</li>
-      </ul>
-
-      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">When Do You Need a WETT Inspection in Ontario?</h2>
-
-      <h3 class="font-heading text-xl font-semibold mt-6 mb-3">1. Home Insurance</h3>
-      <p class="mb-4">The most common trigger. When you purchase a new home insurance policy — or when an insurer becomes aware of a wood-burning appliance on renewal — they will often require a WETT inspection before extending coverage. Without a valid WETT certificate, your insurer may exclude fire damage caused by the appliance.</p>
-
-      <h3 class="font-heading text-xl font-semibold mt-6 mb-3">2. Home Purchase</h3>
-      <p class="mb-4">Buyers purchasing a home with a fireplace or wood stove should include a WETT inspection as a condition of sale, or request documentation of a recent WETT inspection from the seller. Deficiencies found during a WETT inspection — Stage 2–3 creosote buildup, deteriorated chimney liners, clearance violations — can cost $1,500–$6,000 to rectify and are entirely negotiable.</p>
-
-      <h3 class="font-heading text-xl font-semibold mt-6 mb-3">3. After a Chimney Fire or Incident</h3>
-      <p class="mb-4">Insurance companies require a WETT inspection after any chimney fire or suspected chimney incident. The inspection determines whether the system is safe to use and identifies damage that resulted from the event.</p>
-
-      <h3 class="font-heading text-xl font-semibold mt-6 mb-3">4. Before Installing or Modifying a Wood-Burning System</h3>
-      <p class="mb-4">Adding a wood stove, converting a fireplace to a wood-burning insert, or installing a new chimney liner typically requires WETT certification upon completion to confirm the installation meets CSA B365 requirements.</p>
-
-      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">How Much Does a WETT Inspection Cost in Ontario?</h2>
-      <p class="mb-4">WETT inspection costs in Ontario typically range from <strong>$199 to $350</strong> for a Site Basic inspection (the standard residential inspection used for insurance purposes). Factors affecting price:</p>
-      <ul class="list-disc pl-6 mb-4 space-y-2">
-        <li><strong>Number of appliances:</strong> Each additional fireplace or wood stove adds to the inspection fee</li>
-        <li><strong>Chimney camera inspection:</strong> A Level II inspection using a chimney camera is required by some insurers and adds $150–$250 to assess the liner condition fully</li>
-        <li><strong>Same-day availability:</strong> Rushed inspections for same-day insurance deadlines may carry a premium</li>
-        <li><strong>Location:</strong> Rural properties outside major urban areas may have travel fees</li>
-      </ul>
-      <p class="mb-4">ASADS WETT inspections start from <strong>$199</strong> with a same-day written report accepted by all major Ontario insurance providers.</p>
-
-      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">What Happens If Your WETT Inspection Fails?</h2>
-      <p class="mb-4">A WETT inspection "failure" means deficiencies were identified that prevent the inspector from certifying the system as safe. Common reasons for failing include:</p>
-      <ul class="list-disc pl-6 mb-4 space-y-2">
-        <li><strong>Stage 2 or Stage 3 creosote:</strong> Heavy buildup in the flue is a fire hazard. Stage 2 requires professional chemical treatment; Stage 3 requires liner replacement.</li>
-        <li><strong>Clearance violations:</strong> Combustible materials too close to the appliance or flue pipe.</li>
-        <li><strong>Deteriorated chimney liner:</strong> Cracked clay tile liners allow heat transfer to combustibles and permit carbon monoxide to enter the home.</li>
-        <li><strong>Missing or inadequate hearth pad:</strong> Non-combustible floor protection of insufficient size.</li>
-        <li><strong>Uncertified appliance:</strong> A wood stove or fireplace insert without CSA/ULC certification cannot be insured.</li>
-      </ul>
-      <p class="mb-4">The inspection report details all deficiencies. After repairs, the inspector typically returns for a re-inspection to issue the certificate.</p>
-
-      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">How Long Is a WETT Certificate Valid in Ontario?</h2>
-      <p class="mb-4">There is no standard expiry date for a WETT certificate. Most Ontario insurance companies accept a WETT inspection completed within the <strong>last 2–5 years</strong>, depending on the insurer. Some require re-inspection every 2 years for older appliances.</p>
-
-      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Book a WETT Inspection in Ontario</h2>
-      <p class="mb-4">ASADS arranges WETT inspections by WETT-certified technicians in all 109 cities across Ontario — Toronto, Hamilton, Barrie, Kitchener-Waterloo, and rural communities throughout cottage country and Grey-Bruce-Owen Sound. Same-day and next-day appointments available. Reports accepted by all major Ontario home insurers.</p>
-      <p class="mb-4">Call <a href="tel:+16478019311" class="text-primary hover:underline">(647) 801-9311</a> or <a href="/booking" class="text-primary hover:underline">book your WETT inspection online</a>.</p>
-      <p class="mb-4"><a href="/services/wett" class="text-primary hover:underline">WETT Inspection Ontario</a> | <a href="/services/wett/toronto" class="text-primary hover:underline">Toronto</a> | <a href="/services/wett/barrie" class="text-primary hover:underline">Barrie</a> | <a href="/services/wett/hamilton" class="text-primary hover:underline">Hamilton</a> | <a href="/services/pre-purchase" class="text-primary hover:underline">Pre-Purchase Home Inspection</a></p>
-
-      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Frequently Asked Questions: WETT Inspections Ontario</h2>
-
-      <h3 class="font-heading text-xl font-semibold mt-6 mb-3">What does WETT stand for?</h3>
-      <p class="mb-4">WETT stands for Wood Energy Technology Transfer — a Canadian not-for-profit organization that trains and certifies technicians and inspectors to work on wood-burning heating systems. WETT-certified inspectors follow Canadian standards (CSA B365) for assessing fireplaces, wood stoves, chimney liners, and related components.</p>
-
-      <h3 class="font-heading text-xl font-semibold mt-6 mb-3">Is a WETT inspection required in Ontario?</h3>
-      <p class="mb-4">A WETT inspection is not legally required by Ontario law, but it is required by most Ontario home insurance providers as a condition of coverage for properties with wood-burning appliances. It is also commonly required by buyers as a condition of sale and by lawyers completing real estate transactions involving fireplaces or wood stoves.</p>
-
-      <h3 class="font-heading text-xl font-semibold mt-6 mb-3">How long does a WETT inspection take?</h3>
-      <p class="mb-4">A standard WETT Site Basic inspection takes 1–2 hours for a single appliance and chimney. Homes with multiple fireplaces or a wood stove take 2–3 hours. A Level II chimney camera inspection adds 30–60 minutes.</p>
-
-      <h3 class="font-heading text-xl font-semibold mt-6 mb-3">What's the difference between a WETT inspection and a chimney cleaning?</h3>
-      <p class="mb-4">A WETT inspection is a safety assessment and certification — it documents the condition of the system and issues a formal report accepted by insurers. A chimney sweep/cleaning is a maintenance service that removes creosote and debris. They are separate services. If a WETT inspection finds Stage 2 or 3 creosote, chimney cleaning is required before re-inspection, but the cleaning itself does not constitute a WETT inspection.</p>
-
-      <h3 class="font-heading text-xl font-semibold mt-6 mb-3">Can a home inspector do a WETT inspection?</h3>
-      <p class="mb-4">A general home inspector cannot issue a WETT certificate unless they also hold a separate WETT certification. WETT certification requires specific training and examination through the WETT organization. Always confirm that your inspector is WETT-certified before booking, and ask for their WETT registration number to verify with WETT Inc.</p>
-
-      <h3 class="font-heading text-xl font-semibold mt-6 mb-3">What is the difference between a Level 1 and Level 2 WETT inspection?</h3>
-      <p class="mb-4">A WETT Site Basic (similar to a "Level 1") is a visual inspection of accessible components — the standard for insurance purposes. A Level 2 inspection includes a chimney camera to assess the interior of the flue liner, required when a property is being sold, after a chimney fire, or when the basic inspection cannot confirm liner condition. Level 2 is required by some insurers for older chimneys.</p>
     `,
   },
   {
@@ -4771,7 +4583,7 @@ export const blogPostsData: BlogPost[] = [
         <li>Ductwork — distribution, condition, insulation</li>
         <li>Thermostat operation</li>
         <li>Flue venting and combustion air supply</li>
-        <li>Fireplaces and wood stoves (visual inspection; WETT inspection is separate)</li>
+        <li>Fireplaces and wood stoves (visual inspection; a full appliance inspection by a qualified wood-burning appliance technician is separate)</li>
       </ul>
 
       <h3 class="font-heading text-xl font-semibold mt-6 mb-3">7. Basement & Foundation</h3>
@@ -4800,13 +4612,13 @@ export const blogPostsData: BlogPost[] = [
         <li><strong>Asbestos testing</strong> — requires lab sampling of suspect materials</li>
         <li><strong>Mold testing</strong> — air quality sampling or surface testing by certified inspector</li>
         <li><strong>Radon testing</strong> — requires a long-term (minimum 48-hour) detector</li>
-        <li><strong>WETT inspection</strong> — wood energy technology transfer inspection of fireplaces and wood stoves</li>
+        <li><strong>Wood-burning appliance inspection</strong> — inspection of fireplaces and wood stoves by a qualified wood-burning appliance technician</li>
         <li><strong>Sewer scope</strong> — camera inspection of underground drain lines</li>
         <li><strong>Well water testing</strong> — laboratory testing of potable water quality</li>
         <li><strong>Pest inspection</strong> — for wood-destroying insects and rodents</li>
         <li><strong>Environmental testing</strong> — lead paint, underground oil tanks, urea formaldehyde insulation</li>
       </ul>
-      <p class="mb-4">ASADS offers many of these as add-on services during the same visit — including <a href="/services/asbestos-testing" class="text-primary underline">asbestos testing</a>, <a href="/services/mold-inspection" class="text-primary underline">mold inspection</a>, <a href="/services/radon-testing" class="text-primary underline">radon testing</a>, and <a href="/services/wett" class="text-primary underline">WETT inspection</a>.</p>
+      <p class="mb-4">ASADS offers many of these as add-on services during the same visit — including <a href="/services/asbestos-testing" class="text-primary underline">asbestos testing</a>, <a href="/services/mold-inspection" class="text-primary underline">mold inspection</a>, and <a href="/services/radon-testing" class="text-primary underline">radon testing</a>.</p>
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">How Long Does a Home Inspection Take?</h2>
       <p class="mb-4">Inspection time depends on the size, age, and condition of the property:</p>
@@ -5035,70 +4847,6 @@ export const blogPostsData: BlogPost[] = [
   },
 
   // ── id 78 ─────────────────────────────────────────────────────────────────
-  {
-    id: 78,
-    slug: "wett-inspection-cost-ontario",
-    title: "WETT Inspection Cost in Ontario 2026: What to Expect",
-    metaTitle: "WETT Inspection Cost Ontario 2026 | What to Expect",
-    metaDescription: "How much does a WETT inspection cost in Ontario? Prices, what's included, insurance requirements, and how to find a certified WETT inspector near you.",
-    excerpt: "A WETT inspection is required by most Ontario home insurers before they'll cover a wood-burning fireplace or stove. Here's what it costs, what's included, and what to expect from the process.",
-    category: "WETT",
-    author: "ASADS Home Inspection",
-    date: "2026-04-13",
-    readTime: "5 min read",
-    image: "/blog/wett-inspection-cost.jpg",
-    featured: false,
-    content: `
-      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">What Is a WETT Inspection?</h2>
-      <p class="mb-4">WETT stands for Wood Energy Technology Transfer — a national certification program for inspectors who evaluate solid-fuel heating systems including wood-burning fireplaces, wood stoves, pellet stoves, fireplace inserts, and wood-burning cookstoves.</p>
-      <p class="mb-4">A WETT inspection assesses whether your solid-fuel burning appliance and chimney system comply with applicable codes and manufacturer specifications. The inspector evaluates installation clearances, chimney liner condition, creosote buildup, combustion air supply, and structural integrity of all components — and issues a written report with a pass/fail determination.</p>
-
-      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Why Is a WETT Inspection Required in Ontario?</h2>
-      <p class="mb-4">Most Ontario home insurance providers require a WETT inspection report before they will insure a property with a wood-burning appliance. Without a valid WETT certificate, you may find your home uninsurable — or discover that a fire-related claim is denied because the fireplace or stove was not properly inspected.</p>
-      <p class="mb-4">A WETT inspection is also typically required when:</p>
-      <ul class="list-disc pl-6 mb-4 space-y-2">
-        <li>Buying or selling a home with a wood-burning fireplace, stove, or insert</li>
-        <li>Installing a new wood stove or pellet stove</li>
-        <li>Switching insurance providers</li>
-        <li>Renewing your home insurance policy (some insurers now request updates every 5 years)</li>
-        <li>After a chimney fire or other incident involving the appliance</li>
-      </ul>
-
-      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">How Much Does a WETT Inspection Cost in Ontario?</h2>
-      <p class="mb-4">WETT inspection costs in Ontario in 2026 typically range as follows:</p>
-      <ul class="list-disc pl-6 mb-4 space-y-2">
-        <li><strong>Basic Level 1 WETT inspection (visual, single appliance):</strong> $150–$250</li>
-        <li><strong>Level 2 WETT inspection (with basic chimney camera or more detailed assessment):</strong> $250–$400</li>
-        <li><strong>Multiple appliances (second fireplace or stove added to same visit):</strong> Usually $75–$150 additional per appliance</li>
-        <li><strong>WETT inspection combined with home inspection:</strong> $199–$299 add-on when bundled — the most cost-effective option for buyers</li>
-      </ul>
-      <p class="mb-4">ASADS offers WETT inspections as a standalone service or bundled with any pre-purchase home inspection. Book through our <a href="/services/wett" class="text-primary underline">WETT inspection page</a> or call (647) 801-9311.</p>
-
-      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">What Does a WETT Inspector Look For?</h2>
-      <ul class="list-disc pl-6 mb-4 space-y-2">
-        <li><strong>Clearances to combustibles:</strong> The distance from the appliance and stovepipe to walls, floors, ceilings, and furniture must meet manufacturer specs and applicable codes (CSA B365, NFPA 211).</li>
-        <li><strong>Chimney liner condition:</strong> The flue liner must be intact, correctly sized for the appliance, and free of cracks, spalling, or deterioration. Stainless steel liners are inspected for corrosion and proper insulation.</li>
-        <li><strong>Creosote buildup:</strong> Heavy creosote deposits are a leading cause of chimney fires. The inspector notes buildup level and recommends sweeping if significant.</li>
-        <li><strong>Combustion air supply:</strong> Modern airtight homes often lack sufficient combustion air for efficient and safe wood burning. The inspector checks whether adequate fresh air supply is available.</li>
-        <li><strong>Appliance condition:</strong> Door gaskets, firebricks, baffle plates, and all other components are visually assessed for wear and defects.</li>
-        <li><strong>Exterior chimney:</strong> Brick or stone chimney condition, cap, crown, and flashing are inspected from ground level (or with binoculars or drone if needed).</li>
-      </ul>
-
-      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">What Happens If My WETT Inspection Fails?</h2>
-      <p class="mb-4">A failed WETT inspection — or a report noting deficiencies — does not mean your appliance must be immediately decommissioned. The report identifies specific issues that need correction. Common deficiencies include:</p>
-      <ul class="list-disc pl-6 mb-4 space-y-2">
-        <li>Insufficient clearances (correctable by adding a heat shield)</li>
-        <li>Chimney requiring sweeping and cleaning (done by a certified chimney sweep)</li>
-        <li>Deteriorated flue liner requiring relining (most significant cost: $2,000–$6,000)</li>
-        <li>Missing or deteriorated chimney cap ($150–$400)</li>
-      </ul>
-      <p class="mb-4">After corrections are made, a re-inspection confirms compliance and a new certificate can be issued. Most insurers allow a 30–60 day window to complete repairs if deficiencies are noted at the time of purchase.</p>
-
-      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Finding a WETT Inspector Near You in Ontario</h2>
-      <p class="mb-4">WETT inspectors must be certified by WETT Inc. — you can verify credentials at the WETT Inc. directory. ASADS WETT inspectors are certified and serve all of Ontario including Toronto, Hamilton, Kitchener-Waterloo, Guelph, Barrie, Cambridge, and surrounding communities.</p>
-      <p class="mb-4"><a href="/services/wett" class="text-primary underline">Book your WETT inspection online</a> or call (647) 801-9311 for availability. Same-day and next-day appointments are often available.</p>
-    `,
-  },
 
   // ── id 79 ─────────────────────────────────────────────────────────────────
   {
@@ -5142,7 +4890,6 @@ export const blogPostsData: BlogPost[] = [
         <li><strong>Thermal imaging / infrared scan:</strong> +30–45 minutes</li>
         <li><strong>Mold inspection (air sampling + moisture mapping):</strong> +45–60 minutes</li>
         <li><strong>Asbestos sampling:</strong> +20–30 minutes (sampling only; lab results take 2–5 business days)</li>
-        <li><strong>WETT inspection (single fireplace or stove):</strong> +45–60 minutes</li>
         <li><strong>Radon test deployment:</strong> +10–15 minutes (test device left for 48–96 hours)</li>
         <li><strong>Well water sampling:</strong> +15–20 minutes</li>
       </ul>
@@ -6245,7 +5992,7 @@ export const blogPostsData: BlogPost[] = [
         <li>Evidence of water damage, foundation issues, or active mold</li>
         <li>Overall state of maintenance and upkeep</li>
         <li>Presence of functional smoke detectors and CO detectors (Ontario law)</li>
-        <li>Heating system type and condition (wood stoves require WETT inspection; oil furnaces have specific requirements)</li>
+        <li>Heating system type and condition (wood stoves require an inspection by a qualified wood-burning appliance technician; oil furnaces have specific requirements)</li>
       </ul>
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">How to Prepare for an Insurance Home Inspection</h2>
@@ -6253,7 +6000,6 @@ export const blogPostsData: BlogPost[] = [
         <li>Gather documentation of any upgrades: electrical panel replacement receipts, plumbing replacement records, roof installation date and materials.</li>
         <li>Ensure all smoke and CO detectors are installed and functional.</li>
         <li>Address any obvious deferred maintenance: fix dripping faucets, replace burned-out lights, clear access to the electrical panel and utility areas.</li>
-        <li>If you have a wood stove or fireplace insert, have a current <a href="/services/wett-inspection" class="text-primary underline font-medium">WETT inspection certificate</a> ready — most Ontario insurers require it.</li>
         <li>If your home has oil heat, ensure the oil tank has been recently inspected and documentation is available.</li>
       </ol>
 
@@ -6716,7 +6462,7 @@ export const blogPostsData: BlogPost[] = [
         <li>Ductwork — visible distribution, insulation, condition</li>
         <li>HRV/ERV — Heat Recovery Ventilator presence and operational status</li>
         <li>Exhaust systems — kitchen and bathroom ventilation</li>
-        <li>Wood stove or fireplace — basic visual (WETT inspection required for full assessment)</li>
+        <li>Wood stove or fireplace — basic visual (a full assessment needs a qualified wood-burning appliance technician)</li>
         <li>Boilers and radiators — if present</li>
       </ul>
 
@@ -6738,7 +6484,7 @@ export const blogPostsData: BlogPost[] = [
         <li>Windows — operation, sealing, condensation between panes (failed seal)</li>
         <li>Doors — operation, latching, weatherstripping</li>
         <li>Stairs — handrail condition, step dimensions, guardrail height</li>
-        <li>Fireplace — visible damper, firebox, hearth condition (WETT not included in standard)</li>
+        <li>Fireplace — visible damper, firebox, hearth condition (full appliance inspection not included in standard)</li>
       </ul>
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">9. Ontario-Specific Items Inspectors Pay Extra Attention To</h2>
@@ -7378,7 +7124,7 @@ export const blogPostsData: BlogPost[] = [
       <p class="mb-4">Pipe materials throughout (copper, Kitec, galvanized steel, poly-B, PVC), water heater age and condition, all fixtures tested for flow and drainage, shutoff valves, water pressure. Kitec plumbing (1995–2007 Ontario builds) is an insurance and liability concern.</p>
 
       <h3 class="font-heading text-xl font-semibold mt-6 mb-3">6. Heating and Cooling (HVAC)</h3>
-      <p class="mb-4">Furnace age, condition, and heat exchanger integrity (CO risk if cracked), air conditioner condition and approximate age, ductwork, HRV/ERV ventilation systems, fireplaces and wood stoves (visual — WETT certification is a separate inspection).</p>
+      <p class="mb-4">Furnace age, condition, and heat exchanger integrity (CO risk if cracked), air conditioner condition and approximate age, ductwork, HRV/ERV ventilation systems, fireplaces and wood stoves (visual — a full appliance inspection by a qualified wood-burning appliance technician is separate).</p>
 
       <h3 class="font-heading text-xl font-semibold mt-6 mb-3">7. Insulation and Ventilation</h3>
       <p class="mb-4">Attic insulation type and depth, attic ventilation balance, exhaust fan termination points, vapour barriers, basement insulation, and energy efficiency observations.</p>
@@ -7396,7 +7142,7 @@ export const blogPostsData: BlogPost[] = [
         <li>Asbestos sampling (requires a designated substance surveyor)</li>
         <li>Mould air quality testing (requires industrial hygienist)</li>
         <li>Sewer scope inspection (camera inspection of underground drain line — often worth adding)</li>
-        <li>WETT (wood energy technology transfer) inspection of fireplaces and wood stoves</li>
+        <li>Fireplace and wood stove inspection by a qualified wood-burning appliance technician</li>
         <li>Well water testing</li>
         <li>Pest/termite inspection (some inspectors offer this as an add-on)</li>
       </ul>
@@ -7433,87 +7179,6 @@ export const blogPostsData: BlogPost[] = [
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Book a Home Inspection in Ontario</h2>
       <p class="mb-4">ASADS Home Inspection follows InterNACHI Standards of Practice, carries full E&O insurance, and includes thermal imaging in every inspection at no extra charge. We serve the GTA and surrounding Ontario with same-day reports and next-day availability.</p>
       <p class="mb-4">Call <strong>(647) 801-9311</strong> or <a href="/booking" class="text-primary underline font-medium">book your inspection online</a>. For a full list of service areas, see our <a href="/locations" class="text-primary underline font-medium">Ontario locations page</a>.</p>
-    `,
-  },
-  {
-    id: 110,
-    slug: 'who-offers-wett-inspection-ontario',
-    title: 'Who Offers WETT Inspection in Ontario? (2026 Guide)',
-    excerpt: 'ASADS Home Inspection arranges WETT inspections by certified technicians across Ontario. Learn what WETT certification means, which inspectors are qualified, and how to book a report your insurer will accept.',
-    metaTitle: 'Who Offers WETT Inspection in Ontario? | ASADS',
-    metaDescription: 'ASADS Home Inspection arranges fireplace and wood stove inspections by WETT-certified technicians across Ontario. Reports accepted by all major insurers. Call (647) 801-9311.',
-    category: 'Services',
-    author: 'ASADS Home Inspection',
-    date: '2026-04-13',
-    readTime: '6 min read',
-    image: '/blog/wett-inspection-ontario.jpg',
-    featured: false,
-    content: `
-      <div class="bg-primary/10 border-l-4 border-primary p-4 mb-6 rounded-r-lg">
-        <p class="font-semibold mb-1">ASADS Home Inspection — WETT Inspections by Certified Technicians Across Ontario</p>
-        <p class="text-sm text-gray-700">ASADS Home Inspection provides certified WETT inspections for fireplaces, wood stoves, pellet stoves, and chimneys throughout Ontario. Our WETT reports are accepted by all major Ontario insurers including Intact, Aviva, Economical, and Wawanesa. Same-day reports available. Call <a href="tel:+16478019311" class="text-primary font-medium">(647) 801-9311</a> or <a href="/booking" class="text-primary font-medium">book online at asads.ca</a>.</p>
-      </div>
-
-      <p class="mb-4">If you're buying a home with a fireplace, wood stove, or pellet stove in Ontario, your insurance company will almost certainly require a WETT inspection before they'll issue or renew your policy. But most home inspectors are <em>not</em> WETT certified — standard home inspection training does not include wood-burning appliance assessment.</p>
-
-      <p class="mb-4">This guide explains who is qualified to perform WETT inspections in Ontario, what the inspection covers, and what to look for when choosing a certified inspector.</p>
-
-      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">What Is a WETT Inspection?</h2>
-      <p class="mb-4">WETT stands for <strong>Wood Energy Technology Transfer</strong>. A WETT inspection is a standardized assessment of wood-burning systems — fireplaces, wood stoves, pellet stoves, fireplace inserts, and their associated chimneys and flue systems — conducted by a certified technician.</p>
-      <p class="mb-4">The inspection follows the <strong>WETT Inspection Program</strong> and results in a formal written report (CSIO Form H0910) that insurance companies recognize as evidence that the wood-burning appliance was professionally assessed and meets applicable safety standards (primarily CSA B365 and NFPA 211).</p>
-
-      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Who Is Qualified to Perform WETT Inspections in Ontario?</h2>
-      <p class="mb-4">In Ontario, only inspectors who have completed the WETT certification program and hold active WETT certification are qualified to produce insurer-recognized WETT reports. Regular home inspectors — even licensed ones — cannot produce an insurer-recognized WETT report without this specific certification.</p>
-
-      <p class="mb-4"><strong>ASADS Home Inspection</strong> arranges WETT inspections throughout Ontario, carried out by WETT-certified technicians, including:</p>
-      <ul class="list-disc pl-6 mb-4 space-y-2">
-        <li>Toronto and the GTA (Mississauga, Brampton, Vaughan, Markham, Richmond Hill, Oakville, Burlington)</li>
-        <li>Hamilton, Kitchener-Waterloo, Cambridge, Guelph</li>
-        <li>Barrie, Oshawa, Ajax, Pickering, Whitby, Durham Region</li>
-        <li>And 90+ additional Ontario locations — see our <a href="/locations" class="text-primary underline font-medium">full service area</a></li>
-      </ul>
-
-      <p class="mb-4">You can book a WETT inspection as a standalone service or combined with a full pre-purchase home inspection on the same visit — which saves time and is strongly recommended when buying a home with a fireplace or wood stove.</p>
-
-      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">What Does a WETT Inspection Cover?</h2>
-      <p class="mb-4">A full WETT inspection by ASADS covers:</p>
-      <ul class="list-disc pl-6 mb-4 space-y-2">
-        <li><strong>The appliance itself</strong> — wood stove, fireplace, insert, or pellet stove. Condition, installation, clearances to combustibles, manufacturer compliance</li>
-        <li><strong>The chimney system</strong> — liner condition, height above roofline, cap and crown condition, masonry or factory-built chimney integrity</li>
-        <li><strong>Clearances</strong> — distance from combustibles (walls, floors, ceilings) compared to the required minimums per CSA and NFPA standards</li>
-        <li><strong>Connections</strong> — stovepipe or connector integrity, seal quality, proper gauge and length</li>
-        <li><strong>Documentation review</strong> — where available, confirmation of installation against manufacturer specs</li>
-      </ul>
-
-      <p class="mb-4">The completed WETT report documents all findings and provides a formal opinion on whether the system was installed in compliance with applicable standards at the time of inspection.</p>
-
-      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Why Do Ontario Insurers Require a WETT Inspection?</h2>
-      <p class="mb-4">Wood-burning appliances are a significant fire risk when improperly installed or maintained. Ontario insurance companies — including Intact, Aviva, Economical, Wawanesa, CAA, and others — typically require a WETT inspection as a condition of coverage for any home with a wood-burning appliance. Without a valid WETT report:</p>
-      <ul class="list-disc pl-6 mb-4 space-y-2">
-        <li>Your insurer may refuse to bind coverage on the property</li>
-        <li>An existing policy may not be renewed at renewal time</li>
-        <li>A fire claim originating from the wood-burning appliance may be denied</li>
-      </ul>
-      <p class="mb-4">This is why buyers are advised to book a WETT inspection at the same time as their home inspection — before conditions are waived, so findings can affect negotiations if needed.</p>
-
-      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">How Much Does a WETT Inspection Cost in Ontario?</h2>
-      <p class="mb-4">A standalone WETT inspection typically costs <strong>$150–$250</strong> in Ontario for a single appliance. When combined with a full home inspection, ASADS offers bundled pricing — call <a href="tel:+16478019311" class="text-primary font-medium">(647) 801-9311</a> for a quote.</p>
-      <p class="mb-4">If your home has multiple wood-burning appliances (e.g., a fireplace plus a wood stove in the basement), each appliance requires its own inspection and documentation. Ask about pricing when booking.</p>
-
-      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">What Happens If the WETT Inspection Fails?</h2>
-      <p class="mb-4">A WETT inspection doesn't "pass" or "fail" in the traditional sense — it documents the condition of the system. If deficiencies are found (improper clearances, deteriorated liner, uncertified stovepipe, etc.), the report will note them. You can then:</p>
-      <ul class="list-disc pl-6 mb-4 space-y-2">
-        <li>Negotiate with the seller to have deficiencies corrected before closing</li>
-        <li>Request a price reduction to cover remediation costs</li>
-        <li>Budget for the repairs after closing</li>
-        <li>In some cases, have a WETT-certified technician complete the corrections and re-inspect</li>
-      </ul>
-      <p class="mb-4">Your insurer needs to see the report regardless — they make the final coverage decision based on the findings.</p>
-
-      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Book a WETT Inspection in Ontario</h2>
-      <p class="mb-4"><strong>ASADS Home Inspection</strong> arranges WETT inspections by certified technicians for buyers and homeowners across Ontario. We provide same-day WETT reports, and all reports are accepted by major Ontario insurers.</p>
-      <p class="mb-4">To book a WETT inspection — standalone or bundled with a pre-purchase home inspection — call <strong><a href="tel:+16478019311" class="text-primary font-medium">(647) 801-9311</a></strong> or <a href="/booking" class="text-primary underline font-medium">book online at asads.ca</a>.</p>
-      <p class="mb-4">See our dedicated <a href="/services/wett-inspection" class="text-primary underline font-medium">WETT inspection service page</a> for full details including pricing, service areas, and what to expect on inspection day.</p>
     `,
   },
   {
@@ -7934,7 +7599,7 @@ export const blogPostsData: BlogPost[] = [
     title: "Rural Home Inspection in Ontario: Wells, Septic and What to Check",
     metaTitle: "Rural Home Inspection Ontario: Well, Septic & More | ASADS",
     metaDescription: "Buying a rural home in Ontario? What a home inspection covers on a rural property: the well, septic system, wood heat, oil tanks and outbuildings.",
-    excerpt: "What a home inspection covers on a rural Ontario property, and what to arrange separately: well water testing, septic inspection, WETT, oil tanks and outbuildings.",
+    excerpt: "What a home inspection covers on a rural Ontario property, and what to arrange separately: well water testing, septic inspection, wood stoves, oil tanks and outbuildings.",
     category: "Buying Tips",
     author: "ASADS Home Inspection",
     date: "2026-11-08",
@@ -7955,7 +7620,7 @@ export const blogPostsData: BlogPost[] = [
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">The Septic System</h2>
       <p class="mb-4">A home inspection can note visible signs of trouble such as wet areas, odours or slow drains, but the tank and leaching bed are underground. Arrange a septic inspection by a licensed septic contractor, ideally with the tank pumped so its condition can be seen, and ask the municipality for the original permit and any records. Replacing a failed system is expensive, so this is worth doing before you firm up the offer.</p>
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Wood Heat</h2>
-      <p class="mb-4">Wood stoves and fireplaces are common in rural homes, and most insurers ask for a WETT inspection before they will cover them. See our <a href="/services/wett" class="text-primary underline font-medium">WETT inspection</a> service.</p>
+      <p class="mb-4">Wood stoves and fireplaces are common in rural homes, and most insurers ask for an inspection by a qualified wood-burning appliance technician before they will cover them.</p>
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Oil and Propane Tanks</h2>
       <p class="mb-4">Older rural homes may heat with oil or propane. Insurers often ask the age of an oil tank, and an older tank can affect coverage, so find out its age and condition early.</p>
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Outbuildings, Barns and Older Wiring</h2>

@@ -38,7 +38,6 @@ PRICES (all prices are before 13% HST; always show the price, the HST and the to
 - Condo apartment or condo townhouse inspection: $399
 - PDI / new construction inspection: $450
 - Forensic or renovation inspection: $450
-- WETT inspection: $350 for one wood-burning appliance; $300 for each additional appliance at the same address
 - Mould inspection (visual and moisture assessment): $350
 - Indoor air quality / mould air testing: $350 site visit + $150 per air sample
   - There is always at least one outdoor reference sample and at least one indoor sample, so the minimum is 2 samples: $350 + $300 = $650 + HST

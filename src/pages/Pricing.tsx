@@ -129,13 +129,6 @@ const specialtyServices = [
     href: "/services/asbestos-testing",
   },
   {
-    title: "WETT Inspection",
-    price: "$249",
-    duration: "Wood-burning appliances",
-    description: "Fireplace and wood stove safety inspection",
-    href: "/services/wett",
-  },
-  {
     title: "Thermal Imaging",
     price: "Included",
     duration: "Free in all inspections",

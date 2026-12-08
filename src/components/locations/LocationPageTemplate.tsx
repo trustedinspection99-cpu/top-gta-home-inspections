@@ -84,7 +84,6 @@ const featuredServices = [
   { name: "Asbestos Testing", slug: "asbestos-testing" },
   { name: "Thermal Imaging", slug: "thermal-imaging" },
   { name: "Well Water Testing", slug: "well-water-testing" },
-  { name: "WETT Inspection", slug: "wett" },
   { name: "Lead Paint Testing", slug: "lead-paint-testing" },
 ];
 
@@ -119,11 +118,6 @@ export function LocationPageTemplate({
       name: "Mold Assessment",
       description: "Professional mold inspections to identify risks and protect indoor air quality.",
       icon: <Leaf className="w-6 h-6 text-primary" />,
-    },
-    {
-      name: "WETT Inspection",
-      description: "Certified WETT inspections for wood-burning stoves and fireplaces.",
-      icon: <Shield className="w-6 h-6 text-primary" />,
     },
   ],
   localInsights = [],
@@ -466,7 +460,7 @@ export function LocationPageTemplate({
                     </tbody>
                   </table>
                 </div>
-                <p className="mt-4 text-xs text-muted-foreground">* Thermal imaging included at no extra charge. Add-ons: Radon $499+ (2 visits) · Asbestos from $249 · WETT $249. <Link to="/pricing" className="text-primary underline">Full pricing →</Link></p>
+                <p className="mt-4 text-xs text-muted-foreground">* Thermal imaging included at no extra charge. Add-ons: Radon $499+ (2 visits) · Asbestos from $249. <Link to="/pricing" className="text-primary underline">Full pricing →</Link></p>
               </div>
 
               {/* What We Inspect */}

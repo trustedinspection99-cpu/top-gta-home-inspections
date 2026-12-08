@@ -60,7 +60,6 @@ const Commercial = lazy(() => import('./pages/services/Commercial'));
 const RadonTesting = lazy(() => import('./pages/services/RadonTesting'));
 const MoldInspection = lazy(() => import('./pages/services/MoldInspection'));
 const AsbestosTesting = lazy(() => import('./pages/services/AsbestosTesting'));
-const WETT = lazy(() => import('./pages/services/WETT'));
 const ThermalImaging = lazy(() => import('./pages/services/ThermalImaging'));
 const LeadPaintTesting = lazy(() => import('./pages/services/LeadPaintTesting'));
 const WellWaterTesting = lazy(() => import('./pages/services/WellWaterTesting'));
@@ -85,7 +84,6 @@ const RealtorDashboard = lazy(() => import('./pages/realtor/RealtorDashboard'));
 const AdminDashboard = lazy(() => import('./pages/admin/AdminDashboard'));
 const NewJobPage = lazy(() => import('./pages/admin/NewJobPage'));
 const ReportGeneratorPage = lazy(() => import('./pages/admin/ReportGeneratorPage'));
-const WettReportPage = lazy(() => import('./pages/admin/WettReportPage'));
 const AdminRealtorsPage = lazy(() => import('./pages/admin/AdminRealtorsPage'));
 const OutreachPage = lazy(() => import('./pages/admin/OutreachPage'));
 const SeoRankingsPage = lazy(() => import('./pages/admin/SeoRankingsPage'));
@@ -144,7 +142,6 @@ export const routes: RouteObject[] = [
       { path: 'services/mold-inspection', element: <MoldInspection /> },
       { path: 'services/mould-inspection', element: <Navigate to="/services/mold-inspection" replace /> },
       { path: 'services/asbestos-testing', element: <AsbestosTesting /> },
-      { path: 'services/wett', element: <WETT /> },
       { path: 'services/thermal-imaging', element: <ThermalImaging /> },
       { path: 'services/lead-paint-testing', element: <LeadPaintTesting /> },
       { path: 'services/well-water-testing', element: <WellWaterTesting /> },
@@ -184,7 +181,6 @@ export const routes: RouteObject[] = [
       { path: 'admin', element: <ProtectedRoute role="admin"><AdminDashboard /></ProtectedRoute> },
       { path: 'admin/jobs/new', element: <ProtectedRoute role="admin"><NewJobPage /></ProtectedRoute> },
       { path: 'admin/jobs/:id/report', element: <ProtectedRoute role="admin"><ReportGeneratorPage /></ProtectedRoute> },
-      { path: 'admin/jobs/:id/wett', element: <ProtectedRoute role="admin"><WettReportPage /></ProtectedRoute> },
       { path: 'admin/reports/:id', element: <ProtectedRoute role="admin"><ReportViewer /></ProtectedRoute> },
       { path: 'admin/realtors', element: <ProtectedRoute role="admin"><AdminRealtorsPage /></ProtectedRoute> },
       { path: 'admin/outreach', element: <ProtectedRoute role="admin"><OutreachPage /></ProtectedRoute> },

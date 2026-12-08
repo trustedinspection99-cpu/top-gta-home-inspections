@@ -123,10 +123,6 @@ const faqCategories = [
         answer: "Mold inspections in the GTA range from $300 to $600 for a visual inspection, with additional costs of $100 to $300 per sample for laboratory analysis. Prices vary based on the number of areas tested and whether air sampling is included. ASADS provides transparent pricing - call (647) 801-9311 for a quote.",
       },
       {
-        question: "How much does a WETT inspection cost in Ontario?",
-        answer: "A WETT inspection in Ontario typically costs between $200 and $400, depending on the number and type of solid-fuel appliances on the property. Many insurance companies require a WETT inspection before providing coverage for homes with wood-burning fireplaces or stoves. Call (647) 801-9311 to add a WETT inspection to your booking.",
-      },
-      {
         question: "How much does an asbestos test cost in Ontario?",
         answer: "Asbestos bulk sampling (collecting a physical sample for lab analysis) costs approximately $50 to $150 per sample, plus $50 to $150 for laboratory analysis per sample. A visual assessment and sampling of multiple suspect materials in a pre-1985 home may total $400 to $700. ASADS follows O.Reg 278/05 protocols for all asbestos assessments.",
       },
@@ -249,7 +245,7 @@ const faqCategories = [
       },
       {
         question: "Will the inspector check the fireplace?",
-        answer: "Inspectors visually examine the firebox, damper operation, visible flue, and hearth condition. They do not insert cameras into chimney flues as part of a standard inspection - this requires a Level 2 chimney inspection. For homes with wood-burning appliances, a WETT inspection is recommended and often required by Ontario insurance companies.",
+        answer: "Inspectors visually examine the firebox, damper operation, visible flue, and hearth condition. They do not insert cameras into chimney flues as part of a standard inspection - this requires a Level 2 chimney inspection. For homes with wood-burning appliances, a safety inspection by a qualified wood-burning appliance technician is recommended and often required by Ontario insurance companies.",
       },
     ],
   },
@@ -822,7 +818,7 @@ const faqCategories = [
       },
       {
         question: "What is a chimney inspection and does my home inspector check the chimney?",
-        answer: "Home inspectors visually examine the exterior chimney - masonry condition, flashing, crown, and cap - and the firebox and damper from inside. They do not perform interior flue inspections, which require a camera. For homes with fireplaces or wood stoves, a WETT inspection and Level 2 chimney inspection are recommended to ensure safe operation.",
+        answer: "Home inspectors visually examine the exterior chimney - masonry condition, flashing, crown, and cap - and the firebox and damper from inside. They do not perform interior flue inspections, which require a camera. For homes with fireplaces or wood stoves, a safety inspection by a qualified wood-burning appliance technician, including a camera inspection of the flue, is recommended to ensure safe operation.",
       },
       {
         question: "What is a roof boot (pipe boot or stack flashing) and why does it fail?",
@@ -1039,39 +1035,11 @@ const faqCategories = [
     ],
   },
   {
-    category: "WETT Inspection",
+    category: "Fireplaces & Wood Stoves",
     questions: [
       {
-        question: "What is a WETT inspection?",
-        answer: "WETT (Wood Energy Technology Transfer) is a national non-profit organization that provides training and certification for professionals who inspect solid-fuel burning appliances including fireplaces, wood stoves, pellet stoves, and their chimney systems. A WETT inspection ensures the appliance and installation meet CSA safety standards and is often required by Ontario insurance companies.",
-      },
-      {
-        question: "When do I need a WETT inspection in Ontario?",
-        answer: "In Ontario, a WETT inspection is typically required by your home insurer when you have a wood-burning appliance in a home you are buying or refinancing. It may also be required by mortgage lenders, when installing a new solid-fuel appliance, or after a chimney fire. Some real estate transactions in rural Ontario and cottage country require WETT inspection as a condition of sale.",
-      },
-      {
-        question: "What does a WETT inspection include?",
-        answer: "A WETT inspection assesses: the solid-fuel appliance (firebox condition, door, ash pit, damper), the chimney system (liner, crown, cap, masonry or metal exterior), clearances to combustibles, hearth pad dimensions and materials, air supply adequacy, and any visible signs of creosote, damage, or improper installation. The inspector issues a WETT report accepted by most Ontario insurers.",
-      },
-      {
-        question: "What levels of WETT inspection are there?",
-        answer: "WETT inspections are conducted at three levels: Level 1 is a visual inspection of accessible components without tools; Level 2 includes Level 1 plus inspection of accessible concealed areas (often including a chimney camera); Level 3 includes destructive examination for areas not otherwise accessible. Most insurance and real estate requirements are satisfied by a Level 1 or Level 2 inspection.",
-      },
-      {
-        question: "Does ASADS offer WETT inspections?",
-        answer: "Yes. ASADS arranges Level 1 and Level 2 WETT inspections, carried out by WETT-certified technicians, for insurance, real estate transactions, and general safety assessments. WETT inspections can be combined with your standard home inspection for efficiency. Call (647) 801-9311 to book a WETT inspection.",
-      },
-      {
-        question: "How much does a WETT inspection cost in Ontario?",
-        answer: "A WETT Level 1 inspection in Ontario typically costs $200 to $350. A Level 2 inspection with chimney camera can cost $300 to $500. When bundled with a home inspection through ASADS, discounted add-on pricing applies. Call (647) 801-9311 for current pricing and to add a WETT inspection to your booking.",
-      },
-      {
-        question: "Can a home with a wood stove be insured in Ontario without a WETT inspection?",
-        answer: "Most Ontario home insurers will not provide coverage for homes with wood-burning appliances without a current WETT inspection certificate. Failure to disclose a wood stove or fireplace to your insurer may void your coverage. Always get a WETT inspection when buying a home with any solid-fuel appliance.",
-      },
-      {
         question: "What is creosote and is it dangerous?",
-        answer: "Creosote is a byproduct of incomplete wood combustion that accumulates on the inside of chimney liners. It ranges from a dusty deposit (Stage 1) to a hard, tar-like coating (Stage 3). Heavy creosote accumulation is a significant fire hazard - it can ignite and cause a chimney fire. Regular chimney cleaning by a WETT-certified sweep prevents dangerous creosote buildup.",
+        answer: "Creosote is a byproduct of incomplete wood combustion that accumulates on the inside of chimney liners. It ranges from a dusty deposit (Stage 1) to a hard, tar-like coating (Stage 3). Heavy creosote accumulation is a significant fire hazard - it can ignite and cause a chimney fire. Regular chimney cleaning by a qualified chimney sweep prevents dangerous creosote buildup.",
       },
       {
         question: "What is a chimney liner and why is it important?",
@@ -1079,7 +1047,7 @@ const faqCategories = [
       },
       {
         question: "Can a wood stove be installed anywhere in an Ontario home?",
-        answer: "No. Wood stoves must be installed according to the manufacturer\'s instructions and CSA B365 standards, with proper clearances to combustible walls, floors, and ceilings, and an adequate non-combustible hearth pad. They must connect to a properly sized, listed chimney. Permits are required in Ontario for new wood stove installations, and WETT inspection certifies compliance.",
+        answer: "No. Wood stoves must be installed according to the manufacturer\'s instructions and CSA B365 standards, with proper clearances to combustible walls, floors, and ceilings, and an adequate non-combustible hearth pad. They must connect to a properly sized, listed chimney. Permits are required in Ontario for new wood stove installations, and the installation should be inspected by a qualified wood-burning appliance technician.",
       },
     ],
   },
@@ -1182,16 +1150,16 @@ export default function FAQ() {
     <Layout>
       <Helmet>
         <title>Home Inspection FAQ | Common Questions Answered | ASADS</title>
-        <meta name="description" content="Answers to common Ontario home inspection questions: cost, process, what's included, radon, mold, WETT & more. Call (647) 801-9311 to book." />
+        <meta name="description" content="Answers to common Ontario home inspection questions: cost, process, what's included, radon, mold & more. Call (647) 801-9311 to book." />
         <link rel="canonical" href="https://www.asads.ca/faq" />
         <meta property="og:title" content="Home Inspection FAQ | Common Questions Answered | ASADS" />
-        <meta property="og:description" content="Answers to common Ontario home inspection questions: cost, process, what's included, radon, mold, WETT & more. Call (647) 801-9311 to book." />
+        <meta property="og:description" content="Answers to common Ontario home inspection questions: cost, process, what's included, radon, mold & more. Call (647) 801-9311 to book." />
         <meta property="og:url" content="https://www.asads.ca/faq" />
         <meta property="og:type" content="website" />
         <meta property="og:image" content="https://www.asads.ca/images/og-default.jpg" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Home Inspection FAQ | Common Questions Answered | ASADS" />
-        <meta name="twitter:description" content="Answers to common Ontario home inspection questions: cost, process, radon, mold, WETT & more." />
+        <meta name="twitter:description" content="Answers to common Ontario home inspection questions: cost, process, radon, mold & more." />
         <meta name="twitter:image" content="https://www.asads.ca/images/og-default.jpg" />
         <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
         <script type="application/ld+json">{JSON.stringify(breadcrumbSchema)}</script>

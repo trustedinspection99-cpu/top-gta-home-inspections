@@ -434,7 +434,7 @@ export const locationData: LocationData[] = [
       ,
         "Richmond Hill's residential market blends established post-war communities in the historic downtown core with large planned suburban developments in Oak Ridges, Jefferson, and Bayview Hill. Older properties in the Richmond Hill village area may carry original clay drainage tile, cast-iron plumbing stacks, and outdated electrical panels requiring upgrade assessment. Suburban developments from the 1990s and 2000s in Oak Ridges and Bayview Hill fall within the KITEC plumbing installation window and should be specifically investigated during pre-purchase inspection.",
         "ASADS Home Inspection provides expert inspection services across Richmond Hill's diverse neighbourhoods. From heritage village properties to contemporary suburban builds, our certified inspectors document every material condition that affects property value and buyer risk. Richmond Hill buyers and sellers receive clear written reports with photographic evidence and prioritized repair guidance. Call (647) 801-9311 to book your Richmond Hill inspection with ASADS today.",
-        "Many Richmond Hill buyers also ask for testing. ASADS tests for asbestos (common in homes built before about 1990), mold and indoor air quality, radon and well water, and does WETT inspections for wood stoves and fireplaces. Testing can be booked with a home inspection or on its own."]
+        "Many Richmond Hill buyers also ask for testing. ASADS tests for asbestos (common in homes built before about 1990), mold and indoor air quality, radon and well water. Testing can be booked with a home inspection or on its own."]
     }
   },
   {
@@ -521,7 +521,7 @@ export const locationData: LocationData[] = [
       ,
         "Bolton's residential market is anchored by a mix of older homes in the historic village core and newer suburban developments that expanded significantly from the 1990s onward. Historic centre properties along Queen Street and King Street North carry typical older-home concerns including aging electrical services, original cast-iron drainage, and masonry chimney deterioration. Newer communities may fall within the KITEC plumbing installation window, and our inspectors assess mechanical rooms and exposed plumbing locations specifically for this material during pre-purchase inspections.",
         "ASADS Home Inspection serves Bolton and surrounding Caledon communities with thorough, certified residential inspection services. Whether you're purchasing a heritage home in the village core or a newer suburban build on the town's expanding edges, ASADS provides the detailed property condition documentation you need to make an informed purchase. Call (647) 801-9311 to book your Bolton inspection with ASADS today.",
-        "Many Bolton buyers also ask for testing. ASADS tests for asbestos (common in homes built before about 1990), mold and indoor air quality, radon and well water, and does WETT inspections for wood stoves and fireplaces. Testing can be booked with a home inspection or on its own."]
+        "Many Bolton buyers also ask for testing. ASADS tests for asbestos (common in homes built before about 1990), mold and indoor air quality, radon and well water. Testing can be booked with a home inspection or on its own."]
     }
   },
   {
@@ -970,7 +970,7 @@ export const locationData: LocationData[] = [
     localInsights: [
       {
         title: "Blue Mountain Ski Chalet & Resort Property Inspections",
-        content: "Blue Mountain Village and the surrounding ski chalet communities — Cranberry, Monterra, and the Blue Mountain resort base area — feature four-season recreational properties with complex systems requirements. Hot tub electrical and plumbing systems, wood-burning fireplace and stove installations requiring WETT certification documentation, snow load roof structure assessment, and cathedral ceiling insulation performance via thermal imaging are all priority inspection components for ski chalet buyers. Our resort property inspection experience ensures no chalet-specific system goes unassessed before purchase."
+        content: "Blue Mountain Village and the surrounding ski chalet communities — Cranberry, Monterra, and the Blue Mountain resort base area — feature four-season recreational properties with complex systems requirements. Hot tub electrical and plumbing systems, wood-burning fireplace and stove installations, snow load roof structure assessment, and cathedral ceiling insulation performance via thermal imaging are all priority inspection components for ski chalet buyers. Our resort property inspection experience ensures no chalet-specific system goes unassessed before purchase."
       },
       {
         title: "Collingwood Downtown Heritage Homes",
@@ -1077,7 +1077,7 @@ export const locationData: LocationData[] = [
       ,
         "Thornhill's housing market straddles the York Region municipal boundary between Vaughan and Markham, encompassing a wide range of property types from mid-century brick homes in the historic Thornhill village to large executive properties in Uplands and Bayview Glen. Older properties in the village core carry typical post-war concerns, while larger suburban homes built during the 1990s and early 2000s may contain KITEC plumbing and require specific mechanical room and plumbing access point investigation.",
         "ASADS provides professional home inspections throughout Thornhill, serving both the Vaughan and Markham portions of this community. Our inspectors are experienced with the range of construction eras and property types that define Thornhill's market and deliver comprehensive written reports with clear, actionable findings. Call (647) 801-9311 to schedule your Thornhill inspection with ASADS.",
-        "Many Thornhill buyers also ask for testing. ASADS tests for asbestos (common in homes built before about 1990), mold and indoor air quality, radon and well water, and does WETT inspections for wood stoves and fireplaces. Testing can be booked with a home inspection or on its own."]
+        "Many Thornhill buyers also ask for testing. ASADS tests for asbestos (common in homes built before about 1990), mold and indoor air quality, radon and well water. Testing can be booked with a home inspection or on its own."]
     }
   },
   {
@@ -1191,7 +1191,7 @@ export const locationData: LocationData[] = [
       },
       {
         title: "Thermal Imaging Rural Clarington Homes & Wood Heating",
-        content: "Rural properties throughout Clarington commonly feature wood stoves or fireplaces as primary or supplementary heating sources, requiring WETT certification assessment of installation clearances, flue liner condition, and combustion air supply adequacy. Thermal imaging during pre-purchase inspections additionally identifies cold zones in exterior wall assemblies, moisture accumulation behind finished drywall in older farmhouses, and heat exchanger performance in conventional forced-air systems that require replacement assessment. These findings help rural Clarington buyers budget accurately for energy system upgrades before closing."
+        content: "Rural properties throughout Clarington commonly feature wood stoves or fireplaces as primary or supplementary heating sources, which should be checked by a qualified wood-burning appliance technician for installation clearances, flue liner condition, and combustion air supply adequacy. Thermal imaging during pre-purchase inspections additionally identifies cold zones in exterior wall assemblies, moisture accumulation behind finished drywall in older farmhouses, and heat exchanger performance in conventional forced-air systems that require replacement assessment. These findings help rural Clarington buyers budget accurately for energy system upgrades before closing."
       },
       {
         title: "Courtice & Newcastle New Construction Warranty Inspections",
@@ -1361,7 +1361,7 @@ export const locationData: LocationData[] = [
       },
       {
         title: "Thermal Imaging Cannington Rural Homes & Wood Heating",
-        content: "Wood stoves and fireplaces are common heating components in Cannington's rural and in-town properties, requiring WETT certification assessment of installation clearances, combustion air adequacy, and flue liner condition. Thermal imaging during pre-purchase inspections additionally reveals insulation voids in older rural home wall assemblies, moisture accumulation in timber-frame structures, and heat loss patterns that inform buyers of genuine energy upgrade costs. Our infrared surveys of Cannington rural properties provide buyers with objective building envelope performance data before closing."
+        content: "Wood stoves and fireplaces are common heating components in Cannington's rural and in-town properties, which should be checked by a qualified wood-burning appliance technician for installation clearances, combustion air adequacy, and flue liner condition. Thermal imaging during pre-purchase inspections additionally reveals insulation voids in older rural home wall assemblies, moisture accumulation in timber-frame structures, and heat loss patterns that inform buyers of genuine energy upgrade costs. Our infrared surveys of Cannington rural properties provide buyers with objective building envelope performance data before closing."
       },
       {
         title: "Pre-Listing Rural & Village Property Inspections Cannington",
@@ -1603,7 +1603,7 @@ export const locationData: LocationData[] = [
       },
       {
         title: "Thermal Imaging & Wood Stove Assessment Sutton Cottages",
-        content: "Wood stoves and fireplaces serve as primary or supplementary heating in many Sutton area cottages, requiring WETT certification assessment of installation clearances, combustion air supply adequacy, and chimney flue liner condition. Cathedral ceiling assemblies — common in Sutton's recreational properties — require thermal imaging assessment of insulation continuity, as voids in cathedral insulation create both heat loss and ice damming risk in winter. Our thermal imaging surveys of Sutton cottages provide buyers with objective building envelope performance data not obtainable through visual inspection alone."
+        content: "Wood stoves and fireplaces serve as primary or supplementary heating in many Sutton area cottages, which should be checked by a qualified wood-burning appliance technician for installation clearances, combustion air supply adequacy, and chimney flue liner condition. Cathedral ceiling assemblies — common in Sutton's recreational properties — require thermal imaging assessment of insulation continuity, as voids in cathedral insulation create both heat loss and ice damming risk in winter. Our thermal imaging surveys of Sutton cottages provide buyers with objective building envelope performance data not obtainable through visual inspection alone."
       },
       {
         title: "Pre-Listing Cottage & Residential Inspections Sutton",
@@ -1659,7 +1659,7 @@ export const locationData: LocationData[] = [
       ,
         "East Gwillimbury is one of York Region's fastest-growing communities, with large-scale residential development underway in Sharon, Holland Landing, and the expanding Mount Albert area. New construction in East Gwillimbury requires inspection focused on drainage performance, builder-standard system quality, and lot grading — issues that can be challenging to identify during walk-throughs of completed new builds. Older properties in Holland Landing and Sharon carry typical small-town inspection concerns including aging mechanical systems and masonry foundation conditions.",
         "ASADS Home Inspection serves East Gwillimbury with certified inspection services for both new construction and resale properties. Our inspectors are experienced assessing builder-standard systems in new developments and older housing stock in established East Gwillimbury communities. Buyers and sellers receive clear, comprehensive written reports. Call (647) 801-9311 to book your East Gwillimbury inspection with ASADS.",
-        "Many East Gwillimbury buyers also ask for testing. ASADS tests for asbestos (common in homes built before about 1990), mold and indoor air quality, radon and well water, and does WETT inspections for wood stoves and fireplaces. Testing can be booked with a home inspection or on its own."]
+        "Many East Gwillimbury buyers also ask for testing. ASADS tests for asbestos (common in homes built before about 1990), mold and indoor air quality, radon and well water. Testing can be booked with a home inspection or on its own."]
     }
   },
   {
@@ -1740,7 +1740,7 @@ export const locationData: LocationData[] = [
       ,
         "Kleinburg's residential market is defined by premium estate properties built primarily from the 1990s onward, many of which fall within the KITEC plumbing installation window. Given the size and value of Kleinburg properties, KITEC identification and documentation is a material concern for buyers and their mortgage insurers. Estate properties on larger lots may also be served by private well and septic systems requiring full pre-purchase assessment of water system performance and septic system condition.",
         "ASADS Home Inspection delivers expert pre-purchase and pre-listing inspection services in Kleinburg and the surrounding Vaughan estate communities. Our certified inspectors are experienced with large luxury properties, complex mechanical systems, and both municipal and private servicing arrangements. Comprehensive written reports are provided following each inspection. Call (647) 801-9311 to book your Kleinburg inspection with ASADS.",
-        "Many Kleinburg buyers also ask for testing. ASADS tests for asbestos (common in homes built before about 1990), mold and indoor air quality, radon and well water, and does WETT inspections for wood stoves and fireplaces. Testing can be booked with a home inspection or on its own."]
+        "Many Kleinburg buyers also ask for testing. ASADS tests for asbestos (common in homes built before about 1990), mold and indoor air quality, radon and well water. Testing can be booked with a home inspection or on its own."]
     }
   },
   {
@@ -3563,7 +3563,7 @@ export const locationData: LocationData[] = [
       },
       {
         title: "Woolwich Rural Properties: Well, Septic & Wood Heating",
-        content: "Rural properties throughout Woolwich Township — including the agricultural concessions surrounding Winterbourne, Conestogo, and Heidelberg — rely on private drilled wells and septic systems. Well yield flow testing, certified water quality laboratory analysis, and septic system condition assessment are mandatory pre-purchase steps. Wood stoves and fireplaces serving as primary or supplementary heat in Woolwich rural homes require WETT certification assessment of installation clearances, combustion air supply, and chimney flue liner condition. Properties with cistern water systems rather than drilled wells require specific assessment of cistern structural integrity and water quality."
+        content: "Rural properties throughout Woolwich Township — including the agricultural concessions surrounding Winterbourne, Conestogo, and Heidelberg — rely on private drilled wells and septic systems. Well yield flow testing, certified water quality laboratory analysis, and septic system condition assessment are mandatory pre-purchase steps. Wood stoves and fireplaces serving as primary or supplementary heat in Woolwich rural homes should be checked by a qualified wood-burning appliance technician for installation clearances, combustion air supply, and chimney flue liner condition. Properties with cistern water systems rather than drilled wells require specific assessment of cistern structural integrity and water quality."
       },
       {
         title: "Thermal Imaging Woolwich Homes & Traditional Buildings",
@@ -3679,7 +3679,7 @@ export const locationData: LocationData[] = [
     localInsights: [
       {
         title: "Wellesley Mennonite Community Homes: Traditional Construction & Wood Heating",
-        content: "Wellesley Township's Old Order Mennonite community creates a distinctive local housing market where traditional construction methods and non-standard building systems require specialized inspection knowledge. Properties in Wellesley Village and Crosshill may feature wood stove heating systems as primary heat sources, cistern-based water supply rather than drilled wells, and traditional timber-frame barn construction. Wood stoves require WETT certification assessment of installation clearances, combustion air adequacy, and chimney flue condition. Cistern systems require structural integrity assessment and water quality analysis including bacteria and mineral testing."
+        content: "Wellesley Township's Old Order Mennonite community creates a distinctive local housing market where traditional construction methods and non-standard building systems require specialized inspection knowledge. Properties in Wellesley Village and Crosshill may feature wood stove heating systems as primary heat sources, cistern-based water supply rather than drilled wells, and traditional timber-frame barn construction. Wood stoves should be checked by a qualified wood-burning appliance technician for installation clearances, combustion air adequacy, and chimney flue condition. Cistern systems require structural integrity assessment and water quality analysis including bacteria and mineral testing."
       },
       {
         title: "Wellesley Rural Private Well & Septic Assessment",
@@ -4420,7 +4420,7 @@ export const locationData: LocationData[] = [
         "London is Ontario's sixth-largest city and one of the province's most active real estate markets — a diverse mix of Victorian heritage properties in the established core, post-war suburban housing, 1970s–1990s executive neighbourhoods, and ongoing new construction throughout the city's northern and eastern growth areas.",
         "Heritage properties in Old North and Wortley Village require assessment of century-old electrical, plumbing, and structural systems. The 1978–1995 era polybutylene plumbing issue affects a significant portion of London's mid-century housing stock, with insurance and financing implications buyers must understand before closing.",
         "University District investment properties require multi-unit inspection expertise covering fire separation, electrical capacity, suite conversion legality, and mold risk. Thames River flood plain properties require flood risk assessment and drainage system evaluation beyond standard inspection scope.",
-        "ASADS Home Inspection provides certified pre-purchase, pre-listing, new construction, mold, asbestos, WETT, and radon inspection services across London Ontario and surrounding Middlesex County. Call (647) 801-9311 or book online to schedule your London inspection."
+        "ASADS Home Inspection provides certified pre-purchase, pre-listing, new construction, mold, asbestos, and radon inspection services across London Ontario and surrounding Middlesex County. Call (647) 801-9311 or book online to schedule your London inspection."
       ]
     }
   },

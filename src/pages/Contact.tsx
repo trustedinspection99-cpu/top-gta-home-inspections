@@ -35,7 +35,6 @@ const serviceOptions = [
   "Radon Testing",
   "Mold Inspection",
   "Thermal Imaging",
-  "WETT Inspection",
   "Air Quality Testing",
   "Other / General Inquiry",
 ];

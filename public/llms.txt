@@ -2,7 +2,7 @@
 
 > Home inspection and environmental testing company serving Toronto, the GTA and more than 100 communities across southern Ontario. Phone (647) 801-9311. Website https://www.asads.ca
 
-ASADS inspects homes for buyers, sellers and owners, and tests for asbestos, mold, air quality, radon and well water. It also does WETT (wood-burning appliance) inspections, pre-delivery (PDI) inspections on new builds, and commercial building inspections. ASADS is an independent inspector; it does not do mold remediation.
+ASADS inspects homes for buyers, sellers and owners, and tests for asbestos, mold, air quality, radon and well water. It also does pre-delivery (PDI) inspections on new builds, and commercial building inspections. ASADS is an independent inspector; it does not do mold remediation.
 
 ## Services
 
@@ -14,7 +14,6 @@ ASADS inspects homes for buyers, sellers and owners, and tests for asbestos, mol
 - [Indoor air quality testing](https://www.asads.ca/services/air-quality)
 - [Radon testing](https://www.asads.ca/services/radon-testing)
 - [Well water testing](https://www.asads.ca/services/well-water-testing)
-- [WETT inspection](https://www.asads.ca/services/wett): wood stoves, fireplaces and inserts, often required by insurers
 - [Pre-delivery inspection (PDI)](https://www.asads.ca/services/pdi-inspection): new-build homes
 - [Commercial building inspection](https://www.asads.ca/services/commercial)
 - [Condo inspection](https://www.asads.ca/services/condo)
@@ -30,7 +29,6 @@ ASADS inspects homes for buyers, sellers and owners, and tests for asbestos, mol
 - [How to test air quality in your home](https://www.asads.ca/blog/how-to-test-air-quality-in-your-home)
 - [Radon levels in Canada explained](https://www.asads.ca/blog/radon-levels-canada-explained)
 - [Coliform in well water: what your result means](https://www.asads.ca/blog/coliform-in-well-water-ontario)
-- [WETT inspection cost in Ontario](https://www.asads.ca/blog/wett-inspection-cost-ontario)
 - [Polybutylene (Poly B) pipes in Ontario](https://www.asads.ca/blog/polybutylene-pipes-ontario)
 - [Building condition assessment in Ontario](https://www.asads.ca/blog/building-condition-assessment-ontario)
 - [All guides](https://www.asads.ca/blog)

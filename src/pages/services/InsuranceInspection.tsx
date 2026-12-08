@@ -40,7 +40,7 @@ const whatInsurersCare = [
     system: "Heating",
     issues: [
       "No central heating — space heaters only (insurability concern)",
-      "Wood stove without WETT certification (required by most Ontario insurers)",
+      "Wood stove or insert without a current safety inspection by a qualified technician (required by most Ontario insurers)",
       "Furnace at extreme end of service life",
       "Oil tank — age, indoor tank vs underground, condition",
     ],
@@ -145,7 +145,7 @@ export default function InsuranceInspection() {
             <ul className="list-disc pl-5 space-y-1">
               <li><strong>Kitec plumbing</strong> (1995–2007) — widely associated with fitting failures. Many insurers refuse to underwrite without remediation confirmation.</li>
               <li><strong>Knob-and-tube and aluminum wiring</strong> — both flagged as elevated fire risk by Ontario insurers. Active K&T is often a flat refusal.</li>
-              <li><strong>Wood stoves and fireplace inserts</strong> — WETT inspection required before most Ontario insurers will cover homes with these appliances.</li>
+              <li><strong>Wood stoves and fireplace inserts</strong> — most Ontario insurers require a safety inspection by a qualified wood-burning appliance technician before they will cover homes with these appliances.</li>
               <li><strong>Roof age</strong> — insurers increasingly require confirmation that roofing materials are within acceptable remaining service life.</li>
               <li><strong>Older homes generally</strong> — underwriting requirements have tightened; homes 25+ years old are routinely required to pass inspection at renewal.</li>
             </ul>
@@ -214,7 +214,6 @@ export default function InsuranceInspection() {
               { icon: Shield, label: "Independent inspector", desc: "E&O insured, follows InterNACHI Standards of Practice. No affiliation with any insurer, broker, or remediation contractor. Our report reflects the actual condition." },
               { icon: CheckCircle, label: "All systems documented", desc: "Electrical, plumbing, roof, heating, structure, and exterior — the full scope insurers require. Includes thermal imaging for moisture and electrical." },
               { icon: Phone, label: "Inspector available for broker questions", desc: "If your broker needs clarification on any finding, our inspector is available by phone after report delivery." },
-              { icon: FileText, label: "WETT inspection available", desc: "If your property has a wood stove or fireplace insert, WETT inspection can be completed in the same visit. Most Ontario insurers require it." },
             ].map((item, i) => {
               const Icon = item.icon;
               return (
@@ -265,8 +264,6 @@ export default function InsuranceInspection() {
           <p className="text-sm text-white/60 mt-4">
             See also:{" "}
             <Link to="/sample-report" className="underline hover:text-white">Sample report</Link>
-            {" · "}
-            <Link to="/services/wett" className="underline hover:text-white">WETT inspection</Link>
             {" · "}
             <Link to="/our-promise" className="underline hover:text-white">Our independence promise</Link>
           </p>

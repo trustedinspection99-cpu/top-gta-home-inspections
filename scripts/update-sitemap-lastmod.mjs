@@ -50,7 +50,7 @@ const serviceHubs = {
   'pre-purchase': 'PrePurchase', 'pre-listing': 'PreListing', 'new-construction': 'NewConstruction',
   'pdi-inspection': 'PreDeliveryInspection', 'condo': 'Condo', 'commercial': 'Commercial',
   'radon-testing': 'RadonTesting', 'mold-inspection': 'MoldInspection', 'asbestos-testing': 'AsbestosTesting',
-  'thermal-imaging': 'ThermalImaging', 'wett': 'WETT', 'lead-paint-testing': 'LeadPaintTesting',
+  'thermal-imaging': 'ThermalImaging', 'lead-paint-testing': 'LeadPaintTesting',
   'well-water-testing': 'WellWaterTesting', 'air-quality': 'AirQuality',
   'same-day-home-inspection': 'SameDayInspection', 'designated-substance-survey': 'DesignatedSubstanceSurvey',
   'insurance-inspection': 'InsuranceInspection',

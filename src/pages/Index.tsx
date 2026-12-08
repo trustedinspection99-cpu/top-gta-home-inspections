@@ -41,12 +41,8 @@ const homepageFaqs = [
     answer: "Book online instantly at asads.ca/booking for Toronto and GTA. Our experienced inspectors are available 7 days a week with same-day booking options for urgent pre-purchase inspections throughout Ontario.",
   },
   {
-    question: "Do you offer WETT inspections for wood stoves in Ontario?",
-    answer: "Yes, we provide certified WETT inspections across Ontario to ensure wood-burning appliances meet safety standards and insurance requirements. This is essential for rural Ontario properties and homes with fireplaces.",
-  },
-  {
     question: "What specialty inspections are most common in Ontario?",
-    answer: "Most requested Ontario specialty inspections: mold testing (especially in basements), asbestos testing (pre-1990 homes), radon testing, WETT certifications, and well water testing for rural properties.",
+    answer: "Most requested Ontario specialty inspections: mold testing (especially in basements), asbestos testing (pre-1990 homes), radon testing, and well water testing for rural properties.",
   },
   {
     question: "How long does a home inspection take in Ontario?",
@@ -122,7 +118,7 @@ const localBusinessSchema = {
   "url": SITE_URL,
   "telephone": "+16478019311",
   "priceRange": "$400-$600",
-  "description": "Certified home inspector in Toronto, GTA & Ontario. Following InterNACHI Standards of Practice, with 14 specialty inspection services including radon, mold, WETT & asbestos testing. Same-day digital reports.",
+  "description": "Certified home inspector in Toronto, GTA & Ontario. Following InterNACHI Standards of Practice, with 14 specialty inspection services including radon, mold & asbestos testing. Same-day digital reports.",
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "45 Duckworth Rd",
@@ -181,10 +177,10 @@ const Index = () => {
       <Helmet>
         <link rel="canonical" href="https://www.asads.ca/" />
         <title>Home Inspector Ontario | Home Inspection | ASADS</title>
-        <meta name="description" content="Certified home inspection across Ontario from $399. Inspections follow InterNACHI Standards of Practice, same-day digital reports, 106 cities. Radon, mold, WETT & asbestos. Book online 24/7." />
+        <meta name="description" content="Certified home inspection across Ontario from $399. Inspections follow InterNACHI Standards of Practice, same-day digital reports, 106 cities. Radon, mold & asbestos. Book online 24/7." />
         {/* Open Graph */}
         <meta property="og:title" content="Home Inspection Ontario | Certified Inspector | ASADS" />
-        <meta property="og:description" content="Certified home inspection across Ontario from $399. InterNACHI Standards of Practice, same-day reports, 106 cities. Radon, mold, WETT & asbestos. Book online 24/7." />
+        <meta property="og:description" content="Certified home inspection across Ontario from $399. InterNACHI Standards of Practice, same-day reports, 106 cities. Radon, mold & asbestos. Book online 24/7." />
         <meta property="og:url" content={SITE_URL} />
         <meta property="og:type" content="website" />
         <meta property="og:locale" content="en_CA" />
@@ -198,11 +194,11 @@ const Index = () => {
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:site" content="@AsadsInspection" />
         <meta name="twitter:title" content="Home Inspection Ontario | Certified Inspector | ASADS" />
-        <meta name="twitter:description" content="Certified home inspection across Ontario from $399. InterNACHI Standards of Practice, same-day reports, 106 cities. Radon, mold, WETT & asbestos. Book 24/7." />
+        <meta name="twitter:description" content="Certified home inspection across Ontario from $399. InterNACHI Standards of Practice, same-day reports, 106 cities. Radon, mold & asbestos. Book 24/7." />
         <meta name="twitter:image" content={`${SITE_URL}/images/og-default.jpg`} />
         
         {/* Additional Meta Tags */}
-        <meta name="keywords" content="home inspector ontario, house inspection ontario, home inspection ontario, certified home inspector, home inspector near me, same day home inspection, home inspection GTA, home inspector toronto, mold inspection ontario, mold testing ontario, pre-listing home inspection ontario, home inspection cost ontario, WETT inspection ontario, PDI inspection ontario, asbestos testing ontario, radon testing ontario, commercial inspection ontario" />
+        <meta name="keywords" content="home inspector ontario, house inspection ontario, home inspection ontario, certified home inspector, home inspector near me, same day home inspection, home inspection GTA, home inspector toronto, mold inspection ontario, mold testing ontario, pre-listing home inspection ontario, home inspection cost ontario, PDI inspection ontario, asbestos testing ontario, radon testing ontario, commercial inspection ontario" />
         
         <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
         <script type="application/ld+json">{JSON.stringify(localBusinessSchema)}</script>
@@ -339,7 +335,6 @@ const Index = () => {
                       <option>Radon Testing — From $499</option>
                       <option>Thermal Imaging — Included / Standalone Quoted</option>
                       <option>Asbestos Testing — From $299</option>
-                      <option>WETT Inspection — From $249</option>
                       <option>Commercial Inspection</option>
                       <option>Air Quality Testing — From $299</option>
                       <option>Other / Not Sure</option>

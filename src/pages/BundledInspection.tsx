@@ -82,16 +82,6 @@ const addOns = [
     why: "Required for all properties with a private well supply. Ontario MOE recommends annual bacterial testing at minimum. Many lenders require a water test report for rural properties.",
     link: "/services/well-water-testing",
   },
-  {
-    icon: Flame,
-    name: "WETT Inspection (Wood-Burning Appliances)",
-    included: false,
-    price: "From $199",
-    time: "Conducted during inspection or as standalone",
-    what: "WETT-certified inspection of wood stoves, fireplaces, and chimneys. Required by most Ontario insurers for wood-burning appliances. Covers clearances, installation, liner condition, and draft.",
-    why: "Required by most Ontario home insurers if the property has a wood stove, fireplace insert, or wood-burning appliance. Many buyers don't know this until they apply for coverage.",
-    link: "/services/wett",
-  },
 ];
 
 const bundles = [
@@ -171,7 +161,7 @@ export default function BundledInspection() {
             <div>
               <h1 className="text-3xl md:text-4xl font-bold mb-3">Home Inspection + Specialty Testing in One Visit</h1>
               <p className="text-lg text-slate-300 max-w-2xl">
-                Mold testing, radon, asbestos, lead paint, well water, and WETT inspections can all be done during the same appointment as your home inspection. One booking, one visit, one coordinated report — no separate scheduling with multiple vendors.
+                Mold testing, radon, asbestos, lead paint and well water testing can all be done during the same appointment as your home inspection. One booking, one visit, one coordinated report — no separate scheduling with multiple vendors.
               </p>
             </div>
           </div>
@@ -325,7 +315,6 @@ export default function BundledInspection() {
               { trigger: "Attic with bathroom fan venting in", tests: "Mold air sampling — chronic moisture source" },
               { trigger: "Visible water staining or musty smell", tests: "Mold air sampling to confirm and quantify" },
               { trigger: "Rural property with private well", tests: "Well water bacterial + chemical analysis" },
-              { trigger: "Wood stove or fireplace insert", tests: "WETT inspection — required by most Ontario insurers" },
               { trigger: "Vermiculite insulation in attic", tests: "Asbestos sample — ~70% of vermiculite was Zonolite (asbestos-contaminated)" },
               { trigger: "Buyers with respiratory conditions", tests: "IAQ full panel, mold, VOC screening" },
               { trigger: "Pre-renovation purchase (BRRR/flip)", tests: "Asbestos DSS — required before disturbing materials" },

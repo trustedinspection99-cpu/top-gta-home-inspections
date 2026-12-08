@@ -47,7 +47,6 @@ export default function Terms() {
                 <li>Condo and commercial inspections</li>
                 <li>Specialty testing (radon, mold, asbestos, lead paint, etc.)</li>
                 <li>Thermal imaging inspections</li>
-                <li>WETT inspections for wood-burning appliances</li>
               </ul>
             </section>
 

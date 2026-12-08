@@ -16,6 +16,16 @@
   ],
   "redirects": [
     { "source": "/:path+/", "destination": "/:path+", "permanent": true },
+    { "source": "/services/wett", "destination": "/services", "permanent": true },
+    { "source": "/services/wett/:city", "destination": "/services", "permanent": true },
+    { "source": "/blog/wett-inspection-wood-burning", "destination": "/blog", "permanent": true },
+    { "source": "/blog/wett-inspection-wood-burning/:city", "destination": "/blog", "permanent": true },
+    { "source": "/blog/what-is-wett-inspection", "destination": "/blog", "permanent": true },
+    { "source": "/blog/what-is-wett-inspection/:city", "destination": "/blog", "permanent": true },
+    { "source": "/blog/wett-inspection-cost-ontario", "destination": "/blog", "permanent": true },
+    { "source": "/blog/wett-inspection-cost-ontario/:city", "destination": "/blog", "permanent": true },
+    { "source": "/blog/who-offers-wett-inspection-ontario", "destination": "/blog", "permanent": true },
+    { "source": "/blog/who-offers-wett-inspection-ontario/:city", "destination": "/blog", "permanent": true },
     { "source": "/locations/home-inspection-alton", "destination": "/locations/home-inspection-caledon", "permanent": true },
     { "source": "/locations/home-inspection-angus", "destination": "/locations/home-inspection-essa", "permanent": true },
     { "source": "/locations/home-inspection-ballinafad", "destination": "/locations/home-inspection-halton-hills", "permanent": true },
@@ -685,12 +695,12 @@
     },
     {
       "source": "/wett-inspection",
-      "destination": "/services/wett",
+      "destination": "/services",
       "permanent": true
     },
     {
       "source": "/fireplace-inspection",
-      "destination": "/services/wett",
+      "destination": "/services",
       "permanent": true
     },
     {
@@ -893,7 +903,7 @@
     { "source": "/blog/mold-prevention-homeowners", "destination": "/blog/mold-prevention-tips", "permanent": true },
     { "source": "/blog/first-time-buyer-inspection", "destination": "/blog/first-time-home-buyer-inspection-guide", "permanent": true },
     { "source": "/services/mold-testing-toronto", "destination": "/services/mold-inspection", "permanent": true },
-    { "source": "/services/wett-inspection-toronto", "destination": "/services/wett", "permanent": true },
+    { "source": "/services/wett-inspection-toronto", "destination": "/services", "permanent": true },
     { "source": "/services/home-inspection-scarborough", "destination": "/locations/home-inspection-scarborough", "permanent": true },
     { "source": "/services/condo-inspection", "destination": "/services/condo", "permanent": true },
     { "source": "/services/plumbing-inspection", "destination": "/", "permanent": true },

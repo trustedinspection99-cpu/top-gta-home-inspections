@@ -22,7 +22,6 @@ const KEYWORDS = [
   { keyword: 'radon testing toronto', city: 'Toronto', service: 'radon' },
   { keyword: 'sewer scope inspection toronto', city: 'Toronto', service: 'sewer-scope' },
   { keyword: 'thermal imaging home inspection toronto', city: 'Toronto', service: 'thermal-imaging' },
-  { keyword: 'WETT inspection toronto', city: 'Toronto', service: 'wett' },
   { keyword: 'lead paint inspection toronto', city: 'Toronto', service: 'lead-paint' },
   { keyword: 'air quality testing toronto', city: 'Toronto', service: 'air-quality' },
   { keyword: 'PDI inspection toronto', city: 'Toronto', service: 'pdi' },

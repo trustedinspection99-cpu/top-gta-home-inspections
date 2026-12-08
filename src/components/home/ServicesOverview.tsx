@@ -73,12 +73,6 @@ const specialtyServices = [
     href: "/services/air-quality",
   },
   {
-    icon: Flame,
-    title: "WETT Inspection",
-    description: "Safety certification for wood stoves, fireplaces, and chimneys.",
-    href: "/services/wett",
-  },
-  {
     icon: Search,
     title: "Asbestos Testing",
     description: "Safe identification and testing in older homes.",

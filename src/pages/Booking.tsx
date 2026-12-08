@@ -26,7 +26,6 @@ const inspectionTypes = [
   { value: "commercial", label: "Commercial Inspection", price: "Custom" },
   { value: "radon", label: "Radon Testing", price: "$499+" },
   { value: "mold", label: "Mold Inspection", price: "$299+" },
-  { value: "wett", label: "WETT Inspection", price: "$249+" },
   { value: "thermal", label: "Thermal Imaging (Standalone)", price: "Quoted" },
   { value: "asbestos", label: "Asbestos Testing", price: "$299+" },
   { value: "lead-paint", label: "Lead Paint Testing", price: "$349+" },

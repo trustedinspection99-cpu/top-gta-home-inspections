@@ -12,7 +12,6 @@ const INSPECTION_TYPES = [
   { label: "Radon Testing — From $499", value: "Radon Testing" },
   { label: "Thermal Imaging — From $199", value: "Thermal Imaging" },
   { label: "Asbestos Testing", value: "Asbestos Testing" },
-  { label: "WETT Inspection", value: "WETT Inspection" },
   { label: "Air Quality Testing — From $299", value: "Air Quality Testing" },
   { label: "Well Water Testing — From $199", value: "Well Water Testing" },
   { label: "Lead Paint Testing", value: "Lead Paint Testing" },

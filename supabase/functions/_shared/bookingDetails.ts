@@ -48,15 +48,6 @@ const TABLE: Record<string, Details> = {
       'Your photo report is usually emailed the same day.',
     ],
   },
-  'wett': {
-    title: 'WETT Inspection',
-    price: ['$350 for the first wood-burning appliance or fireplace, plus $300 for each additional one.'],
-    expect: [
-      'Please do not use the fireplace or stove for at least 24 hours before the visit, so it is cool enough to inspect.',
-      'Please make sure we can reach the appliance, the chimney (including the attic and roof area, if accessible) and any clearance areas.',
-      'Your WETT report is usually emailed the same day, ready to send to your insurance company.',
-    ],
-  },
   'mold': {
     title: 'Mould Inspection',
     price: [
@@ -128,7 +119,6 @@ const TABLE: Record<string, Details> = {
 
 export function serviceKey(service: string): string | null {
   const s = (service || '').toLowerCase();
-  if (s.includes('wett')) return 'wett';
   if (s.includes('asbestos')) return 'asbestos';
   if (s.includes('air quality')) return 'air-quality';
   if (s.includes('mold') || s.includes('mould')) return 'mold';

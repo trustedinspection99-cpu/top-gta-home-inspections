@@ -29,7 +29,6 @@ const services = [
   { name: "Mold Inspection", href: "/services/mold-inspection" },
   { name: "Asbestos Testing", href: "/services/asbestos-testing" },
   { name: "Thermal Imaging", href: "/services/thermal-imaging" },
-  { name: "WETT Inspection", href: "/services/wett" },
   { name: "Lead Paint Testing", href: "/services/lead-paint-testing" },
   { name: "Well Water Testing", href: "/services/well-water-testing" },
   { name: "Air Quality Testing", href: "/services/air-quality" },

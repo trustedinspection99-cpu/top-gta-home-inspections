@@ -44,8 +44,7 @@ const organizationSchema = {
     "Commercial Property Inspection",
     "Radon Testing",
     "Mold Inspection",
-    "Thermal Imaging",
-    "WETT Inspection"
+    "Thermal Imaging"
   ],
   "areaServed": {
     "@type": "GeoCircle",
@@ -138,7 +137,7 @@ const haroonSchema = {
   ],
   "knowsAbout": [
     "Home Inspection", "Pre-Purchase Home Inspection", "Pre-Listing Inspection",
-    "WETT Inspection", "Thermal Imaging", "Radon Testing", "Mold Inspection",
+    "Thermal Imaging", "Radon Testing", "Mold Inspection",
     "Asbestos Testing", "Commercial Property Inspection", "Structural Assessment",
     "Kitec Plumbing", "Aluminum Wiring", "Knob and Tube Wiring"
   ],
@@ -421,7 +420,6 @@ export default function About() {
                 { label: "Radon Testing",             href: "/services/radon-testing" },
                 { label: "Mold Inspection",           href: "/services/mold-inspection" },
                 { label: "Asbestos Testing",          href: "/services/asbestos-testing" },
-                { label: "WETT Inspection",           href: "/services/wett" },
                 { label: "Thermal Imaging",           href: "/services/thermal-imaging" },
                 { label: "Air Quality Testing",       href: "/services/air-quality" },
                 { label: "Lead Paint Testing",        href: "/services/lead-paint-testing" },

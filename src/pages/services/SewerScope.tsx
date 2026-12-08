@@ -355,7 +355,6 @@ export default function SewerScope() {
       ]}
       relatedServices={[
         { title: "Pre-Purchase Inspection", href: "/services/pre-purchase" },
-        { title: "WETT Inspection", href: "/services/wett" },
         { title: "Thermal Imaging", href: "/services/thermal-imaging" },
         { title: "Mold Inspection", href: "/services/mold-inspection" },
       ]}

@@ -107,7 +107,7 @@
    },
    {
      question: "What is not included in a standard pre-purchase inspection?",
-     answer: "Standard inspections do not include invasive testing, environmental assessments, or specialized evaluations. We cannot test for radon, asbestos, mold, or lead paint without specific testing services. Pool and spa inspections, septic system evaluations, and WETT inspections for wood-burning appliances require separate appointments with certified specialists."
+     answer: "Standard inspections do not include invasive testing, environmental assessments, or specialized evaluations. We cannot test for radon, asbestos, mold, or lead paint without specific testing services. Pool and spa inspections, septic system evaluations, and wood-burning appliance inspections require separate appointments with qualified specialists."
    },
    {
      question: "When should I schedule my pre-purchase inspection?",
@@ -119,7 +119,6 @@
    { title: "Same-Day Inspection", href: "/services/same-day-home-inspection" },
    { title: "PDI Inspection", href: "/services/pdi-inspection" },
    { title: "Radon Testing", href: "/services/radon-testing" },
-   { title: "WETT Inspection", href: "/services/wett" },
  ];
  
  export default function PrePurchase() {
@@ -651,7 +650,7 @@
  
                    <h3 className="font-heading text-xl font-bold text-foreground mt-8 mb-4">Beyond the Basic Inspection</h3>
                    <p>
-                     Some properties require specialized testing beyond our standard evaluation. <Link to="/services/radon-testing" className="text-primary hover:underline">Radon gas testing</Link> identifies this invisible health hazard that concentrates in basements and lower levels. Homes with wood-burning fireplaces and stoves need <Link to="/services/wett" className="text-primary hover:underline">WETT inspections</Link> to verify safe installation and proper clearances. <Link to="/services/mold-inspection" className="text-primary hover:underline">Mold and moisture assessments</Link> use specialized equipment to locate hidden water infiltration and fungal growth.
+                     Some properties require specialized testing beyond our standard evaluation. <Link to="/services/radon-testing" className="text-primary hover:underline">Radon gas testing</Link> identifies this invisible health hazard that concentrates in basements and lower levels. Homes with wood-burning fireplaces and stoves should have the installation checked by a qualified wood-burning appliance technician to verify safe installation and proper clearances. <Link to="/services/mold-inspection" className="text-primary hover:underline">Mold and moisture assessments</Link> use specialized equipment to locate hidden water infiltration and fungal growth.
                    </p>
                    <p>
                      Older properties may contain hazardous materials like <Link to="/services/asbestos-testing" className="text-primary hover:underline">asbestos insulation</Link>, <Link to="/services/lead-paint-testing" className="text-primary hover:underline">lead paint</Link>, and contaminated soil. Environmental testing identifies these concerns and helps you understand remediation costs. <Link to="/services/well-water-testing" className="text-primary hover:underline">Well water quality testing</Link> proves essential for rural properties not connected to municipal water supplies.

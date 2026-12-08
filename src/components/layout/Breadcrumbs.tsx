@@ -36,7 +36,6 @@ const routeLabels: Record<string, string> = {
   "thermal-imaging": "Thermal Imaging",
   "sewer-scope": "Sewer Scope",
   "well-water-testing": "Well & Water Testing",
-  wett: "WETT Inspection",
   // Locations
   toronto: "Toronto",
   "north-york": "North York",
@@ -121,7 +120,7 @@ const routeLabels: Record<string, string> = {
   brantford: "Brantford",
 };
 
-const ACRONYMS = new Set(["gta", "faq", "wett"]);
+const ACRONYMS = new Set(["gta", "faq"]);
 const LOWERCASE_WORDS = new Set(["and", "or", "the", "of", "in", "on", "at", "to", "for"]);
 
 // Build a lookup map for blog post titles by slug
