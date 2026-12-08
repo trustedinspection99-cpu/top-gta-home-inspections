@@ -40,7 +40,46 @@ export function getCameFrom(form: string) {
   return { ...visit, form, booked_on: window.location.pathname, session_id: sessionId };
 }
 
+/**
+ * Google Analytics 4 event (G-TKXFBJVC2E, loaded through the Tag Manager Google tag GTM-W8V7F7N4).
+ * Sent as a gtag-style command on the shared dataLayer. Best-effort: never throws, never blocks a booking.
+ * Added 2026-12-07 (owner request): booking/contact submissions = "generate_lead", phone taps = "phone_click".
+ */
+export function gaEvent(name: string, params: Record<string, unknown> = {}) {
+  try {
+    const w = window as unknown as { dataLayer?: unknown[] };
+    w.dataLayer = w.dataLayer || [];
+    const gtag = function (..._args: unknown[]) {
+      // eslint-disable-next-line prefer-rest-params
+      w.dataLayer!.push(arguments);
+    };
+    gtag("event", name, { page_path: window.location.pathname, ...params });
+  } catch {
+    /* analytics must never break the site */
+  }
+}
+
+let phoneTapsTracked = false;
+/** Count taps on any (647) 801-9311 phone link, site-wide. Safe to call more than once. */
+export function trackPhoneTaps() {
+  if (phoneTapsTracked) return;
+  phoneTapsTracked = true;
+  try {
+    document.addEventListener(
+      "click",
+      (e) => {
+        const link = (e.target as Element | null)?.closest?.('a[href^="tel:"]');
+        if (link) gaEvent("phone_click", { link_text: (link.textContent || "").trim().slice(0, 60) });
+      },
+      true,
+    );
+  } catch {
+    /* ignore */
+  }
+}
+
 export function logBookingSubmit(form: string) {
+  gaEvent("generate_lead", { form });
   try {
     const sessionId = sessionStorage.getItem(SESSION_KEY);
     if (!sessionId) return;

@@ -1,6 +1,7 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { supabase } from '@/lib/supabase';
+import { gaEvent } from '@/lib/leadSource';
 import { useAuth } from '@/hooks/useAuth';
 
 // ─── Types ────────────────────────────────────────────────────────────────────
@@ -131,6 +132,7 @@ const SiteAssistant: React.FC = () => {
 
   const handleBookingReady = async (parsed: BookingDetails) => {
     try { await supabase.functions.invoke('send-booking-confirmation', { body: parsed }); } catch { /* ignore */ }
+    gaEvent('generate_lead', { form: 'chat assistant' });
 
     if (dbUser) {
       try {

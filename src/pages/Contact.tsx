@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { gaEvent } from "@/lib/leadSource";
 import { Link } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
 import { Layout } from "@/components/layout/Layout";
@@ -67,6 +68,7 @@ export default function Contact() {
       });
 
       if (response.ok) {
+        gaEvent("generate_lead", { form: "contact page" });
         setIsSubmitted(true);
         toast({ title: "Message sent!", description: "We'll get back to you within 24 hours." });
       } else {

@@ -134,6 +134,12 @@ export default function PrivacyPolicy() {
                 Cookies are small data files stored on your device. You can control cookies through your 
                 browser settings, but disabling cookies may affect the functionality of our website.
               </p>
+              <p className="text-muted-foreground leading-relaxed mt-4">
+                We use Google Analytics and Ahrefs Web Analytics to understand how visitors use the site, such as which
+                pages are viewed, how visitors found us, and whether a booking form was sent or a phone number was tapped.
+                These tools do not receive the details you type into our forms. You can opt out of Google Analytics with
+                Google's browser add-on at tools.google.com/dlpage/gaoptout.
+              </p>
             </section>
 
             <section>

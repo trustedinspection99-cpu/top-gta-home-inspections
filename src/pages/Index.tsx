@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { gaEvent } from "@/lib/leadSource";
 import { Helmet } from "react-helmet-async";
 import { Layout } from "@/components/layout/Layout";
 import { TrustBadges } from "@/components/home/TrustBadges";
@@ -168,6 +169,7 @@ const Index = () => {
           preferred_time: formData.time_slot,
         }),
       });
+      if (res.ok) gaEvent('generate_lead', { form: 'homepage quote form' });
       setFormStatus(res.ok ? 'sent' : 'error');
     } catch {
       setFormStatus('error');
