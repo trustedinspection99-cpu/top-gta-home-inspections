@@ -6,7 +6,7 @@ import { Link } from "react-router-dom";
 import { CheckCircle, Phone, ChevronRight, Building2, Thermometer, FileText, AlertTriangle, Clock } from "lucide-react";
 
 const metaTitle = "Condo Home Inspection Ontario | ASADS Condo Specialists";
-const metaDescription = "Buying a condo in Ontario? ASADS condo inspections start at $299. Thermal imaging included, same-day report. We know what condo buyers need to check — and what most inspectors miss.";
+const metaDescription = "Buying a condo in Ontario? ASADS condo inspections are $399. Thermal imaging add-on ($150), same-day report. We know what condo buyers need to check — and what most inspectors miss.";
 
 const condoFindings = [
   { finding: "Balcony door seal failure", detail: "Failed seals allow water infiltration and heat loss — common in high-rise condos 10+ years old." },
@@ -59,7 +59,7 @@ export default function ForCondoBuyers() {
             <div>
               <h1 className="text-3xl md:text-4xl font-bold mb-3">Condo Inspections in Ontario — Starting at $399</h1>
               <p className="text-lg text-slate-300 max-w-2xl">
-                Condos aren't just cheaper to inspect — they require <em>different</em> expertise. ASADS inspectors know what condo buyers actually need to know: fan coil units, shared building systems, balcony envelope, and moisture from units above. Thermal imaging included.
+                Condos aren't just cheaper to inspect — they require <em>different</em> expertise. ASADS inspectors know what condo buyers actually need to know: fan coil units, shared building systems, balcony envelope, and moisture from units above. Thermal imaging add-on ($150).
               </p>
             </div>
           </div>
@@ -70,7 +70,7 @@ export default function ForCondoBuyers() {
             </div>
             <div className="flex items-center gap-2 bg-white/10 rounded px-3 py-2">
               <Thermometer className="w-4 h-4 text-orange-300" />
-              <span>Thermal imaging included</span>
+              <span>Thermal imaging add-on ($150)</span>
             </div>
             <div className="flex items-center gap-2 bg-white/10 rounded px-3 py-2">
               <FileText className="w-4 h-4 text-green-300" />
@@ -95,7 +95,7 @@ export default function ForCondoBuyers() {
               </div>
             ))}
           </div>
-          <p className="text-sm text-slate-500 mt-4">Thermal imaging, full narrative report, same-day delivery — all included. No add-ons.</p>
+          <p className="text-sm text-slate-500 mt-4">Full narrative report and same-day delivery included; thermal imaging $150 add-on. No add-ons.</p>
         </div>
       </section>
 
@@ -164,7 +164,7 @@ export default function ForCondoBuyers() {
       <section className="py-12 bg-primary text-white">
         <div className="container mx-auto px-4 max-w-3xl text-center">
           <h2 className="text-2xl font-bold mb-3">Book Your Condo Inspection</h2>
-          <p className="text-white/80 mb-6">Same-day and next-day appointments available across Ontario. Thermal imaging included.</p>
+          <p className="text-white/80 mb-6">Same-day and next-day appointments available across Ontario. Thermal imaging add-on ($150).</p>
           <div className="flex flex-wrap gap-4 justify-center">
             <Link to="/booking" className="bg-white text-primary font-semibold px-6 py-3 rounded-lg hover:bg-slate-100 transition-colors">Book Online</Link>
             <a href="tel:+16478019311" className="flex items-center gap-2 border-2 border-white text-white font-semibold px-6 py-3 rounded-lg hover:bg-white/10 transition-colors">

@@ -292,7 +292,7 @@ export default function PreListing() {
                     </tbody>
                   </table>
                 </div>
-                <p className="text-sm text-muted-foreground mt-3">Thermal imaging included. Same-day digital report. Call <a href="tel:+16478019311" className="text-primary">(647) 801-9311</a> for a custom quote.</p>
+                <p className="text-sm text-muted-foreground mt-3">Thermal imaging add-on ($150). Same-day digital report. Call <a href="tel:+16478019311" className="text-primary">(647) 801-9311</a> for a custom quote.</p>
               </div>
 
               {/* FAQ Section */}
@@ -356,7 +356,7 @@ export default function PreListing() {
             {[
               {
                 title: "Pre-Listing Inspection — Toronto",
-                body: "In Toronto's competitive market, buyers in Leslieville, Riverdale, Leaside, and Forest Hill frequently submit bids without inspection conditions — making the seller's professional inspection report the primary reference buyers use before committing. Toronto sellers who provide an ASADS inspection upfront eliminate the biggest source of buyer hesitation in waived-condition offers: fear of what a buyer's own inspector might find. Common Toronto pre-listing findings include knob-and-tube wiring in pre-1960 homes, aging cast iron drain stacks, and basement moisture that must be disclosed accurately on SPIS. Thermal imaging is included as standard — the tool most likely to identify moisture concealed behind finished basement walls.",
+                body: "In Toronto's competitive market, buyers in Leslieville, Riverdale, Leaside, and Forest Hill frequently submit bids without inspection conditions — making the seller's professional inspection report the primary reference buyers use before committing. Toronto sellers who provide an ASADS inspection upfront eliminate the biggest source of buyer hesitation in waived-condition offers: fear of what a buyer's own inspector might find. Common Toronto pre-listing findings include knob-and-tube wiring in pre-1960 homes, aging cast iron drain stacks, and basement moisture that must be disclosed accurately on SPIS. Thermal imaging is available as a $150 add-on — the tool most likely to identify moisture concealed behind finished basement walls.",
               },
               {
                 title: "Pre-Listing Inspection — Mississauga & Brampton",

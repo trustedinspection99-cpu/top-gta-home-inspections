@@ -724,7 +724,7 @@
                      </tbody>
                    </table>
                  </div>
-                 <p className="text-sm text-muted-foreground mt-3">Thermal imaging included. Same-day digital report. Call <a href="tel:+16478019311" className="text-primary">(647) 801-9311</a> for a quote.</p>
+                 <p className="text-sm text-muted-foreground mt-3">Thermal imaging add-on ($150). Same-day digital report. Call <a href="tel:+16478019311" className="text-primary">(647) 801-9311</a> for a quote.</p>
                </div>
 
                {/* What We Inspect */}

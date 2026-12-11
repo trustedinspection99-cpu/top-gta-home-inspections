@@ -203,7 +203,7 @@ export default function SampleReport() {
           <div className="flex flex-wrap gap-3 text-sm">
             {[
               { icon: Camera, label: "Every finding photo-documented" },
-              { icon: Thermometer, label: "Thermal imaging — every inspection, no charge" },
+              { icon: Thermometer, label: "Thermal imaging — $150 add-on" },
               { icon: FileText, label: "Same-day PDF delivery" },
             ].map((item, i) => {
               const Icon = item.icon;
@@ -483,7 +483,7 @@ export default function SampleReport() {
       <section className="py-12 bg-primary text-white">
         <div className="container mx-auto px-4 max-w-3xl text-center">
           <h2 className="text-2xl font-bold mb-3">Book Your Inspection — Report Delivered the Same Day</h2>
-          <p className="text-white/80 mb-6">InterNACHI, OAHI and CAHPI Standards of Practice. E&O insured. Thermal imaging included. Serving the GTA and all of Ontario.</p>
+          <p className="text-white/80 mb-6">InterNACHI, OAHI and CAHPI Standards of Practice. E&O insured. Thermal imaging add-on ($150). Serving the GTA and all of Ontario.</p>
           <div className="flex flex-wrap gap-4 justify-center">
             <Link to="/booking" className="bg-white text-primary font-semibold px-6 py-3 rounded-lg hover:bg-slate-100 transition-colors">Book Online</Link>
             <a href="tel:+16478019311" className="flex items-center gap-2 border-2 border-white text-white font-semibold px-6 py-3 rounded-lg hover:bg-white/10 transition-colors">

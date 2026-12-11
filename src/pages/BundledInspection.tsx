@@ -88,7 +88,7 @@ const bundles = [
   {
     name: "Core Bundle",
     description: "Standard pre-purchase inspection for most GTA detached and semi-detached homes.",
-    includes: ["Full home inspection (2.5–4 hrs on site)", "Thermal imaging — every inspection", "Same-day PDF report with photos"],
+    includes: ["Full home inspection (2.5–4 hrs on site)", "Thermal imaging add-on ($150)", "Same-day PDF report with photos"],
     price: "From $450",
     bestFor: "Standard residential properties with no specific environmental concerns.",
   },
@@ -173,7 +173,7 @@ export default function BundledInspection() {
               Book Online
             </Link>
           </div>
-          <p className="text-sm text-slate-400 mt-3">Thermal imaging included in every inspection at no extra charge · Lab samples collected on-site</p>
+          <p className="text-sm text-slate-400 mt-3">Thermal imaging available as a $150 add-on · Lab samples collected on-site</p>
         </div>
       </section>
 
@@ -245,7 +245,7 @@ export default function BundledInspection() {
       <section className="py-12 bg-white">
         <div className="container mx-auto px-4 max-w-4xl">
           <h2 className="text-2xl font-bold mb-2">All Available Add-Ons</h2>
-          <p className="text-slate-500 text-sm mb-8">Any of these can be added to your home inspection at booking or on-site. Thermal imaging is always included — it's not optional.</p>
+          <p className="text-slate-500 text-sm mb-8">Any of these can be added to your home inspection at booking or on-site. Thermal imaging can be added for $150.</p>
           <div className="space-y-4">
             {addOns.map((item, i) => {
               const Icon = item.icon;

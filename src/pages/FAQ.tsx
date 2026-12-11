@@ -688,7 +688,7 @@ const faqCategories = [
       },
       {
         question: "What is a clay sewer lateral and why is it a concern?",
-        answer: "Clay sewer laterals are found in older Toronto neighbourhoods (pre-1960 construction in areas like Riverdale, Leslieville, and The Danforth). Clay pipes are susceptible to root intrusion from street trees, cracking, and joint separation. A sewer scope (camera inspection of the drain line) is strongly recommended for any home with clay sewer laterals and is an add-on service ASADS can arrange.",
+        answer: "Clay sewer laterals are found in older Toronto neighbourhoods (pre-1960 construction in areas like Riverdale, Leslieville, and The Danforth). Clay pipes are susceptible to root intrusion from street trees, cracking, and joint separation. A sewer scope (camera inspection of the drain line) is strongly recommended for any home with clay sewer laterals. ASADS does not offer sewer scopes; a licensed plumber or drain contractor can do one.",
       },
       {
         question: "What is a sewer scope inspection and do I need one?",

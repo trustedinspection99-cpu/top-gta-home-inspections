@@ -333,7 +333,7 @@ const Index = () => {
                       <option>New Construction / PDI — From $449</option>
                       <option>Mold Inspection & Testing — From $450</option>
                       <option>Radon Testing — From $499</option>
-                      <option>Thermal Imaging — Included / Standalone Quoted</option>
+                      <option>Thermal Imaging — $150 add-on / $350 standalone</option>
                       <option>Asbestos Testing — $350 + $110/sample</option>
                       <option>Commercial Inspection</option>
                       <option>Air Quality Testing — From $299</option>
@@ -607,7 +607,7 @@ const Index = () => {
               <ul className="space-y-3 mb-8">
                 {[
                   "200+ point visual evaluation",
-                  "Thermal imaging + moisture meters included",
+                  "Moisture meters included; thermal imaging $150 add-on",
                   "Digital report delivered within 24 hours",
                   "Plain-language summary — no jargon",
                 ].map((item, i) => (
@@ -647,7 +647,7 @@ const Index = () => {
                 As one of the <strong>best home inspection companies near me</strong> for GTA residents, ASADS offers same-day bookings 7 days a week, comprehensive digital reports delivered within 24 hours, and 14 specialty services under one roof. No matter which Ontario city you're in, you can reach us at <a href="tel:6478019311" className="text-blue-700 font-semibold hover:underline">(647) 801-9311</a> or <a href="/booking" className="text-blue-700 font-semibold hover:underline">book online instantly</a>.
               </p>
               <p>
-                Looking for a <strong>top home inspection company near me</strong> with verified reviews? ASADS has completed over 2,000 inspections across Ontario with a 4.9-star rating and 1,500+ verified client reviews. Our experienced inspectors carry full Intact insurance and use professional-grade equipment including thermal imaging cameras, moisture meters, and gas detectors on every inspection — not just on request.
+                Looking for a <strong>top home inspection company near me</strong> with verified reviews? ASADS has completed over 2,000 inspections across Ontario with a 4.9-star rating and 1,500+ verified client reviews. Our experienced inspectors carry full Intact insurance and use professional-grade equipment including moisture meters and gas detectors on every inspection, with thermal imaging cameras available as a $150 add-on.
               </p>
             </div>
             <div className="mt-8 grid sm:grid-cols-3 gap-4">
@@ -694,7 +694,7 @@ const Index = () => {
                 { title: "Intact Insurance Coverage", desc: "Full Intact and liability coverage protects you if something is missed or misidentified during the inspection." },
                 { title: "15+ Years in Ontario", desc: "Over a decade of inspecting Ontario homes means we know exactly what to look for in every property type and era." },
                 { title: "200+ Point Inspection", desc: "Comprehensive evaluation of every major system and component including structure, electrical, plumbing, HVAC, and envelope." },
-                { title: "Thermal Imaging Included", desc: "We include infrared scanning on every inspection at no extra charge — revealing hidden moisture, insulation gaps, and electrical hot spots." },
+                { title: "Thermal Imaging Add-On", desc: "We include infrared scanning on every inspection at no extra charge — revealing hidden moisture, insulation gaps, and electrical hot spots." },
                 { title: "Same-Day Reports", desc: "Receive your full digital report with photos, findings, and recommendations within 24 hours — often the same day." },
               ].map((item, i) => (
                 <div key={i} className="flex gap-4">
@@ -736,7 +736,7 @@ const Index = () => {
                 {
                   step: "02",
                   title: "The Inspection Day (2.5 – 4 Hours)",
-                  desc: "Your experienced inspector arrives on time and conducts a thorough top-to-bottom evaluation of the property. We inspect the roof, attic, foundation, structure, electrical panel, plumbing, HVAC, insulation, windows, doors, and all accessible areas. Thermal imaging and moisture scanning are included on every inspection. We encourage clients to attend — it's the best way to understand your future home."
+                  desc: "Your experienced inspector arrives on time and conducts a thorough top-to-bottom evaluation of the property. We inspect the roof, attic, foundation, structure, electrical panel, plumbing, HVAC, insulation, windows, doors, and all accessible areas. Moisture scanning is included on every inspection, and thermal imaging is available as a $150 add-on. We encourage clients to attend — it's the best way to understand your future home."
                 },
                 {
                   step: "03",

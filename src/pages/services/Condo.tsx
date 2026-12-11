@@ -66,8 +66,8 @@ const faqs = [
     a: "Yes. Kitec plumbing is one of the biggest insurance red flags in Toronto condos built between 1995–2007. We visually identify it and document its presence so buyers can negotiate or plan replacement."
   },
   {
-    q: "Is thermal imaging included?",
-    a: "Yes. Thermal imaging is essential for condos. It allows us to detect moisture from leaking units above, failing window seals, and hidden condensation inside walls and ceilings."
+    q: "Is thermal imaging add-on ($150)?",
+    a: "It is available as a $150 add-on, and we recommend it for condos. It allows us to detect moisture from leaking units above, failing window seals, and hidden condensation inside walls and ceilings."
   },
   {
     q: "Does the condo corporation inspection replace this?",
@@ -376,7 +376,7 @@ export default function CondoInspection() {
                   </tbody>
                 </table>
               </div>
-              <p className="text-sm text-muted-foreground mt-3">Thermal imaging & Kitec plumbing audit included. Same-day digital report. Call <a href="tel:+16478019311" className="text-primary">(647) 801-9311</a> for a quote.</p>
+              <p className="text-sm text-muted-foreground mt-3">Kitec plumbing audit included; thermal imaging $150 add-on. Same-day digital report. Call <a href="tel:+16478019311" className="text-primary">(647) 801-9311</a> for a quote.</p>
             </div>
 
             <div>

@@ -256,7 +256,7 @@ export default function WhatWeFind() {
             <Thermometer className="w-6 h-6 text-orange-400" />
             <h2 className="text-2xl font-bold">What Thermal Imaging Finds That Visual Inspection Misses</h2>
           </div>
-          <p className="text-slate-300 text-sm mb-8">Thermal imaging is included in every ASADS inspection. These are the categories of findings that thermal cameras regularly reveal that a visual-only inspection would miss entirely.</p>
+          <p className="text-slate-300 text-sm mb-8">Thermal imaging is available as a $150 add-on. These are the categories of findings that thermal cameras regularly reveal that a visual-only inspection would miss entirely.</p>
           <div className="grid sm:grid-cols-2 gap-4">
             {thermalStats.map((item, i) => (
               <div key={i} className="bg-slate-800 rounded-xl p-4 flex gap-3">

@@ -158,7 +158,7 @@ export default function ForInvestors() {
       <section className="py-12 bg-primary text-white">
         <div className="container mx-auto px-4 max-w-3xl text-center">
           <h2 className="text-2xl font-bold mb-3">Book an Investor Inspection in Ontario</h2>
-          <p className="text-white/80 mb-6">Same-day and next-day availability. Thermal imaging included. Reports structured for investment decision-making.</p>
+          <p className="text-white/80 mb-6">Same-day and next-day availability. Thermal imaging add-on ($150). Reports structured for investment decision-making.</p>
           <div className="flex flex-wrap gap-4 justify-center">
             <Link to="/booking" className="bg-white text-primary font-semibold px-6 py-3 rounded-lg hover:bg-slate-100 transition-colors">Book Online</Link>
             <a href="tel:+16478019311" className="flex items-center gap-2 border-2 border-white text-white font-semibold px-6 py-3 rounded-lg hover:bg-white/10 transition-colors">

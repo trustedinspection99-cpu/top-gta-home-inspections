@@ -50,7 +50,7 @@ const mainServices = [
     title: "Pre-Listing Inspection",
     description: "Sell faster and for more. Find issues before buyers do, price confidently, and attract firm unconditional offers.",
     href: "/services/pre-listing",
-    features: ["Identify deal-breakers early", "SPIS disclosure data", "Thermal imaging included", "Marketing-ready report"],
+    features: ["Identify deal-breakers early", "SPIS disclosure data", "Thermal imaging add-on ($150)", "Marketing-ready report"],
     price: "From $450",
     popular: false,
   },

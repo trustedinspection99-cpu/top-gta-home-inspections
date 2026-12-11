@@ -215,8 +215,8 @@ export default function ThermalImaging() {
           answer: "Not exactly. It detects surface temperature variations. Changes caused by moisture, missing insulation, or hidden electrical faults allow us to visualize hidden issues behind walls, ceilings, and floors."
         },
         {
-          question: "Is thermal imaging included in a standard inspection?",
-          answer: "Yes. At ASADS, thermal scanning is integrated as a standard add-on for pre-purchase or pre-listing inspections to ensure hidden defects are identified before closing."
+          question: "Is thermal imaging add-on ($150) in a standard inspection?",
+          answer: "Thermal imaging is an add-on: $150 with a pre-purchase, pre-listing or condo inspection, or $350 on its own. It is included with our mold inspections, pre-delivery (PDI) inspections and the Ultimate Home Health package."
         },
         {
           question: "Can thermal imaging detect mold?",

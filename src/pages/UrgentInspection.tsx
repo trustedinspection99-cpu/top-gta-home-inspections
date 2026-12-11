@@ -184,7 +184,7 @@ export default function UrgentInspection() {
           <div className="grid sm:grid-cols-2 gap-4">
             {[
               "Full 2.5–4 hours on site for a standard detached home",
-              "Thermal imaging scan included — every inspection",
+              "Thermal imaging scan available ($150 add-on)",
               "Attic inspection, crawl space access where available",
               "All plumbing fixtures, electrical panel, HVAC fully assessed",
               "Every finding photographed and documented",

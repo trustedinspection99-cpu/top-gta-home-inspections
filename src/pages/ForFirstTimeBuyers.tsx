@@ -25,7 +25,7 @@ const steps = [
   {
     number: "3",
     title: "The inspector checks every accessible component",
-    detail: "Roof, attic, foundation, structure, electrical panel, plumbing, HVAC, insulation, windows, doors, and more. We use thermal imaging cameras on every inspection — no extra charge — which reveals moisture, heat loss, and hidden issues not visible to the eye.",
+    detail: "Roof, attic, foundation, structure, electrical panel, plumbing, HVAC, insulation, windows, doors, and more. Thermal imaging is available as a $150 add-on and reveals moisture, heat loss, and hidden issues not visible to the eye.",
   },
   {
     number: "4",
@@ -196,7 +196,7 @@ export default function ForFirstTimeBuyers() {
           <div className="grid sm:grid-cols-2 gap-4">
             {[
               { icon: Eye, label: "Full visual inspection of all accessible areas — roof, attic, foundation, crawl space" },
-              { icon: Eye, label: "Thermal imaging scan on every inspection — reveals moisture, heat loss, hidden issues" },
+              { icon: Eye, label: "Optional thermal imaging scan ($150) — reveals moisture, heat loss, hidden issues" },
               { icon: FileText, label: "Written report with photos within 4–6 hours of inspection" },
               { icon: FileText, label: "Findings categorized by severity in plain English — no checkbox-only forms" },
               { icon: MessageCircle, label: "On-site walkthrough of every finding — you see it, we explain it" },

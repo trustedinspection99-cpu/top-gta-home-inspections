@@ -160,7 +160,7 @@ export default function OurPromise() {
               "Report all findings honestly, regardless of impact on the transaction",
               "Categorize findings by severity — safety hazards, major defects, maintenance items",
               "Photograph every deficiency",
-              "Use thermal imaging on every inspection at no additional charge",
+              "Offer thermal imaging on any inspection as a $150 add-on",
               "Deliver a written report within 4–6 hours of inspection completion",
               "Be available by phone after report delivery to answer questions",
               "Refer to independent, unaffiliated contractors for any needed follow-up work",
