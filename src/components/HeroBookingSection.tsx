@@ -42,7 +42,7 @@ interface HeroBookingSectionProps {
 }
 
 export function HeroBookingSection({
-  badge = "InterNACHI Standards of Practice · Serving Ontario Since 2009",
+  badge = "InterNACHI, OAHI and CAHPI Standards of Practice · Serving Ontario Since 2009",
   title,
   subtitle,
   showStars = true,
@@ -135,7 +135,7 @@ export function HeroBookingSection({
                   ))}
                 </div>
                 <span className="font-bold text-white text-lg">4.9</span>
-                <span className="text-blue-200 text-sm">· 1,500+ verified reviews · InterNACHI Standards of Practice</span>
+                <span className="text-blue-200 text-sm">· 1,500+ verified reviews · InterNACHI, OAHI and CAHPI Standards of Practice</span>
               </div>
             )}
 

@@ -286,7 +286,7 @@ export function LocationPageTemplate({
 
       {/* Hero with inline booking form */}
       <HeroBookingSection
-        badge={`Top Rated Home Inspector in ${city} · InterNACHI Standards of Practice`}
+        badge={`Top Rated Home Inspector in ${city} · InterNACHI, OAHI and CAHPI Standards of Practice`}
         title={`${city} Home Inspector`}
         subtitle={
           <>
@@ -314,7 +314,7 @@ export function LocationPageTemplate({
           <div className="flex flex-wrap justify-center items-center gap-6 md:gap-10 text-sm text-slate-600">
             <div className="flex items-center gap-2 font-semibold">
               <BadgeCheck className="w-5 h-5 text-primary" />
-              InterNACHI Standards of Practice
+              InterNACHI, OAHI and CAHPI Standards of Practice
             </div>
             <div className="flex items-center gap-2 font-semibold">
               <Award className="w-5 h-5 text-primary" />
@@ -615,7 +615,7 @@ export function LocationPageTemplate({
               </div>
               <div className="bg-background p-6 rounded-xl border border-border/50">
                 <h3 className="font-bold text-lg mb-2">Are ASADS home inspectors certified in {city}?</h3>
-                <p className="text-muted-foreground">Yes. ASADS inspectors carry $2M liability insurance and follow the InterNACHI and CAHPI Standards of Practice. We are experienced with the specific housing stock and construction eras found in {city} and throughout {region}.</p>
+                <p className="text-muted-foreground">Yes. ASADS inspectors carry $2M liability insurance and follow the InterNACHI, OAHI and CAHPI Standards of Practice. We are experienced with the specific housing stock and construction eras found in {city} and throughout {region}.</p>
               </div>
               <div className="bg-background p-6 rounded-xl border border-border/50">
                 <h3 className="font-bold text-lg mb-2">How soon can I get a home inspection in {city}?</h3>

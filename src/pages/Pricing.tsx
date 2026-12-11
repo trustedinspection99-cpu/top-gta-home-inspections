@@ -208,20 +208,20 @@ export default function Pricing() {
         <title>Home Inspection Cost Ontario | Prices From $299 | ASADS</title>
         <meta
           name="description"
-          content="Compare home inspection prices in Ontario. Pre-purchase from $399, condos from $299. Infrared imaging + same-day report included. No hidden fees. Book online."
+          content="Compare home inspection prices in Ontario. Pre-purchase from $399, condos from $399. Infrared imaging + same-day report included. No hidden fees. Book online."
         />
         <link rel="canonical" href="https://www.asads.ca/pricing" />
         <meta property="og:site_name" content="ASADS Home Inspection" />
         <meta property="og:type" content="website" />
         <meta property="og:title" content="How Much Does a Home Inspection Cost? Ontario | ASADS" />
-        <meta property="og:description" content="How much does a home inspection cost in Ontario? Pre-purchase from $399, condos from $299. No hidden fees. View all packages." />
+        <meta property="og:description" content="How much does a home inspection cost in Ontario? Pre-purchase from $399, condos from $399. No hidden fees. View all packages." />
         <meta property="og:url" content="https://www.asads.ca/pricing" />
         <meta property="og:image" content="https://www.asads.ca/images/og-default.jpg" />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="630" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="How Much Does a Home Inspection Cost? Ontario | ASADS" />
-        <meta name="twitter:description" content="How much does a home inspection cost in Ontario? Pre-purchase from $399, condos from $299. No hidden fees. View all packages." />
+        <meta name="twitter:description" content="How much does a home inspection cost in Ontario? Pre-purchase from $399, condos from $399. No hidden fees. View all packages." />
         <meta name="twitter:image" content="https://www.asads.ca/images/og-default.jpg" />
         <script type="application/ld+json">{JSON.stringify(pricingSchema)}</script>
         <script type="application/ld+json">{JSON.stringify(breadcrumbSchema)}</script>
@@ -235,13 +235,13 @@ export default function Pricing() {
         </div>
         <div className="container mx-auto px-4 max-w-3xl text-center relative z-10">
           <div className="inline-flex items-center gap-2 bg-blue-700/40 backdrop-blur-sm px-4 py-2 rounded-full mb-5 border border-blue-600/50 text-sm font-medium">
-            Transparent Pricing · No Hidden Fees · InterNACHI Standards of Practice
+            Transparent Pricing · No Hidden Fees · InterNACHI, OAHI and CAHPI Standards of Practice
           </div>
           <h1 className="text-4xl md:text-5xl font-extrabold mb-4 tracking-tight leading-tight">
             Home Inspection Cost in Ontario
           </h1>
           <p className="text-lg text-blue-100 mb-6 leading-relaxed">
-            Pre-purchase from $399. Condos from $299. All inspections include same-day digital reports with photos, severity ratings, and repair guidance. Thermal imaging included at no extra charge.
+            Pre-purchase from $399. Condos from $399. All inspections include same-day digital reports with photos, severity ratings, and repair guidance. Thermal imaging included at no extra charge.
           </p>
           <div className="flex flex-wrap justify-center gap-3 mb-8">
             {[
@@ -552,7 +552,7 @@ export default function Pricing() {
                   "400+ checkpoints documented with photos",
                   "Severity ratings on every finding",
                   "Same-day delivery — typically within 2 hours",
-                  "Inspections follow InterNACHI Standards of Practice",
+                  "Inspections follow InterNACHI, OAHI and CAHPI Standards of Practice",
                   "Fully insured — Intact · $2M liability",
                 ].map(item => (
                   <li key={item} className="flex items-center gap-3 text-blue-100 text-sm">

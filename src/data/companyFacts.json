@@ -5,50 +5,141 @@
     {
       "heading": "At a glance",
       "items": [
-        ["Business name", "ASADS Home Inspection"],
-        ["Phone", "(647) 801-9311"],
-        ["Email", "info@asads.ca"],
-        ["Website", "www.asads.ca"],
-        ["Booking", "Online at asads.ca/booking or by phone"],
-        ["Service area", "Toronto and the GTA (Peel, York, Durham and Halton), Hamilton, Niagara, Waterloo Region (Kitchener, Waterloo, Cambridge), Guelph and Wellington County, Brantford, London, Woodstock, and Simcoe County north to Wasaga Beach"],
-        ["Track record", "More than 150 inspections and lab tests completed across Ontario in 2026"]
+        [
+          "Business name",
+          "ASADS Home Inspection"
+        ],
+        [
+          "Phone",
+          "(647) 801-9311"
+        ],
+        [
+          "Email",
+          "info@asads.ca"
+        ],
+        [
+          "Website",
+          "www.asads.ca"
+        ],
+        [
+          "Booking",
+          "Online at asads.ca/booking or by phone"
+        ],
+        [
+          "Service area",
+          "Toronto and the GTA (Peel, York, Durham and Halton), Hamilton, Niagara, Waterloo Region (Kitchener, Waterloo, Cambridge), Guelph and Wellington County, Brantford, London, Woodstock, and Simcoe County north to Wasaga Beach"
+        ],
+        [
+          "Track record",
+          "More than 150 inspections and lab tests completed across Ontario in 2026"
+        ]
       ]
     },
     {
       "heading": "Who does the work",
       "items": [
-        ["Inspector", "Haroon Choudhry, Certified Property Inspector (CPI), certified through Carson Dunlop"],
-        ["Asbestos laboratory", "EMSL Canada Inc., Mississauga, NVLAP-accredited for asbestos analysis (NVLAP Lab Code 200877-0)"],
-        ["Mold and air laboratory", "EMSL Canada Inc., Mississauga, AIHA-LAP accredited under the Environmental Microbiology program (EMLAP #196142, ISO/IEC 17025)"],
-        ["Lead laboratory", "EMSL Canada Inc., Mississauga, AIHA-LAP accredited under the Environmental Lead program (ELLAP #196142)"],
-        ["WETT inspections", "Performed by a WETT-certified technician"],
-        ["Independent", "We inspect, test and report only. We do not do mold or asbestos removal, so there is no incentive to find a problem."]
+        [
+          "Inspector",
+          "Haroon Choudhry, who holds a home inspection certificate from Carson Dunlop. InterNACHI member."
+        ],
+        [
+          "Standards",
+          "Home inspections follow the InterNACHI, OAHI and CAHPI Standards of Practice."
+        ],
+        [
+          "Asbestos laboratory",
+          "EMSL Canada Inc., Mississauga, NVLAP-accredited for asbestos analysis (NVLAP Lab Code 200877-0)"
+        ],
+        [
+          "Mold and air laboratory",
+          "EMSL Canada Inc., Mississauga, AIHA-LAP accredited under the Environmental Microbiology program (EMLAP #196142, ISO/IEC 17025)"
+        ],
+        [
+          "Lead laboratory",
+          "EMSL Canada Inc., Mississauga, AIHA-LAP accredited under the Environmental Lead program (ELLAP #196142)"
+        ],
+        [
+          "WETT inspections",
+          "Performed by a WETT-certified technician"
+        ],
+        [
+          "Independent",
+          "We inspect, test and report only. We do not do mold or asbestos removal, so there is no incentive to find a problem."
+        ]
       ]
     },
     {
       "heading": "Prices (plus HST)",
       "items": [
-        ["Home inspection (pre-purchase or pre-listing)", "$450 for homes up to 2,000 sq ft, plus $50 for each extra 500 sq ft"],
-        ["Condo inspection", "$399"],
-        ["Pre-delivery inspection (PDI), new home", "$499 for a home of about 2,000 sq ft, thermal imaging included; all three Tarion inspections (PDI, 30-day and year-end) $1,199"],
-        ["Forensic or renovation inspection", "$649"],
-        ["Commercial inspection", "From $749, quoted per building"],
-        ["Asbestos testing", "$350 site visit plus $110 per sample; 24-hour rush results $220 per sample"],
-        ["Mold inspection", "$450 with thermal imaging and moisture mapping, plus $150 per air sample"],
-        ["Air quality testing", "$350 visit plus $150 per air sample, with at least one indoor and one outdoor sample (from $650)"],
-        ["Lead paint testing", "$350 site visit plus $150 per paint chip sample"],
-        ["Thermal imaging", "$150 added to an inspection, or $350 on its own"],
-        ["WETT inspection", "$350, plus $300 for each extra wood-burning appliance"],
-        ["Ultimate Home Health Inspection", "$1,795: home inspection, thermal imaging, air quality testing (2 indoor + 1 outdoor sample) and an asbestos survey with up to 6 samples; $2,295 with well water testing"]
+        [
+          "Home inspection (pre-purchase or pre-listing)",
+          "$450 for homes up to 2,000 sq ft, plus $50 for each extra 500 sq ft"
+        ],
+        [
+          "Condo inspection",
+          "$399"
+        ],
+        [
+          "Pre-delivery inspection (PDI), new home",
+          "$499 for a home of about 2,000 sq ft, thermal imaging included; all three Tarion inspections (PDI, 30-day and year-end) $1,199"
+        ],
+        [
+          "Forensic or renovation inspection",
+          "$649"
+        ],
+        [
+          "Commercial inspection",
+          "From $749, quoted per building"
+        ],
+        [
+          "Asbestos testing",
+          "$350 site visit plus $110 per sample; 24-hour rush results $220 per sample"
+        ],
+        [
+          "Mold inspection",
+          "$450 with thermal imaging and moisture mapping, plus $150 per air sample"
+        ],
+        [
+          "Air quality testing",
+          "$350 visit plus $150 per air sample, with at least one indoor and one outdoor sample (from $650)"
+        ],
+        [
+          "Lead paint testing",
+          "$350 site visit plus $150 per paint chip sample"
+        ],
+        [
+          "Thermal imaging",
+          "$150 added to an inspection, or $350 on its own"
+        ],
+        [
+          "WETT inspection",
+          "$350, plus $300 for each extra wood-burning appliance"
+        ],
+        [
+          "Ultimate Home Health Inspection",
+          "$1,795: home inspection, thermal imaging, air quality testing (2 indoor + 1 outdoor sample) and an asbestos survey with up to 6 samples; $2,295 with well water testing"
+        ]
       ]
     },
     {
       "heading": "What you receive",
       "items": [
-        ["Home inspections", "A written report with photos of every finding, explained in plain language"],
-        ["Asbestos testing", "The lab report for each sample (asbestos detected or not, the type and the percentage) and a written summary"],
-        ["Mold and air quality testing", "The lab results (spore types and counts for each indoor and outdoor sample) and a written report on where moisture or mold is coming from and what to do next"],
-        ["Turnaround", "Inspection findings right after the visit; standard asbestos lab results in 48 to 72 hours; mold and air results usually in 3 to 5 business days"]
+        [
+          "Home inspections",
+          "A written report with photos of every finding, explained in plain language"
+        ],
+        [
+          "Asbestos testing",
+          "The lab report for each sample (asbestos detected or not, the type and the percentage) and a written summary"
+        ],
+        [
+          "Mold and air quality testing",
+          "The lab results (spore types and counts for each indoor and outdoor sample) and a written report on where moisture or mold is coming from and what to do next"
+        ],
+        [
+          "Turnaround",
+          "Inspection findings right after the visit; standard asbestos lab results in 48 to 72 hours; mold and air results usually in 3 to 5 business days"
+        ]
       ]
     }
   ]

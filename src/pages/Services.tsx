@@ -205,7 +205,7 @@ export default function Services() {
     <Layout>
       <Helmet>
         <title>Home Inspection Services Ontario | 14 Certified Services | ASADS</title>
-        <meta name="description" content="14 certified home inspection services for Ontario buyers, sellers & investors. Pre-purchase from $399, condo from $299, radon, mold, asbestos & more. Same-day reports. Book online." />
+        <meta name="description" content="14 certified home inspection services for Ontario buyers, sellers & investors. Pre-purchase from $399, condo from $399, radon, mold, asbestos & more. Same-day reports. Book online." />
         <link rel="canonical" href="https://www.asads.ca/services" />
         <meta property="og:title" content="Home Inspection Services Ontario | ASADS" />
         <meta property="og:description" content="14 certified home inspection services in Ontario. Pre-purchase, condo, commercial, radon, mold, asbestos & more. Same-day digital reports." />
@@ -225,7 +225,7 @@ export default function Services() {
 
       {/* 1. HERO */}
       <HeroBookingSection
-        badge="InterNACHI Standards of Practice · 14 Services · 106 Cities"
+        badge="InterNACHI, OAHI and CAHPI Standards of Practice · 14 Services · 106 Cities"
         title="Home Inspection Services in Ontario"
         subtitle={
           <>
@@ -554,7 +554,7 @@ export default function Services() {
                   "Same-day availability 7 days a week",
                   "Confirmed instantly — no waiting on callbacks",
                   "Same-day digital report with every inspection",
-                  "Fully insured · InterNACHI Standards of Practice",
+                  "Fully insured · InterNACHI, OAHI and CAHPI Standards of Practice",
                 ].map(item => (
                   <li key={item} className="flex items-center gap-3 text-blue-100 text-sm">
                     <CheckCircle className="h-5 w-5 text-green-400 flex-shrink-0" />

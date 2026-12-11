@@ -5,7 +5,7 @@ import { Link } from "react-router-dom";
 
 export default function MoldInspection() {
   const pageTitle = "Mold Inspection Ontario | $450 Visual + Lab Sampling | ASADS";
-  const schemaDescription = "Mold inspection Ontario by a Certified Property Inspector (CPI). $450 visual inspection with thermal imaging. Air samples $150 each (AIHA lab included). Independent — not remediation.";
+  const schemaDescription = "Mold inspection Ontario. $450 visual inspection with thermal imaging. Air samples $150 each (AIHA lab included). Independent — not remediation.";
 
   return (
     <ServicePageTemplate

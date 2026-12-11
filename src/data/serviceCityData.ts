@@ -289,7 +289,7 @@ export const serviceDefinitions: ServiceDef[] = [
     duration: "2–3 Hours + Lab Analysis",
     metaTitleTemplate: "Mold Inspection {city} | AIHA Lab Testing | ASADS",
     metaDescTemplate:
-      "Mold inspection in {city} from $450 by a CPI-certified inspector. Air sampling, black mold ID, AIHA-accredited lab results. Independent inspector — we don't do remediation.",
+      "Mold inspection in {city} from $450. EMSL Canada accredited lab. Air sampling, black mold ID, AIHA-accredited lab results. Independent inspector — we don't do remediation.",
     heroTitle: "Mold Inspection & Testing in {city}",
     whatWeCheck: [
       "Airborne spore count — indoor vs. outdoor baseline",
@@ -332,7 +332,7 @@ export const serviceDefinitions: ServiceDef[] = [
     duration: "1–2 Hours + Lab Analysis",
     metaTitleTemplate: "Asbestos Testing {city} | O.Reg 278/05 | ASADS",
     metaDescTemplate:
-      "Asbestos testing in {city} by a CPI-certified inspector: $350 visit + $110/sample. Bulk sampling, accredited lab, O.Reg 278/05 report. Pre-1990 homes & commercial. Call (647) 801-9311.",
+      "Asbestos testing in {city}: $350 visit + $110/sample, EMSL Canada lab. Bulk sampling, accredited lab, O.Reg 278/05 report. Pre-1990 homes & commercial. Call (647) 801-9311.",
     heroTitle: "Asbestos Testing in {city}",
     whatWeCheck: [
       "Textured ceiling materials (stipple/popcorn)",

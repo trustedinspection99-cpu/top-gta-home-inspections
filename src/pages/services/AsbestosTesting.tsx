@@ -3,15 +3,15 @@ import { TestedBy } from "@/components/services/TestedBy";
 import { ServicePageTemplate } from "@/components/services/ServicePageTemplate";
 
 export default function AsbestosTesting() {
-  const pageTitle = "Asbestos Testing Ontario | Certified Inspector | From $350";
-  const schemaDescription = "Asbestos testing Ontario by a Certified Property Inspector (CPI): $350 visit + $110/sample, accredited lab. Pre-renovation & demolition. Call (647) 801-9311.";
+  const pageTitle = "Asbestos Testing Ontario | Accredited Lab | From $350";
+  const schemaDescription = "Asbestos testing Ontario: $350 visit + $110/sample, EMSL Canada NVLAP-accredited lab. Pre-renovation & demolition. Call (647) 801-9311.";
 
   return (
     <ServicePageTemplate
       title="Asbestos Inspection & Testing"
       metaTitle={pageTitle}
       metaDescription={schemaDescription}
-      heroTitle="Asbestos Inspection, Testing & Survey by a Certified Property Inspector (CPI) — Ontario"
+      heroTitle="Asbestos Inspection, Testing & Survey — Ontario"
       heroSubtitle="Protect your family and contractors with O.Reg 278/05 compliant asbestos inspection, bulk sampling, and accredited lab analysis. Serving pre-1990 homes, renovations, and commercial sites across Toronto and Ontario."
       icon={AlertTriangle}
       price="$350 + $110/sample"

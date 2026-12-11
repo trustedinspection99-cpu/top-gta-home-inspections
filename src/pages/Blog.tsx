@@ -313,7 +313,7 @@ export default function Blog() {
               </p>
               <ul className="space-y-3 mb-8">
                 {[
-                  "Inspections follow InterNACHI Standards of Practice",
+                  "Inspections follow InterNACHI, OAHI and CAHPI Standards of Practice",
                   "Same-day digital reports with photos",
                   "Available 7 days a week",
                   "Fully insured — Intact · $2M liability",

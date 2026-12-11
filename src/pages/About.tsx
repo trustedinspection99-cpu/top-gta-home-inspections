@@ -113,7 +113,7 @@ const haroonSchema = {
   "@id": "https://www.asads.ca/#haroon-choudhry",
   "name": "Haroon Choudhry",
   "jobTitle": "Lead Home Inspector & Founder",
-  "description": "Founder of ASADS Home Inspection. 15+ years experience as a home inspector in Ontario. Follows InterNACHI Standards of Practice. Former principal contractor at Aro Construction Inc.",
+  "description": "Founder of ASADS Home Inspection. 15+ years experience as a home inspector in Ontario. Follows InterNACHI, OAHI and CAHPI Standards of Practice. Former principal contractor at Aro Construction Inc.",
   "worksFor": {
     "@type": "Organization",
     "@id": "https://www.asads.ca/#organization"
@@ -152,7 +152,7 @@ const haroonSchema = {
 };
 
 const certifications = [
-  "Follows InterNACHI Standards of Practice",
+  "Follows InterNACHI, OAHI and CAHPI Standards of Practice",
   "Thermography Certified",
   "Radon Measurement Professional",
   "Mold Assessment Technician",
@@ -190,20 +190,20 @@ export default function About() {
   return (
     <Layout>
       <Helmet>
-        <title>Home Inspector Ontario | InterNACHI Standards | ASADS</title>
-        <meta name="description" content="Certified home inspector in Ontario — ASADS. InterNACHI Standards of Practice, 2,000+ inspections across 106 cities. Same-day digital reports. Call (647) 801-9311." />
+        <title>Home Inspector Ontario | ASADS Home Inspection</title>
+        <meta name="description" content="Certified home inspector in Ontario — ASADS. InterNACHI, OAHI and CAHPI Standards of Practice, 2,000+ inspections across 106 cities. Same-day digital reports. Call (647) 801-9311." />
         <link rel="canonical" href="https://www.asads.ca/about" />
         <meta property="og:site_name" content="ASADS Home Inspection" />
         <meta property="og:type" content="website" />
-        <meta property="og:title" content="Home Inspector Ontario | InterNACHI Standards | ASADS" />
-        <meta property="og:description" content="Certified home inspector in Ontario — ASADS. InterNACHI Standards of Practice, 2,000+ inspections across 106 cities. Same-day digital reports." />
+        <meta property="og:title" content="Home Inspector Ontario | ASADS Home Inspection" />
+        <meta property="og:description" content="Certified home inspector in Ontario — ASADS. InterNACHI, OAHI and CAHPI Standards of Practice, 2,000+ inspections across 106 cities. Same-day digital reports." />
         <meta property="og:url" content="https://www.asads.ca/about" />
         <meta property="og:image" content="https://www.asads.ca/images/og-default.jpg" />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="630" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Home Inspector Ontario | InterNACHI Standards | ASADS" />
-        <meta name="twitter:description" content="Certified home inspector in Ontario — ASADS. InterNACHI Standards of Practice, 2,000+ inspections across 106 cities. Same-day digital reports." />
+        <meta name="twitter:description" content="Certified home inspector in Ontario — ASADS. InterNACHI, OAHI and CAHPI Standards of Practice, 2,000+ inspections across 106 cities. Same-day digital reports." />
         <meta name="twitter:image" content="https://www.asads.ca/images/og-default.jpg" />
         <script type="application/ld+json">{JSON.stringify(organizationSchema)}</script>
         <script type="application/ld+json">{JSON.stringify(breadcrumbSchema)}</script>
@@ -219,7 +219,7 @@ export default function About() {
         </div>
         <div className="container mx-auto px-4 max-w-3xl text-center relative z-10">
           <div className="inline-flex items-center gap-2 bg-blue-700/40 backdrop-blur-sm px-4 py-2 rounded-full mb-5 border border-blue-600/50 text-sm font-medium">
-            InterNACHI Standards of Practice · Founded 2009 · 2,000+ Inspections
+            InterNACHI, OAHI and CAHPI Standards of Practice · Founded 2009 · 2,000+ Inspections
           </div>
           <h1 className="text-4xl md:text-5xl font-extrabold mb-5 tracking-tight leading-tight">
             Certified Home Inspector in Ontario
@@ -269,7 +269,7 @@ export default function About() {
                   With a professional foundation as the former Owner and Principal Contractor of <strong>Aro Construction Inc.</strong>, Haroon provides a rare "inside-out" perspective. His background in <strong>structural restorations</strong> and general contracting allows him to identify critical mechanical and structural issues that standard inspections often overlook.
                 </p>
                 <p>
-                  We specialize in high-detail <strong>residential and commercial inspections</strong>, following the OAHI/CAHPI and InterNACHI Standards of Practice. Haroon's construction background means he understands how buildings are built — and how they fail — giving every inspection a depth that goes beyond a standard visual assessment.
+                  We specialize in high-detail <strong>residential and commercial inspections</strong>, following the OAHI/CAHPI and InterNACHI, OAHI and CAHPI Standards of Practice. Haroon's construction background means he understands how buildings are built — and how they fail — giving every inspection a depth that goes beyond a standard visual assessment.
                 </p>
                 <p>
                   With a proven track record of over <strong>2,000 comprehensive property assessments</strong>, Haroon delivers technical clarity and actionable insights through professional, photographic reporting.
@@ -294,7 +294,7 @@ export default function About() {
                 <p className="text-primary text-sm font-semibold uppercase tracking-wide mb-5">Lead Inspector & Founder</p>
                 <ul className="space-y-3">
                   {[
-                    "Follows InterNACHI Standards of Practice",
+                    "Follows InterNACHI, OAHI and CAHPI Standards of Practice",
                     "Former Principal Contractor — Aro Construction Inc.",
                     "Thermography & Radon Certified",
                     "15+ years in structural restoration & contracting",
@@ -325,7 +325,7 @@ export default function About() {
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
             {[
               { icon: ShieldCheck, title: "Structural & MEP Expertise", desc: "Leveraging 15+ years of general contracting experience to identify critical structural, electrical, and plumbing issues." },
-              { icon: Search,      title: "OAHI & InterNACHI Standards", desc: "Every inspection follows OAHI and InterNACHI Standards of Practice — the two most recognized inspection frameworks in Ontario." },
+              { icon: Search,      title: "OAHI & InterNACHI Standards", desc: "Every inspection follows OAHI and InterNACHI, OAHI and CAHPI Standards of Practice — the two most recognized inspection frameworks in Ontario." },
               { icon: FileText,    title: "Photographic Reporting",     desc: "Delivering high-quality, technical reports with actionable insights to empower your investment decisions." },
               { icon: UserCheck,   title: "Founder-Led Inspections",      desc: "As the inspector who owns the company, our loyalty is to your safety. We move beyond surface-level observations to protect your asset." },
             ].map(item => {
@@ -508,7 +508,7 @@ export default function About() {
               </p>
               <ul className="space-y-3 mb-8">
                 {[
-                  "Inspections follow InterNACHI Standards of Practice",
+                  "Inspections follow InterNACHI, OAHI and CAHPI Standards of Practice",
                   "Same-day digital reports with photos",
                   "Available 7 days a week",
                   "Fully insured — Intact · $2M liability",

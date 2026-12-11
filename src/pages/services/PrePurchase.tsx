@@ -43,7 +43,7 @@
  
  const features = [
    {
-     title: "InterNACHI Standards of Practice",
+     title: "InterNACHI, OAHI and CAHPI Standards of Practice",
      description: "Our inspectors meet the highest industry standards with ongoing education and training."
    },
    {
@@ -463,7 +463,7 @@
        </Helmet>
  
              <HeroBookingSection
-        badge="ASADS Inspection Services · InterNACHI Standards of Practice"
+        badge="ASADS Inspection Services · InterNACHI, OAHI and CAHPI Standards of Practice"
         title="Pre-Purchase Home Inspection Ontario"
         subtitle="Know exactly what you're buying before you sign. Comprehensive pre-purchase home inspection — from $399, same-day digital reports."
         priceCards={[

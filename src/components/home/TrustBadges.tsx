@@ -10,7 +10,7 @@ const badges = [
   { 
     icon: Award, 
     label: "Certified Inspector", 
-    sublabel: "InterNACHI Standards of Practice"
+    sublabel: "InterNACHI, OAHI and CAHPI Standards of Practice"
   },
   { 
     icon: CheckCircle, 

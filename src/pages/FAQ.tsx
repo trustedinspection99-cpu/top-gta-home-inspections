@@ -43,7 +43,7 @@ const faqCategories = [
       },
       {
         question: "How do I find a qualified home inspector in Ontario?",
-        answer: "Ontario's Home Inspection Act, 2017 has not been brought into force, so there is no provincial licence yet. Look for inspectors who hold a recognized credential such as InterNACHI certification, carry errors-and-omissions insurance, and follow a published Standard of Practice. ASADS inspections follow InterNACHI Standards of Practice, and our inspectors carry full WSIB and errors-and-omissions insurance.",
+        answer: "Ontario's Home Inspection Act, 2017 has not been brought into force, so there is no provincial licence yet. Look for inspectors who hold a recognized credential such as InterNACHI certification, carry errors-and-omissions insurance, and follow a published Standard of Practice. ASADS inspections follow InterNACHI, OAHI and CAHPI Standards of Practice, and our inspectors carry full WSIB and errors-and-omissions insurance.",
       },
       {
         question: "What qualifications should a home inspector have in Ontario?",
@@ -169,7 +169,7 @@ const faqCategories = [
     questions: [
       {
         question: "What does a standard home inspection include?",
-        answer: "A standard Ontario home inspection covers: roofing, attic and insulation, exterior (siding, windows, doors, grading), structural components (foundation, walls, floors), electrical system, plumbing system, heating system, air conditioning (seasonal), interior finishes, and attached garage. Inspectors follow InterNACHI Standards of Practice and Ontario Standards of Practice.",
+        answer: "A standard Ontario home inspection covers: roofing, attic and insulation, exterior (siding, windows, doors, grading), structural components (foundation, walls, floors), electrical system, plumbing system, heating system, air conditioning (seasonal), interior finishes, and attached garage. Inspectors follow InterNACHI, OAHI and CAHPI Standards of Practice and Ontario Standards of Practice.",
       },
       {
         question: "Do home inspectors check the roof?",
@@ -1356,7 +1356,7 @@ export default function FAQ() {
               </p>
               <ul className="space-y-3 mb-8">
                 {[
-                  "Inspections follow InterNACHI Standards of Practice",
+                  "Inspections follow InterNACHI, OAHI and CAHPI Standards of Practice",
                   "Same-day digital reports with photos",
                   "Available 7 days a week",
                   "Fully insured — Intact · $2M liability",

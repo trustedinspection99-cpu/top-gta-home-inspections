@@ -202,7 +202,7 @@ export default function ForFirstTimeBuyers() {
               { icon: MessageCircle, label: "On-site walkthrough of every finding — you see it, we explain it" },
               { icon: MessageCircle, label: "Post-report phone consult — call us after you read the report" },
               { icon: Clock, label: "2.5–4 hours on site for a standard detached home — we do not rush" },
-              { icon: Star, label: "E&O-insured inspector following InterNACHI Standards of Practice, with no financial stake in the outcome" },
+              { icon: Star, label: "E&O-insured inspector following InterNACHI, OAHI and CAHPI Standards of Practice, with no financial stake in the outcome" },
             ].map((item, i) => {
               const Icon = item.icon;
               return (

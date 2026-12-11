@@ -122,8 +122,8 @@ export default function OurPromise() {
           <div className="grid sm:grid-cols-2 gap-5">
             {[
               {
-                credential: "InterNACHI Standards of Practice",
-                detail: "Every inspection follows the InterNACHI Standards of Practice and Code of Ethics, the most widely used inspection standard in North America, together with the OAHI/CAHPI Standards of Practice.",
+                credential: "InterNACHI, OAHI and CAHPI Standards of Practice",
+                detail: "Every inspection follows the InterNACHI, OAHI and CAHPI Standards of Practice and Code of Ethics, the most widely used inspection standard in North America, together with the OAHI/CAHPI Standards of Practice.",
               },
               {
                 credential: "Errors & Omissions Insurance",

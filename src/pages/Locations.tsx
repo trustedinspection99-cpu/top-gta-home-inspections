@@ -125,7 +125,7 @@ export default function Locations() {
 
       {/* 1. HERO */}
       <HeroBookingSection
-        badge="106 Cities · GTA & Ontario · InterNACHI Standards of Practice"
+        badge="106 Cities · GTA & Ontario · InterNACHI, OAHI and CAHPI Standards of Practice"
         title="Home Inspection Service Areas in Ontario"
         subtitle={
           <>
@@ -210,7 +210,7 @@ export default function Locations() {
             </h2>
             <div className="prose prose-gray max-w-none text-gray-600 leading-relaxed space-y-4 text-sm">
               <p>
-                ASADS Home Inspection is a mobile inspection company serving <strong>106 cities across Ontario</strong> — from the Greater Toronto Area (Toronto, Mississauga, Brampton, Vaughan, Markham) to the Hamilton-Niagara corridor, Kitchener-Waterloo-Cambridge, Barrie, Peterborough, and beyond. Every inspection is performed by <strong>experienced inspectors following InterNACHI Standards of Practice</strong> carrying full Intact insurance and $2M liability coverage.
+                ASADS Home Inspection is a mobile inspection company serving <strong>106 cities across Ontario</strong> — from the Greater Toronto Area (Toronto, Mississauga, Brampton, Vaughan, Markham) to the Hamilton-Niagara corridor, Kitchener-Waterloo-Cambridge, Barrie, Peterborough, and beyond. Every inspection is performed by <strong>experienced inspectors following InterNACHI, OAHI and CAHPI Standards of Practice</strong> carrying full Intact insurance and $2M liability coverage.
               </p>
               <p>
                 Each city page includes local property insights — neighbourhood-specific building stock issues, common defects in that area's housing era, and proximity to environmental concerns — so your report is relevant to your specific location, not generic boilerplate. Whether you're buying in a 1960s Toronto semi or a 2023 Brampton new-build, our inspectors understand what to look for.
@@ -221,7 +221,7 @@ export default function Locations() {
             </div>
             <div className="grid sm:grid-cols-3 gap-4 mt-8">
               {[
-                { icon: Award,    label: "InterNACHI Standards of Practice",  sub: "Follows OAHI/CAHPI Standards of Practice" },
+                { icon: Award,    label: "InterNACHI member",  sub: "Follows the InterNACHI, OAHI and CAHPI Standards of Practice" },
                 { icon: FileText, label: "Same-Day Digital Reports",      sub: "Photos, severity ratings, maintenance notes — same day" },
                 { icon: Clock,    label: "7 Days a Week",                 sub: "Book online or call — confirmed instantly" },
               ].map(item => {
@@ -343,7 +343,7 @@ export default function Locations() {
                 {[
                   "Same-day availability 7 days a week",
                   "Same-day digital report after every inspection",
-                  "Inspections follow InterNACHI Standards of Practice",
+                  "Inspections follow InterNACHI, OAHI and CAHPI Standards of Practice",
                   "Fully insured — Intact · $2M liability",
                 ].map(item => (
                   <li key={item} className="flex items-center gap-3 text-blue-100 text-sm">

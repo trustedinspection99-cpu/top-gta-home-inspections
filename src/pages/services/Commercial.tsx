@@ -77,7 +77,7 @@ const features = [
 const benefits = [
   "Identifies undisclosed deferred maintenance and structural liabilities",
   "Detailed 20-year Capital Reserve forecasting for accurate financial planning",
-  "Inspections follow InterNACHI Standards of Practice, with a licensed Professional Engineer (P.Eng) on the team",
+  "Inspections follow InterNACHI, OAHI and CAHPI Standards of Practice, with a licensed Professional Engineer (P.Eng) on the team",
   "Expedited executive summaries for rapid negotiations",
   "Comprehensive reports with high-resolution evidence, annotations, and lifecycle analysis",
   "Integrated PCA & Phase 1 ESA for combined physical and environmental risk assessment",
