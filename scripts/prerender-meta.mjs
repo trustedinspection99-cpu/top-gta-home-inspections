@@ -420,7 +420,7 @@ const factsSchema = {
   email: 'info@asads.ca',
   description: companyFacts.intro,
   areaServed: ['Toronto', 'Mississauga', 'Brampton', 'Vaughan', 'Markham', 'Oakville', 'Burlington', 'Hamilton', 'Oshawa', 'Barrie', 'Kitchener', 'Waterloo', 'Cambridge', 'Guelph', 'Brantford', 'London', 'Niagara Falls', 'St. Catharines'].map((n) => ({ '@type': 'City', name: n })),
-  employee: { '@type': 'Person', name: 'Haroon Choudhry', jobTitle: 'Home Inspector', hasCredential: { '@type': 'EducationalOccupationalCredential', name: 'Home Inspection Certificate', recognizedBy: { '@type': 'Organization', name: 'Carson Dunlop' } }, memberOf: { '@type': 'Organization', name: 'InterNACHI' } },
+  employee: { '@type': 'Person', name: 'Haroon Choudhry', jobTitle: 'Home Inspector', hasCredential: { '@type': 'EducationalOccupationalCredential', name: 'Carson Dunlop Certified Home Inspector', recognizedBy: { '@type': 'Organization', name: 'Carson Dunlop' } }, memberOf: { '@type': 'Organization', name: 'InterNACHI' } },
 };
 
 let count = 0;

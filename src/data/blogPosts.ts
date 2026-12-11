@@ -1901,7 +1901,7 @@ export const blogPostsData: BlogPost[] = [
         <li>If ACMs are found in deteriorating condition, negotiate remediation as a condition of closing or obtain a price concession</li>
         <li>Obtain a written asbestos inventory report for your insurer's files — this documentation is your protection</li>
       </ul>
-      <p class="mb-4">ASADS provides asbestos inspections by Haroon Choudhry, who holds a home inspection certificate from Carson Dunlop, with lab reports accepted by all major Ontario insurance providers. Book at (647) 801-9311 or online. Service across Toronto, Mississauga, Brampton, Markham, Oshawa, and all GTA cities.</p>
+      <p class="mb-4">ASADS provides asbestos inspections by Haroon Choudhry, a Carson Dunlop certified home inspector, with lab reports accepted by all major Ontario insurance providers. Book at (647) 801-9311 or online. Service across Toronto, Mississauga, Brampton, Markham, Oshawa, and all GTA cities.</p>
       <p class="mb-4">Get the documentation your insurer requires. Book a certified <a href="/services/asbestos-testing" class="text-primary underline font-medium">asbestos inspection and survey</a> — O.Reg 278/05 compliant reports accepted by Ontario insurers. <a href="/booking" class="text-primary underline font-medium">Schedule today.</a></p>
     `,
   },

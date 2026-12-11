@@ -690,7 +690,7 @@ const Index = () => {
             </div>
             <div className="grid md:grid-cols-2 gap-6">
               {[
-                { title: "InterNACHI, OAHI and CAHPI Standards of Practice", desc: "InterNACHI member, with a home inspection certificate from Carson Dunlop. Every inspection follows the InterNACHI, OAHI and CAHPI Standards of Practice." },
+                { title: "InterNACHI, OAHI and CAHPI Standards of Practice", desc: "Carson Dunlop certified home inspector and InterNACHI member. Every inspection follows the InterNACHI, OAHI and CAHPI Standards of Practice." },
                 { title: "Intact Insurance Coverage", desc: "Full Intact and liability coverage protects you if something is missed or misidentified during the inspection." },
                 { title: "15+ Years in Ontario", desc: "Over a decade of inspecting Ontario homes means we know exactly what to look for in every property type and era." },
                 { title: "200+ Point Inspection", desc: "Comprehensive evaluation of every major system and component including structure, electrical, plumbing, HVAC, and envelope." },
