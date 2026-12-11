@@ -4,7 +4,7 @@ import { ServicePageTemplate } from "@/components/services/ServicePageTemplate";
 
 export default function AirQuality() {
   const pageTitle = "Air Quality Testing Ontario | VOC, Mold & Allergens | ASADS";
-  const schemaDescription = "Certified air quality testing Ontario from $249. Lab analysis for VOCs, mold spores & allergens. AIHA accredited. Toronto, GTA & Ontario. Same-day sampling.";
+  const schemaDescription = "Air quality testing Ontario from $650 ($350 visit + $150 per sample). Lab analysis for VOCs, mold spores & allergens. AIHA accredited. Toronto, GTA & Ontario. Same-day sampling.";
 
   return (
     <ServicePageTemplate
@@ -14,7 +14,7 @@ export default function AirQuality() {
       heroTitle="Certified Air Quality Testing & Indoor Air Quality Assessment"
       heroSubtitle="Comprehensive indoor air quality testing for VOCs, allergens, particulates, mold spores, and airborne contaminants. Professional air quality testing across Toronto, Hamilton, Brampton, and the GTA."
       icon={Wind}
-      price="From $249"
+      price="From $650"
       duration="2-4 Hours"
       description={
         <div className="space-y-6">
@@ -204,7 +204,7 @@ export default function AirQuality() {
         },
         {
           question: "How much does air quality testing cost in Toronto?",
-          answer: "Indoor air quality testing in Toronto starts from $249. Pricing depends on the scope of testing and number of pollutants analyzed. Contact us at (647) 801-9311 for a personalized quote."
+          answer: "Air quality testing with ASADS is $350 for the visit plus $150 per air sample (plus HST). Every test includes at least one indoor and one outdoor comparison sample, so it starts at $650; the inspector sets the number of indoor samples on site by the size, layout and concern. Contact us at (647) 801-9311 for a personalized quote."
         },
         {
           question: "How long does indoor air quality testing take?",

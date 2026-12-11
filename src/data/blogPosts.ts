@@ -3806,7 +3806,7 @@ export const blogPostsData: BlogPost[] = [
       <p class="mb-4">Standard home inspections include a visual assessment for mould evidence. Dedicated mould inspection with AIHA-accredited air sampling is a separate service that measures spore concentrations and identifies species — even when mould is not visible. ASADS offers both as part of a combined inspection or standalone.</p>
 
       <h3 class="font-heading text-xl font-semibold mt-6 mb-3">How much is a mold inspection in Ontario?</h3>
-      <p class="mb-4">ASADS mould inspections are $350 for the visual assessment, plus $150 per air sample with AIHA-accredited laboratory analysis. A written report with findings, species identification, and remediation guidance is delivered the same day. Add-on to a pre-purchase inspection for a combined inspection discount.</p>
+      <p class="mb-4">ASADS mould inspections are $450 for the visual assessment with thermal imaging and moisture mapping, plus $150 per air sample with AIHA-accredited laboratory analysis. A written report with findings, species identification, and remediation guidance is delivered the same day. Add-on to a pre-purchase inspection for a combined inspection discount.</p>
 
       <h3 class="font-heading text-xl font-semibold mt-6 mb-3">Can you get a free mold inspection?</h3>
       <p class="mb-4">Some remediation companies offer "free" testing — but this is typically a sales tool, not an independent assessment. Companies that test for free almost always quote expensive remediation immediately after. An independent mould inspection from a testing-only company like ASADS gives you unbiased results with no conflict of interest.</p>
@@ -3869,7 +3869,7 @@ export const blogPostsData: BlogPost[] = [
         <table class="w-full border-collapse text-sm">
           <thead><tr class="bg-gray-100"><th class="border border-gray-300 px-4 py-2 text-left">Add-On Service</th><th class="border border-gray-300 px-4 py-2 text-left">Cost (Ontario, 2026)</th><th class="border border-gray-300 px-4 py-2 text-left">Who Needs It</th></tr></thead>
           <tbody>
-            <tr><td class="border border-gray-300 px-4 py-2">Mold Inspection (Air Sampling)</td><td class="border border-gray-300 px-4 py-2">$350 + $150/air sample</td><td class="border border-gray-300 px-4 py-2">Musty smell, water history, finished basement</td></tr>
+            <tr><td class="border border-gray-300 px-4 py-2">Mold Inspection (Air Sampling)</td><td class="border border-gray-300 px-4 py-2">$450 + $150/air sample</td><td class="border border-gray-300 px-4 py-2">Musty smell, water history, finished basement</td></tr>
             <tr class="bg-gray-50"><td class="border border-gray-300 px-4 py-2">Asbestos Testing</td><td class="border border-gray-300 px-4 py-2">$350 + $110/sample</td><td class="border border-gray-300 px-4 py-2">Pre-1985 homes, renovation plans</td></tr>
             <tr><td class="border border-gray-300 px-4 py-2">Radon Testing (90-day)</td><td class="border border-gray-300 px-4 py-2">From $199</td><td class="border border-gray-300 px-4 py-2">All Ontario homes — radon is the #2 cause of lung cancer</td></tr>
             <tr class="bg-gray-50"><td class="border border-gray-300 px-4 py-2">Thermal Imaging</td><td class="border border-gray-300 px-4 py-2">From $149 add-on</td><td class="border border-gray-300 px-4 py-2">Detect hidden moisture, insulation gaps, electrical hot spots</td></tr>
@@ -4165,7 +4165,7 @@ export const blogPostsData: BlogPost[] = [
       <p class="mb-4"><strong>Important:</strong> Never paint over mould. The mould will continue to grow beneath the paint and the problem will worsen.</p>
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">How Much Does a Mould Inspection Cost in Ontario?</h2>
-      <p class="mb-4">A professional mould inspection in Ontario typically costs <strong>$350–$500</strong> for a standard residential property, depending on size and scope. Inspections that include air sampling and laboratory analysis run higher — typically $500–$900 including lab fees. ASADS mould inspections start from <strong>$350</strong> with same-day reporting.</p>
+      <p class="mb-4">A professional mould inspection in Ontario typically costs <strong>$350–$500</strong> for a standard residential property, depending on size and scope. Inspections that include air sampling and laboratory analysis run higher — typically $500–$900 including lab fees. ASADS mould inspections start from <strong>$450</strong> with same-day reporting.</p>
       <p class="mb-4">Be cautious of any company offering "free" mould inspections. Free inspections are typically marketing tools for remediation companies who have a financial incentive to find (and sometimes overstate) mould problems — and then sell you their remediation services. An independent inspection from a certified inspector with no remediation services to sell provides unbiased findings.</p>
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Frequently Asked Questions</h2>
@@ -5110,7 +5110,7 @@ export const blogPostsData: BlogPost[] = [
       <p class="mb-4">If you're a buyer purchasing a home with suspected moisture history, or if you have symptoms (persistent cough, headaches, eye irritation) that worsen at home, a full mold inspection is the appropriate service — not just an air quality test.</p>
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Mold Inspection Cost in Ontario</h2>
-      <p class="mb-4">ASADS mold inspections start at $350 for a residential property in the GTA and surrounding Ontario communities. This includes the full physical inspection with thermal imaging and moisture mapping. Laboratory air sampling is available as an add-on and is recommended when visible mold is found or when health symptoms are present.</p>
+      <p class="mb-4">ASADS mold inspections start at $450 for a residential property in the GTA and surrounding Ontario communities. This includes the full physical inspection with thermal imaging and moisture mapping. Laboratory air sampling is available as an add-on and is recommended when visible mold is found or when health symptoms are present.</p>
       <p class="mb-4">To book a mold inspection — spelled any way you like — call (647) 801-9311 or <a href="/booking" class="text-primary underline">book online</a>. We serve all of the GTA, Hamilton, Kitchener-Waterloo, Guelph, Barrie, and surrounding Ontario communities.</p>
       <p class="mb-4">Prices, lab sampling and what the report covers are on our <a href="/services/mold-inspection" class="text-primary underline font-medium">mold inspection and testing</a> page.</p>
     `,

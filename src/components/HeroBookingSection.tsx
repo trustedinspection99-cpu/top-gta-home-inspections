@@ -8,7 +8,7 @@ const INSPECTION_TYPES = [
   { label: "Pre-Listing Inspection — From $399", value: "Pre-Listing Inspection" },
   { label: "Condo Inspection — From $299", value: "Condo Inspection" },
   { label: "New Construction / PDI — From $449", value: "New Construction / PDI" },
-  { label: "Mold Inspection & Testing — From $350", value: "Mold Inspection & Testing" },
+  { label: "Mold Inspection & Testing — From $450", value: "Mold Inspection & Testing" },
   { label: "Radon Testing — From $499", value: "Radon Testing" },
   { label: "Thermal Imaging — From $199", value: "Thermal Imaging" },
   { label: "Asbestos Testing", value: "Asbestos Testing" },
