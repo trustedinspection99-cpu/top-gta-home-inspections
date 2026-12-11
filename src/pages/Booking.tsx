@@ -27,7 +27,7 @@ const inspectionTypes = [
   { value: "radon", label: "Radon Testing", price: "$499+" },
   { value: "mold", label: "Mold Inspection", price: "$299+" },
   { value: "thermal", label: "Thermal Imaging (Standalone)", price: "Quoted" },
-  { value: "asbestos", label: "Asbestos Testing", price: "$299+" },
+  { value: "asbestos", label: "Asbestos Testing", price: "$350 + $110/sample" },
   { value: "lead-paint", label: "Lead Paint Testing", price: "$349+" },
   { value: "air-quality", label: "Air Quality Testing", price: "$249+" },
   { value: "well-water", label: "Well Water Testing", price: "$199+" },

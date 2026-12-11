@@ -334,7 +334,7 @@ const Index = () => {
                       <option>Mold Inspection & Testing — From $299</option>
                       <option>Radon Testing — From $499</option>
                       <option>Thermal Imaging — Included / Standalone Quoted</option>
-                      <option>Asbestos Testing — From $299</option>
+                      <option>Asbestos Testing — $350 + $110/sample</option>
                       <option>Commercial Inspection</option>
                       <option>Air Quality Testing — From $299</option>
                       <option>Other / Not Sure</option>

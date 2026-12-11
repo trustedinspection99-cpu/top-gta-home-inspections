@@ -2,8 +2,8 @@ import { AlertTriangle, Microscope, ShieldCheck, Factory, HardHat, ClipboardList
 import { ServicePageTemplate } from "@/components/services/ServicePageTemplate";
 
 export default function AsbestosTesting() {
-  const pageTitle = "Asbestos Testing Ontario | Certified Inspector | From $299";
-  const schemaDescription = "Certified asbestos testing Ontario from $299. O.Reg 278/05 compliant, bulk sampling & accredited lab. Pre-renovation & demolition. Call (647) 801-9311.";
+  const pageTitle = "Asbestos Testing Ontario | Certified Inspector | From $350";
+  const schemaDescription = "Certified asbestos testing Ontario: $350 visit + $110/sample. O.Reg 278/05 compliant, bulk sampling & accredited lab. Pre-renovation & demolition. Call (647) 801-9311.";
 
   return (
     <ServicePageTemplate
@@ -13,7 +13,7 @@ export default function AsbestosTesting() {
       heroTitle="Certified Asbestos Inspection, Testing & Survey — Ontario"
       heroSubtitle="Protect your family and contractors with O.Reg 278/05 compliant asbestos inspection, bulk sampling, and accredited lab analysis. Serving pre-1990 homes, renovations, and commercial sites across Toronto and Ontario."
       icon={AlertTriangle}
-      price="From $299"
+      price="$350 + $110/sample"
       duration="1-2 Hours + Lab Time"
       description={
         <div className="space-y-6">
@@ -172,11 +172,11 @@ export default function AsbestosTesting() {
                 </thead>
                 <tbody className="divide-y divide-orange-100">
                   {[
-                    { type: "Visual Assessment Only", samples: "0 (no sampling)", turnaround: "Same day", price: "From $199" },
-                    { type: "Standard Residential (1–3 samples)", samples: "1–3 bulk samples", turnaround: "48–72 hrs", price: "From $299" },
-                    { type: "Full Residential Survey (4–6 samples)", samples: "4–6 bulk samples", turnaround: "48–72 hrs", price: "From $449" },
+                    { type: "Site visit, inspection & sampling", samples: "—", turnaround: "1–2 hrs on site", price: "$350" },
+                    { type: "Each sample (accredited lab)", samples: "Per material tested", turnaround: "48–72 hrs", price: "+$110" },
+                    { type: "Example: 1 material tested", samples: "1 bulk sample", turnaround: "48–72 hrs", price: "$460" },
+                    { type: "Example: 3 materials tested", samples: "3 bulk samples", turnaround: "48–72 hrs", price: "$680" },
                     { type: "Pre-Demolition Type 2/3 Survey", samples: "6+ samples", turnaround: "72 hrs+", price: "Call for quote" },
-                    { type: "Rush Results (24-hour)", samples: "Any", turnaround: "24 hours", price: "+$99 add-on" },
                   ].map((row) => (
                     <tr key={row.type} className="bg-white hover:bg-orange-50 transition-colors">
                       <td className="p-3 font-medium text-slate-900">{row.type}</td>
@@ -328,14 +328,8 @@ export default function AsbestosTesting() {
         },
         {
           question: "How much does asbestos testing cost in Ontario?",
-          answer: "Asbestos testing in Ontario starts from $199 for a visual-only assessment with no sampling, and from $299 for a standard residential test covering 1–3 bulk samples. A full residential survey (4–6 samples) is from $449. All prices include the site visit, sample collection, accredited lab analysis, and a written O.Reg 278/05 report. Rush 24-hour lab results are available for an additional $99. Pre-demolition Type 2/3 surveys for larger or commercial properties are quoted individually."
-        },
-        {
-          question: "How much does asbestos inspection cost in Ontario?",
-          answer: "An asbestos inspection in Ontario typically costs $199–$449 for residential properties, depending on whether sampling is required and how many suspect materials are present. The $199 visual-only option is suitable when you need a professional assessment without disturbing any materials. The $299 standard test (1–3 samples) covers the most common suspect materials. The $449 full survey (4–6 samples) is recommended for pre-1980 homes with multiple suspect materials or before a major renovation. All prices include the written report. HST is additional."
-        },
-        {
-          question: "How long does asbestos testing take in Ontario?",
+          answer: "Asbestos testing with ASADS is $350 for the site visit, inspection and sampling, plus $110 for each sample analyzed by an accredited lab (plus HST). Each different material, such as popcorn ceiling, floor tile or drywall compound, is one sample, so testing one material is $460 and three materials is $680. Pre-demolition Type 2/3 surveys for larger or commercial properties are quoted individually.",
+          answer: "With ASADS, an asbestos inspection is $350 for the site visit plus $110 per sample analyzed by an accredited lab. Most homes need 1 to 3 samples, so a typical residential test is $460 to $680. Older homes with many suspect materials, or a full pre-renovation survey, need more samples. All prices include the written report. HST is additional.",
           answer: "The on-site inspection takes 1–2 hours. Accredited laboratory analysis takes 48–72 hours as standard, or 24 hours with the rush turnaround add-on. The complete written O.Reg 278/05 report is delivered once lab results are received — making the total turnaround 2–4 business days for standard testing, or 1–2 days with rush service. Same-day scheduling is available across the GTA."
         },
       ]}

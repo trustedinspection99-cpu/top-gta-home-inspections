@@ -1514,7 +1514,7 @@ export const blogPostsData: BlogPost[] = [
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">How Much Does a DSS Cost in Ontario?</h2>
       <p class="mb-4">Cost depends on building size, age, and complexity. For a typical GTA pre-1990 detached or semi-detached home:</p>
       <ul class="list-disc pl-6 mb-4 space-y-2">
-        <li>Asbestos sampling and report (residential): from $299 (ASADS starting price)</li>
+        <li>Asbestos sampling and report (residential): $350 visit + $110 per sample (ASADS price)</li>
         <li>Full DSS covering all 11 designated substances: $500–$1,500 for residential; $1,500–$5,000+ for commercial properties</li>
       </ul>
       <p class="mb-4">The cost of a DSS is trivial relative to the fines, liability, and worker compensation claims that can result from proceeding without one. Contact ASADS at (647) 801-9311 to arrange a designated substance assessment for your renovation or demolition project anywhere in the GTA.</p>
@@ -1562,7 +1562,7 @@ export const blogPostsData: BlogPost[] = [
       <ul class="list-disc pl-6 mb-4 space-y-2">
         <li><strong>Radon testing:</strong> $150–$250 for a 48-hour electronic monitor (required by many buyers of pre-2000 homes)</li>
         <li><strong>Mold inspection and air sampling:</strong> $300–$450 including lab analysis</li>
-        <li><strong>Asbestos sampling:</strong> $299+ (1–3 samples with lab results)</li>
+        <li><strong>Asbestos sampling:</strong> $350 visit + $110 per sample ($460–$680 for 1–3 samples)</li>
         <li><strong>Sewer scope inspection:</strong> $299–$400 for CCTV camera inspection</li>
         <li><strong>Thermal imaging:</strong> often included by better inspectors; standalone $150–$300</li>
         <li><strong>Well water testing:</strong> $250–$450 depending on number of parameters tested</li>
@@ -3870,7 +3870,7 @@ export const blogPostsData: BlogPost[] = [
           <thead><tr class="bg-gray-100"><th class="border border-gray-300 px-4 py-2 text-left">Add-On Service</th><th class="border border-gray-300 px-4 py-2 text-left">Cost (Ontario, 2026)</th><th class="border border-gray-300 px-4 py-2 text-left">Who Needs It</th></tr></thead>
           <tbody>
             <tr><td class="border border-gray-300 px-4 py-2">Mold Inspection (Air Sampling)</td><td class="border border-gray-300 px-4 py-2">From $299</td><td class="border border-gray-300 px-4 py-2">Musty smell, water history, finished basement</td></tr>
-            <tr class="bg-gray-50"><td class="border border-gray-300 px-4 py-2">Asbestos Testing</td><td class="border border-gray-300 px-4 py-2">From $299</td><td class="border border-gray-300 px-4 py-2">Pre-1985 homes, renovation plans</td></tr>
+            <tr class="bg-gray-50"><td class="border border-gray-300 px-4 py-2">Asbestos Testing</td><td class="border border-gray-300 px-4 py-2">$350 + $110/sample</td><td class="border border-gray-300 px-4 py-2">Pre-1985 homes, renovation plans</td></tr>
             <tr><td class="border border-gray-300 px-4 py-2">Radon Testing (90-day)</td><td class="border border-gray-300 px-4 py-2">From $199</td><td class="border border-gray-300 px-4 py-2">All Ontario homes — radon is the #2 cause of lung cancer</td></tr>
             <tr class="bg-gray-50"><td class="border border-gray-300 px-4 py-2">Thermal Imaging</td><td class="border border-gray-300 px-4 py-2">From $149 add-on</td><td class="border border-gray-300 px-4 py-2">Detect hidden moisture, insulation gaps, electrical hot spots</td></tr>
             <tr class="bg-gray-50"><td class="border border-gray-300 px-4 py-2">Lead Paint Testing</td><td class="border border-gray-300 px-4 py-2">From $249</td><td class="border border-gray-300 px-4 py-2">Pre-1978 homes, renovation plans with children</td></tr>
@@ -4260,7 +4260,7 @@ export const blogPostsData: BlogPost[] = [
       <p class="mb-4">If asbestos is confirmed, you have two options: <strong>encapsulation</strong> (sealing the material to prevent fibre release, appropriate for undamaged ACMs) or <strong>abatement</strong> (professional removal by a licensed asbestos abatement contractor, required for damaged, friable, or high-disturbance-risk materials). In Ontario, asbestos abatement is regulated under the Occupational Health and Safety Act and must be performed by licensed contractors using proper containment, respiratory protection, and waste disposal procedures.</p>
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">How Much Does Asbestos Testing Cost in Ontario?</h2>
-      <p class="mb-4">Asbestos testing in Ontario typically costs <strong>$299–$499</strong> for a standard residential inspection and sampling. This includes the site inspection, sample collection from suspected materials, and laboratory analysis. ASADS asbestos testing services start from <strong>$299</strong> with certified results typically available within 3–5 business days, or rush results in 24 hours.</p>
+      <p class="mb-4">Asbestos testing in Ontario typically costs <strong>$400–$800</strong> for a standard residential inspection with one to three lab samples. This includes the site inspection, sample collection from suspected materials, and laboratory analysis. ASADS asbestos testing is <strong>$350 for the visit plus $110 per sample</strong> with certified results typically available within 3–5 business days, or rush results in 24 hours.</p>
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Frequently Asked Questions</h2>
 
@@ -4345,7 +4345,7 @@ export const blogPostsData: BlogPost[] = [
       <p class="mb-4">In Ontario, sellers must disclose known latent defects — defects that are not visible on a reasonable inspection and that would affect the value or safety of the property. Confirmed asbestos in a material that is at risk of disturbance during normal renovation would likely qualify as a material latent defect requiring disclosure. If you have tested and confirmed asbestos, speak with your real estate lawyer about your disclosure obligations.</p>
 
       <h3 class="font-heading text-xl font-semibold mt-6 mb-3">How much does asbestos testing cost for a popcorn ceiling?</h3>
-      <p class="mb-4">Testing a single material (one sample) for asbestos typically costs <strong>$150–$300</strong> for the site visit and lab analysis. A full residential asbestos survey — which tests multiple suspect materials throughout the home — typically runs <strong>$299–$499</strong>. ASADS offers certified asbestos testing starting from $299, including site inspection, sample collection, and laboratory analysis.</p>
+      <p class="mb-4">Testing a single material (one sample) for asbestos typically costs <strong>$400–$500</strong> for the site visit and lab analysis. A full residential asbestos survey — which tests multiple suspect materials throughout the home — typically runs <strong>$700–$1,200</strong>, depending on how many materials are sampled. ASADS asbestos testing is $350 for the site inspection and sample collection, plus $110 per sample for laboratory analysis.</p>
 
       <h3 class="font-heading text-xl font-semibold mt-6 mb-3">Can a home inspector tell me if my ceiling has asbestos?</h3>
       <p class="mb-4">A general home inspector can identify textured ceilings in pre-1980 homes and flag them as potentially asbestos-containing based on age and appearance. However, a general home inspection does not include laboratory sampling or asbestos testing. If you want a definitive answer, you need a certified asbestos inspector to collect and analyze a sample. ASADS provides both general home inspections and certified asbestos testing.</p>
@@ -4423,7 +4423,7 @@ export const blogPostsData: BlogPost[] = [
         <li>Submit samples to an accredited laboratory for polarized light microscopy (PLM) analysis</li>
         <li>Provide a written report identifying all ACMs, their location, condition, friability classification, and recommended management strategy</li>
       </ol>
-      <p class="mb-4">ASADS certified asbestos surveys start from <strong>$299</strong> and cover all common suspect materials in pre-1990 Ontario homes. Results are typically available within 3–5 business days, with rush 24-hour turnaround available.</p>
+      <p class="mb-4">ASADS asbestos surveys are <strong>$350 for the visit plus $110 per sample</strong> and cover all common suspect materials in pre-1990 Ontario homes. Results are typically available within 3–5 business days, with rush 24-hour turnaround available.</p>
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Frequently Asked Questions</h2>
 
