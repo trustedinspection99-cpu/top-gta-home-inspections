@@ -89,7 +89,7 @@ const bundles = [
     name: "Core Bundle",
     description: "Standard pre-purchase inspection for most GTA detached and semi-detached homes.",
     includes: ["Full home inspection (2.5–4 hrs on site)", "Thermal imaging — every inspection", "Same-day PDF report with photos"],
-    price: "From $399",
+    price: "From $450",
     bestFor: "Standard residential properties with no specific environmental concerns.",
   },
   {

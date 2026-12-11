@@ -4,9 +4,9 @@ import { CheckCircle2, Star, Phone, ArrowRight, Loader2 } from "lucide-react";
 import { getCameFrom, logBookingSubmit } from "@/lib/leadSource";
 import { isWithinWeek, SOON_NOTE } from "@/lib/bookingTiming";
 const INSPECTION_TYPES = [
-  { label: "Pre-Purchase Home Inspection — From $399", value: "Pre-Purchase Home Inspection" },
-  { label: "Pre-Listing Inspection — From $399", value: "Pre-Listing Inspection" },
-  { label: "Condo Inspection — From $299", value: "Condo Inspection" },
+  { label: "Pre-Purchase Home Inspection — From $450", value: "Pre-Purchase Home Inspection" },
+  { label: "Pre-Listing Inspection — From $450", value: "Pre-Listing Inspection" },
+  { label: "Condo Inspection — From $399", value: "Condo Inspection" },
   { label: "New Construction / PDI — From $449", value: "New Construction / PDI" },
   { label: "Mold Inspection & Testing — From $450", value: "Mold Inspection & Testing" },
   { label: "Radon Testing — From $499", value: "Radon Testing" },

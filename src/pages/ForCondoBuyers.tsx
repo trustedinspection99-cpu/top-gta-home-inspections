@@ -18,10 +18,10 @@ const condoFindings = [
 ];
 
 const pricing = [
-  { type: "Studio or 1-Bed Condo", size: "Up to 700 sq ft", price: "$299" },
+  { type: "Studio or 1-Bed Condo", size: "Up to 700 sq ft", price: "$450" },
   { type: "1-Bed + Den or 2-Bed Condo", size: "700–1,000 sq ft", price: "$329" },
   { type: "2-Bed+ or Penthouse", size: "1,000–1,400 sq ft", price: "$359" },
-  { type: "Condo Townhouse", size: "1,400–2,000 sq ft", price: "$399" },
+  { type: "Condo Townhouse", size: "1,400–2,000 sq ft", price: "$450" },
 ];
 
 export default function ForCondoBuyers() {
@@ -43,7 +43,7 @@ export default function ForCondoBuyers() {
           "provider": { "@type": "LocalBusiness", "name": "ASADS Home Inspection", "telephone": "+16478019311" },
           "description": metaDescription,
           "areaServed": "Ontario, Canada",
-          "offers": { "@type": "Offer", "priceRange": "$299–$399" }
+          "offers": { "@type": "Offer", "priceRange": "$399–$450" }
         })}</script>
       </Helmet>
 
@@ -57,7 +57,7 @@ export default function ForCondoBuyers() {
           <div className="flex items-start gap-4 mb-6">
             <Building2 className="w-10 h-10 text-blue-400 flex-shrink-0 mt-1" />
             <div>
-              <h1 className="text-3xl md:text-4xl font-bold mb-3">Condo Inspections in Ontario — Starting at $299</h1>
+              <h1 className="text-3xl md:text-4xl font-bold mb-3">Condo Inspections in Ontario — Starting at $399</h1>
               <p className="text-lg text-slate-300 max-w-2xl">
                 Condos aren't just cheaper to inspect — they require <em>different</em> expertise. ASADS inspectors know what condo buyers actually need to know: fan coil units, shared building systems, balcony envelope, and moisture from units above. Thermal imaging included.
               </p>

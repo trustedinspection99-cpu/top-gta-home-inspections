@@ -23,10 +23,10 @@ import { locationData } from "@/data/locationData";
 const featuredLocations = locationData.map(loc => ({ name: loc.city, slug: loc.slug }));
 
 const metaTitle =
-  "Condo Inspection Ontario | From $299 | Certified | ASADS";
+  "Condo Inspection Ontario | From $399 | Certified | ASADS";
 
 const metaDescription =
-  "Certified condo inspection across Ontario from $299. Kitec plumbing, fan coil, moisture & electrical — full in-suite assessment. Same-day report. (647) 801-9311.";
+  "Certified condo inspection across Ontario from $399. Kitec plumbing, fan coil, moisture & electrical — full in-suite assessment. Same-day report. (647) 801-9311.";
 
 const duration = "1.5 – 2.5 Hours";
 
@@ -182,7 +182,7 @@ export default function CondoInspection() {
         title="Condo Inspection & Townhouse Inspection Ontario"
         subtitle="Condo ownership comes with hidden in-suite liabilities. Our certified condo inspection identifies Kitec plumbing, fan coil failures, moisture intrusion, and safety issues before they become expensive surprises."
         priceCards={[
-          { label: "Condo Inspection", price: "From $299" },
+          { label: "Condo Inspection", price: "From $399" },
           { label: "Kitec Plumbing", price: "Audit Included" },
           { label: "Duration", price: duration },
         ]}
@@ -363,10 +363,10 @@ export default function CondoInspection() {
                   </thead>
                   <tbody>
                     {[
-                      { size: "Studio / 1 Bedroom", price: "$299" },
-                      { size: "2 Bedroom", price: "$349" },
+                      { size: "Studio / 1 Bedroom", price: "$399" },
+                      { size: "2 Bedroom", price: "$399" },
                       { size: "3+ Bedroom", price: "$399" },
-                      { size: "Townhouse Condo", price: "$449" },
+                      { size: "Townhouse Condo", price: "$500" },
                     ].map((row, i) => (
                       <tr key={i} className={i % 2 === 0 ? "bg-background" : "bg-muted/30"}>
                         <td className="px-4 py-3 text-foreground">{row.size}</td>

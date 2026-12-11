@@ -72,7 +72,7 @@ const blogArticles = {};
 // ─── Service pages ────────────────────────────────────────────────────────────
 
 const servicePages = [
-  { path: '/services/pre-purchase',    title: 'Pre-Purchase Home Inspection Ontario | From $399 | ASADS',            desc: 'Licensed home inspector from $399. 400-point checklist, thermal imaging option, same-day digital report. GTA & Ontario. Book online — results same day.' },
+  { path: '/services/pre-purchase',    title: 'Pre-Purchase Home Inspection Ontario | From $450 | ASADS',            desc: 'Certified home inspector from $450. 400-point checklist, thermal imaging option, same-day digital report. GTA & Ontario. Book online — results same day.' },
   { path: '/services/pre-listing',     title: 'Pre-Listing Home Inspection Ontario | Seller Inspection',             desc: 'Pre-listing home inspection for Ontario sellers. Identify issues before buyers do. ASADS certified inspectors, same-day reports. Call (647) 801-9311.' },
   { path: '/services/condo',           title: 'Condo Inspection Ontario | Infrared Same-Day | ASADS',               desc: 'Certified condo inspection in Toronto & GTA. Fan coil units, parking, balcony membranes, status certificate review. Same-day digital report.' },
   { path: '/services/new-construction',title: 'New Construction/PDI Inspection Ontario | Tarion Warranty',           desc: 'New home inspection before Tarion warranty deadlines. Detect builder deficiencies in Ontario new builds. Same-day report. Call (647) 801-9311.' },
@@ -83,7 +83,7 @@ const servicePages = [
   { path: '/services/asbestos-testing',title: 'Asbestos Testing Ontario | Accredited Lab | From $350',           desc: 'Asbestos testing Ontario: $350 visit + $110/sample, EMSL Canada NVLAP-accredited lab. Pre-renovation & demolition. Call (647) 801-9311.' },
   { path: '/services/radon-testing',   title: 'Radon Testing Ontario | C-NRPP Certified | ASADS',                  desc: 'C-NRPP certified radon testing Ontario. Health Canada monitoring. Protect your family from Canada\'s #1 cause of lung cancer in non-smokers. From $199.' },
   { path: '/services/well-water-testing',title:'Private Well Water Testing Ontario | E.coli & Arsenic | ASADS',           desc: 'MOH-certified well water test for E.coli, bacteria, nitrates & arsenic. Private wells, cottages & rural Ontario. Sterile kit, accredited lab results. From $199.' },
-  { path: '/services/lead-paint-testing',title:'Lead Paint Testing Ontario | Lab-Tested | From $299 | ASADS',              desc: 'Lead paint testing across Ontario for older homes. Paint samples analyzed by an accredited lab, with a written report. From $299 + HST. Call (647) 801-9311.' },
+  { path: '/services/lead-paint-testing',title:'Lead Paint Testing Ontario | Lab-Tested | From $299 | ASADS',              desc: 'Lead paint testing across Ontario for older homes. Paint samples analyzed by an accredited lab, with a written report. From $399 + HST. Call (647) 801-9311.' },
   { path: '/services/air-quality',     title: 'Air Quality Testing Ontario | VOC, Mold & Allergens | ASADS',         desc: 'Indoor air quality testing for VOCs, particulates, CO2 & allergens. GTA & Ontario. AIHA-accredited lab. Residential & commercial. From $650.' },
   { path: '/services/designated-substance-survey', title: 'Designated Substance Survey Ontario | O.Reg 278/05 | ASADS', desc: 'Certified Designated Substance Survey Ontario. Required before renovation or demolition. All 11 substances under OHSA. From $399. Same-day scheduling.' },
   { path: '/services/same-day-home-inspection', title: 'Same-Day Home Inspection Ontario | Book Today',             desc: 'Need a home inspection today in Ontario? ASADS offers same-day home inspections across the GTA — certified inspectors, thermal imaging, digital report in hours.' },
@@ -98,7 +98,7 @@ const staticPages = [
   { path: '/locations',     title: 'Home Inspection Service Areas | GTA & Ontario | ASADS',              desc: 'ASADS Home Inspection serves 106 cities across the GTA and Ontario. Find your city and book a certified home inspector near you.' },
   { path: '/services',      title: 'Home Inspection Services Ontario | ASADS',                           desc: 'Full range of home inspection services: pre-purchase, thermal imaging, mold, asbestos, radon, sewer scope & more. Serving GTA & Ontario. Call (647) 801-9311.' },
   { path: '/blog',          title: 'Home Inspection Blog | Ontario Homeowner Tips | ASADS',              desc: 'Expert home inspection tips, guides, and advice for Ontario homeowners and buyers. Read the latest from ASADS certified inspectors.' },
-  { path: '/pricing',       title: 'Home Inspection Cost Ontario | Prices From $299 | ASADS',            desc: 'Transparent home inspection pricing in Ontario. Pre-purchase from $399, thermal imaging from $199, mold from $299. No hidden fees. Call (647) 801-9311.' },
+  { path: '/pricing',       title: 'Home Inspection Cost Ontario | Condos $399, Homes $450 | ASADS',            desc: 'Transparent home inspection pricing in Ontario. Homes from $450, condos $399, mold from $450, asbestos $350 + $110/sample. No hidden fees. Call (647) 801-9311.' },
   { path: '/booking',       title: 'Book a Home Inspection Ontario | Same Day | ASADS',                  desc: 'Book your certified home inspection online. Same-day availability infrared Included, GTA & Ontario. ASADS inspectors — call (647) 801-9311.' },
   { path: '/contact',       title: 'Contact ASADS Home Inspection | (647) 801-9311',                     desc: 'Contact ASADS Home Inspection for questions or to book your inspection. Call (647) 801-9311, email info@asads.ca, or use our online form.' },
   { path: '/faq',           title: 'Home Inspection FAQ Ontario | Common Questions | ASADS',             desc: 'Answers to the most common home inspection questions from Ontario buyers and sellers. What\'s included, how long it takes, and what to do with the report.' },
@@ -357,7 +357,7 @@ function buildBreadcrumbSchema(pagePath, parts) {
 const locationPageFaqs = [
   {
     q: "How much does a home inspection cost in {city}?",
-    a: "Home inspections in {city} start from $399 for pre-purchase and $399 for condo inspections. Pricing depends on home size, age, and additional services like thermal imaging or mold testing. Call (647) 801-9311 for a quote."
+    a: "Home inspections in {city} start from $450 for pre-purchase and $399 for condo inspections. Pricing depends on home size, age, and additional services like thermal imaging or mold testing. Call (647) 801-9311 for a quote."
   },
   {
     q: "How long does a home inspection take in {city}?",
@@ -529,7 +529,7 @@ for (const page of pages) {
   const sameDayFaqs = [
     { q: "How quickly can you do a same-day home inspection in Ontario?", a: "Call us before noon and we can typically get an inspector to your property the same afternoon or evening. We operate 7 days a week, 7am–10pm, across Toronto, the GTA, Hamilton, Kitchener-Waterloo, Barrie, and 100+ Ontario cities." },
     { q: "Is a same-day home inspection as thorough as a scheduled one?", a: "Yes — 100%. Our same-day inspections follow the same InterNACHI, OAHI and CAHPI Standards of Practice as all our inspections: 400+ checkpoints, thermal imaging available, foundation to roof. We never rush or cut corners to meet a same-day request." },
-    { q: "How much does a same-day home inspection cost in Ontario?", a: "Same-day inspections are priced identically to standard inspections: condos from $399, townhouses from $349, detached homes from $399. There is no rush surcharge. Thermal imaging, mold screening, and radon testing are available as add-ons." },
+    { q: "How much does a same-day home inspection cost in Ontario?", a: "Same-day inspections are priced identically to standard inspections: condos from $399, townhouses from $450, detached homes from $450. There is no rush surcharge. Thermal imaging, mold screening, and radon testing are available as add-ons." },
     { q: "What areas do you cover for same-day home inspections?", a: "We cover 106 cities across Ontario including Toronto, Mississauga, Brampton, Vaughan, Markham, Richmond Hill, Oakville, Burlington, Hamilton, Kitchener, Waterloo, Cambridge, Barrie, Oshawa, Ajax, Whitby, Pickering, Newmarket, Aurora, and more." },
     { q: "Can I get a same-day inspection when waiving a home inspection condition?", a: "Yes — this is one of the most common same-day scenarios we handle. Book first thing in the morning, complete the inspection that afternoon, review the report, then make your decision before your offer expiry." },
   ];

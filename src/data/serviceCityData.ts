@@ -24,11 +24,11 @@ export const serviceDefinitions: ServiceDef[] = [
     slug: "pre-purchase",
     name: "Pre-Purchase Home Inspection",
     shortName: "Pre-Purchase Inspection",
-    price: "From $399",
+    price: "From $450",
     duration: "2–3 Hours",
     metaTitleTemplate: "Pre-Purchase Home Inspection {city} | Certified | ASADS",
     metaDescTemplate:
-      "Certified pre-purchase home inspection in {city} from $399. 400-point checklist, thermal imaging option, same-day digital report. Book online today.",
+      "Certified pre-purchase home inspection in {city} from $450. 400-point checklist, thermal imaging option, same-day digital report. Book online today.",
     heroTitle: "Pre-Purchase Home Inspection in {city}",
     whatWeCheck: [
       "Roof condition, shingles & flashings",
@@ -51,7 +51,7 @@ export const serviceDefinitions: ServiceDef[] = [
       { title: "Inspector Debrief", body: "We walk you through findings and answer every question before we leave." },
     ],
     faqs: [
-      { q: "How much does a home inspection cost in {city}?", a: "Pre-purchase inspections in {city} start from $399 for a standard detached home, with pricing based on square footage and age. A 1,500 sq ft bungalow typically runs $399–$449, while larger or older homes run $499–$599. Add-ons like FLIR thermal imaging ($199) and long-term radon testing ($149) are available. Considering the average {city} home price, a $400–$600 inspection is a negligible cost for the protection it provides against five- and six-figure repair surprises." },
+      { q: "How much does a home inspection cost in {city}?", a: "Pre-purchase inspections in {city} start from $450 for a standard detached home, with pricing based on square footage and age. A 1,500 sq ft bungalow typically runs $450–$500, while larger or older homes run $550–$599. Add-ons like FLIR thermal imaging ($199) and long-term radon testing ($149) are available. Considering the average {city} home price, a $400–$600 inspection is a negligible cost for the protection it provides against five- and six-figure repair surprises." },
       { q: "How long does the inspection take?", a: "A standard detached home in {city} takes 2–3 hours. Older homes — particularly pre-1970 properties with knob-and-tube wiring, galvanized plumbing, or unfinished basements — often require closer to 3 hours. Larger homes over 3,000 sq ft or multi-unit properties may take 3.5–4 hours. Semi-detached and townhomes typically run 1.5–2.5 hours. We never rush — a thorough inspection requires adequate time, and we stay until every accessible system has been assessed and documented." },
       { q: "Should I attend the inspection?", a: "Absolutely — attending is one of the most valuable things a {city} buyer can do. You will hear findings explained in real time, ask questions about the home's systems, and leave with a working knowledge of the furnace, electrical panel, shutoffs, and any deficiencies that need monitoring. First-time buyers especially benefit from the walkthrough debrief at the end of the inspection, where the inspector explains priority items, maintenance timelines, and anything requiring immediate action before or after closing. Attending transforms the report from a document into practical knowledge." },
       { q: "Can I use the report to negotiate?", a: "Yes — this is one of the most practical uses of a pre-purchase inspection report in {city}. Findings categorized as safety hazards or major deficiencies (roof at end-of-life, failing furnace, foundation cracks with active seepage, knob-and-tube wiring) give buyers documented grounds to request price credits, holdbacks, or required repairs before closing. Your real estate lawyer and agent can use the report to structure a Schedule B condition or a post-offer amendment. In competitive {city} markets, even unconditional-offer situations benefit from a pre-offer inspection as a negotiation reference point." },
@@ -66,7 +66,7 @@ export const serviceDefinitions: ServiceDef[] = [
     slug: "pre-listing",
     name: "Pre-Listing Home Inspection",
     shortName: "Pre-Listing Inspection",
-    price: "From $399",
+    price: "From $450",
     duration: "2–3 Hours",
     metaTitleTemplate: "Pre-Listing Home Inspection {city} | Seller Inspection",
     metaDescTemplate:
@@ -109,7 +109,7 @@ export const serviceDefinitions: ServiceDef[] = [
     slug: "condo",
     name: "Condo Inspection",
     shortName: "Condo Inspection",
-    price: "From $299",
+    price: "From $399",
     duration: "1.5–2.5 Hours",
     metaTitleTemplate: "Condo Inspection {city} | Infrared Same-Day Service",
     metaDescTemplate:
@@ -136,7 +136,7 @@ export const serviceDefinitions: ServiceDef[] = [
       { title: "Same-Day Report", body: "Photo-rich PDF delivered same day, including status certificate review notes." },
     ],
     faqs: [
-      { q: "Is a condo inspection worth it in {city}?", a: "Absolutely. The fan coil HVAC unit alone costs $4,000–$8,000 to replace, and it is your responsibility after closing — not the condo corporation's. Balcony membrane failures can exceed $20,000 and generate disputes with the unit below. Window seal failures in high-rise buildings are common and costly to remediate. In {city}'s fast-moving condo market, buyers often skip inspections, leaving these risks undetected. An ASADS condo inspection for $299 identifies these issues before your purchase is final, giving you negotiating leverage or the knowledge to walk away." },
+      { q: "Is a condo inspection worth it in {city}?", a: "Absolutely. The fan coil HVAC unit alone costs $4,000–$8,000 to replace, and it is your responsibility after closing — not the condo corporation's. Balcony membrane failures can exceed $20,000 and generate disputes with the unit below. Window seal failures in high-rise buildings are common and costly to remediate. In {city}'s fast-moving condo market, buyers often skip inspections, leaving these risks undetected. An ASADS condo inspection for $399 identifies these issues before your purchase is final, giving you negotiating leverage or the knowledge to walk away." },
       { q: "Do you review the status certificate?", a: "We provide detailed guidance on interpreting the status certificate — a document that many {city} condo buyers receive but do not fully understand. Key items to examine include the reserve fund balance versus the reserve fund study forecast, any pending or recently passed special assessments, the corporation's monthly financial statements, and active litigation involving the building. An underfunded reserve in a {city} building is a strong predictor of a near-term special assessment, which can land on a new owner as a surprise five-figure bill. We flag these warning signs clearly in our report so you can make an informed decision." },
       { q: "How is a condo inspection different from a house inspection?", a: "A condo inspection in {city} focuses on systems and surfaces within the unit boundary plus observable building elements — not the common elements managed by the corporation. The HVAC assessment centres on the in-suite fan coil unit, its condensate drain, and ventilation rather than a central furnace and roof. We inspect the balcony membrane, in-suite electrical panel, plumbing fixtures, windows, and all interior surfaces. Building-wide systems like roofing, elevators, and parking structure are outside our direct scope but are addressed indirectly through the status certificate review and visible common-area observations." },
       { q: "How long does a condo inspection take?", a: "Most condo inspections in {city} take 1.5–2.5 hours. A typical one-bedroom or one-bedroom-plus-den unit runs 1.5 hours. A two- or three-bedroom unit in an older {city} mid-rise where more building-related deficiencies are expected runs closer to 2–2.5 hours. The debrief and report walkthrough are included in that time. We deliver the photo-documented PDF report the same day so you have everything you need for your real estate lawyer and financing approval." },
@@ -679,7 +679,7 @@ export const serviceDefinitions: ServiceDef[] = [
     faqs: [
       {
         q: "How much does contractor oversight cost in {city}?",
-        a: "ASADS contractor oversight visits in {city} start from $249 per inspection. A rough-in + pre-drywall package (2 visits) starts at $449, and a full 4-visit renovation package starts at $849. Re-inspections after contractor corrections are $149. The per-visit cost is a small fraction of what a single buried deficiency typically costs to fix after the fact — particularly in {city}'s renovation market where correcting work behind closed walls often costs $5,000–$25,000.",
+        a: "ASADS contractor oversight visits in {city} start from $249 per inspection. A rough-in + pre-drywall package (2 visits) starts at $500, and a full 4-visit renovation package starts at $849. Re-inspections after contractor corrections are $149. The per-visit cost is a small fraction of what a single buried deficiency typically costs to fix after the fact — particularly in {city}'s renovation market where correcting work behind closed walls often costs $5,000–$25,000.",
       },
       {
         q: "Can you verify my contractor's licence in {city}?",

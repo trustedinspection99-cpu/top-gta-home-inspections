@@ -1901,7 +1901,7 @@ export const blogPostsData: BlogPost[] = [
         <li>If ACMs are found in deteriorating condition, negotiate remediation as a condition of closing or obtain a price concession</li>
         <li>Obtain a written asbestos inventory report for your insurer's files — this documentation is your protection</li>
       </ul>
-      <p class="mb-4">ASADS provides asbestos inspections by Haroon Choudhry, a Carson Dunlop certified home inspector, with lab reports accepted by all major Ontario insurance providers. Book at (647) 801-9311 or online. Service across Toronto, Mississauga, Brampton, Markham, Oshawa, and all GTA cities.</p>
+      <p class="mb-4">ASADS provides asbestos inspections by Haroon Choudhry, a certified home inspector, with lab reports accepted by all major Ontario insurance providers. Book at (647) 801-9311 or online. Service across Toronto, Mississauga, Brampton, Markham, Oshawa, and all GTA cities.</p>
       <p class="mb-4">Get the documentation your insurer requires. Book a certified <a href="/services/asbestos-testing" class="text-primary underline font-medium">asbestos inspection and survey</a> — O.Reg 278/05 compliant reports accepted by Ontario insurers. <a href="/booking" class="text-primary underline font-medium">Schedule today.</a></p>
     `,
   },
@@ -2797,9 +2797,9 @@ export const blogPostsData: BlogPost[] = [
     id: 50,
     slug: "home-inspection-cost-toronto",
     title: "Home Inspection Cost Toronto (2026): Prices by Home Type",
-    metaTitle: "Home Inspection Cost Toronto 2026: $299-$549+ | ASADS",
+    metaTitle: "Home Inspection Cost Toronto 2026: $399-$600+ | ASADS",
     metaDescription: "Toronto home inspection prices for condos, semis and detached homes, why older Toronto homes need a careful inspection, and what the price includes.",
-    excerpt: "Toronto home inspections cost $299 to $549+ by home type. Prices, what older Toronto homes need checked, what is included and common add-ons.",
+    excerpt: "Toronto home inspections cost $399 to $600+ by home type. Prices, what older Toronto homes need checked, what is included and common add-ons.",
     category: "Pricing",
     author: "ASADS Team",
     date: "2026-11-08",
@@ -2807,18 +2807,18 @@ export const blogPostsData: BlogPost[] = [
     image: "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800&h=500&fit=crop",
     featured: false,
     content: `
-      <p class="mb-4">A home inspection in Toronto with ASADS costs <strong>$299 to $549+</strong>, depending on the type and size of the home. The price is the same in every Toronto neighbourhood, with no downtown surcharge, and includes a thermal (infrared) scan and a written report with photos.</p>
+      <p class="mb-4">A home inspection in Toronto with ASADS costs <strong>$399 to $600+</strong>, depending on the type and size of the home. The price is the same in every Toronto neighbourhood, with no downtown surcharge, and includes a thermal (infrared) scan and a written report with photos.</p>
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Toronto Home Inspection Prices by Home Type</h2>
       <p class="mb-4">These are ASADS's published prices for a pre-purchase inspection:</p>
       <ul class="list-disc pl-6 mb-4 space-y-2">
-        <li><strong>Condo or apartment:</strong> $349 for a pre-purchase inspection. A condo-only inspection starts at $299 for a studio or one-bedroom ($349 two-bedroom, $399 three-bedroom, $449 townhouse condo).</li>
-        <li><strong>House up to 1,500 sq ft:</strong> $399. This covers most Toronto semis, row houses and bungalows.</li>
-        <li><strong>1,500 to 2,500 sq ft:</strong> $449.</li>
-        <li><strong>2,500 to 3,500 sq ft:</strong> $499.</li>
-        <li><strong>Over 3,500 sq ft:</strong> $549 and up.</li>
+        <li><strong>Condo or apartment:</strong> $399 for a pre-purchase inspection. A condo-only inspection starts at $399 for a studio or one-bedroom ($399 two-bedroom, $399 three-bedroom, $500 townhouse condo).</li>
+        <li><strong>House up to 1,500 sq ft:</strong> $450. This covers most Toronto semis, row houses and bungalows.</li>
+        <li><strong>1,500 to 2,500 sq ft:</strong> $500.</li>
+        <li><strong>2,500 to 3,500 sq ft:</strong> $550.</li>
+        <li><strong>Over 3,500 sq ft:</strong> $600 and up.</li>
       </ul>
-      <p class="mb-4">Selling instead of buying? A pre-listing inspection is $299 to $499+. Full pricing for every service is on the <a href="/pricing" class="text-primary underline font-medium">pricing page</a>.</p>
+      <p class="mb-4">Selling instead of buying? A pre-listing inspection is $399 to $550+. Full pricing for every service is on the <a href="/pricing" class="text-primary underline font-medium">pricing page</a>.</p>
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Why Toronto Homes Take Longer to Inspect</h2>
       <p class="mb-4">Square footage sets the price, but Toronto's older housing stock is why a careful inspection matters here. Much of the city, from the Annex and Leslieville to East York and the Junction, was built before 1950. Common findings in these homes include:</p>
@@ -2858,7 +2858,7 @@ export const blogPostsData: BlogPost[] = [
     title: "Home Inspection Cost Mississauga 2026 — Full Pricing Guide",
     metaTitle: "Home Inspection Cost Mississauga 2026 | ASADS",
     metaDescription: "Home inspection cost in Mississauga: condos from $399, detached from $399. Thermal imaging included. Same-day report. Certified inspectors. (647) 801-9311.",
-    excerpt: "Mississauga home inspection costs: condos from $399, townhouses from $349, detached homes from $399. Learn what's included and what adds to the price in Mississauga.",
+    excerpt: "Mississauga home inspection costs: condos from $399, townhouses from $450, detached homes from $450. Learn what's included and what adds to the price in Mississauga.",
     category: "Pricing",
     author: "ASADS Team",
     date: "2026-03-27",
@@ -2867,15 +2867,15 @@ export const blogPostsData: BlogPost[] = [
     featured: false,
     content: `
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Home Inspection Cost in Mississauga</h2>
-      <p class="mb-4">A home inspection in Mississauga costs between $299 and $549 depending on property size and type. Condos in communities like City Centre, Port Credit, and Lakeview start at $299. Townhouses in Erin Mills, Meadowvale, or Streetsville run $349–$399. Larger detached homes in communities like Lorne Park or Mineola average $449–$549+.</p>
+      <p class="mb-4">A home inspection in Mississauga costs between $399 and $600 depending on property size and type. Condos in communities like City Centre, Port Credit, and Lakeview start at $399. Townhouses in Erin Mills, Meadowvale, or Streetsville run $450–$450. Larger detached homes in communities like Lorne Park or Mineola average $500–$600+.</p>
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Mississauga Pricing by Property Type</h2>
       <ul class="list-disc pl-6 mb-4 space-y-2">
-        <li><strong>Condo / apartment:</strong> From $299</li>
-        <li><strong>Townhouse / semi-detached:</strong> From $349</li>
-        <li><strong>Detached under 2,000 sq ft:</strong> From $399</li>
-        <li><strong>Detached 2,000–3,500 sq ft:</strong> From $449</li>
-        <li><strong>Large detached or luxury:</strong> From $549+</li>
+        <li><strong>Condo / apartment:</strong> From $399</li>
+        <li><strong>Townhouse / semi-detached:</strong> From $450</li>
+        <li><strong>Detached under 2,000 sq ft:</strong> From $450</li>
+        <li><strong>Detached 2,000–3,500 sq ft:</strong> From $500</li>
+        <li><strong>Large detached or luxury:</strong> From $600+</li>
       </ul>
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Mississauga Housing Stock — What Inspectors Find</h2>
@@ -2907,8 +2907,8 @@ export const blogPostsData: BlogPost[] = [
     slug: "home-inspection-cost-brampton",
     title: "Home Inspection Cost Brampton 2026 — Prices & What's Included",
     metaTitle: "Home Inspection Cost Brampton 2026 | ASADS",
-    metaDescription: "Home inspection in Brampton from $299 (condos) to $549+ (large detached). Certified inspectors, thermal imaging included, same-day report. Call (647) 801-9311.",
-    excerpt: "Brampton home inspection costs explained — from $399 for condos to $549+ for large detached homes. Covers what inspectors look for in Brampton's 1990s–2000s housing stock.",
+    metaDescription: "Home inspection in Brampton from $399 (condos) to $600+ (large detached). Certified inspectors, thermal imaging included, same-day report. Call (647) 801-9311.",
+    excerpt: "Brampton home inspection costs explained — from $399 for condos to $600+ for large detached homes. Covers what inspectors look for in Brampton's 1990s–2000s housing stock.",
     category: "Pricing",
     author: "ASADS Team",
     date: "2026-03-27",
@@ -2917,16 +2917,16 @@ export const blogPostsData: BlogPost[] = [
     featured: false,
     content: `
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Home Inspection Cost in Brampton, Ontario</h2>
-      <p class="mb-4">Home inspection costs in Brampton range from $299 for a condo to $549+ for a large detached home. Brampton's rapid growth in the 1990s and 2000s means most of its housing stock is newer than Toronto's, but still old enough to develop the deficiencies that inspectors find most often: KITEC plumbing, aging flat roofs on townhouses, and brick veneer movement on clay soil foundations.</p>
+      <p class="mb-4">Home inspection costs in Brampton range from $399 for a condo to $600+ for a large detached home. Brampton's rapid growth in the 1990s and 2000s means most of its housing stock is newer than Toronto's, but still old enough to develop the deficiencies that inspectors find most often: KITEC plumbing, aging flat roofs on townhouses, and brick veneer movement on clay soil foundations.</p>
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Brampton Inspection Pricing by Property Type</h2>
       <ul class="list-disc pl-6 mb-4 space-y-2">
-        <li><strong>Condo / apartment:</strong> From $299</li>
-        <li><strong>Townhouse (attached or freehold):</strong> From $349</li>
-        <li><strong>Semi-detached:</strong> From $349</li>
-        <li><strong>Detached under 2,000 sq ft:</strong> From $399</li>
-        <li><strong>Detached 2,000–3,500 sq ft:</strong> From $449</li>
-        <li><strong>Executive / large detached:</strong> From $549+</li>
+        <li><strong>Condo / apartment:</strong> From $399</li>
+        <li><strong>Townhouse (attached or freehold):</strong> From $450</li>
+        <li><strong>Semi-detached:</strong> From $450</li>
+        <li><strong>Detached under 2,000 sq ft:</strong> From $450</li>
+        <li><strong>Detached 2,000–3,500 sq ft:</strong> From $500</li>
+        <li><strong>Executive / large detached:</strong> From $600+</li>
       </ul>
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">What Inspectors Find in Brampton Homes</h2>
@@ -2955,8 +2955,8 @@ export const blogPostsData: BlogPost[] = [
     slug: "home-inspection-cost-hamilton",
     title: "Home Inspection Cost Hamilton 2026 — What to Budget",
     metaTitle: "Home Inspection Cost Hamilton 2026 | ASADS",
-    metaDescription: "Home inspection cost in Hamilton from $299 to $549+. Victorian-era homes in the lower city need thorough inspection. Certified inspectors, same-day report.",
-    excerpt: "Hamilton home inspection costs range from $299 (condos) to $549+ (large detached). Learn what drives cost in Hamilton's unique mix of Victorian heritage and new builds.",
+    metaDescription: "Home inspection cost in Hamilton from $450 to $600+. Victorian-era homes in the lower city need thorough inspection. Certified inspectors, same-day report.",
+    excerpt: "Hamilton home inspection costs range from $399 (condos) to $600+ (large detached). Learn what drives cost in Hamilton's unique mix of Victorian heritage and new builds.",
     category: "Pricing",
     author: "ASADS Team",
     date: "2026-03-27",
@@ -2965,15 +2965,15 @@ export const blogPostsData: BlogPost[] = [
     featured: false,
     content: `
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">How Much Does a Home Inspection Cost in Hamilton?</h2>
-      <p class="mb-4">Home inspection costs in Hamilton range from $299 for a condo or small apartment to $499–$549 for a larger detached home. Hamilton offers some of Ontario's best value in real estate, but its housing stock — particularly in the lower city — is among the oldest and most complex to inspect in the province. Many Hamilton buyers purchasing heritage homes in Durand, Kirkendall, or the North End need to budget extra time (and scrutiny) for their inspection.</p>
+      <p class="mb-4">Home inspection costs in Hamilton range from $399 for a condo or small apartment to $550–$600 for a larger detached home. Hamilton offers some of Ontario's best value in real estate, but its housing stock — particularly in the lower city — is among the oldest and most complex to inspect in the province. Many Hamilton buyers purchasing heritage homes in Durand, Kirkendall, or the North End need to budget extra time (and scrutiny) for their inspection.</p>
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Hamilton Inspection Pricing by Property Type</h2>
       <ul class="list-disc pl-6 mb-4 space-y-2">
-        <li><strong>Condo / apartment:</strong> From $299</li>
-        <li><strong>Townhouse / semi-detached:</strong> From $349</li>
-        <li><strong>Detached under 2,000 sq ft:</strong> From $399</li>
-        <li><strong>Detached 2,000–3,500 sq ft:</strong> From $449</li>
-        <li><strong>Large detached or heritage home:</strong> From $499+</li>
+        <li><strong>Condo / apartment:</strong> From $399</li>
+        <li><strong>Townhouse / semi-detached:</strong> From $450</li>
+        <li><strong>Detached under 2,000 sq ft:</strong> From $450</li>
+        <li><strong>Detached 2,000–3,500 sq ft:</strong> From $500</li>
+        <li><strong>Large detached or heritage home:</strong> From $550+</li>
       </ul>
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Hamilton's Heritage Homes — What Inspectors Watch For</h2>
@@ -3016,15 +3016,15 @@ export const blogPostsData: BlogPost[] = [
     featured: false,
     content: `
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Home Inspection Cost in Kitchener, Ontario</h2>
-      <p class="mb-4">A home inspection in Kitchener costs between $299 and $499 for most residential properties. Condos and small apartments start at $299, townhouses run $349, and detached homes range from $399 to $499 depending on size. Kitchener has grown significantly in the 2000s and 2010s with large new subdivisions — but the city also has older stock in its downtown core and established areas like Bridgeport, Chicopee, and Stanley Park.</p>
+      <p class="mb-4">A home inspection in Kitchener costs between $399 and $550 for most residential properties. Condos and small apartments start at $399, townhouses run $450, and detached homes range from $450 to $550 depending on size. Kitchener has grown significantly in the 2000s and 2010s with large new subdivisions — but the city also has older stock in its downtown core and established areas like Bridgeport, Chicopee, and Stanley Park.</p>
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Kitchener Pricing by Property Type</h2>
       <ul class="list-disc pl-6 mb-4 space-y-2">
-        <li><strong>Condo / apartment:</strong> From $299</li>
-        <li><strong>Townhouse:</strong> From $349</li>
-        <li><strong>Detached under 2,000 sq ft:</strong> From $399</li>
-        <li><strong>Detached 2,000–3,500 sq ft:</strong> From $449</li>
-        <li><strong>Larger detached:</strong> From $499+</li>
+        <li><strong>Condo / apartment:</strong> From $399</li>
+        <li><strong>Townhouse:</strong> From $450</li>
+        <li><strong>Detached under 2,000 sq ft:</strong> From $450</li>
+        <li><strong>Detached 2,000–3,500 sq ft:</strong> From $500</li>
+        <li><strong>Larger detached:</strong> From $550+</li>
       </ul>
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Radon Risk in Waterloo Region — Why It Matters</h2>
@@ -3048,8 +3048,8 @@ export const blogPostsData: BlogPost[] = [
     slug: "home-inspection-cost-markham",
     title: "Home Inspection Cost Markham 2026 — Buyer's Guide",
     metaTitle: "Home Inspection Cost Markham 2026 | ASADS",
-    metaDescription: "Home inspection in Markham from $299 to $549+. KITEC plumbing prevalent in 1995–2007 builds. Certified inspectors, same-day report. Call (647) 801-9311.",
-    excerpt: "Markham home inspection costs: condos from $399, detached from $399. KITEC plumbing is the top concern in Markham's 1990s–2000s communities. Here's what you need to know.",
+    metaDescription: "Home inspection in Markham from $450 to $600+. KITEC plumbing prevalent in 1995–2007 builds. Certified inspectors, same-day report. Call (647) 801-9311.",
+    excerpt: "Markham home inspection costs: condos from $399, detached from $450. KITEC plumbing is the top concern in Markham's 1990s–2000s communities. Here's what you need to know.",
     category: "Pricing",
     author: "ASADS Team",
     date: "2026-03-27",
@@ -3058,15 +3058,15 @@ export const blogPostsData: BlogPost[] = [
     featured: false,
     content: `
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Home Inspection Cost in Markham, Ontario</h2>
-      <p class="mb-4">A home inspection in Markham typically costs between $299 and $549, depending on property size. Markham's housing stock is largely from the 1990s and 2000s — communities like Cornell, Berczy Village, Angus Glen, Unionville, and Cathedraltown — placing many homes in the KITEC plumbing era. This is the single most important inspection finding for Markham buyers.</p>
+      <p class="mb-4">A home inspection in Markham typically costs between $399 and $600, depending on property size. Markham's housing stock is largely from the 1990s and 2000s — communities like Cornell, Berczy Village, Angus Glen, Unionville, and Cathedraltown — placing many homes in the KITEC plumbing era. This is the single most important inspection finding for Markham buyers.</p>
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Markham Pricing by Property Type</h2>
       <ul class="list-disc pl-6 mb-4 space-y-2">
-        <li><strong>Condo / apartment:</strong> From $299</li>
-        <li><strong>Townhouse (freehold or condo):</strong> From $349</li>
-        <li><strong>Semi-detached:</strong> From $349–$399</li>
-        <li><strong>Detached under 2,500 sq ft:</strong> From $399</li>
-        <li><strong>Detached 2,500–4,000 sq ft:</strong> From $449–$549</li>
+        <li><strong>Condo / apartment:</strong> From $399</li>
+        <li><strong>Townhouse (freehold or condo):</strong> From $399</li>
+        <li><strong>Semi-detached:</strong> From $450–$450</li>
+        <li><strong>Detached under 2,500 sq ft:</strong> From $450</li>
+        <li><strong>Detached 2,500–4,000 sq ft:</strong> From $500–$600</li>
       </ul>
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">KITEC Plumbing — The Most Critical Markham Issue</h2>
@@ -3093,8 +3093,8 @@ export const blogPostsData: BlogPost[] = [
     slug: "home-inspection-cost-oakville",
     title: "Home Inspection Cost Oakville 2026 — Full Price Guide",
     metaTitle: "Home Inspection Cost Oakville 2026 | ASADS",
-    metaDescription: "Home inspection in Oakville from $299 to $599+. Heritage lakefront homes and large north Oakville builds both covered. Certified inspectors, same-day report.",
-    excerpt: "Oakville home inspection costs from $299 to $599+. South Oakville heritage homes and north Oakville executive builds require different approaches — here's what to know.",
+    metaDescription: "Home inspection in Oakville from $450 to $650+. Heritage lakefront homes and large north Oakville builds both covered. Certified inspectors, same-day report.",
+    excerpt: "Oakville home inspection costs from $450 to $650+. South Oakville heritage homes and north Oakville executive builds require different approaches — here's what to know.",
     category: "Pricing",
     author: "ASADS Team",
     date: "2026-03-27",
@@ -3103,15 +3103,15 @@ export const blogPostsData: BlogPost[] = [
     featured: false,
     content: `
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Home Inspection Cost in Oakville, Ontario</h2>
-      <p class="mb-4">A home inspection in Oakville costs between $299 and $599+ depending on property size and type. Oakville has some of the most diverse real estate in Ontario — from 1920s lakefront heritage homes in Old Oakville and Bronte, to massive 4,000–6,000 sq ft executive homes in Joshua Creek, River Oaks, and Palermo Village. Inspection pricing reflects this range.</p>
+      <p class="mb-4">A home inspection in Oakville costs between $399 and $650+ depending on property size and type. Oakville has some of the most diverse real estate in Ontario — from 1920s lakefront heritage homes in Old Oakville and Bronte, to massive 4,000–6,000 sq ft executive homes in Joshua Creek, River Oaks, and Palermo Village. Inspection pricing reflects this range.</p>
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Oakville Pricing by Property Type</h2>
       <ul class="list-disc pl-6 mb-4 space-y-2">
-        <li><strong>Condo / apartment:</strong> From $299</li>
-        <li><strong>Townhouse:</strong> From $399</li>
-        <li><strong>Detached under 2,500 sq ft:</strong> From $449</li>
-        <li><strong>Detached 2,500–4,000 sq ft:</strong> From $499–$549</li>
-        <li><strong>Luxury / estate over 4,000 sq ft:</strong> From $599+</li>
+        <li><strong>Condo / apartment:</strong> From $399</li>
+        <li><strong>Townhouse:</strong> From $450</li>
+        <li><strong>Detached under 2,500 sq ft:</strong> From $500</li>
+        <li><strong>Detached 2,500–4,000 sq ft:</strong> From $550–$600</li>
+        <li><strong>Luxury / estate over 4,000 sq ft:</strong> From $650+</li>
       </ul>
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">South Oakville Heritage Homes</h2>
@@ -3144,8 +3144,8 @@ export const blogPostsData: BlogPost[] = [
     slug: "home-inspection-cost-barrie",
     title: "Home Inspection Cost Barrie 2026 — What to Expect",
     metaTitle: "Home Inspection Cost Barrie 2026 | ASADS",
-    metaDescription: "Home inspection in Barrie from $299 to $499+. Simcoe County high-radon zone — testing strongly recommended. Certified inspectors, same-day report.",
-    excerpt: "Barrie home inspection costs from $299 to $499+. Simcoe County is a high-radon zone. Learn what inspectors find in Barrie's mix of lakefront cottages, 1990s builds, and new subdivisions.",
+    metaDescription: "Home inspection in Barrie from $450 to $499+. Simcoe County high-radon zone — testing strongly recommended. Certified inspectors, same-day report.",
+    excerpt: "Barrie home inspection costs from $450 to $550+. Simcoe County is a high-radon zone. Learn what inspectors find in Barrie's mix of lakefront cottages, 1990s builds, and new subdivisions.",
     category: "Pricing",
     author: "ASADS Team",
     date: "2026-03-27",
@@ -3154,14 +3154,14 @@ export const blogPostsData: BlogPost[] = [
     featured: false,
     content: `
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Home Inspection Cost in Barrie, Ontario</h2>
-      <p class="mb-4">A home inspection in Barrie costs between $299 and $499 for most residential properties. Barrie and Simcoe County are experiencing significant growth as remote-work migration has pushed buyers north from the GTA. The region's housing stock ranges from lakefront cottages on Lake Simcoe's shores, to 1990s–2000s subdivisions in Ardagh Bluffs and Painswick, to brand-new development in the city's expanding northwest.</p>
+      <p class="mb-4">A home inspection in Barrie costs between $399 and $550 for most residential properties. Barrie and Simcoe County are experiencing significant growth as remote-work migration has pushed buyers north from the GTA. The region's housing stock ranges from lakefront cottages on Lake Simcoe's shores, to 1990s–2000s subdivisions in Ardagh Bluffs and Painswick, to brand-new development in the city's expanding northwest.</p>
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Barrie Inspection Pricing by Property Type</h2>
       <ul class="list-disc pl-6 mb-4 space-y-2">
-        <li><strong>Condo / apartment:</strong> From $299</li>
-        <li><strong>Townhouse:</strong> From $349</li>
-        <li><strong>Detached under 2,000 sq ft:</strong> From $399</li>
-        <li><strong>Detached 2,000–3,500 sq ft:</strong> From $449</li>
+        <li><strong>Condo / apartment:</strong> From $399</li>
+        <li><strong>Townhouse:</strong> From $450</li>
+        <li><strong>Detached under 2,000 sq ft:</strong> From $450</li>
+        <li><strong>Detached 2,000–3,500 sq ft:</strong> From $500</li>
         <li><strong>Large detached or waterfront:</strong> From $499+</li>
       </ul>
 
@@ -3250,9 +3250,9 @@ export const blogPostsData: BlogPost[] = [
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">How Much Does a Home Inspection Cost in Waterloo?</h2>
       <p class="mb-4">Home inspection costs in Waterloo range from $299 for a small condo unit to $550+ for a large detached home. ASADS pricing:</p>
       <ul class="list-disc pl-6 mb-4 space-y-2">
-        <li>Condo inspection: From $299</li>
-        <li>Townhouse or semi-detached: From $349</li>
-        <li>Standard detached home: From $399</li>
+        <li>Condo inspection: From $399</li>
+        <li>Townhouse or semi-detached: From $450</li>
+        <li>Standard detached home: From $450</li>
         <li>Large or older home (2,500+ sq ft, pre-1980): From $479</li>
         <li>KITEC plumbing investigation add-on: Included in standard inspection</li>
         <li>Thermal imaging: From $199 add-on (recommended for Westmount and Beechwood era homes)</li>
@@ -3271,7 +3271,7 @@ export const blogPostsData: BlogPost[] = [
     slug: "condo-inspection-toronto-guide",
     title: "Condo Inspection Toronto: Complete Buyer's Guide (2026)",
     metaTitle: "Condo Inspection Toronto | Buyer's Guide 2026",
-    metaDescription: "Complete guide to condo inspections in Toronto. Fan coil units, status certificates, building era risks, and what to inspect before buying a Toronto condo. From $299.",
+    metaDescription: "Complete guide to condo inspections in Toronto. Fan coil units, status certificates, building era risks, and what to inspect before buying a Toronto condo. From $399.",
     excerpt: "Buying a Toronto condo without an inspection is one of the riskiest moves in real estate. Here's exactly what a certified condo inspector looks for — and why fan coil units matter more than you think.",
     category: "City Guides",
     author: "ASADS Team",
@@ -3283,7 +3283,7 @@ export const blogPostsData: BlogPost[] = [
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Should You Get a Condo Inspection in Toronto?</h2>
       <p class="mb-4">In Toronto's competitive condo market, it's tempting to waive your inspection condition to strengthen an offer. But skipping a condo inspection is one of the highest-risk decisions a Toronto buyer can make — and here's why: the defects that matter most in a Toronto condo are completely invisible without a trained inspector.</p>
       <p class="mb-4">Fan coil unit failures. Balcony membrane delamination. Window seal failures letting in moisture. Inadequate reserve funds sitting behind a slick status certificate. None of these show up on a showing. All of them can cost you $5,000 to $50,000 after closing.</p>
-      <p class="mb-4">A Toronto condo inspection from ASADS costs from $299 and takes 1.5–2.5 hours. For a $600,000+ purchase, it's an essential due diligence step.</p>
+      <p class="mb-4">A Toronto condo inspection from ASADS costs from $399 and takes 1.5–2.5 hours. For a $600,000+ purchase, it's an essential due diligence step.</p>
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">The Fan Coil Unit: Toronto's #1 Condo Inspection Finding</h2>
       <p class="mb-4">The fan coil unit — the in-suite HVAC system used in the vast majority of Toronto high-rise condos — is the single most important mechanical component your inspector will assess. Unlike a furnace in a detached home, the fan coil is entirely your financial responsibility after closing, even though it serves the building's central chilled/hot water loop.</p>
@@ -3351,10 +3351,10 @@ export const blogPostsData: BlogPost[] = [
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">How Much Does a Condo Inspection Cost in Toronto?</h2>
       <p class="mb-4">Toronto condo inspection pricing with ASADS:</p>
       <ul class="list-disc pl-6 mb-4 space-y-2">
-        <li>Studio / bachelor unit: From $299</li>
-        <li>1-bedroom or 1+den: From $299–$329</li>
-        <li>2-bedroom unit: From $349</li>
-        <li>3-bedroom or penthouse: From $399</li>
+        <li>Studio / bachelor unit: From $399</li>
+        <li>1-bedroom or 1+den: From $399</li>
+        <li>2-bedroom unit: From $399</li>
+        <li>3-bedroom or penthouse: From $450</li>
         <li>Townhouse condo: From $399 (treated as ground-level unit)</li>
         <li>Thermal imaging add-on: From $199 (identifies hidden moisture behind walls and ceiling)</li>
         <li>Mold air sampling add-on: $150 per air sample (recommended in 1980s–1990s buildings)</li>
@@ -3530,11 +3530,11 @@ export const blogPostsData: BlogPost[] = [
       <table class="w-full border-collapse border border-gray-300 mb-6">
         <thead><tr class="bg-gray-100"><th class="border border-gray-300 p-3 text-left">Property Type</th><th class="border border-gray-300 p-3 text-left">Price</th></tr></thead>
         <tbody>
-          <tr><td class="border border-gray-300 p-3">Condo unit (new construction)</td><td class="border border-gray-300 p-3">From $299</td></tr>
-          <tr><td class="border border-gray-300 p-3">Townhouse or stacked townhouse</td><td class="border border-gray-300 p-3">From $399</td></tr>
-          <tr><td class="border border-gray-300 p-3">Semi-detached or link home</td><td class="border border-gray-300 p-3">From $449</td></tr>
-          <tr><td class="border border-gray-300 p-3">Detached home (up to 2,500 sq ft)</td><td class="border border-gray-300 p-3">From $499</td></tr>
-          <tr><td class="border border-gray-300 p-3">Detached home (2,500–4,000 sq ft)</td><td class="border border-gray-300 p-3">From $549</td></tr>
+          <tr><td class="border border-gray-300 p-3">Condo unit (new construction)</td><td class="border border-gray-300 p-3">From $399</td></tr>
+          <tr><td class="border border-gray-300 p-3">Townhouse or stacked townhouse</td><td class="border border-gray-300 p-3">From $450</td></tr>
+          <tr><td class="border border-gray-300 p-3">Semi-detached or link home</td><td class="border border-gray-300 p-3">From $500</td></tr>
+          <tr><td class="border border-gray-300 p-3">Detached home (up to 2,500 sq ft)</td><td class="border border-gray-300 p-3">From $550</td></tr>
+          <tr><td class="border border-gray-300 p-3">Detached home (2,500–4,000 sq ft)</td><td class="border border-gray-300 p-3">From $600</td></tr>
           <tr><td class="border border-gray-300 p-3">Thermal imaging add-on</td><td class="border border-gray-300 p-3">From $199</td></tr>
         </tbody>
       </table>
@@ -3592,11 +3592,11 @@ export const blogPostsData: BlogPost[] = [
       <table class="w-full border-collapse border border-gray-300 mb-6">
         <thead><tr class="bg-gray-100"><th class="border border-gray-300 p-3 text-left">Property Type</th><th class="border border-gray-300 p-3 text-left">Price</th></tr></thead>
         <tbody>
-          <tr><td class="border border-gray-300 p-3">Condo / apartment unit</td><td class="border border-gray-300 p-3">From $299</td></tr>
-          <tr><td class="border border-gray-300 p-3">Townhouse or semi-detached</td><td class="border border-gray-300 p-3">From $399</td></tr>
-          <tr><td class="border border-gray-300 p-3">Detached (up to 2,000 sq ft)</td><td class="border border-gray-300 p-3">From $449</td></tr>
-          <tr><td class="border border-gray-300 p-3">Detached (2,000–3,000 sq ft)</td><td class="border border-gray-300 p-3">From $499</td></tr>
-          <tr><td class="border border-gray-300 p-3">Larger homes / estates</td><td class="border border-gray-300 p-3">From $549+</td></tr>
+          <tr><td class="border border-gray-300 p-3">Condo / apartment unit</td><td class="border border-gray-300 p-3">From $399</td></tr>
+          <tr><td class="border border-gray-300 p-3">Townhouse or semi-detached</td><td class="border border-gray-300 p-3">From $450</td></tr>
+          <tr><td class="border border-gray-300 p-3">Detached (up to 2,000 sq ft)</td><td class="border border-gray-300 p-3">From $500</td></tr>
+          <tr><td class="border border-gray-300 p-3">Detached (2,000–3,000 sq ft)</td><td class="border border-gray-300 p-3">From $550</td></tr>
+          <tr><td class="border border-gray-300 p-3">Larger homes / estates</td><td class="border border-gray-300 p-3">From $600+</td></tr>
           <tr><td class="border border-gray-300 p-3">Sewer scope add-on</td><td class="border border-gray-300 p-3">From $299</td></tr>
         </tbody>
       </table>
@@ -3662,10 +3662,10 @@ export const blogPostsData: BlogPost[] = [
       <table class="w-full border-collapse border border-gray-300 mb-6">
         <thead><tr class="bg-gray-100"><th class="border border-gray-300 p-3 text-left">Property Type</th><th class="border border-gray-300 p-3 text-left">Price</th></tr></thead>
         <tbody>
-          <tr><td class="border border-gray-300 p-3">Condo / apartment unit</td><td class="border border-gray-300 p-3">From $299</td></tr>
-          <tr><td class="border border-gray-300 p-3">Semi-detached or townhouse</td><td class="border border-gray-300 p-3">From $399</td></tr>
-          <tr><td class="border border-gray-300 p-3">Detached bungalow or two-storey</td><td class="border border-gray-300 p-3">From $449</td></tr>
-          <tr><td class="border border-gray-300 p-3">Larger detached (2,500+ sq ft)</td><td class="border border-gray-300 p-3">From $499</td></tr>
+          <tr><td class="border border-gray-300 p-3">Condo / apartment unit</td><td class="border border-gray-300 p-3">From $399</td></tr>
+          <tr><td class="border border-gray-300 p-3">Semi-detached or townhouse</td><td class="border border-gray-300 p-3">From $450</td></tr>
+          <tr><td class="border border-gray-300 p-3">Detached bungalow or two-storey</td><td class="border border-gray-300 p-3">From $500</td></tr>
+          <tr><td class="border border-gray-300 p-3">Larger detached (2,500+ sq ft)</td><td class="border border-gray-300 p-3">From $550</td></tr>
           <tr><td class="border border-gray-300 p-3">Sewer scope add-on (recommended)</td><td class="border border-gray-300 p-3">From $299</td></tr>
           <tr><td class="border border-gray-300 p-3">Aluminum wiring assessment</td><td class="border border-gray-300 p-3">Included in full inspection</td></tr>
         </tbody>
@@ -3820,14 +3820,14 @@ export const blogPostsData: BlogPost[] = [
     slug: "home-inspection-cost-ontario-2026",
     title: "Home Inspection Cost Ontario 2026: Full Price Breakdown",
     metaTitle: "Home Inspection Cost Ontario 2026 | ASADS",
-    metaDescription: "How much does a home inspection cost in Ontario? Full 2026 price breakdown by home size, add-ons (mold, radon, asbestos), and what's included. Book from $399.",
+    metaDescription: "How much does a home inspection cost in Ontario? Full 2026 price breakdown by home size, add-ons (mold, radon, asbestos), and what's included. Book from $450.",
     category: "Home Inspection Tips",
     date: "2026-04-12",
     readTime: "7 min read",
     author: "ASADS Home Inspection",
-    excerpt: "Home inspection costs in Ontario range from $399 to $700+ depending on home size and add-on services. Here's the complete 2026 price breakdown.",
+    excerpt: "Home inspection costs in Ontario range from $450 to $700+ depending on home size and add-on services. Here's the complete 2026 price breakdown.",
     content: `
-      <p class="mb-4">Home inspection costs in Ontario in 2026 typically range from <strong>$399 to $700+</strong> for a standard single-family home, depending on size, age, and any add-on services. Understanding exactly what you're paying for — and what's included — helps you make a better decision when booking an inspector.</p>
+      <p class="mb-4">Home inspection costs in Ontario in 2026 typically range from <strong>$450 to $700+</strong> for a standard single-family home, depending on size, age, and any add-on services. Understanding exactly what you're paying for — and what's included — helps you make a better decision when booking an inspector.</p>
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Home Inspection Cost Ontario: By Home Size (2026)</h2>
       <p class="mb-4">The most common pricing factor is square footage. Larger homes take longer to inspect and therefore cost more. Here's what you can expect to pay in Ontario:</p>
@@ -3836,11 +3836,11 @@ export const blogPostsData: BlogPost[] = [
         <table class="w-full border-collapse text-sm">
           <thead><tr class="bg-gray-100"><th class="border border-gray-300 px-4 py-2 text-left">Home Size</th><th class="border border-gray-300 px-4 py-2 text-left">Typical Price Range (Ontario)</th><th class="border border-gray-300 px-4 py-2 text-left">Inspection Time</th></tr></thead>
           <tbody>
-            <tr><td class="border border-gray-300 px-4 py-2">Condo / Apartment</td><td class="border border-gray-300 px-4 py-2">$349 – $449</td><td class="border border-gray-300 px-4 py-2">1.5 – 2.5 hours</td></tr>
-            <tr class="bg-gray-50"><td class="border border-gray-300 px-4 py-2">Up to 1,500 sq ft</td><td class="border border-gray-300 px-4 py-2">$399 – $499</td><td class="border border-gray-300 px-4 py-2">2 – 3 hours</td></tr>
-            <tr><td class="border border-gray-300 px-4 py-2">1,500 – 2,500 sq ft</td><td class="border border-gray-300 px-4 py-2">$449 – $549</td><td class="border border-gray-300 px-4 py-2">2.5 – 3.5 hours</td></tr>
-            <tr class="bg-gray-50"><td class="border border-gray-300 px-4 py-2">2,500 – 3,500 sq ft</td><td class="border border-gray-300 px-4 py-2">$499 – $599</td><td class="border border-gray-300 px-4 py-2">3 – 4 hours</td></tr>
-            <tr><td class="border border-gray-300 px-4 py-2">3,500 sq ft+</td><td class="border border-gray-300 px-4 py-2">$599 – $750+</td><td class="border border-gray-300 px-4 py-2">4+ hours</td></tr>
+            <tr><td class="border border-gray-300 px-4 py-2">Condo / Apartment</td><td class="border border-gray-300 px-4 py-2">$399 – $500</td><td class="border border-gray-300 px-4 py-2">1.5 – 2.5 hours</td></tr>
+            <tr class="bg-gray-50"><td class="border border-gray-300 px-4 py-2">Up to 1,500 sq ft</td><td class="border border-gray-300 px-4 py-2">$450 – $550</td><td class="border border-gray-300 px-4 py-2">2 – 3 hours</td></tr>
+            <tr><td class="border border-gray-300 px-4 py-2">1,500 – 2,500 sq ft</td><td class="border border-gray-300 px-4 py-2">$500 – $600</td><td class="border border-gray-300 px-4 py-2">2.5 – 3.5 hours</td></tr>
+            <tr class="bg-gray-50"><td class="border border-gray-300 px-4 py-2">2,500 – 3,500 sq ft</td><td class="border border-gray-300 px-4 py-2">$550 – $650</td><td class="border border-gray-300 px-4 py-2">3 – 4 hours</td></tr>
+            <tr><td class="border border-gray-300 px-4 py-2">3,500 sq ft+</td><td class="border border-gray-300 px-4 py-2">$650 – $750+</td><td class="border border-gray-300 px-4 py-2">4+ hours</td></tr>
             <tr class="bg-gray-50"><td class="border border-gray-300 px-4 py-2">Commercial Property</td><td class="border border-gray-300 px-4 py-2">$799 – $1,500+</td><td class="border border-gray-300 px-4 py-2">4 – 8 hours</td></tr>
           </tbody>
         </table>
@@ -3894,7 +3894,7 @@ export const blogPostsData: BlogPost[] = [
       <p class="mb-4">The cost of a missed deficiency — a failed heat exchanger, undisclosed water damage, or faulty electrical — can easily exceed $5,000–$30,000. The difference between a $350 and a $499 inspection is $149. The difference in thoroughness and liability protection is significant.</p>
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Is a Home Inspection Worth the Cost?</h2>
-      <p class="mb-4">For most Ontario home buyers, a home inspection is one of the highest-ROI expenditures in the entire transaction. A $499 inspection that identifies a $15,000 roof replacement need, a cracked heat exchanger ($3,000–$6,000), or active basement water infiltration gives buyers either the ability to negotiate a price reduction or the information to walk away from a bad purchase.</p>
+      <p class="mb-4">For most Ontario home buyers, a home inspection is one of the highest-ROI expenditures in the entire transaction. A $550 inspection that identifies a $15,000 roof replacement need, a cracked heat exchanger ($3,000–$6,000), or active basement water infiltration gives buyers either the ability to negotiate a price reduction or the information to walk away from a bad purchase.</p>
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">How to Book a Home Inspection in Ontario</h2>
       <p class="mb-4">ASADS Home Inspection serves all 109 cities across Ontario. Book online or call <a href="tel:+16478019311" class="text-primary hover:underline">(647) 801-9311</a>. Same-day and next-day appointments available.</p>
@@ -3903,7 +3903,7 @@ export const blogPostsData: BlogPost[] = [
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Frequently Asked Questions: Home Inspection Costs Ontario</h2>
 
       <h3 class="font-heading text-xl font-semibold mt-6 mb-3">How much does a home inspection cost in Ontario?</h3>
-      <p class="mb-4">Home inspection costs in Ontario range from $399 to $700+ for a standard residential property, depending on home size. Condos start at $349. Commercial inspections start at $799. Add-on services like mold testing, asbestos testing, and radon testing are priced separately.</p>
+      <p class="mb-4">Home inspection costs in Ontario range from $450 to $700+ for a standard residential property, depending on home size. Condos start at $349. Commercial inspections start at $799. Add-on services like mold testing, asbestos testing, and radon testing are priced separately.</p>
 
       <h3 class="font-heading text-xl font-semibold mt-6 mb-3">What is included in a home inspection in Ontario?</h3>
       <p class="mb-4">A standard Ontario home inspection covers roof, exterior, foundation, attic, electrical, plumbing, HVAC, and all interior rooms. You receive a detailed written report with photos and repair recommendations. Environmental testing (mold, asbestos, radon) is a separate add-on service.</p>
@@ -6210,8 +6210,8 @@ export const blogPostsData: BlogPost[] = [
     slug: "home-inspection-cost-vaughan",
     title: "Home Inspection Cost in Vaughan, Ontario (2026 Prices)",
     metaTitle: "Home Inspection Cost Vaughan 2026 | ASADS",
-    metaDescription: "Home inspection prices in Vaughan: condos from $399, semis from $399, detached from $449. Same-day reports, thermal imaging included. Book ASADS online.",
-    excerpt: "Home inspection costs in Vaughan range from $399 for condos to $449–$549+ for larger detached homes. Here's exactly what's included and how to book.",
+    metaDescription: "Home inspection prices in Vaughan: condos from $399, semis from $450, detached from $449. Same-day reports, thermal imaging included. Book ASADS online.",
+    excerpt: "Home inspection costs in Vaughan range from $399 for condos to $500–$600+ for larger detached homes. Here's exactly what's included and how to book.",
     category: "Pricing",
     author: "ASADS Team",
     date: "2026-04-13",
@@ -6220,15 +6220,15 @@ export const blogPostsData: BlogPost[] = [
     featured: false,
     content: `
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">How Much Does a Home Inspection Cost in Vaughan?</h2>
-      <p class="mb-4">Home inspection costs in Vaughan, Ontario typically range from <strong>$299 to $549+</strong> for a standard residential inspection in 2026. Pricing depends primarily on property type and square footage.</p>
+      <p class="mb-4">Home inspection costs in Vaughan, Ontario typically range from <strong>$399 to $600+</strong> for a standard residential inspection in 2026. Pricing depends primarily on property type and square footage.</p>
 
       <h3 class="font-heading text-xl font-semibold mt-6 mb-3">ASADS Home Inspection Prices in Vaughan</h3>
       <ul class="list-disc pl-6 mb-4 space-y-2">
-        <li><strong>Condo/Stacked Townhouse:</strong> From $299 — covers unit interior, HVAC, electrical, plumbing</li>
-        <li><strong>Semi-Detached/Townhouse (under 2,000 sq ft):</strong> From $399</li>
-        <li><strong>Detached Home (under 2,500 sq ft):</strong> From $449</li>
-        <li><strong>Larger Detached / Century Home (2,500–3,500 sq ft):</strong> From $499</li>
-        <li><strong>Executive / Luxury Home (3,500+ sq ft):</strong> From $549+</li>
+        <li><strong>Condo/Stacked Townhouse:</strong> From $399 — covers unit interior, HVAC, electrical, plumbing</li>
+        <li><strong>Semi-Detached/Townhouse (under 2,000 sq ft):</strong> From $450</li>
+        <li><strong>Detached Home (under 2,500 sq ft):</strong> From $500</li>
+        <li><strong>Larger Detached / Century Home (2,500–3,500 sq ft):</strong> From $550</li>
+        <li><strong>Executive / Luxury Home (3,500+ sq ft):</strong> From $600+</li>
       </ul>
       <p class="mb-4">All ASADS inspections include thermal imaging (infrared scan), a same-day digital report with photographs, and post-inspection follow-up. We never charge extra for thermal imaging.</p>
 
@@ -6264,9 +6264,9 @@ export const blogPostsData: BlogPost[] = [
     id: 98,
     slug: "home-inspection-cost-guelph",
     title: "Home Inspection Cost in Guelph, Ontario (2026 Prices)",
-    metaTitle: "Home Inspection Cost Guelph 2026 | From $399 | ASADS",
-    metaDescription: "Home inspection prices in Guelph: from $399 for standard homes. Thermal imaging included. Same-day report. InterNACHI, OAHI and CAHPI Standards of Practice. Book ASADS online today.",
-    excerpt: "Home inspection costs in Guelph range from $399 for standard detached homes to $499+ for larger properties. Thermal imaging and same-day reports always included.",
+    metaTitle: "Home Inspection Cost Guelph 2026 | From $450 | ASADS",
+    metaDescription: "Home inspection prices in Guelph: from $450 for standard homes. Thermal imaging included. Same-day report. InterNACHI, OAHI and CAHPI Standards of Practice. Book ASADS online today.",
+    excerpt: "Home inspection costs in Guelph range from $450 for standard detached homes to $550+ for larger properties. Thermal imaging and same-day reports always included.",
     category: "Pricing",
     author: "ASADS Team",
     date: "2026-04-13",
@@ -6275,14 +6275,14 @@ export const blogPostsData: BlogPost[] = [
     featured: false,
     content: `
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">How Much Does a Home Inspection Cost in Guelph?</h2>
-      <p class="mb-4">Home inspections in Guelph, Ontario cost between <strong>$399 and $549+</strong> for most standard residential properties in 2026. Guelph's housing mix of century homes, mid-century ranchers, and newer subdivision housing means inspection complexity varies significantly by age and property type.</p>
+      <p class="mb-4">Home inspections in Guelph, Ontario cost between <strong>$450 and $600+</strong> for most standard residential properties in 2026. Guelph's housing mix of century homes, mid-century ranchers, and newer subdivision housing means inspection complexity varies significantly by age and property type.</p>
 
       <h3 class="font-heading text-xl font-semibold mt-6 mb-3">ASADS Home Inspection Prices in Guelph</h3>
       <ul class="list-disc pl-6 mb-4 space-y-2">
-        <li><strong>Condo/Townhouse:</strong> From $299</li>
-        <li><strong>Semi-Detached / Row House:</strong> From $399</li>
-        <li><strong>Standard Detached (under 2,500 sq ft):</strong> From $449</li>
-        <li><strong>Older/Larger Detached (2,500+ sq ft or pre-1970):</strong> From $499–$549+</li>
+        <li><strong>Condo/Townhouse:</strong> From $399</li>
+        <li><strong>Semi-Detached / Row House:</strong> From $450</li>
+        <li><strong>Standard Detached (under 2,500 sq ft):</strong> From $500</li>
+        <li><strong>Older/Larger Detached (2,500+ sq ft or pre-1970):</strong> From $550–$600+</li>
       </ul>
       <p class="mb-4">Thermal imaging is included on every ASADS inspection. We provide a same-day digital report with photographs and findings categorized by priority.</p>
 
@@ -6335,7 +6335,7 @@ export const blogPostsData: BlogPost[] = [
     content: `
       <div class="bg-primary/10 border-l-4 border-primary p-4 mb-6 rounded-r-lg">
         <p class="font-semibold mb-1">Condo & Home Inspections Ontario — ASADS Home Inspection</p>
-        <p class="text-sm text-gray-700">ASADS Home Inspection performs both condo inspections (from $399) and full pre-purchase home inspections (from $499) across Ontario — with thermal imaging included at no extra charge on every inspection. InterNACHI, OAHI and CAHPI Standards of Practice. Same-day digital reports. Serving Toronto, Mississauga, Hamilton, Kitchener-Waterloo, and 100+ Ontario cities. Call <a href="tel:+16478019311" class="text-primary font-medium">(647) 801-9311</a> or <a href="/booking" class="text-primary font-medium">book online at asads.ca</a>.</p>
+        <p class="text-sm text-gray-700">ASADS Home Inspection performs both condo inspections (from $399) and full pre-purchase home inspections (from $550) across Ontario — with thermal imaging included at no extra charge on every inspection. InterNACHI, OAHI and CAHPI Standards of Practice. Same-day digital reports. Serving Toronto, Mississauga, Hamilton, Kitchener-Waterloo, and 100+ Ontario cities. Call <a href="tel:+16478019311" class="text-primary font-medium">(647) 801-9311</a> or <a href="/booking" class="text-primary font-medium">book online at asads.ca</a>.</p>
       </div>
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">The Core Difference: What You Own vs. What the Corporation Owns</h2>
       <p class="mb-4">The fundamental difference between a condo inspection and a house inspection in Ontario comes down to ownership boundaries. In a condominium, you own your unit — typically the space from drywall-to-drywall — while the condominium corporation owns and is responsible for the building's common elements: roof, exterior walls, foundation, elevators, parking structure, shared mechanical rooms, and common area HVAC.</p>
@@ -6369,8 +6369,8 @@ export const blogPostsData: BlogPost[] = [
       <ul class="list-disc pl-6 mb-4 space-y-2">
         <li><strong>Condo inspection duration:</strong> 1–2 hours for a typical unit</li>
         <li><strong>House inspection duration:</strong> 2.5–4 hours for a standard detached home</li>
-        <li><strong>Condo inspection cost:</strong> From $299 with ASADS</li>
-        <li><strong>House inspection cost:</strong> From $399–$549 depending on size with ASADS</li>
+        <li><strong>Condo inspection cost:</strong> From $399 with ASADS</li>
+        <li><strong>House inspection cost:</strong> From $450–$600 depending on size with ASADS</li>
       </ul>
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">What About Townhouses?</h2>
@@ -6671,9 +6671,9 @@ export const blogPostsData: BlogPost[] = [
     id: 103,
     slug: "home-inspection-cost-ajax",
     title: "Home Inspection Cost in Ajax, Ontario (2026 Prices)",
-    metaTitle: "Home Inspection Cost Ajax 2026 | From $399 | ASADS",
-    metaDescription: "Home inspection prices in Ajax, Ontario: from $399 for standard detached homes. Same-day report, thermal imaging included. InterNACHI, OAHI and CAHPI Standards of Practice. Book online.",
-    excerpt: "Home inspection costs in Ajax range from $399 for condos to $449–$549 for detached homes. Thermal imaging and same-day digital reports always included with ASADS.",
+    metaTitle: "Home Inspection Cost Ajax 2026 | From $450 | ASADS",
+    metaDescription: "Home inspection prices in Ajax, Ontario: from $450 for standard detached homes. Same-day report, thermal imaging included. InterNACHI, OAHI and CAHPI Standards of Practice. Book online.",
+    excerpt: "Home inspection costs in Ajax range from $399 for condos to $500–$549 for detached homes. Thermal imaging and same-day digital reports always included with ASADS.",
     category: "Pricing",
     author: "ASADS Team",
     date: "2026-04-13",
@@ -6682,14 +6682,14 @@ export const blogPostsData: BlogPost[] = [
     featured: false,
     content: `
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Home Inspection Prices in Ajax, Ontario (2026)</h2>
-      <p class="mb-4">A home inspection in Ajax, Ontario costs between <strong>$299 and $549+</strong> in 2026, depending on property type and size. Ajax's housing mix includes post-1980 subdivisions, lakefront properties, and some older stock near the historic downtown core.</p>
+      <p class="mb-4">A home inspection in Ajax, Ontario costs between <strong>$399 and $600+</strong> in 2026, depending on property type and size. Ajax's housing mix includes post-1980 subdivisions, lakefront properties, and some older stock near the historic downtown core.</p>
 
       <h3 class="font-heading text-xl font-semibold mt-6 mb-3">ASADS Home Inspection Prices in Ajax</h3>
       <ul class="list-disc pl-6 mb-4 space-y-2">
-        <li><strong>Condo / Stacked Townhouse:</strong> From $299</li>
-        <li><strong>Semi-Detached / Townhouse:</strong> From $399</li>
-        <li><strong>Standard Detached (under 2,500 sq ft):</strong> From $449</li>
-        <li><strong>Larger Detached / Older Home:</strong> From $499–$549+</li>
+        <li><strong>Condo / Stacked Townhouse:</strong> From $399</li>
+        <li><strong>Semi-Detached / Townhouse:</strong> From $450</li>
+        <li><strong>Standard Detached (under 2,500 sq ft):</strong> From $500</li>
+        <li><strong>Larger Detached / Older Home:</strong> From $550–$600+</li>
       </ul>
       <p class="mb-4">All ASADS inspections include thermal imaging (infrared scan), same-day digital report delivery, and post-inspection follow-up support. No hidden fees — thermal imaging is included at no extra charge.</p>
 
@@ -6725,9 +6725,9 @@ export const blogPostsData: BlogPost[] = [
     id: 104,
     slug: "home-inspection-cost-whitby",
     title: "Home Inspection Cost in Whitby, Ontario (2026 Prices)",
-    metaTitle: "Home Inspection Cost Whitby 2026 | From $399 | ASADS",
-    metaDescription: "Home inspection prices in Whitby, Ontario 2026: from $399 for detached homes. Thermal imaging included, same-day digital report. Book ASADS online today.",
-    excerpt: "Home inspection costs in Whitby range from $399 for condos to $449–$549 for larger homes. ASADS serves all of Whitby with thermal imaging and same-day reports.",
+    metaTitle: "Home Inspection Cost Whitby 2026 | From $450 | ASADS",
+    metaDescription: "Home inspection prices in Whitby, Ontario 2026: from $450 for detached homes. Thermal imaging included, same-day digital report. Book ASADS online today.",
+    excerpt: "Home inspection costs in Whitby range from $399 for condos to $500–$600 for larger homes. ASADS serves all of Whitby with thermal imaging and same-day reports.",
     category: "Pricing",
     author: "ASADS Team",
     date: "2026-04-13",
@@ -6736,15 +6736,15 @@ export const blogPostsData: BlogPost[] = [
     featured: false,
     content: `
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Home Inspection Cost in Whitby, Ontario</h2>
-      <p class="mb-4">In 2026, a home inspection in Whitby, Ontario typically costs <strong>$299 to $549+</strong> depending on the property type and square footage. Whitby's housing market is predominantly detached subdivision homes, with a growing condo and townhouse sector along major corridors and near the GO station.</p>
+      <p class="mb-4">In 2026, a home inspection in Whitby, Ontario typically costs <strong>$399 to $600+</strong> depending on the property type and square footage. Whitby's housing market is predominantly detached subdivision homes, with a growing condo and townhouse sector along major corridors and near the GO station.</p>
 
       <h3 class="font-heading text-xl font-semibold mt-6 mb-3">ASADS Pricing for Whitby Inspections</h3>
       <ul class="list-disc pl-6 mb-4 space-y-2">
-        <li><strong>Condo / Stacked Townhouse:</strong> From $299</li>
-        <li><strong>Townhouse / Semi-Detached:</strong> From $399</li>
-        <li><strong>Standard Detached (under 2,500 sq ft):</strong> From $449</li>
-        <li><strong>Larger Detached (2,500–3,500 sq ft):</strong> From $499</li>
-        <li><strong>Executive Home (3,500+ sq ft):</strong> From $549+</li>
+        <li><strong>Condo / Stacked Townhouse:</strong> From $399</li>
+        <li><strong>Townhouse / Semi-Detached:</strong> From $450</li>
+        <li><strong>Standard Detached (under 2,500 sq ft):</strong> From $500</li>
+        <li><strong>Larger Detached (2,500–3,500 sq ft):</strong> From $550</li>
+        <li><strong>Executive Home (3,500+ sq ft):</strong> From $600+</li>
       </ul>
       <p class="mb-4">Thermal imaging is included on every ASADS inspection. Same-day digital report with photographs. No surprise fees.</p>
 
@@ -6767,8 +6767,8 @@ export const blogPostsData: BlogPost[] = [
     slug: "home-inspection-cost-newmarket",
     title: "Home Inspection Cost in Newmarket, Ontario (2026 Prices)",
     metaTitle: "Home Inspection Cost Newmarket 2026 | ASADS",
-    metaDescription: "Home inspection prices in Newmarket: from $399 for standard homes. Thermal imaging included. Same-day report. Inspections follow InterNACHI, OAHI and CAHPI Standards of Practice. Book online.",
-    excerpt: "Home inspection costs in Newmarket range from $399 for condos to $449–$549+ for larger detached homes. ASADS serves all of Newmarket and York Region.",
+    metaDescription: "Home inspection prices in Newmarket: from $450 for standard homes. Thermal imaging included. Same-day report. Inspections follow InterNACHI, OAHI and CAHPI Standards of Practice. Book online.",
+    excerpt: "Home inspection costs in Newmarket range from $399 for condos to $500–$600+ for larger detached homes. ASADS serves all of Newmarket and York Region.",
     category: "Pricing",
     author: "ASADS Team",
     date: "2026-04-13",
@@ -6777,14 +6777,14 @@ export const blogPostsData: BlogPost[] = [
     featured: false,
     content: `
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Home Inspection Prices in Newmarket, Ontario</h2>
-      <p class="mb-4">Home inspection costs in Newmarket range from <strong>$299 to $549+</strong> in 2026. Newmarket's housing stock includes mature 1960s–1990s detached homes in established neighbourhoods (Glenway, Woodland Hill, Gorham-College Manor), newer townhouse developments, and condominiums near the Yonge Street corridor.</p>
+      <p class="mb-4">Home inspection costs in Newmarket range from <strong>$399 to $600+</strong> in 2026. Newmarket's housing stock includes mature 1960s–1990s detached homes in established neighbourhoods (Glenway, Woodland Hill, Gorham-College Manor), newer townhouse developments, and condominiums near the Yonge Street corridor.</p>
 
       <h3 class="font-heading text-xl font-semibold mt-6 mb-3">ASADS Inspection Prices in Newmarket</h3>
       <ul class="list-disc pl-6 mb-4 space-y-2">
-        <li><strong>Condo / Stacked Town:</strong> From $299</li>
-        <li><strong>Semi / Townhouse:</strong> From $399</li>
-        <li><strong>Detached under 2,500 sq ft:</strong> From $449</li>
-        <li><strong>Larger Detached / Century Home:</strong> From $499–$549+</li>
+        <li><strong>Condo / Stacked Town:</strong> From $399</li>
+        <li><strong>Semi / Townhouse:</strong> From $450</li>
+        <li><strong>Detached under 2,500 sq ft:</strong> From $500</li>
+        <li><strong>Larger Detached / Century Home:</strong> From $550–$600+</li>
       </ul>
       <p class="mb-4">All inspections include thermal imaging and same-day digital report delivery.</p>
 
@@ -7160,7 +7160,7 @@ export const blogPostsData: BlogPost[] = [
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Home Inspection Costs Across Canada (2025–2026)</h2>
       <ul class="list-disc pl-6 mb-4 space-y-2">
-        <li><strong>Condo / stacked townhouse:</strong> $299–$399</li>
+        <li><strong>Condo / stacked townhouse:</strong> $399–$450</li>
         <li><strong>Semi-detached or row townhouse:</strong> $380–$480</li>
         <li><strong>Detached home under 2,500 sq ft:</strong> $430–$560</li>
         <li><strong>Larger or older detached (pre-1970, 3,000+ sq ft):</strong> $500–$750+</li>

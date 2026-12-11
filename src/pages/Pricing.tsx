@@ -11,11 +11,11 @@ const mainInspections = [
     title: "Pre-Purchase Inspection",
     description: "Complete home evaluation before buying — satisfaction guaranteed",
     prices: [
-      { size: "Condo/Apartment", price: "$349" },
-      { size: "Up to 1,500 sq ft", price: "$399" },
-      { size: "1,500 - 2,500 sq ft", price: "$449" },
-      { size: "2,500 - 3,500 sq ft", price: "$499" },
-      { size: "3,500+ sq ft", price: "$549+" },
+      { size: "Condo/Apartment", price: "$399" },
+      { size: "Up to 2,000 sq ft", price: "$450" },
+      { size: "2,000 - 2,500 sq ft", price: "$500" },
+      { size: "2,500 - 3,000 sq ft", price: "$550" },
+      { size: "3,000+ sq ft", price: "$600+" },
     ],
     features: [
       "Visual inspection of all accessible areas",
@@ -33,11 +33,11 @@ const mainInspections = [
     title: "Pre-Listing Inspection",
     description: "Sell your home with confidence",
     prices: [
-      { size: "Condo/Apartment", price: "$299" },
-      { size: "Up to 1,500 sq ft", price: "$349" },
-      { size: "1,500 - 2,500 sq ft", price: "$399" },
-      { size: "2,500 - 3,500 sq ft", price: "$449" },
-      { size: "3,500+ sq ft", price: "$499+" },
+      { size: "Condo/Apartment", price: "$399" },
+      { size: "Up to 2,000 sq ft", price: "$450" },
+      { size: "2,000 - 2,500 sq ft", price: "$500" },
+      { size: "2,500 - 3,000 sq ft", price: "$550" },
+      { size: "3,000+ sq ft", price: "$600+" },
     ],
     features: [
       "Identify issues before listing",
@@ -53,9 +53,9 @@ const mainInspections = [
     title: "New Construction Inspection",
     description: "Verify builder quality before closing",
     prices: [
-      { size: "Single inspection", price: "$399" },
-      { size: "Pre-drywall + Final", price: "$699" },
-      { size: "3-phase package", price: "$999" },
+      { size: "Pre-delivery inspection (PDI), ~2,000 sq ft", price: "$499" },
+      { size: "Larger new home (~3,200 sq ft)", price: "$549" },
+      { size: "All 3 Tarion inspections (PDI, 30-day, year-end)", price: "$1,199" },
     ],
     features: [
       "Foundation and framing check",
@@ -71,10 +71,8 @@ const mainInspections = [
     title: "Condo Inspection",
     description: "Specialized condo unit evaluations",
     prices: [
-      { size: "Studio/1 Bedroom", price: "$299" },
-      { size: "2 Bedroom", price: "$349" },
-      { size: "3+ Bedroom", price: "$399" },
-      { size: "Townhouse Condo", price: "$449" },
+      { size: "Condo apartment (any size)", price: "$399" },
+      { size: "Townhouse condo (up to 2,000 sq ft)", price: "$450" },
     ],
     features: [
       "Interior systems inspection",
@@ -205,23 +203,23 @@ export default function Pricing() {
   return (
     <Layout>
       <Helmet>
-        <title>Home Inspection Cost Ontario | Prices From $299 | ASADS</title>
+        <title>Home Inspection Cost Ontario | Condos $399, Homes $450 | ASADS</title>
         <meta
           name="description"
-          content="Compare home inspection prices in Ontario. Pre-purchase from $399, condos from $399. Infrared imaging + same-day report included. No hidden fees. Book online."
+          content="Compare home inspection prices in Ontario. Homes from $450, condos $399. Infrared imaging + same-day report included. No hidden fees. Book online."
         />
         <link rel="canonical" href="https://www.asads.ca/pricing" />
         <meta property="og:site_name" content="ASADS Home Inspection" />
         <meta property="og:type" content="website" />
         <meta property="og:title" content="How Much Does a Home Inspection Cost? Ontario | ASADS" />
-        <meta property="og:description" content="How much does a home inspection cost in Ontario? Pre-purchase from $399, condos from $399. No hidden fees. View all packages." />
+        <meta property="og:description" content="How much does a home inspection cost in Ontario? Homes from $450, condos $399. No hidden fees. View all packages." />
         <meta property="og:url" content="https://www.asads.ca/pricing" />
         <meta property="og:image" content="https://www.asads.ca/images/og-default.jpg" />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="630" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="How Much Does a Home Inspection Cost? Ontario | ASADS" />
-        <meta name="twitter:description" content="How much does a home inspection cost in Ontario? Pre-purchase from $399, condos from $399. No hidden fees. View all packages." />
+        <meta name="twitter:description" content="How much does a home inspection cost in Ontario? Homes from $450, condos $399. No hidden fees. View all packages." />
         <meta name="twitter:image" content="https://www.asads.ca/images/og-default.jpg" />
         <script type="application/ld+json">{JSON.stringify(pricingSchema)}</script>
         <script type="application/ld+json">{JSON.stringify(breadcrumbSchema)}</script>
@@ -241,13 +239,13 @@ export default function Pricing() {
             Home Inspection Cost in Ontario
           </h1>
           <p className="text-lg text-blue-100 mb-6 leading-relaxed">
-            Pre-purchase from $399. Condos from $399. All inspections include same-day digital reports with photos, severity ratings, and repair guidance. Thermal imaging included at no extra charge.
+            Homes from $450 (up to 2,000 sq ft). Condos $399. All inspections include same-day digital reports with photos, severity ratings, and repair guidance. Thermal imaging included at no extra charge.
           </p>
           <div className="flex flex-wrap justify-center gap-3 mb-8">
             {[
-              { label: "Pre-Purchase", price: "From $399" },
-              { label: "Condo", price: "From $299" },
-              { label: "New Construction", price: "From $399" },
+              { label: "Pre-Purchase", price: "From $450" },
+              { label: "Condo", price: "$399" },
+              { label: "New Construction", price: "From $499" },
               { label: "Thermal Imaging", price: "Included Free" },
             ].map((c) => (
               <div key={c.label} className="bg-white/10 border border-white/20 rounded-lg px-3 py-2 text-sm">
@@ -409,21 +407,21 @@ export default function Pricing() {
                 </thead>
                 <tbody className="divide-y divide-border">
                   {[
-                    { city: "Toronto", condo: "$299", town: "$349", det: "$399–$549", note: "Pre-war homes common — allow extra time" },
-                    { city: "Mississauga", condo: "$299", town: "$349", det: "$399–$499", note: "1970s–80s subdivision stock; crawl spaces common" },
-                    { city: "Brampton", condo: "$299", town: "$349", det: "$399–$499", note: "Mix of new builds and 1990s subdivisions" },
-                    { city: "Vaughan", condo: "$299", town: "$349", det: "$399–$549", note: "Newer builds + large executive homes" },
-                    { city: "Markham", condo: "$299", town: "$349", det: "$399–$549", note: "Many 2000s–2010s townhouse communities" },
-                    { city: "Richmond Hill", condo: "$299", town: "$349", det: "$399–$549", note: "Mix of older bungalows and newer builds" },
-                    { city: "Oakville", condo: "$299", town: "$399", det: "$449–$599+", note: "Larger luxury homes; more systems to inspect" },
-                    { city: "Burlington", condo: "$299", town: "$349", det: "$399–$549", note: "Older downtown core + newer north end builds" },
-                    { city: "Hamilton", condo: "$299", town: "$349", det: "$399–$499", note: "Victorian-era homes in lower city — detailed electrical" },
-                    { city: "Kitchener", condo: "$299", town: "$349", det: "$399–$499", note: "Suburban growth corridor; many new construction" },
-                    { city: "Waterloo", condo: "$299", town: "$349", det: "$399–$499", note: "University proximity; many investor-owned properties" },
-                    { city: "Cambridge", condo: "$299", town: "$349", det: "$399–$499", note: "Older industrial city; heritage homes require thorough review" },
-                    { city: "Barrie", condo: "$299", town: "$349", det: "$399–$499", note: "Cottage-country proximity; some seasonal properties" },
-                    { city: "Oshawa / Durham", condo: "$299", town: "$349", det: "$399–$499", note: "Post-war worker housing common in south Oshawa" },
-                    { city: "Other Ontario", condo: "$299", town: "$349", det: "$399–$549", note: "Travel surcharge may apply beyond 90 min from Cambridge" },
+                    { city: "Toronto", condo: "$399", town: "$450", det: "$450–$600+", note: "Pre-war homes common — allow extra time" },
+                    { city: "Mississauga", condo: "$399", town: "$450", det: "$450–$600+", note: "1970s–80s subdivision stock; crawl spaces common" },
+                    { city: "Brampton", condo: "$399", town: "$450", det: "$450–$600+", note: "Mix of new builds and 1990s subdivisions" },
+                    { city: "Vaughan", condo: "$399", town: "$450", det: "$450–$600+", note: "Newer builds + large executive homes" },
+                    { city: "Markham", condo: "$399", town: "$450", det: "$450–$600+", note: "Many 2000s–2010s townhouse communities" },
+                    { city: "Richmond Hill", condo: "$399", town: "$450", det: "$450–$600+", note: "Mix of older bungalows and newer builds" },
+                    { city: "Oakville", condo: "$399", town: "$450", det: "$450–$650+", note: "Larger luxury homes; more systems to inspect" },
+                    { city: "Burlington", condo: "$399", town: "$450", det: "$450–$600+", note: "Older downtown core + newer north end builds" },
+                    { city: "Hamilton", condo: "$399", town: "$450", det: "$450–$600+", note: "Victorian-era homes in lower city — detailed electrical" },
+                    { city: "Kitchener", condo: "$399", town: "$450", det: "$450–$600+", note: "Suburban growth corridor; many new construction" },
+                    { city: "Waterloo", condo: "$399", town: "$450", det: "$450–$600+", note: "University proximity; many investor-owned properties" },
+                    { city: "Cambridge", condo: "$399", town: "$450", det: "$450–$600+", note: "Older industrial city; heritage homes require thorough review" },
+                    { city: "Barrie", condo: "$399", town: "$450", det: "$450–$600+", note: "Cottage-country proximity; some seasonal properties" },
+                    { city: "Oshawa / Durham", condo: "$399", town: "$450", det: "$450–$600+", note: "Post-war worker housing common in south Oshawa" },
+                    { city: "Other Ontario", condo: "$399", town: "$450", det: "$450–$600+", note: "A travel fee may apply for distant locations" },
                   ].map((row, i) => (
                     <tr key={row.city} className={i % 2 === 0 ? "bg-background" : "bg-muted/40"}>
                       <td className="p-4 font-semibold text-foreground">{row.city}</td>
@@ -479,15 +477,15 @@ export default function Pricing() {
               {[
                 {
                   q: "How much does a home inspection cost in Ontario in 2026?",
-                  a: "In Ontario, a standard pre-purchase home inspection costs between $399 and $549 for most residential properties. Condos start from $299. Prices are based on size: condos and small homes (under 1,500 sq ft) start at $349–$399; larger detached homes (2,500–3,500 sq ft) run $499–$549. Commercial inspections are priced by quote."
+                  a: "In Ontario, a standard pre-purchase home inspection costs $450 for homes up to 2,000 sq ft, plus $50 for each extra 500 sq ft. Condos are $399. Prices are based on size: condos and small homes (under 1,500 sq ft) start at $349–$399; larger detached homes (2,500–3,500 sq ft) run $499–$549. Commercial inspections are priced by quote."
                 },
                 {
                   q: "Is a home inspection worth the cost in Ontario?",
-                  a: "Yes. A $399–$549 inspection routinely uncovers deficiencies that cost thousands to repair — aging electrical panels ($3,000–$8,000), roof replacement ($10,000–$25,000), or failing sewer laterals ($5,000–$20,000). Ontario buyers frequently negotiate credits 5–10x the inspection cost based on our findings."
+                  a: "Yes. A $450–$600 inspection routinely uncovers deficiencies that cost thousands to repair — aging electrical panels ($3,000–$8,000), roof replacement ($10,000–$25,000), or failing sewer laterals ($5,000–$20,000). Ontario buyers frequently negotiate credits 5–10x the inspection cost based on our findings."
                 },
                 {
                   q: "What is the cheapest home inspection in Ontario?",
-                  a: "Condo inspections start at $299 for a studio or 1-bedroom unit. For detached homes, base pricing starts at $399 for properties under 1,500 sq ft. Be cautious of very low quotes — inspectors below $250 for houses typically use abbreviated checklists and offer minimal liability protection."
+                  a: "Condo inspections are $399. For houses, the price is $450 for homes up to 2,000 sq ft, plus $50 for each extra 500 sq ft. Be cautious of very low quotes — inspectors below $250 for houses typically use abbreviated checklists and offer minimal liability protection."
                 },
                 {
                   q: "Do home inspection prices include a written report?",

@@ -31,9 +31,9 @@ import { locationData } from "@/data/locationData";
 const featuredLocations = locationData.map(loc => ({ name: loc.city, slug: loc.slug }));
 
 const title = "Pre-Listing Home Inspection";
-const metaTitle = "Pre-Listing Home Inspection Ontario | From $399 | ASADS";
-const metaDescription = "Certified pre-listing inspection Ontario from $399. Find defects before buyers do — firm offers, faster closing & same-day digital report. (647) 801-9311.";
-const price = "$399-$549+";
+const metaTitle = "Pre-Listing Home Inspection Ontario | From $450 | ASADS";
+const metaDescription = "Certified pre-listing inspection Ontario from $450. Find defects before buyers do — firm offers, faster closing & same-day digital report. (647) 801-9311.";
+const price = "$450-$600+";
 const duration = "2-4 Hours";
 
 const whatWeInspect = [
@@ -221,7 +221,7 @@ export default function PreListing() {
         title="Pre-Listing Home Inspection Ontario — Sell Faster & For More"
         subtitle="Don't let a buyer's inspector control your price. Our pre-listing inspection identifies deal-breakers early, allowing sellers to control the narrative and secure higher offers."
         priceCards={[
-          { label: "Pre-Listing Inspection", price: "From $399" },
+          { label: "Pre-Listing Inspection", price: "From $450" },
           { label: "Thermal Imaging", price: "Included" },
           { label: "Duration", price: duration },
         ]}
@@ -279,10 +279,10 @@ export default function PreListing() {
                     </thead>
                     <tbody>
                       {[
-                        { size: "Up to 1,500 sq ft", price: "$399" },
-                        { size: "1,500 – 2,500 sq ft", price: "$449" },
-                        { size: "2,500 – 3,500 sq ft", price: "$499" },
-                        { size: "3,500+ sq ft", price: "$549+" },
+                        { size: "Up to 1,500 sq ft", price: "$450" },
+                        { size: "1,500 – 2,500 sq ft", price: "$500" },
+                        { size: "2,500 – 3,500 sq ft", price: "$550" },
+                        { size: "3,500+ sq ft", price: "$600+" },
                       ].map((row, i) => (
                         <tr key={i} className={i % 2 === 0 ? "bg-background" : "bg-muted/30"}>
                           <td className="px-4 py-3 text-foreground">{row.size}</td>

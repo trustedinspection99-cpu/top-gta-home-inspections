@@ -177,10 +177,10 @@ const Index = () => {
       <Helmet>
         <link rel="canonical" href="https://www.asads.ca/" />
         <title>Home Inspector Ontario | Home Inspection | ASADS</title>
-        <meta name="description" content="Certified home inspection across Ontario from $399. Inspections follow InterNACHI, OAHI and CAHPI Standards of Practice, same-day digital reports, 106 cities. Radon, mold & asbestos. Book online 24/7." />
+        <meta name="description" content="Certified home inspection across Ontario from $450. Inspections follow InterNACHI, OAHI and CAHPI Standards of Practice, same-day digital reports, 106 cities. Radon, mold & asbestos. Book online 24/7." />
         {/* Open Graph */}
         <meta property="og:title" content="Home Inspection Ontario | Certified Inspector | ASADS" />
-        <meta property="og:description" content="Certified home inspection across Ontario from $399. InterNACHI, OAHI and CAHPI Standards of Practice, same-day reports, 106 cities. Radon, mold & asbestos. Book online 24/7." />
+        <meta property="og:description" content="Certified home inspection across Ontario from $450. InterNACHI, OAHI and CAHPI Standards of Practice, same-day reports, 106 cities. Radon, mold & asbestos. Book online 24/7." />
         <meta property="og:url" content={SITE_URL} />
         <meta property="og:type" content="website" />
         <meta property="og:locale" content="en_CA" />
@@ -194,7 +194,7 @@ const Index = () => {
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:site" content="@AsadsInspection" />
         <meta name="twitter:title" content="Home Inspection Ontario | Certified Inspector | ASADS" />
-        <meta name="twitter:description" content="Certified home inspection across Ontario from $399. InterNACHI, OAHI and CAHPI Standards of Practice, same-day reports, 106 cities. Radon, mold & asbestos. Book 24/7." />
+        <meta name="twitter:description" content="Certified home inspection across Ontario from $450. InterNACHI, OAHI and CAHPI Standards of Practice, same-day reports, 106 cities. Radon, mold & asbestos. Book 24/7." />
         <meta name="twitter:image" content={`${SITE_URL}/images/og-default.jpg`} />
         
         {/* Additional Meta Tags */}
@@ -248,9 +248,9 @@ const Index = () => {
               {/* Price callout */}
               <div className="flex flex-wrap gap-3 mb-7">
                 {[
-                  { label: "Pre-Purchase Inspection", price: "From $399", href: "/services/pre-purchase" },
-                  { label: "Pre-Listing Inspection", price: "From $399", href: "/services/pre-listing" },
-                  { label: "Condo Inspection", price: "From $299", href: "/services/condo" },
+                  { label: "Pre-Purchase Inspection", price: "From $450", href: "/services/pre-purchase" },
+                  { label: "Pre-Listing Inspection", price: "From $450", href: "/services/pre-listing" },
+                  { label: "Condo Inspection", price: "From $399", href: "/services/condo" },
                   { label: "New Construction / PDI", price: "From $449", href: "/services/new-construction" },
                 ].map(s => (
                   <a key={s.label} href={s.href} className="bg-white/10 border border-white/20 rounded-lg px-3 py-2 text-sm hover:bg-white/20 transition-colors">
@@ -327,9 +327,9 @@ const Index = () => {
                       className="w-full border border-gray-200 rounded-lg px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 bg-white"
                     >
                       <option value="">Select a service…</option>
-                      <option>Pre-Purchase Home Inspection — From $399</option>
-                      <option>Pre-Listing Inspection — From $399</option>
-                      <option>Condo Inspection — From $299</option>
+                      <option>Pre-Purchase Home Inspection — From $450</option>
+                      <option>Pre-Listing Inspection — From $450</option>
+                      <option>Condo Inspection — From $399</option>
                       <option>New Construction / PDI — From $449</option>
                       <option>Mold Inspection & Testing — From $450</option>
                       <option>Radon Testing — From $499</option>
@@ -690,7 +690,7 @@ const Index = () => {
             </div>
             <div className="grid md:grid-cols-2 gap-6">
               {[
-                { title: "InterNACHI, OAHI and CAHPI Standards of Practice", desc: "Carson Dunlop certified home inspector and InterNACHI member. Every inspection follows the InterNACHI, OAHI and CAHPI Standards of Practice." },
+                { title: "InterNACHI, OAHI and CAHPI Standards of Practice", desc: "Certified home inspector and InterNACHI member. Every inspection follows the InterNACHI, OAHI and CAHPI Standards of Practice." },
                 { title: "Intact Insurance Coverage", desc: "Full Intact and liability coverage protects you if something is missed or misidentified during the inspection." },
                 { title: "15+ Years in Ontario", desc: "Over a decade of inspecting Ontario homes means we know exactly what to look for in every property type and era." },
                 { title: "200+ Point Inspection", desc: "Comprehensive evaluation of every major system and component including structure, electrical, plumbing, HVAC, and envelope." },

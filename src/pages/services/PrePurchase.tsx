@@ -25,9 +25,9 @@
  const featuredLocations = locationData.map(loc => ({ name: loc.city, slug: loc.slug }));
 
  const title = "Pre-Purchase Home Inspection";
- const metaTitle = "Pre-Purchase Home Inspection Ontario | From $399 | ASADS";
- const metaDescription = "Certified pre-purchase home inspection Ontario from $399. 400-point checklist, thermal imaging, same-day digital report. GTA & Ontario — book today.";
- const price = "$399-$749";
+ const metaTitle = "Pre-Purchase Home Inspection Ontario | From $450 | ASADS";
+ const metaDescription = "Certified pre-purchase home inspection Ontario from $450. 400-point checklist, thermal imaging, same-day digital report. GTA & Ontario — book today.";
+ const price = "$450-$750";
  const duration = "2-4 Hours";
 
  const whatWeInspect = [
@@ -308,7 +308,7 @@
      "@type": "ProfessionalService",
      "name": "ASADS Home Inspection - Pre-Purchase Services",
      "image": `${SITE_URL}/images/services/pre-purchase-inspection.jpg`,
-     "priceRange": "$399-$749",
+     "priceRange": "$450-$749",
      "telephone": "+16478019311",
      "address": {
        "@type": "PostalAddress",
@@ -465,9 +465,9 @@
              <HeroBookingSection
         badge="ASADS Inspection Services · InterNACHI, OAHI and CAHPI Standards of Practice"
         title="Pre-Purchase Home Inspection Ontario"
-        subtitle="Know exactly what you're buying before you sign. Comprehensive pre-purchase home inspection — from $399, same-day digital reports."
+        subtitle="Know exactly what you're buying before you sign. Comprehensive pre-purchase home inspection — from $450, same-day digital reports."
         priceCards={[
-          { label: "Pre-Purchase Inspection", price: "From $399" },
+          { label: "Pre-Purchase Inspection", price: "From $450" },
           { label: "Same-Day", price: "Digital Report" },
           { label: "Duration", price: duration },
         ]}
@@ -711,10 +711,10 @@
                      </thead>
                      <tbody>
                        {[
-                         { size: "Up to 1,500 sq ft", price: "$399" },
-                         { size: "1,500 – 2,500 sq ft", price: "$449" },
-                         { size: "2,500 – 3,500 sq ft", price: "$499" },
-                         { size: "3,500+ sq ft", price: "$549+" },
+                         { size: "Up to 1,500 sq ft", price: "$450" },
+                         { size: "1,500 – 2,500 sq ft", price: "$500" },
+                         { size: "2,500 – 3,500 sq ft", price: "$550" },
+                         { size: "3,500+ sq ft", price: "$600+" },
                        ].map((row, i) => (
                          <tr key={i} className={i % 2 === 0 ? "bg-background" : "bg-muted/30"}>
                            <td className="px-4 py-3 text-foreground">{row.size}</td>

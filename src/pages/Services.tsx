@@ -42,7 +42,7 @@ const mainServices = [
     description: "The most important step before buying. We assess 400+ points — foundation to roof — so you know exactly what you're buying before you sign.",
     href: "/services/pre-purchase",
     features: ["400+ point checklist", "Same-day digital report", "Thermal imaging option", "Negotiation-ready findings"],
-    price: "From $399",
+    price: "From $450",
     popular: true,
   },
   {
@@ -51,7 +51,7 @@ const mainServices = [
     description: "Sell faster and for more. Find issues before buyers do, price confidently, and attract firm unconditional offers.",
     href: "/services/pre-listing",
     features: ["Identify deal-breakers early", "SPIS disclosure data", "Thermal imaging included", "Marketing-ready report"],
-    price: "From $399",
+    price: "From $450",
     popular: false,
   },
   {
@@ -92,10 +92,10 @@ const specialtyServices = [
   { icon: FlaskConical,  title: "Lead Paint Testing",    description: "Paint samples analyzed by an accredited lab. Essential for pre-1980 homes, renovations, and child safety.",                    href: "/services/lead-paint-testing",  price: "From $199", duration: "Lab 5–7 days" },
   { icon: Waves,         title: "Well Water Testing",    description: "MOH-certified test for E.coli, bacteria, nitrates & arsenic. Private wells, cottages & rural Ontario.",          href: "/services/well-water-testing",  price: "From $199", duration: "Lab 5–7 days" },
   { icon: Package,       title: "PDI Inspection",         description: "Independent pre-delivery inspection before Tarion closing. We catch builder deficiencies before you take possession.",                href: "/services/pdi-inspection",      price: "From $349", duration: "2–3 hrs" },
-  { icon: Zap,           title: "Same-Day Inspection",    description: "Need an inspection today? Call before noon — inspector arrives same day. No rush surcharge. 106 Ontario cities, 7 days a week.",            href: "/services/same-day-home-inspection", price: "From $299", duration: "Same day" },
+  { icon: Zap,           title: "Same-Day Inspection",    description: "Need an inspection today? Call before noon — inspector arrives same day. No rush surcharge. 106 Ontario cities, 7 days a week.",            href: "/services/same-day-home-inspection", price: "From $450", duration: "Same day" },
   { icon: ShieldCheck,   title: "Forensic Renovation Inspection", description: "Protect your renovation from contractor fraud. Licence verification, OBC compliance at every stage, and forensic-grade reports admissible in court.", href: "/services/contractor-oversight",     price: "From $249/Visit", duration: "Per visit" },
   { icon: Bug,           title: "Termite & WDI Inspection", description: "Certified wood-destroying insect inspection. Termites, carpenter ants, wood-boring beetles — all documented in a same-day written report. No pest control affiliation.", href: "/services/termite-inspection", price: "From $199", duration: "1–2 hrs" },
-  { icon: Shield,        title: "Insurance Home Inspection", description: "Insurer requiring a report before issuing or renewing coverage? ASADS provides insurance-compliant inspections for older Ontario homes. Same-day report.", href: "/services/insurance-inspection", price: "From $399", duration: "2–3 hrs" },
+  { icon: Shield,        title: "Insurance Home Inspection", description: "Insurer requiring a report before issuing or renewing coverage? ASADS provides insurance-compliant inspections for older Ontario homes. Same-day report.", href: "/services/insurance-inspection", price: "From $450", duration: "2–3 hrs" },
 ];
 
 const trustItems = [
@@ -194,7 +194,7 @@ const faqSchema = {
     { "@type": "Question", "name": "Do I need a home inspection if the house is brand new?", "acceptedAnswer": { "@type": "Answer", "text": "Yes — new construction inspections are especially important. Municipal inspectors only verify minimum code compliance at rough-in stages. They do not check insulation R-values, HVAC balancing, grading drainage, or workmanship quality. Our new construction inspections are timed to Tarion warranty deadlines (PDI, 30-Day, and 1-Year forms) to ensure defects are documented before your coverage lapses." } },
     { "@type": "Question", "name": "Is a home inspection required to buy a house in Ontario?", "acceptedAnswer": { "@type": "Answer", "text": "A home inspection is not legally required in Ontario, but it is strongly recommended. In competitive markets, buyers sometimes waive the inspection condition to strengthen offers — however, this removes your ability to negotiate defects or walk away from a problematic property. An inspection condition in your Agreement of Purchase and Sale gives you the right to cancel if the report reveals serious issues." } },
     { "@type": "Question", "name": "What does a home inspection NOT cover?", "acceptedAnswer": { "@type": "Answer", "text": "Standard home inspections are visual, non-invasive assessments. Inspectors do not open walls, lift flooring, or test for substances such as radon, mold, asbestos, or lead paint. If any of these are a concern, they require separate add-on tests. Inspectors also do not assess the value of the property, predict future failures with certainty, or provide contractor cost estimates — though we explain severity clearly so you can obtain accurate quotes." } },
-    { "@type": "Question", "name": "How much does a home inspection cost in Ontario?", "acceptedAnswer": { "@type": "Answer", "text": "Home inspection costs in Ontario typically range from $399–$750 for a standard residential property, depending on size, age, and location. Condo inspections start from $299. Specialty add-ons such as radon testing, mold inspection, or asbestos testing are priced separately. See our full pricing page for transparent, itemized rates — no hidden fees." } },
+    { "@type": "Question", "name": "How much does a home inspection cost in Ontario?", "acceptedAnswer": { "@type": "Answer", "text": "Home inspection costs in Ontario typically range from $450–$750 for a standard residential property, depending on size, age, and location. Condo inspections start from $399. Specialty add-ons such as radon testing, mold inspection, or asbestos testing are priced separately. See our full pricing page for transparent, itemized rates — no hidden fees." } },
   ]
 };
 
@@ -216,7 +216,7 @@ export default function Services() {
         <meta property="og:image:height" content="630" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Home Inspection Services Ontario | ASADS" />
-        <meta name="twitter:description" content="14 certified home inspection services in Ontario. Pre-purchase from $399. Same-day reports. Book online." />
+        <meta name="twitter:description" content="14 certified home inspection services in Ontario. Pre-purchase from $450. Same-day reports. Book online." />
         <meta name="twitter:image" content="https://www.asads.ca/images/og-default.jpg" />
         <script type="application/ld+json">{JSON.stringify(servicesSchema)}</script>
         <script type="application/ld+json">{JSON.stringify(breadcrumbSchema)}</script>
@@ -233,7 +233,7 @@ export default function Services() {
           </>
         }
         priceCards={[
-          { label: "Pre-Purchase", price: "From $399" },
+          { label: "Pre-Purchase", price: "From $450" },
           { label: "Condo", price: "From $299" },
           { label: "Radon Testing", price: "From $499" },
           { label: "Mold Inspection", price: "From $450" },
@@ -525,7 +525,7 @@ export default function Services() {
                 },
                 {
                   q: "How much does a home inspection cost in Ontario?",
-                  a: "Home inspection costs in Ontario typically range from $399–$750 for a standard residential property, depending on size, age, and location. Condo inspections start from $299. Specialty add-ons such as radon testing, mold inspection, or asbestos testing are priced separately. See our full pricing page for transparent, itemized rates — no hidden fees."
+                  a: "Home inspection costs in Ontario typically range from $450–$750 for a standard residential property, depending on size, age, and location. Condo inspections start from $399. Specialty add-ons such as radon testing, mold inspection, or asbestos testing are priced separately. See our full pricing page for transparent, itemized rates — no hidden fees."
                 },
               ].map((item, i) => (
                 <div key={i} className="bg-gray-50 rounded-xl p-6 border border-gray-100">

@@ -19,8 +19,8 @@ import { useToast } from "@/hooks/use-toast";
 import { getCameFrom, logBookingSubmit } from "@/lib/leadSource";
 import { isWithinWeek, SOON_NOTE } from "@/lib/bookingTiming";
 const inspectionTypes = [
-  { value: "pre-purchase", label: "Pre-Purchase Home Inspection", price: "$399+" },
-  { value: "pre-listing", label: "Pre-Listing Inspection", price: "$349+" },
+  { value: "pre-purchase", label: "Pre-Purchase Home Inspection", price: "$450+" },
+  { value: "pre-listing", label: "Pre-Listing Inspection", price: "$450+" },
   { value: "new-construction", label: "New Construction Inspection", price: "$449+" },
   { value: "condo", label: "Condo Inspection", price: "$299+" },
   { value: "commercial", label: "Commercial Inspection", price: "Custom" },

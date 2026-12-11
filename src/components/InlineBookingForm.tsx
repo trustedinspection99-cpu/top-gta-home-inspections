@@ -5,9 +5,9 @@ import { Button } from "@/components/ui/button";
 import { getCameFrom, logBookingSubmit } from "@/lib/leadSource";
 import { isWithinWeek, SOON_NOTE } from "@/lib/bookingTiming";
 const INSPECTION_TYPES = [
-  { label: "Pre-Purchase Inspection — from $399", value: "Pre-Purchase Inspection" },
-  { label: "Pre-Listing Inspection — from $399", value: "Pre-Listing Inspection" },
-  { label: "Condo Inspection — from $299", value: "Condo Inspection" },
+  { label: "Pre-Purchase Inspection — from $450", value: "Pre-Purchase Inspection" },
+  { label: "Pre-Listing Inspection — from $450", value: "Pre-Listing Inspection" },
+  { label: "Condo Inspection — from $399", value: "Condo Inspection" },
   { label: "New Construction / PDI — from $449", value: "New Construction / PDI" },
   { label: "Thermal Imaging — from $199", value: "Thermal Imaging" },
   { label: "Mold Inspection — from $450", value: "Mold Inspection" },

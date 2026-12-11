@@ -105,7 +105,7 @@ const faqs = [
   },
   {
     question: "How much does a same-day home inspection cost?",
-    answer: "Same-day inspections are priced identically to our standard inspections: condos from $399, townhouses from $349, detached homes from $399 (up to $599+ for large properties). There is no rush surcharge. Thermal imaging, mold screening, and radon testing are available as add-ons."
+    answer: "Same-day inspections are priced identically to our standard inspections: condos from $399, townhouses from $450, detached homes from $450 (up to $650+ for large properties). There is no rush surcharge. Thermal imaging, mold screening, and radon testing are available as add-ons."
   },
   {
     question: "How do I get my same-day inspection report?",
@@ -249,7 +249,7 @@ export default function SameDayInspection() {
               Ontario's real estate market moves fast. Offer deadlines, waived conditions, pre-listing prep — buyers and sellers often need an inspection <strong>today</strong>, not next week. ASADS Home Inspection operates 7 days a week from 7am to 10pm across 106 Ontario cities so you're never stuck waiting for an available slot.
             </p>
             <p>
-              Our same-day service carries zero additional cost. You pay the same rate as any booked inspection: condos from $399, townhouses from $349, detached homes from $399. An experienced inspector arrives with full equipment including thermal imaging camera, and your digital report lands in your inbox within 2 hours of the inspection finishing — typically the same evening.
+              Our same-day service carries zero additional cost. You pay the same rate as any booked inspection: condos from $399, townhouses from $450, detached homes from $450. An experienced inspector arrives with full equipment including thermal imaging camera, and your digital report lands in your inbox within 2 hours of the inspection finishing — typically the same evening.
             </p>
             <p>
               Whether you're buying, selling, or just need to understand what you own before making a major decision, our same-day availability means you don't have to delay. Call <strong>(647) 801-9311</strong> or book online — if you call before noon on most days we can confirm a same-afternoon or same-evening appointment.
@@ -322,12 +322,12 @@ export default function SameDayInspection() {
               </thead>
               <tbody className="divide-y divide-slate-200">
                 {[
-                  ["Condo / Apartment", "Any size", "$299"],
-                  ["Townhouse", "Up to 2,000 sq ft", "$349"],
-                  ["Detached — Small", "Up to 2,000 sq ft", "$399"],
-                  ["Detached — Medium", "2,000–3,500 sq ft", "$449"],
-                  ["Detached — Large", "3,500–5,000 sq ft", "$549"],
-                  ["Luxury / Estate", "5,000+ sq ft", "$599+"],
+                  ["Condo / Apartment", "Any size", "$399"],
+                  ["Townhouse", "Up to 2,000 sq ft", "$450"],
+                  ["Detached — Small", "Up to 2,000 sq ft", "$450"],
+                  ["Detached — Medium", "2,000–3,500 sq ft", "$500"],
+                  ["Detached — Large", "3,500–5,000 sq ft", "$600"],
+                  ["Luxury / Estate", "5,000+ sq ft", "$650+"],
                 ].map(([type, size, price], i) => (
                   <tr key={i} className={i % 2 === 0 ? "bg-white" : "bg-slate-50"}>
                     <td className="p-4 font-medium text-slate-800">{type}</td>

@@ -299,8 +299,8 @@ export function LocationPageTemplate({
           </>
         }
         priceCards={[
-          { label: "Pre-Purchase", price: "From $399", href: "/services/pre-purchase" },
-          { label: "Condo", price: "From $299", href: "/services/condo" },
+          { label: "Pre-Purchase", price: "From $450", href: "/services/pre-purchase" },
+          { label: "Condo", price: "From $399", href: "/services/condo" },
           { label: "New Construction", price: "From $449", href: "/services/new-construction" },
         ]}
         city={city}
@@ -430,27 +430,27 @@ export function LocationPageTemplate({
                       <tr className="bg-white hover:bg-slate-50 transition-colors">
                         <td className="p-3 font-medium">Townhouse</td>
                         <td className="p-3 text-muted-foreground">Up to 1,600 sq ft</td>
-                        <td className="p-3 text-right font-bold text-primary">From $349</td>
+                        <td className="p-3 text-right font-bold text-primary">From $450</td>
                       </tr>
                       <tr className="bg-white hover:bg-slate-50 transition-colors">
                         <td className="p-3 font-medium">Semi-Detached / Detached</td>
                         <td className="p-3 text-muted-foreground">Up to 1,600 sq ft</td>
-                        <td className="p-3 text-right font-bold text-primary">From $399</td>
+                        <td className="p-3 text-right font-bold text-primary">From $450</td>
                       </tr>
                       <tr className="bg-white hover:bg-slate-50 transition-colors">
                         <td className="p-3 font-medium">Detached Home</td>
                         <td className="p-3 text-muted-foreground">1,600–2,500 sq ft</td>
-                        <td className="p-3 text-right font-bold text-primary">From $449</td>
+                        <td className="p-3 text-right font-bold text-primary">From $500</td>
                       </tr>
                       <tr className="bg-white hover:bg-slate-50 transition-colors">
                         <td className="p-3 font-medium">Detached Home</td>
                         <td className="p-3 text-muted-foreground">2,500–4,000 sq ft</td>
-                        <td className="p-3 text-right font-bold text-primary">From $499</td>
+                        <td className="p-3 text-right font-bold text-primary">From $550</td>
                       </tr>
                       <tr className="bg-white hover:bg-slate-50 transition-colors">
                         <td className="p-3 font-medium">Luxury / 4,000+ sq ft</td>
                         <td className="p-3 text-muted-foreground">4,000+ sq ft</td>
-                        <td className="p-3 text-right font-bold text-primary">From $599</td>
+                        <td className="p-3 text-right font-bold text-primary">From $650</td>
                       </tr>
                       <tr className="bg-blue-50 border-t-2 border-primary">
                         <td className="p-3 font-medium text-primary">Mold Inspection</td>
