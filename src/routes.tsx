@@ -46,6 +46,7 @@ const LocationDetail = lazy(() => import('./pages/LocationDetail'));
 const Booking = lazy(() => import('./pages/Booking'));
 const Pricing = lazy(() => import('./pages/Pricing'));
 const PrivacyPolicy = lazy(() => import('./pages/PrivacyPolicy'));
+const CompanyFacts = lazy(() => import('./pages/CompanyFacts'));
 const Terms = lazy(() => import('./pages/Terms'));
 const Sitemap = lazy(() => import('./pages/Sitemap'));
 const NotFound = lazy(() => import('./pages/NotFound'));
@@ -128,6 +129,7 @@ export const routes: RouteObject[] = [
       { path: 'booking', element: <Booking /> },
       { path: 'pricing', element: <Pricing /> },
       { path: 'privacy-policy', element: <PrivacyPolicy /> },
+      { path: 'company-facts', element: <CompanyFacts /> },
       { path: 'terms', element: <Terms /> },
       { path: 'sitemap', element: <Sitemap /> },
 

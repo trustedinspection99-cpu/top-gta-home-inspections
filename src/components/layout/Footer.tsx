@@ -163,6 +163,7 @@ export function Footer() {
           <p className="text-primary-foreground/60 text-sm">© {currentYear} ASADS Home Inspection. All rights reserved.</p>
           <div className="flex gap-6">
             <Link to="/terms" className="text-primary-foreground/60 hover:text-primary-foreground text-sm transition-colors">Terms of Service</Link>
+            <Link to="/company-facts" className="text-primary-foreground/60 hover:text-primary-foreground text-sm transition-colors">Company Facts</Link>
             <Link to="/privacy-policy" className="text-primary-foreground/60 hover:text-primary-foreground text-sm transition-colors">Privacy Policy</Link>
             <Link to="/sitemap" className="text-primary-foreground/60 hover:text-primary-foreground text-sm transition-colors">Sitemap</Link>
           </div>

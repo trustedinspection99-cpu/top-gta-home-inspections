@@ -103,6 +103,7 @@ const staticPages = [
   { path: '/contact',       title: 'Contact ASADS Home Inspection | (647) 801-9311',                     desc: 'Contact ASADS Home Inspection for questions or to book your inspection. Call (647) 801-9311, email info@asads.ca, or use our online form.' },
   { path: '/faq',           title: 'Home Inspection FAQ Ontario | Common Questions | ASADS',             desc: 'Answers to the most common home inspection questions from Ontario buyers and sellers. What\'s included, how long it takes, and what to do with the report.' },
   { path: '/testimonials',  title: 'Home Inspection Reviews | ASADS Client Testimonials',                desc: 'Read reviews from ASADS home inspection clients across Toronto, GTA & Ontario. Verified testimonials from buyers and sellers we\'ve helped.' },
+  { path: '/company-facts', title: 'ASADS Home Inspection: Company Facts, Credentials & Prices', desc: 'ASADS Home Inspection facts: inspector credentials (CPI), EMSL Canada accredited lab, service area across Ontario and current prices for inspections and testing.' },
   { path: '/privacy-policy',title: 'Privacy Policy | ASADS Home Inspection',                            desc: 'ASADS Home Inspection privacy policy. Learn how we collect, use, store, and protect your personal information when booking an inspection.' },
   { path: '/terms',         title: 'Terms of Service | ASADS Home Inspection',                          desc: 'ASADS Home Inspection terms of service and booking conditions for Ontario homeowners and property buyers. Read before scheduling an inspection.' },
   { path: '/sitemap',       title: 'Site Map | ASADS Home Inspection',                                  desc: 'Full site map for ASADS Home Inspection. Find all pages including service areas, inspection services, blog, and contact information.' },
@@ -404,6 +405,24 @@ function trustHtml(kind) {
   return `<section style="max-width:48rem;margin:0 auto;padding:1rem"><h2 style="font-size:1.25rem;font-weight:700">${esc(b.heading)}</h2><dl>${b.items.map(([k, v]) => `<dt style="font-weight:600;margin-top:.5rem">${esc(k)}</dt><dd style="margin:0">${esc(v)}</dd>`).join('')}</dl></section>`;
 }
 
+// Company facts page (src/data/companyFacts.json, owner approved 2026-12-11): full text in the raw HTML for AI crawlers.
+const companyFacts = JSON.parse(readFileSync(resolve(ROOT, 'src/data/companyFacts.json'), 'utf8'));
+function factsHtml() {
+  return `<section style="max-width:48rem;margin:0 auto;padding:1rem"><p>${esc(companyFacts.intro)}</p>${companyFacts.sections.map((sec) => `<h2 style="font-size:1.25rem;font-weight:700;margin-top:1rem">${esc(sec.heading)}</h2><dl>${sec.items.map(([k, v]) => `<dt style="font-weight:600;margin-top:.5rem">${esc(k)}</dt><dd style="margin:0">${esc(v)}</dd>`).join('')}</dl>`).join('')}</section>`;
+}
+const factsSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'HomeAndConstructionBusiness',
+  '@id': 'https://www.asads.ca/#organization',
+  name: 'ASADS Home Inspection',
+  url: 'https://www.asads.ca/',
+  telephone: '+16478019311',
+  email: 'info@asads.ca',
+  description: companyFacts.intro,
+  areaServed: ['Toronto', 'Mississauga', 'Brampton', 'Vaughan', 'Markham', 'Oakville', 'Burlington', 'Hamilton', 'Oshawa', 'Barrie', 'Kitchener', 'Waterloo', 'Cambridge', 'Guelph', 'Brantford', 'London', 'Niagara Falls', 'St. Catharines'].map((n) => ({ '@type': 'City', name: n })),
+  employee: { '@type': 'Person', name: 'Haroon Choudhry', jobTitle: 'Home Inspector', hasCredential: { '@type': 'EducationalOccupationalCredential', name: 'Certified Property Inspector (CPI)', recognizedBy: { '@type': 'Organization', name: 'Carson Dunlop' } } },
+};
+
 let count = 0;
 
 for (const page of pages) {
@@ -495,7 +514,7 @@ for (const page of pages) {
     html = html.replace(/<div id="root">[\s\S]*?<\/div>/, () => `<div id="root"><article style="max-width:48rem;margin:0 auto;padding:1rem"><h1 style="font-size:1.5rem;font-weight:700">${esc(article.title)}</h1><p>${esc(article.byline)}</p>${article.content}</article>${linksHtml}</div>`);
   } else {
     const tk = trustKind(parts);
-    const trust = tk ? trustHtml(tk) : '';
+    const trust = tk ? trustHtml(tk) : (page.path === '/company-facts' ? factsHtml() : '');
     html = html.replace(/<div id="root">[\s\S]*?<\/div>/, () => `<div id="root"><h1 style="font-size:1.5rem;font-weight:700;padding:1rem">${h1}</h1>${trust}${linksHtml}</div>`);
   }
 
@@ -543,6 +562,9 @@ for (const page of pages) {
   }
   if (faqSchema) {
     html = html.replace('</head>', () => `${faqSchema}\n</head>`);
+  }
+  if (page.path === '/company-facts') {
+    html = html.replace('</head>', () => `<script type="application/ld+json">${JSON.stringify(factsSchema).replace(/<\/script>/gi, '<\\/script>')}</script>\n</head>`);
   }
 
   // Write file
