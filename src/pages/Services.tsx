@@ -236,7 +236,7 @@ export default function Services() {
           { label: "Pre-Purchase", price: "From $399" },
           { label: "Condo", price: "From $299" },
           { label: "Radon Testing", price: "From $499" },
-          { label: "Mold Inspection", price: "From $299" },
+          { label: "Mold Inspection", price: "From $350" },
         ]}
         formTitle="Book Any Service"
         ctaPrimary={{ text: "See All Services Below", href: "#services" }}

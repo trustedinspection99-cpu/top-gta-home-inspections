@@ -1882,8 +1882,8 @@ export const blogPostsData: BlogPost[] = [
         <li><strong>ACMs with planned disturbance:</strong> If you plan to renovate a pre-1990 home, your insurer needs to know. Renovation activities that disturb asbestos without O.Reg 278/05 compliance could void coverage for any resulting claim.</li>
       </ul>
 
-      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">The Role of Certified Asbestos Testing in Insurance</h2>
-      <p class="mb-4">A certified asbestos inspection and lab report serves several functions from an insurance perspective:</p>
+      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">The Role of Professional Asbestos Testing in Insurance</h2>
+      <p class="mb-4">A professional asbestos inspection and lab report serves several functions from an insurance perspective:</p>
       <ul class="list-disc pl-6 mb-4 space-y-2">
         <li><strong>Documentation for disclosure:</strong> A written report from a WSIB-certified inspector showing what materials were tested, what was found, and the condition assessment provides the documentation insurers need to underwrite accurately.</li>
         <li><strong>Renovation compliance documentation:</strong> Before beginning renovation work on a pre-1990 home, having an asbestos inventory report demonstrates O.Reg 278/05 compliance intent and may be required by your contractor's insurer before they will begin work.</li>
@@ -1901,7 +1901,7 @@ export const blogPostsData: BlogPost[] = [
         <li>If ACMs are found in deteriorating condition, negotiate remediation as a condition of closing or obtain a price concession</li>
         <li>Obtain a written asbestos inventory report for your insurer's files — this documentation is your protection</li>
       </ul>
-      <p class="mb-4">ASADS provides WSIB-certified asbestos inspections and lab reports accepted by all major Ontario insurance providers. Book at (647) 801-9311 or online. Service across Toronto, Mississauga, Brampton, Markham, Oshawa, and all GTA cities.</p>
+      <p class="mb-4">ASADS provides asbestos inspections by a Certified Property Inspector (CPI), with lab reports accepted by all major Ontario insurance providers. Book at (647) 801-9311 or online. Service across Toronto, Mississauga, Brampton, Markham, Oshawa, and all GTA cities.</p>
       <p class="mb-4">Get the documentation your insurer requires. Book a certified <a href="/services/asbestos-testing" class="text-primary underline font-medium">asbestos inspection and survey</a> — O.Reg 278/05 compliant reports accepted by Ontario insurers. <a href="/booking" class="text-primary underline font-medium">Schedule today.</a></p>
     `,
   },
@@ -3357,7 +3357,7 @@ export const blogPostsData: BlogPost[] = [
         <li>3-bedroom or penthouse: From $399</li>
         <li>Townhouse condo: From $399 (treated as ground-level unit)</li>
         <li>Thermal imaging add-on: From $199 (identifies hidden moisture behind walls and ceiling)</li>
-        <li>Mold air sampling add-on: From $299 (recommended in 1980s–1990s buildings)</li>
+        <li>Mold air sampling add-on: $150 per air sample (recommended in 1980s–1990s buildings)</li>
       </ul>
       <p class="mb-4">All inspections include same-day digital report delivery with photographs, a status certificate interpretation guide, and a post-inspection consultation by phone.</p>
 
@@ -3806,7 +3806,7 @@ export const blogPostsData: BlogPost[] = [
       <p class="mb-4">Standard home inspections include a visual assessment for mould evidence. Dedicated mould inspection with AIHA-accredited air sampling is a separate service that measures spore concentrations and identifies species — even when mould is not visible. ASADS offers both as part of a combined inspection or standalone.</p>
 
       <h3 class="font-heading text-xl font-semibold mt-6 mb-3">How much is a mold inspection in Ontario?</h3>
-      <p class="mb-4">ASADS mould inspections start from $299, including visual assessment and air sampling with AIHA-accredited laboratory analysis. A written report with findings, species identification, and remediation guidance is delivered the same day. Add-on to a pre-purchase inspection for a combined inspection discount.</p>
+      <p class="mb-4">ASADS mould inspections are $350 for the visual assessment, plus $150 per air sample with AIHA-accredited laboratory analysis. A written report with findings, species identification, and remediation guidance is delivered the same day. Add-on to a pre-purchase inspection for a combined inspection discount.</p>
 
       <h3 class="font-heading text-xl font-semibold mt-6 mb-3">Can you get a free mold inspection?</h3>
       <p class="mb-4">Some remediation companies offer "free" testing — but this is typically a sales tool, not an independent assessment. Companies that test for free almost always quote expensive remediation immediately after. An independent mould inspection from a testing-only company like ASADS gives you unbiased results with no conflict of interest.</p>
@@ -3869,7 +3869,7 @@ export const blogPostsData: BlogPost[] = [
         <table class="w-full border-collapse text-sm">
           <thead><tr class="bg-gray-100"><th class="border border-gray-300 px-4 py-2 text-left">Add-On Service</th><th class="border border-gray-300 px-4 py-2 text-left">Cost (Ontario, 2026)</th><th class="border border-gray-300 px-4 py-2 text-left">Who Needs It</th></tr></thead>
           <tbody>
-            <tr><td class="border border-gray-300 px-4 py-2">Mold Inspection (Air Sampling)</td><td class="border border-gray-300 px-4 py-2">From $299</td><td class="border border-gray-300 px-4 py-2">Musty smell, water history, finished basement</td></tr>
+            <tr><td class="border border-gray-300 px-4 py-2">Mold Inspection (Air Sampling)</td><td class="border border-gray-300 px-4 py-2">$350 + $150/air sample</td><td class="border border-gray-300 px-4 py-2">Musty smell, water history, finished basement</td></tr>
             <tr class="bg-gray-50"><td class="border border-gray-300 px-4 py-2">Asbestos Testing</td><td class="border border-gray-300 px-4 py-2">$350 + $110/sample</td><td class="border border-gray-300 px-4 py-2">Pre-1985 homes, renovation plans</td></tr>
             <tr><td class="border border-gray-300 px-4 py-2">Radon Testing (90-day)</td><td class="border border-gray-300 px-4 py-2">From $199</td><td class="border border-gray-300 px-4 py-2">All Ontario homes — radon is the #2 cause of lung cancer</td></tr>
             <tr class="bg-gray-50"><td class="border border-gray-300 px-4 py-2">Thermal Imaging</td><td class="border border-gray-300 px-4 py-2">From $149 add-on</td><td class="border border-gray-300 px-4 py-2">Detect hidden moisture, insulation gaps, electrical hot spots</td></tr>
@@ -3995,7 +3995,7 @@ export const blogPostsData: BlogPost[] = [
       <p class="mb-4">If you are buying a pre-1990 Ontario home, an asbestos inspection adds peace of mind and negotiating leverage. Knowing the location and condition of any ACMs before you purchase allows you to negotiate appropriately, budget for future renovation costs, and plan renovations safely.</p>
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Book Asbestos Testing in Ontario</h2>
-      <p class="mb-4">ASADS provides certified asbestos testing across Ontario. Our inspection includes visual assessment of suspect materials, collection of bulk samples, submission to an accredited laboratory, and a written report with results and recommendations. Starting from $299 with same-day report delivery.</p>
+      <p class="mb-4">ASADS provides asbestos testing across Ontario by a Certified Property Inspector (CPI). Our inspection includes visual assessment of suspect materials, collection of bulk samples, submission to an accredited laboratory, and a written report with results and recommendations. Starting from $299 with same-day report delivery.</p>
       <p class="mb-4"><a href="/services/asbestos-testing" class="text-primary hover:underline">Asbestos Testing Ontario</a> | <a href="/services/asbestos-testing/toronto" class="text-primary hover:underline">Toronto</a> | <a href="/services/asbestos-testing/hamilton" class="text-primary hover:underline">Hamilton</a> | <a href="/services/asbestos-testing/mississauga" class="text-primary hover:underline">Mississauga</a></p>
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Frequently Asked Questions: Asbestos in Canadian Homes</h2>
@@ -4165,7 +4165,7 @@ export const blogPostsData: BlogPost[] = [
       <p class="mb-4"><strong>Important:</strong> Never paint over mould. The mould will continue to grow beneath the paint and the problem will worsen.</p>
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">How Much Does a Mould Inspection Cost in Ontario?</h2>
-      <p class="mb-4">A professional mould inspection in Ontario typically costs <strong>$299–$499</strong> for a standard residential property, depending on size and scope. Inspections that include air sampling and laboratory analysis run higher — typically $500–$900 including lab fees. ASADS mould inspections start from <strong>$299</strong> with same-day reporting.</p>
+      <p class="mb-4">A professional mould inspection in Ontario typically costs <strong>$350–$500</strong> for a standard residential property, depending on size and scope. Inspections that include air sampling and laboratory analysis run higher — typically $500–$900 including lab fees. ASADS mould inspections start from <strong>$350</strong> with same-day reporting.</p>
       <p class="mb-4">Be cautious of any company offering "free" mould inspections. Free inspections are typically marketing tools for remediation companies who have a financial incentive to find (and sometimes overstate) mould problems — and then sell you their remediation services. An independent inspection from a certified inspector with no remediation services to sell provides unbiased findings.</p>
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Frequently Asked Questions</h2>
@@ -4256,7 +4256,7 @@ export const blogPostsData: BlogPost[] = [
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">What Should You Do If You Suspect Asbestos?</h2>
       <p class="mb-4"><strong>Do not disturb the material.</strong> If you suspect a material contains asbestos, leave it alone until it can be tested. Do not sand, scrape, drill, or break the material.</p>
-      <p class="mb-4">Contact a certified asbestos inspector to conduct an asbestos survey. The inspector will visually assess suspected materials and collect small samples for laboratory analysis. The lab test will confirm the presence and type of asbestos fibres.</p>
+      <p class="mb-4">Contact a qualified asbestos inspector to conduct an asbestos survey. The inspector will visually assess suspected materials and collect small samples for laboratory analysis. The lab test will confirm the presence and type of asbestos fibres.</p>
       <p class="mb-4">If asbestos is confirmed, you have two options: <strong>encapsulation</strong> (sealing the material to prevent fibre release, appropriate for undamaged ACMs) or <strong>abatement</strong> (professional removal by a licensed asbestos abatement contractor, required for damaged, friable, or high-disturbance-risk materials). In Ontario, asbestos abatement is regulated under the Occupational Health and Safety Act and must be performed by licensed contractors using proper containment, respiratory protection, and waste disposal procedures.</p>
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">How Much Does Asbestos Testing Cost in Ontario?</h2>
@@ -4300,7 +4300,7 @@ export const blogPostsData: BlogPost[] = [
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">How Do You Know If Your Popcorn Ceiling Contains Asbestos?</h2>
       <p class="mb-4"><strong>You cannot tell by looking at it.</strong> Asbestos fibres are microscopic — invisible to the naked eye — and asbestos-containing popcorn ceilings look identical to non-asbestos versions. The texture, colour, and feel provide no reliable indication of asbestos content.</p>
-      <p class="mb-4">The only way to confirm whether a popcorn ceiling contains asbestos is to have a small sample collected and analyzed at an accredited laboratory. A certified asbestos inspector will collect a sample — using wet methods to suppress fibre release — and submit it to a lab for polarized light microscopy (PLM) analysis, which can identify asbestos fibres and their type. Results are typically available in 3–5 business days.</p>
+      <p class="mb-4">The only way to confirm whether a popcorn ceiling contains asbestos is to have a small sample collected and analyzed at an accredited laboratory. A qualified asbestos inspector will collect a sample — using wet methods to suppress fibre release — and submit it to a lab for polarized light microscopy (PLM) analysis, which can identify asbestos fibres and their type. Results are typically available in 3–5 business days.</p>
 
       <h3 class="font-heading text-xl font-semibold mt-6 mb-3">When Was Your Home Built?</h3>
       <p class="mb-4">As a rough guide for Ontario homeowners:</p>
@@ -4348,7 +4348,7 @@ export const blogPostsData: BlogPost[] = [
       <p class="mb-4">Testing a single material (one sample) for asbestos typically costs <strong>$400–$500</strong> for the site visit and lab analysis. A full residential asbestos survey — which tests multiple suspect materials throughout the home — typically runs <strong>$700–$1,200</strong>, depending on how many materials are sampled. ASADS asbestos testing is $350 for the site inspection and sample collection, plus $110 per sample for laboratory analysis.</p>
 
       <h3 class="font-heading text-xl font-semibold mt-6 mb-3">Can a home inspector tell me if my ceiling has asbestos?</h3>
-      <p class="mb-4">A general home inspector can identify textured ceilings in pre-1980 homes and flag them as potentially asbestos-containing based on age and appearance. However, a general home inspection does not include laboratory sampling or asbestos testing. If you want a definitive answer, you need a certified asbestos inspector to collect and analyze a sample. ASADS provides both general home inspections and certified asbestos testing.</p>
+      <p class="mb-4">A general home inspector can identify textured ceilings in pre-1980 homes and flag them as potentially asbestos-containing based on age and appearance. However, a general home inspection does not include laboratory sampling or asbestos testing. If you want a definitive answer, you need a qualified asbestos inspector to collect and analyze a sample. ASADS provides both general home inspections and asbestos testing.</p>
     `,
   },
   {
@@ -4415,7 +4415,7 @@ export const blogPostsData: BlogPost[] = [
       <p class="mb-4">This is why the condition assessment component of an asbestos inspection matters as much as identification. A certified inspector doesn't just identify which materials contain asbestos — they assess the current condition and friability of each material to determine the actual risk and appropriate management strategy.</p>
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">What Happens During an Asbestos Survey?</h2>
-      <p class="mb-4">A certified asbestos inspector conducting a survey will:</p>
+      <p class="mb-4">A qualified asbestos inspector conducting a survey will:</p>
       <ol class="list-decimal pl-6 mb-4 space-y-2">
         <li>Conduct a systematic visual inspection of all suspect materials throughout the property</li>
         <li>Assess the condition and friability of each suspect material</li>
@@ -4428,7 +4428,7 @@ export const blogPostsData: BlogPost[] = [
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Frequently Asked Questions</h2>
 
       <h3 class="font-heading text-xl font-semibold mt-6 mb-3">Does non-friable asbestos need to be removed?</h3>
-      <p class="mb-4">Not necessarily. Non-friable ACMs in good condition can often be managed in place or encapsulated rather than removed. The decision depends on the material's condition, future renovation plans, and the specific requirements of your situation (sale, insurance, renovation). A certified asbestos inspector can provide specific guidance based on the materials in your home.</p>
+      <p class="mb-4">Not necessarily. Non-friable ACMs in good condition can often be managed in place or encapsulated rather than removed. The decision depends on the material's condition, future renovation plans, and the specific requirements of your situation (sale, insurance, renovation). A qualified asbestos inspector can provide specific guidance based on the materials in your home.</p>
 
       <h3 class="font-heading text-xl font-semibold mt-6 mb-3">Can I remove non-friable asbestos myself in Ontario?</h3>
       <p class="mb-4">Ontario's O. Reg. 278/05 allows homeowners to do limited Type 1 asbestos work on their own primary residence without a licensed contractor — for example, carefully removing intact vinyl floor tiles in a small area. However, any operation that breaks, grinds, or cuts asbestos-containing materials is Type 2 or higher and requires licensed contractors. Given the serious long-term health consequences of asbestos exposure, even legally permissible DIY asbestos work should be approached with extreme caution and proper PPE — at minimum an N100 respirator, disposable coveralls, and proper waste disposal.</p>
@@ -4787,7 +4787,7 @@ export const blogPostsData: BlogPost[] = [
     slug: "asbestos-in-ontario-homes-materials",
     title: "Asbestos in Ontario Homes: Stucco Ceilings, Floor Tiles, Pipes & More",
     metaTitle: "Asbestos in Ontario Homes: Stucco, Tiles, Pipes | ASADS",
-    metaDescription: "Where is asbestos found in older Ontario homes? Popcorn ceilings, stucco, floor tiles, pipe insulation, ductwork, and more. Certified asbestos testing from ASADS.",
+    metaDescription: "Where is asbestos found in older Ontario homes? Popcorn ceilings, stucco, floor tiles, pipe insulation, ductwork, and more. Asbestos testing from ASADS.",
     excerpt: "Asbestos was used in dozens of building materials in Ontario homes built before 1990. This guide covers every material where asbestos may be present — by decade and by location in the home.",
     category: "Asbestos",
     author: "ASADS Home Inspection",
@@ -4841,7 +4841,7 @@ export const blogPostsData: BlogPost[] = [
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">How Do I Know If My Ontario Home Has Asbestos?</h2>
       <p class="mb-4">Visual identification is not reliable — asbestos fibres are microscopic and asbestos-containing materials often look identical to non-asbestos versions. The only way to confirm whether a material contains asbestos is laboratory analysis of a physical sample.</p>
-      <p class="mb-4">ASADS performs <a href="/services/asbestos-testing" class="text-primary underline">certified asbestos testing</a> across Ontario, including sampling of suspect materials, laboratory analysis, and a written report identifying ACMs and their friability classification under Ontario's O. Reg. 278/05. We serve Toronto, Hamilton, Mississauga, Kitchener, Guelph, Cambridge, Barrie, and all surrounding communities.</p>
+      <p class="mb-4">ASADS performs <a href="/services/asbestos-testing" class="text-primary underline">asbestos testing</a> across Ontario, including sampling of suspect materials, laboratory analysis, and a written report identifying ACMs and their friability classification under Ontario's O. Reg. 278/05. We serve Toronto, Hamilton, Mississauga, Kitchener, Guelph, Cambridge, Barrie, and all surrounding communities.</p>
       <p class="mb-4">For pre-renovation work in buildings constructed before 1990, a Designated Substance Survey (DSS) may be legally required before permits are issued. Contact us to discuss whether your project requires a DSS report.</p>
     `,
   },
@@ -5110,7 +5110,7 @@ export const blogPostsData: BlogPost[] = [
       <p class="mb-4">If you're a buyer purchasing a home with suspected moisture history, or if you have symptoms (persistent cough, headaches, eye irritation) that worsen at home, a full mold inspection is the appropriate service — not just an air quality test.</p>
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Mold Inspection Cost in Ontario</h2>
-      <p class="mb-4">ASADS mold inspections start at $299 for a residential property in the GTA and surrounding Ontario communities. This includes the full physical inspection with thermal imaging and moisture mapping. Laboratory air sampling is available as an add-on and is recommended when visible mold is found or when health symptoms are present.</p>
+      <p class="mb-4">ASADS mold inspections start at $350 for a residential property in the GTA and surrounding Ontario communities. This includes the full physical inspection with thermal imaging and moisture mapping. Laboratory air sampling is available as an add-on and is recommended when visible mold is found or when health symptoms are present.</p>
       <p class="mb-4">To book a mold inspection — spelled any way you like — call (647) 801-9311 or <a href="/booking" class="text-primary underline">book online</a>. We serve all of the GTA, Hamilton, Kitchener-Waterloo, Guelph, Barrie, and surrounding Ontario communities.</p>
       <p class="mb-4">Prices, lab sampling and what the report covers are on our <a href="/services/mold-inspection" class="text-primary underline font-medium">mold inspection and testing</a> page.</p>
     `,

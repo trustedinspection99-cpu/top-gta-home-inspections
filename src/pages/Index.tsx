@@ -331,7 +331,7 @@ const Index = () => {
                       <option>Pre-Listing Inspection — From $399</option>
                       <option>Condo Inspection — From $299</option>
                       <option>New Construction / PDI — From $449</option>
-                      <option>Mold Inspection & Testing — From $299</option>
+                      <option>Mold Inspection & Testing — From $350</option>
                       <option>Radon Testing — From $499</option>
                       <option>Thermal Imaging — Included / Standalone Quoted</option>
                       <option>Asbestos Testing — $350 + $110/sample</option>
