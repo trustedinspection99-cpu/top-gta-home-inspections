@@ -164,9 +164,9 @@ export default function MoldInspection() {
               {[
                 { tier: "Visual Mold Inspection", price: "$350", detail: "Full on-site visual assessment with thermal camera and moisture meters. Written report included. Air sampling recommended only where concern is identified." },
                 { tier: "Air Sample (per sample)", price: "$150/sample", detail: "Calibrated air cassette sampling with AIHA-accredited lab analysis. Includes outdoor control. Results in 3–5 business days (24-hr rush available)." },
-                { tier: "Surface Swab / Tape-Lift", price: "$75/sample", detail: "Direct sample from visible mold growth. Identifies species and concentration — required for accurate remediation scoping." },
+                { tier: "Surface Swab / Tape-Lift", price: "$150/sample", detail: "Direct sample from visible mold growth. Identifies species and concentration — required for accurate remediation scoping." },
                 { tier: "Full Home Bundle", price: "From $800", detail: "Visual inspection + 3 air samples + outdoor control + written report with remediation scope. Most popular for buyers and sellers." },
-                { tier: "Post-Remediation Clearance", price: "$249", detail: "Air samples confirm mold removal was successful. Required for real estate closings, insurance, and tenant-landlord documentation." },
+                { tier: "Post-Remediation Clearance", price: "Quoted by scope", detail: "Air samples confirm mold removal was successful. Required for real estate closings, insurance, and tenant-landlord documentation." },
               ].map((p) => (
                 <div key={p.tier} className="p-4 bg-purple-50 border border-purple-100 rounded-xl">
                   <p className="font-bold text-purple-900">{p.tier}</p>
@@ -355,7 +355,7 @@ export default function MoldInspection() {
         },
         {
           question: "How much does mold inspection cost in Ontario?",
-          answer: "A visual mold inspection with ASADS is $350 and includes a full on-site assessment with thermal camera and moisture meters plus a written report. If areas of concern are found during the visual, we recommend targeted air sampling at $150 per sample (AIHA lab analysis included). Surface swabs are $75 per sample. A full home bundle — visual inspection plus 3 air samples — starts from $800. Post-remediation clearance testing is $249. You only pay for sampling where it's actually needed."
+          answer: "A visual mold inspection with ASADS is $350 and includes a full on-site assessment with thermal camera and moisture meters plus a written report. If areas of concern are found during the visual, we recommend targeted air sampling at $150 per sample (AIHA lab analysis included). Surface swabs are $150 per sample. A full home bundle — visual inspection plus 3 air samples — starts from $800. Post-remediation clearance testing is quoted based on the size of the remediated area and the number of samples needed. You only pay for sampling where it's actually needed."
         },
         {
           question: "How is mold testing different from a visual mold inspection?",
