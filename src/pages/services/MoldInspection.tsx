@@ -1,4 +1,5 @@
 import { Microscope, ShieldAlert, Droplets, FlaskConical, ClipboardList, ThermometerSnowflake } from "lucide-react";
+import { TestedBy } from "@/components/services/TestedBy";
 import { ServicePageTemplate } from "@/components/services/ServicePageTemplate";
 import { Link } from "react-router-dom";
 
@@ -31,6 +32,7 @@ export default function MoldInspection() {
       duration="1–2 Hours Visual | +Lab If Needed"
       description={
         <div className="space-y-6">
+          <TestedBy kind="mold" />
           <div className="bg-blue-50 border-l-4 border-blue-500 p-4 rounded-r-xl mb-2">
             <p className="text-blue-900 text-sm font-medium">
               <strong>Mold inspection & testing only — we do not do remediation or removal.</strong> ASADS is a certified independent third-party inspector. Because we have no financial interest in finding mold or recommending removal, our assessments are 100% unbiased. We provide the written scope of work that licensed remediation contractors use to quote your job.

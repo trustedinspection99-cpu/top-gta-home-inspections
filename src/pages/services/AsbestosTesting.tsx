@@ -1,4 +1,5 @@
 import { AlertTriangle, Microscope, ShieldCheck, Factory, HardHat, ClipboardList } from "lucide-react";
+import { TestedBy } from "@/components/services/TestedBy";
 import { ServicePageTemplate } from "@/components/services/ServicePageTemplate";
 
 export default function AsbestosTesting() {
@@ -17,6 +18,7 @@ export default function AsbestosTesting() {
       duration="1-2 Hours + Lab Time"
       description={
         <div className="space-y-6">
+          <TestedBy kind="asbestos" />
           <div className="bg-red-50 border-l-4 border-red-500 p-5 rounded-r-xl">
             <h4 className="text-red-900 font-bold flex items-center gap-2">
               <ShieldCheck className="text-red-600" size={20} />

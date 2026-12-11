@@ -392,6 +392,18 @@ function buildFaqSchema(faqs, city) {
 
 // ─── Generate per-page HTML files ─────────────────────────────────────────────
 
+// "Who tests your home" facts (src/data/testingTrust.json, owner approved 2026-12-11): put into the raw HTML of the
+// asbestos / mold / air-quality pages and their city pages, because AI crawlers (ChatGPT, Perplexity) do not run JavaScript.
+const testingTrust = JSON.parse(readFileSync(resolve(ROOT, 'src/data/testingTrust.json'), 'utf8'));
+function trustKind(parts) {
+  if (parts[0] !== 'services' || parts.length < 2) return null;
+  return parts[1] === 'asbestos-testing' ? 'asbestos' : (parts[1] === 'mold-inspection' || parts[1] === 'air-quality') ? 'mold' : null;
+}
+function trustHtml(kind) {
+  const b = testingTrust[kind];
+  return `<section style="max-width:48rem;margin:0 auto;padding:1rem"><h2 style="font-size:1.25rem;font-weight:700">${esc(b.heading)}</h2><dl>${b.items.map(([k, v]) => `<dt style="font-weight:600;margin-top:.5rem">${esc(k)}</dt><dd style="margin:0">${esc(v)}</dd>`).join('')}</dl></section>`;
+}
+
 let count = 0;
 
 for (const page of pages) {
@@ -482,7 +494,9 @@ for (const page of pages) {
   if (article) {
     html = html.replace(/<div id="root">[\s\S]*?<\/div>/, () => `<div id="root"><article style="max-width:48rem;margin:0 auto;padding:1rem"><h1 style="font-size:1.5rem;font-weight:700">${esc(article.title)}</h1><p>${esc(article.byline)}</p>${article.content}</article>${linksHtml}</div>`);
   } else {
-    html = html.replace(/<div id="root">[\s\S]*?<\/div>/, () => `<div id="root"><h1 style="font-size:1.5rem;font-weight:700;padding:1rem">${h1}</h1>${linksHtml}</div>`);
+    const tk = trustKind(parts);
+    const trust = tk ? trustHtml(tk) : '';
+    html = html.replace(/<div id="root">[\s\S]*?<\/div>/, () => `<div id="root"><h1 style="font-size:1.5rem;font-weight:700;padding:1rem">${h1}</h1>${trust}${linksHtml}</div>`);
   }
 
   // Inject breadcrumb JSON-LD into <head> so Googlebot sees it without JS

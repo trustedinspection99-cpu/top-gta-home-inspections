@@ -1,4 +1,5 @@
 import { useParams, Navigate, Link } from "react-router-dom";
+import { TestedBy, testedByKind } from "@/components/services/TestedBy";
 import { Helmet } from "react-helmet-async";
 import { Layout } from "@/components/layout/Layout";
 import { Card, CardContent } from "@/components/ui/card";
@@ -195,6 +196,8 @@ export default function ServiceCityPage() {
 
             {/* ── Main Column ── */}
             <div className="lg:col-span-2 space-y-12">
+
+              {testedByKind(serviceSlug) && <TestedBy kind={testedByKind(serviceSlug)!} />}
 
               {/* About this service in city */}
               <div className="prose prose-lg max-w-none">

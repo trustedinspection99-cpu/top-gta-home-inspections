@@ -1,0 +1,61 @@
+{
+  "_note": "Who-tests-your-home facts for asbestos / mold / air quality pages (owner approved 2026-12-11). Used by src/components/services/TestedBy.tsx (React) AND scripts/prerender-meta.mjs (raw HTML for AI crawlers that do not run JavaScript). Lab details copied from EMSL Canada lab reports. Keep both in sync by editing only this file.",
+  "asbestos": {
+    "heading": "Who tests your home for asbestos",
+    "items": [
+      [
+        "Inspector",
+        "Samples are taken on site by Haroon Choudhry, a Certified Property Inspector (CPI, Carson Dunlop)."
+      ],
+      [
+        "Laboratory",
+        "Every sample is analyzed by EMSL Canada Inc. in Mississauga, an NVLAP-accredited asbestos laboratory (NVLAP Lab Code 200877-0)."
+      ],
+      [
+        "Your report",
+        "You receive the lab report for each sample (asbestos detected or not, the asbestos type and the percentage) and a written summary explaining what it means for your renovation or purchase."
+      ],
+      [
+        "How many samples",
+        "One positive sample confirms asbestos in that material. To rule asbestos out before renovation or demolition work by a contractor, Ontario Regulation 278/05 sets minimum samples per material: 3 for areas under 90 m², 5 for 90 to 450 m², and 7 for larger areas. We tell you which you need before sampling."
+      ],
+      [
+        "Turnaround",
+        "Standard lab results in 48 to 72 hours, or 24-hour rush results at $220 per sample."
+      ],
+      [
+        "Price",
+        "$350 for the site visit plus $110 per sample analyzed (plus HST). Example: popcorn ceiling, floor tile and drywall compound = 3 samples = $680 + HST."
+      ],
+      [
+        "Track record",
+        "More than 150 inspections and lab tests completed across Ontario in 2026."
+      ]
+    ]
+  },
+  "mold": {
+    "heading": "Who tests your home for mold",
+    "items": [
+      [
+        "Inspector",
+        "The inspection and air sampling are done on site by Haroon Choudhry, a Certified Property Inspector (CPI, Carson Dunlop), with a thermal camera and moisture meter to find hidden moisture."
+      ],
+      [
+        "Laboratory",
+        "Air and surface samples are analyzed by EMSL Canada Inc. in Mississauga, accredited by AIHA-LAP under its Environmental Microbiology program (EMLAP #196142, ISO/IEC 17025)."
+      ],
+      [
+        "How samples are taken",
+        "Indoor air samples are always compared with at least one outdoor sample, so you can see whether mold spore levels inside are higher than normal outside levels."
+      ],
+      [
+        "Your report",
+        "You receive the lab results (spore types and counts for each sample) and a written report explaining where the moisture or mold is coming from and what to do next."
+      ],
+      [
+        "Track record",
+        "More than 150 inspections and lab tests completed across Ontario in 2026."
+      ]
+    ]
+  }
+}
