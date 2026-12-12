@@ -1,0 +1,38 @@
+{
+  "_note": "Answers to the questions people ask Google and AI assistants (Ahrefs question data, 2026-12-12; owner approved). Shown on the asbestos / mold / air-quality pages by src/components/services/BuyerQuestions.tsx and put into the raw HTML by scripts/prerender-meta.mjs. Keep prices in line with the rate card.",
+  "asbestos": {
+    "heading": "Common asbestos questions",
+    "items": [
+      ["What does asbestos look like?",
+       "You can't tell by looking. Asbestos fibres are too small to see, and asbestos was mixed into ordinary building materials. In Ontario homes built before about 1990, the common ones are popcorn or stipple ceilings, 9 x 9 inch vinyl floor tiles and their black glue, drywall joint compound and plaster, white or grey wrap on heating pipes, cement siding and boards, and vermiculite attic insulation. Only a lab test confirms it, so leave suspect materials alone until they are tested. We take the sample and EMSL Canada's NVLAP-accredited lab analyzes it: $350 for the visit plus $110 per sample."],
+      ["What does asbestos insulation look like?",
+       "The type most often found in Ontario attics is vermiculite: loose, pebble-like granules that are grey-brown or golden, often with shiny flecks, poured between the joists. Much of it came from a mine whose ore was contaminated with asbestos. Health Canada advises not to disturb vermiculite and to have any work done by trained professionals. Older pipe and boiler insulation can also contain asbestos; it usually looks like white or grey wrap, corrugated cardboard or hard plaster. A lab test tells you what you have."],
+      ["How do you tell cellulose from asbestos insulation?",
+       "Cellulose is shredded paper: grey, soft and fluffy, like dryer lint, and it does not contain asbestos. Fibreglass is pink, yellow or white and fibrous. Vermiculite is the one to watch: hard, pebble-like granules, brown or golden, with a shiny look. If your attic has granules rather than fluff, treat it as possibly containing asbestos and have it tested before anyone goes up there or renovates."],
+      ["How do you test for asbestos?",
+       "A trained inspector takes a small sample of each suspect material with wet methods so fibres are not released, seals it, and sends it to an accredited lab, which examines it under a microscope and reports whether asbestos is present, which type and how much. Home test kits exist, but taking the sample yourself means disturbing the material, and before renovation work by a contractor, Ontario Regulation 278/05 sets minimum numbers of samples per material. With ASADS it is $350 for the visit plus $110 per sample analyzed by EMSL Canada, with results in 48 to 72 hours."],
+      ["How much asbestos exposure is dangerous?",
+       "No safe level of asbestos exposure has been established, and the risk of disease rises with how much is breathed in and for how long. Diseases linked to asbestos usually appear 20 to 40 years or more after exposure. Intact, undisturbed materials release very few fibres; the risk comes from sanding, cutting, scraping or demolishing them. If you are worried about a past exposure, talk to your doctor. If a material in your home may contain asbestos, have it tested before any renovation."]
+    ]
+  },
+  "mold": {
+    "heading": "Common mold questions",
+    "items": [
+      ["What does mold smell like?",
+       "Mold usually smells musty and earthy, like damp cardboard, wet socks or old books. The smell is strongest where moisture collects: basements, closets on outside walls, under sinks and around windows. A musty smell with no visible mold often means growth hidden behind drywall, under flooring or in the HVAC system, which is what a mold inspection with a thermal camera and moisture meter is designed to find."],
+      ["How do you test for mold in a house?",
+       "A proper mold test has two parts. First, an inspection with a moisture meter and thermal camera to find damp areas and hidden growth. Second, lab samples: air samples taken inside and compared with an outdoor sample, and swabs or tape lifts from any visible growth. Petri-dish home kits are not reliable, because mold spores are always present in normal air. With ASADS, a mold inspection with thermal imaging and moisture mapping is $450, plus $150 per air sample analyzed by EMSL Canada's AIHA-accredited lab."],
+      ["How do you detect mold in your house?",
+       "Look for a musty smell, dark spots or staining on walls or ceilings, peeling paint, warped baseboards, condensation on windows, a past leak or flood, and allergy-like symptoms that ease when you leave the house. Mold needs moisture, so the source matters more than the stain: a leak, high humidity or poor ventilation. If you notice these signs but can't see growth, a mold inspection can locate it."],
+      ["Does home insurance cover mold in Canada?",
+       "Usually only in limited cases. Most Canadian home policies exclude mold caused by long-term moisture, slow leaks, humidity or lack of maintenance. Some policies cover mold damage that results from a sudden, accidental event that is itself covered, such as a burst pipe, but terms vary, so check your policy and call your insurer. A written inspection and lab report documenting the cause and extent of the mold helps support a claim."]
+    ]
+  },
+  "air": {
+    "heading": "Common air quality questions",
+    "items": [
+      ["How do you test the air quality in your home?",
+       "Consumer air monitors show trends in carbon dioxide, fine particles, volatile organic compounds (VOCs) and humidity, which is useful for ventilation. They cannot tell you whether mold spore levels are elevated. For that you need air samples taken inside and outdoors and analyzed by a lab. Radon needs its own long-term test; Health Canada recommends at least three months. With ASADS, air quality testing is $350 for the visit plus $150 per air sample, with at least one indoor and one outdoor sample (from $650), analyzed by EMSL Canada."]
+    ]
+  }
+}

@@ -1,5 +1,6 @@
 import { Wind, Thermometer, ShieldAlert, Microscope, Leaf } from "lucide-react";
 import { TestedBy } from "@/components/services/TestedBy";
+import { BuyerQuestions } from "@/components/services/BuyerQuestions";
 import { ServicePageTemplate } from "@/components/services/ServicePageTemplate";
 
 export default function AirQuality() {
@@ -19,6 +20,7 @@ export default function AirQuality() {
       description={
         <div className="space-y-6">
           <TestedBy kind="mold" />
+          <BuyerQuestions kinds={["air", "mold"]} />
           <p className="text-lg leading-relaxed text-slate-700">
             We spend up to 90% of our time indoors, yet indoor air can be <strong>2-5 times more 
             polluted</strong> than outdoor air. Poor indoor air quality has been linked to allergies, 

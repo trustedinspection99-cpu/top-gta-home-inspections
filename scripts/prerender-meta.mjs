@@ -400,6 +400,13 @@ function trustKind(parts) {
   if (parts[0] !== 'services' || parts.length < 2) return null;
   return parts[1] === 'asbestos-testing' ? 'asbestos' : (parts[1] === 'mold-inspection' || parts[1] === 'air-quality') ? 'mold' : null;
 }
+// Buyer questions (src/data/buyerQuestions.json, owner approved 2026-12-12): main asbestos / mold / air-quality pages only.
+const buyerQuestions = JSON.parse(readFileSync(resolve(ROOT, 'src/data/buyerQuestions.json'), 'utf8'));
+function questionsHtml(parts) {
+  if (parts[0] !== 'services' || parts.length !== 2) return '';
+  const kinds = parts[1] === 'asbestos-testing' ? ['asbestos'] : parts[1] === 'mold-inspection' ? ['mold', 'air'] : parts[1] === 'air-quality' ? ['air', 'mold'] : [];
+  return kinds.map((k) => { const b = buyerQuestions[k]; return `<section style="max-width:48rem;margin:0 auto;padding:1rem"><h2 style="font-size:1.25rem;font-weight:700">${esc(b.heading)}</h2>${b.items.map(([q, a]) => `<h3 style="font-weight:600;margin-top:.75rem">${esc(q)}</h3><p>${esc(a)}</p>`).join('')}</section>`; }).join('');
+}
 function trustHtml(kind) {
   const b = testingTrust[kind];
   return `<section style="max-width:48rem;margin:0 auto;padding:1rem"><h2 style="font-size:1.25rem;font-weight:700">${esc(b.heading)}</h2><dl>${b.items.map(([k, v]) => `<dt style="font-weight:600;margin-top:.5rem">${esc(k)}</dt><dd style="margin:0">${esc(v)}</dd>`).join('')}</dl></section>`;
@@ -514,7 +521,7 @@ for (const page of pages) {
     html = html.replace(/<div id="root">[\s\S]*?<\/div>/, () => `<div id="root"><article style="max-width:48rem;margin:0 auto;padding:1rem"><h1 style="font-size:1.5rem;font-weight:700">${esc(article.title)}</h1><p>${esc(article.byline)}</p>${article.content}</article>${linksHtml}</div>`);
   } else {
     const tk = trustKind(parts);
-    const trust = tk ? trustHtml(tk) : (page.path === '/company-facts' ? factsHtml() : '');
+    const trust = (tk ? trustHtml(tk) : (page.path === '/company-facts' ? factsHtml() : '')) + questionsHtml(parts);
     html = html.replace(/<div id="root">[\s\S]*?<\/div>/, () => `<div id="root"><h1 style="font-size:1.5rem;font-weight:700;padding:1rem">${h1}</h1>${trust}${linksHtml}</div>`);
   }
 
