@@ -84,7 +84,7 @@ export function HeroSection() {
                 </div>
                 <div>
                   <p className="font-semibold text-foreground">98% Satisfaction</p>
-                  <p className="text-sm text-muted-foreground">500+ Reviews</p>
+                  <p className="text-sm text-muted-foreground">Client Reviews</p>
                 </div>
               </div>
             </div>

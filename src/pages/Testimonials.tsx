@@ -133,7 +133,7 @@ export default function Testimonials() {
               ))}
             </div>
             <p className="text-muted-foreground">
-              4.9 stars based on 500+ verified reviews
+              What our clients say about their inspections
             </p>
           </div>
         </div>

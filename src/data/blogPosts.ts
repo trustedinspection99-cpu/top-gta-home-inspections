@@ -1603,7 +1603,7 @@ export const blogPostsData: BlogPost[] = [
     content: `
       <div class="bg-primary/10 border-l-4 border-primary p-4 mb-6 rounded-r-lg">
         <p class="font-semibold mb-1">Looking for a Reliable Home Inspector in Ontario?</p>
-        <p class="text-sm text-gray-700">ASADS Home Inspection follows InterNACHI, OAHI and CAHPI Standards of Practice, carries full Errors & Omissions insurance, offers thermal imaging as a $150 add-on, and delivers same-day digital reports. 4.9★ rating across 500+ verified reviews. Serving Toronto, Mississauga, Hamilton, Kitchener-Waterloo, Barrie, and 100+ Ontario cities. Call <a href="tel:+16478019311" class="text-primary font-medium">(647) 801-9311</a> or <a href="/booking" class="text-primary font-medium">book online at asads.ca</a>.</p>
+        <p class="text-sm text-gray-700">ASADS Home Inspection follows InterNACHI, OAHI and CAHPI Standards of Practice, carries full Errors & Omissions insurance, offers thermal imaging as a $150 add-on, and delivers same-day digital reports. Serving Toronto, Mississauga, Hamilton, Kitchener-Waterloo, Barrie, and 100+ Ontario cities. Call <a href="tel:+16478019311" class="text-primary font-medium">(647) 801-9311</a> or <a href="/booking" class="text-primary font-medium">book online at asads.ca</a>.</p>
       </div>
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Ontario's New Home Inspector Licensing Requirement</h2>
       <p class="mb-4">As of August 1, 2023, Ontario requires all home inspectors to be licensed through the <strong>Home Construction Regulatory Authority (HCRA)</strong>. Before this change, anyone could call themselves a home inspector in Ontario with no training or credentials required. Licensing now requires education, a qualifying exam, and ongoing professional development.</p>
@@ -1654,7 +1654,7 @@ export const blogPostsData: BlogPost[] = [
         <li>Inspectors who do not welcome client attendance</li>
       </ul>
       <p class="mb-4">ASADS home inspectors are HCRA licensed, fully insured, and include thermal imaging with every pre-purchase inspection. Same-day reports and bilingual service available across Toronto, Mississauga, Brampton, Markham, Oshawa, Vaughan, and the entire GTA. Book at (647) 801-9311.</p>
-      <p class="mb-4">ASADS inspections follow the InterNACHI, OAHI and CAHPI Standards of Practice. <a href="/about" class="text-primary underline font-medium">Learn about our team</a>, read our <a href="/testimonials" class="text-primary underline font-medium">500+ verified reviews</a>, or <a href="/booking" class="text-primary underline font-medium">book your inspection today.</a></p>
+      <p class="mb-4">ASADS inspections follow the InterNACHI, OAHI and CAHPI Standards of Practice. <a href="/about" class="text-primary underline font-medium">Learn about our team</a>, read our <a href="/testimonials" class="text-primary underline font-medium">client reviews</a>, or <a href="/booking" class="text-primary underline font-medium">book your inspection today.</a></p>
     `,
   },
   {
@@ -5540,7 +5540,7 @@ export const blogPostsData: BlogPost[] = [
     content: `
       <div class="bg-primary/10 border-l-4 border-primary p-4 mb-6 rounded-r-lg">
         <p class="font-semibold mb-1">ASADS Home Inspection — Answers Yes to All 20 Questions</p>
-        <p class="text-sm text-gray-700">InterNACHI, OAHI and CAHPI Standards of Practice ✓ Full E&O insurance ✓ Thermal imaging available ✓ Same-day digital report ✓ Client attendance always welcome ✓ Post-inspection questions answered ✓ 4.9★ across 500+ reviews. Serving 100+ Ontario cities. Call <a href="tel:+16478019311" class="text-primary font-medium">(647) 801-9311</a> or <a href="/booking" class="text-primary font-medium">book online at asads.ca</a>.</p>
+        <p class="text-sm text-gray-700">InterNACHI, OAHI and CAHPI Standards of Practice ✓ Full E&O insurance ✓ Thermal imaging available ✓ Same-day digital report ✓ Client attendance always welcome ✓ Post-inspection questions answered Serving 100+ Ontario cities. Call <a href="tel:+16478019311" class="text-primary font-medium">(647) 801-9311</a> or <a href="/booking" class="text-primary font-medium">book online at asads.ca</a>.</p>
       </div>
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Why Asking the Right Questions Matters</h2>
       <p class="mb-4">A home inspection is only as useful as your ability to understand and act on the findings. The best home inspectors in Ontario welcome questions — it's how buyers move from "I have a report" to "I understand this house." Here are 20 questions organized by when to ask them.</p>

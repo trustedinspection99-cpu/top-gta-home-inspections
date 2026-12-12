@@ -326,7 +326,7 @@ export function LocationPageTemplate({
             </div>
             <div className="flex items-center gap-2 font-semibold">
               <Star className="w-5 h-5 text-yellow-500 fill-yellow-500" />
-              <span>4.9★ &nbsp;·&nbsp; 150+ Reviews</span>
+              <span>Rated by clients on Google</span>
             </div>
             <div className="flex items-center gap-2 font-semibold">
               <Clock className="w-5 h-5 text-primary" />

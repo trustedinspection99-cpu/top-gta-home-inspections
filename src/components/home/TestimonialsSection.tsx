@@ -70,7 +70,7 @@ export function TestimonialsSection() {
             Join thousands of satisfied homeowners who trusted ASADS for their inspection needs.
           </p>
           <a href="/testimonials" className="inline-flex items-center gap-1 text-primary font-semibold hover:underline text-sm">
-            Read all 500+ client reviews
+            Read our client reviews
             <ArrowRight className="h-4 w-4" />
           </a>
         </div>

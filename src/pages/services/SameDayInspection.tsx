@@ -226,7 +226,7 @@ export default function SameDayInspection() {
               { icon: Clock, text: "7 Days a Week, 7am–10pm" },
               { icon: Zap, text: "No Rush Surcharge" },
               { icon: FileText, text: "Report in 2 Hours" },
-              { icon: Star, text: "4.9★ Google Rating" },
+              { icon: Star, text: "Rated by clients on Google" },
             ].map(({ icon: Icon, text }) => (
               <div key={text} className="flex items-center gap-2">
                 <Icon className="h-4 w-4 text-blue-600" />

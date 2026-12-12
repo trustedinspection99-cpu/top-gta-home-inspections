@@ -252,7 +252,7 @@ export default function Services() {
               </div>
               <div>
                 <span className="font-extrabold text-white text-sm">4.9/5</span>
-                <span className="text-slate-400 text-xs ml-1">· 1,500+ reviews</span>
+                <span className="text-slate-400 text-xs ml-1">· client reviews</span>
               </div>
             </div>
             {[
