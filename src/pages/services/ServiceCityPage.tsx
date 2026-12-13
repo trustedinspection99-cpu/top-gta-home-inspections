@@ -212,6 +212,16 @@ export default function ServiceCityPage() {
                     {extra.paragraphs.map((p, i) => (
                       <p key={i} className="text-muted-foreground leading-relaxed mb-3">{p}</p>
                     ))}
+                    {extra.questions && extra.questions.length > 0 && (
+                      <div className="mt-5 space-y-4">
+                        {extra.questions.map(([q, a]) => (
+                          <div key={q}>
+                            <h4 className="font-semibold text-foreground mb-1">{q}</h4>
+                            <p className="text-muted-foreground leading-relaxed">{a}</p>
+                          </div>
+                        ))}
+                      </div>
+                    )}
                     <ul className="flex flex-wrap gap-x-6 gap-y-2 mt-2">
                       {extra.links.map((l) => (
                         <li key={l.href}><Link to={l.href} className="text-primary underline font-medium">{l.label}</Link></li>

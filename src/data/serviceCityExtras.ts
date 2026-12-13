@@ -4,9 +4,12 @@
  * these pages and no other page changes. Mold and air quality pages link to each other because
  * mold callers often book air quality testing.
  */
+import localServicePages from "./localServicePages.json";
+
 export interface CityExtra {
   heading: string;
   paragraphs: string[];
+  questions?: [string, string][];
   links: { label: string; href: string }[];
 }
 
@@ -86,6 +89,8 @@ export const serviceCityExtras: Record<string, CityExtra> = Object.fromEntries([
   ]),
   ...GROUP1.flatMap(([c, n, kinds, hub]) => kinds.map((k) => [`${k}/${c}`, hubExtra(n, c, KIND[k], hub)] as const)),
   ...Object.entries(manualExtras),
+  // Unique local sections (2026-12-13, owner approved): replace the shared template on these pages.
+  ...Object.entries(localServicePages).filter(([k]) => !k.startsWith("_")) as [string, CityExtra][],
 ]);
 
 /**

@@ -407,6 +407,14 @@ function questionsHtml(parts) {
   const kinds = parts[1] === 'asbestos-testing' ? ['asbestos'] : parts[1] === 'mold-inspection' ? ['mold', 'air'] : parts[1] === 'air-quality' ? ['air', 'mold'] : [];
   return kinds.map((k) => { const b = buyerQuestions[k]; return `<section style="max-width:48rem;margin:0 auto;padding:1rem"><h2 style="font-size:1.25rem;font-weight:700">${esc(b.heading)}</h2>${b.items.map(([q, a]) => `<h3 style="font-weight:600;margin-top:.75rem">${esc(q)}</h3><p>${esc(a)}</p>`).join('')}</section>`; }).join('');
 }
+// Unique local sections (src/data/localServicePages.json, owner approved 2026-12-13): full text in the raw HTML.
+const localServicePages = JSON.parse(readFileSync(resolve(ROOT, 'src/data/localServicePages.json'), 'utf8'));
+function localHtml(parts) {
+  if (parts[0] !== 'services' || parts.length !== 3) return '';
+  const b = localServicePages[`${parts[1]}/${parts[2]}`];
+  if (!b) return '';
+  return `<section style="max-width:48rem;margin:0 auto;padding:1rem"><h2 style="font-size:1.25rem;font-weight:700">${esc(b.heading)}</h2>${b.paragraphs.map((p) => `<p>${esc(p)}</p>`).join('')}${(b.questions || []).map(([q, a]) => `<h3 style="font-weight:600;margin-top:.75rem">${esc(q)}</h3><p>${esc(a)}</p>`).join('')}<p>${b.links.map((l) => `<a href="${l.href}">${esc(l.label)}</a>`).join(' · ')}</p></section>`;
+}
 function trustHtml(kind) {
   const b = testingTrust[kind];
   return `<section style="max-width:48rem;margin:0 auto;padding:1rem"><h2 style="font-size:1.25rem;font-weight:700">${esc(b.heading)}</h2><dl>${b.items.map(([k, v]) => `<dt style="font-weight:600;margin-top:.5rem">${esc(k)}</dt><dd style="margin:0">${esc(v)}</dd>`).join('')}</dl></section>`;
@@ -521,7 +529,7 @@ for (const page of pages) {
     html = html.replace(/<div id="root">[\s\S]*?<\/div>/, () => `<div id="root"><article style="max-width:48rem;margin:0 auto;padding:1rem"><h1 style="font-size:1.5rem;font-weight:700">${esc(article.title)}</h1><p>${esc(article.byline)}</p>${article.content}</article>${linksHtml}</div>`);
   } else {
     const tk = trustKind(parts);
-    const trust = (tk ? trustHtml(tk) : (page.path === '/company-facts' ? factsHtml() : '')) + questionsHtml(parts);
+    const trust = localHtml(parts) + (tk ? trustHtml(tk) : (page.path === '/company-facts' ? factsHtml() : '')) + questionsHtml(parts);
     html = html.replace(/<div id="root">[\s\S]*?<\/div>/, () => `<div id="root"><h1 style="font-size:1.5rem;font-weight:700;padding:1rem">${h1}</h1>${trust}${linksHtml}</div>`);
   }
 
