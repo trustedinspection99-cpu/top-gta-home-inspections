@@ -497,7 +497,7 @@ export default function Pricing() {
                 },
                 {
                   q: "How much does a mold inspection cost in Ontario?",
-                  a: "Mold inspection with ASADS starts from $450 for the visual assessment with thermal imaging and moisture mapping, plus $150 per air sample. Pricing depends on the number of samples required and the size of the affected area. Results from our AIHA-accredited lab are typically returned within 3–5 business days."
+                  a: "Mold inspection with ASADS starts from $450 for the visual assessment with thermal imaging and moisture mapping. Air sampling is added at $350 plus $150 per sample. Pricing depends on the number of samples required and the size of the affected area. Results from our AIHA-accredited lab are typically returned within 3–5 business days."
                 },
               ].map(({ q, a }) => (
                 <div key={q} className="border border-border rounded-xl p-6">
