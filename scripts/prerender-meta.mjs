@@ -405,7 +405,7 @@ const buyerQuestions = JSON.parse(readFileSync(resolve(ROOT, 'src/data/buyerQues
 function questionsHtml(parts) {
   if (parts[0] !== 'services' || parts.length !== 2) return '';
   const kinds = parts[1] === 'asbestos-testing' ? ['asbestos'] : parts[1] === 'mold-inspection' ? ['mold', 'air'] : parts[1] === 'air-quality' ? ['air', 'mold'] : [];
-  return kinds.map((k) => { const b = buyerQuestions[k]; return `<section style="max-width:48rem;margin:0 auto;padding:1rem"><h2 style="font-size:1.25rem;font-weight:700">${esc(b.heading)}</h2>${b.items.map(([q, a]) => `<h3 style="font-weight:600;margin-top:.75rem">${esc(q)}</h3><p>${esc(a)}</p>`).join('')}</section>`; }).join('');
+  return kinds.map((k) => { const b = buyerQuestions[k]; return `<section style="max-width:48rem;margin:0 auto;padding:1rem"><h2 style="font-size:1.25rem;font-weight:700">${esc(b.heading)}</h2>${b.items.map(([q, a]) => `<h3 style="font-weight:600;margin-top:.75rem">${esc(q)}</h3><p>${esc(a)}</p>`).join('')}${b.guide ? `<p><a href="${b.guide.href}">${esc(b.guide.label)}</a></p>` : ''}</section>`; }).join('');
 }
 // Unique local sections (src/data/localServicePages.json, owner approved 2026-12-13): full text in the raw HTML.
 const localServicePages = JSON.parse(readFileSync(resolve(ROOT, 'src/data/localServicePages.json'), 'utf8'));

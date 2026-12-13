@@ -180,7 +180,7 @@ export default function MoldInspection() {
               ))}
             </div>
             <p className="text-sm text-slate-600 bg-slate-50 border border-slate-200 rounded-xl p-3 mt-2">
-              <strong>How it works:</strong> We start with the visual inspection ($450). If areas of concern are found, we recommend targeted air sampling — you only pay for samples where they're actually needed. No unnecessary testing.
+              <strong>How it works:</strong> We start with the visual inspection ($450). If areas of concern are found, we recommend targeted air sampling ($350 plus $150 per sample), only in the areas where it is actually needed. No unnecessary testing.
             </p>
           </div>
 
