@@ -6,5 +6,15 @@
   "mold-inspection/cambridge": "Mold Inspection Cambridge | Air Sampling & EMSL Lab | ASADS",
   "air-quality/hamilton": "Air Quality Testing Hamilton | Mold Spore Lab Test | ASADS",
   "air-quality/kitchener": "Air Quality Testing Kitchener | Mold Spore Lab Test | ASADS",
-  "air-quality/cambridge": "Air Quality Testing Cambridge | Mold Spore Lab Test | ASADS"
+  "air-quality/cambridge": "Air Quality Testing Cambridge | Mold Spore Lab Test | ASADS",
+  "mold-inspection/burlington": "Mold Inspection Burlington | Air Sampling & EMSL Lab | ASADS",
+  "air-quality/burlington": "Air Quality Testing Burlington | Mold Spore Lab Test | ASADS",
+  "mold-inspection/oakville": "Mold Inspection Oakville | Air Sampling & EMSL Lab | ASADS",
+  "air-quality/oakville": "Air Quality Testing Oakville | Mold Spore Lab Test | ASADS",
+  "mold-inspection/vaughan": "Mold Inspection Vaughan | Air Sampling & EMSL Lab | ASADS",
+  "air-quality/vaughan": "Air Quality Testing Vaughan | Mold Spore Lab Test | ASADS",
+  "mold-inspection/guelph": "Mold Inspection Guelph | Air Sampling & EMSL Lab | ASADS",
+  "air-quality/guelph": "Air Quality Testing Guelph | Mold Spore Lab Test | ASADS",
+  "mold-inspection/barrie": "Mold Inspection Barrie | Air Sampling & EMSL Lab | ASADS",
+  "air-quality/barrie": "Air Quality Testing Barrie | Mold Spore Lab Test | ASADS"
 }

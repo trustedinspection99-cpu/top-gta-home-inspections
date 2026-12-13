@@ -9,15 +9,36 @@
       "Buying an older Hamilton home? Mold and air quality testing can be done at the same visit as a pre-purchase home inspection (houses from $450 up to 2,000 sq ft), and asbestos samples can be taken at the same time if you plan to renovate."
     ],
     "questions": [
-      ["Is a musty basement normal in an older Hamilton house?", "A faint smell in an old basement is common, but a musty odour that does not go away usually means moisture is feeding mold somewhere: behind finished walls, under carpet, in stored boxes or around the sump. Moisture readings and a thermal scan show where the water is; air samples show whether indoor spore levels are higher than outside."],
-      ["Can you test for mold before I waive conditions on a Hamilton home?", "Yes. Book the mold inspection or air sampling with the home inspection, ideally early in your condition period. Lab results usually take a few business days, so tell us your condition deadline when you book and we will plan the sampling around it."],
-      ["Do you also remove the mold?", "No. ASADS inspects and tests only. If removal is needed, the report explains where the moisture is coming from and what needs to be fixed, so you can get quotes from remediation contractors and compare them against the findings."]
+      [
+        "Is a musty basement normal in an older Hamilton house?",
+        "A faint smell in an old basement is common, but a musty odour that does not go away usually means moisture is feeding mold somewhere: behind finished walls, under carpet, in stored boxes or around the sump. Moisture readings and a thermal scan show where the water is; air samples show whether indoor spore levels are higher than outside."
+      ],
+      [
+        "Can you test for mold before I waive conditions on a Hamilton home?",
+        "Yes. Book the mold inspection or air sampling with the home inspection, ideally early in your condition period. Lab results usually take a few business days, so tell us your condition deadline when you book and we will plan the sampling around it."
+      ],
+      [
+        "Do you also remove the mold?",
+        "No. ASADS inspects and tests only. If removal is needed, the report explains where the moisture is coming from and what needs to be fixed, so you can get quotes from remediation contractors and compare them against the findings."
+      ]
     ],
     "links": [
-      { "label": "Air quality testing in Hamilton", "href": "/services/air-quality/hamilton" },
-      { "label": "Asbestos testing in Hamilton", "href": "/services/asbestos-testing/hamilton" },
-      { "label": "Home inspection in Hamilton", "href": "/locations/home-inspection-hamilton" },
-      { "label": "Mold testing vs mold inspection", "href": "/blog/mold-testing-vs-mold-inspection" }
+      {
+        "label": "Air quality testing in Hamilton",
+        "href": "/services/air-quality/hamilton"
+      },
+      {
+        "label": "Asbestos testing in Hamilton",
+        "href": "/services/asbestos-testing/hamilton"
+      },
+      {
+        "label": "Home inspection in Hamilton",
+        "href": "/locations/home-inspection-hamilton"
+      },
+      {
+        "label": "Mold testing vs mold inspection",
+        "href": "/blog/mold-testing-vs-mold-inspection"
+      }
     ]
   },
   "mold-inspection/kitchener": {
@@ -29,15 +50,36 @@
       "Buying in Kitchener? Mold and air quality testing can be added to the same visit as a pre-purchase home inspection (houses from $450 up to 2,000 sq ft), so one inspector checks the whole house and the lab results come back with your inspection report."
     ],
     "questions": [
-      ["My newer Kitchener home has condensation and a musty closet. Is that mold?", "It can be. Newer homes are built tight, so indoor humidity builds up if the HRV is off, unbalanced or the bathroom fans are weak. Condensation on windows and musty closets on outside walls are common early signs. A moisture check and air samples compared with outdoors show whether mold is growing or whether it is a humidity problem to fix first."],
-      ["Should I test for mold in an older home near Victoria Park before buying?", "If the basement is finished, there are signs of past water, or the house smells musty during the viewing, yes. Finished basement walls in older homes can hide damp foundation walls. Testing can be done at the same visit as the home inspection."],
-      ["How long do lab results take?", "Results usually take a few business days after the samples reach the lab. Tell us your deadline when booking if you are within a condition period."]
+      [
+        "My newer Kitchener home has condensation and a musty closet. Is that mold?",
+        "It can be. Newer homes are built tight, so indoor humidity builds up if the HRV is off, unbalanced or the bathroom fans are weak. Condensation on windows and musty closets on outside walls are common early signs. A moisture check and air samples compared with outdoors show whether mold is growing or whether it is a humidity problem to fix first."
+      ],
+      [
+        "Should I test for mold in an older home near Victoria Park before buying?",
+        "If the basement is finished, there are signs of past water, or the house smells musty during the viewing, yes. Finished basement walls in older homes can hide damp foundation walls. Testing can be done at the same visit as the home inspection."
+      ],
+      [
+        "How long do lab results take?",
+        "Results usually take a few business days after the samples reach the lab. Tell us your deadline when booking if you are within a condition period."
+      ]
     ],
     "links": [
-      { "label": "Air quality testing in Kitchener", "href": "/services/air-quality/kitchener" },
-      { "label": "Asbestos testing in Kitchener", "href": "/services/asbestos-testing/kitchener" },
-      { "label": "Home inspection in Kitchener", "href": "/locations/home-inspection-kitchener" },
-      { "label": "Mold testing vs mold inspection", "href": "/blog/mold-testing-vs-mold-inspection" }
+      {
+        "label": "Air quality testing in Kitchener",
+        "href": "/services/air-quality/kitchener"
+      },
+      {
+        "label": "Asbestos testing in Kitchener",
+        "href": "/services/asbestos-testing/kitchener"
+      },
+      {
+        "label": "Home inspection in Kitchener",
+        "href": "/locations/home-inspection-kitchener"
+      },
+      {
+        "label": "Mold testing vs mold inspection",
+        "href": "/blog/mold-testing-vs-mold-inspection"
+      }
     ]
   },
   "mold-inspection/cambridge": {
@@ -49,15 +91,36 @@
       "Buying an older Galt or Preston home? Mold and air quality testing, and asbestos sampling for older materials, can be done at the same visit as a pre-purchase home inspection (houses from $450 up to 2,000 sq ft)."
     ],
     "questions": [
-      ["Do stone foundation homes in Galt always have mold?", "No, but stone and rubble foundations let moisture through more easily than poured concrete, and many have been finished over. If the basement is finished, look for musty smells, staining at the floor line and bubbling paint. A moisture scan shows whether the walls behind the finish are wet."],
-      ["Is mold testing worth it on a newer Hespeler home?", "Usually only if there are signs: a musty smell, window condensation, a past leak, or someone in the home with symptoms. In newer homes the cause is often humidity and ventilation, which the inspection checks before any samples are taken."],
-      ["Can you test for mold and asbestos in the same visit?", "Yes. Older Cambridge homes often need both: mold testing for moisture problems and asbestos sampling for old flooring, plaster or insulation before renovation. Both can be done in one visit, with each lab result reported separately."]
+      [
+        "Do stone foundation homes in Galt always have mold?",
+        "No, but stone and rubble foundations let moisture through more easily than poured concrete, and many have been finished over. If the basement is finished, look for musty smells, staining at the floor line and bubbling paint. A moisture scan shows whether the walls behind the finish are wet."
+      ],
+      [
+        "Is mold testing worth it on a newer Hespeler home?",
+        "Usually only if there are signs: a musty smell, window condensation, a past leak, or someone in the home with symptoms. In newer homes the cause is often humidity and ventilation, which the inspection checks before any samples are taken."
+      ],
+      [
+        "Can you test for mold and asbestos in the same visit?",
+        "Yes. Older Cambridge homes often need both: mold testing for moisture problems and asbestos sampling for old flooring, plaster or insulation before renovation. Both can be done in one visit, with each lab result reported separately."
+      ]
     ],
     "links": [
-      { "label": "Air quality testing in Cambridge", "href": "/services/air-quality/cambridge" },
-      { "label": "Asbestos testing in Cambridge", "href": "/services/asbestos-testing/cambridge" },
-      { "label": "Home inspection in Cambridge", "href": "/locations/home-inspection-cambridge" },
-      { "label": "Mold testing vs mold inspection", "href": "/blog/mold-testing-vs-mold-inspection" }
+      {
+        "label": "Air quality testing in Cambridge",
+        "href": "/services/air-quality/cambridge"
+      },
+      {
+        "label": "Asbestos testing in Cambridge",
+        "href": "/services/asbestos-testing/cambridge"
+      },
+      {
+        "label": "Home inspection in Cambridge",
+        "href": "/locations/home-inspection-cambridge"
+      },
+      {
+        "label": "Mold testing vs mold inspection",
+        "href": "/blog/mold-testing-vs-mold-inspection"
+      }
     ]
   },
   "air-quality/hamilton": {
@@ -69,15 +132,36 @@
       "Renovating an older Hamilton home? Plaster, floor tile and pipe insulation in pre-1990 homes can contain asbestos, so have those materials tested before the work starts, not after the dust is in the air."
     ],
     "questions": [
-      ["Can an air quality test detect mold in my Hamilton home?", "Yes. Air samples show the types and amounts of mold spores in the air compared with outdoors. If indoor levels are clearly higher or show types linked to water damage, there is usually a moisture source inside that the inspection then looks for."],
-      ["How many air samples do I need?", "At least one indoor and one outdoor. Most homes need one sample per area of concern, for example the basement and a main-floor bedroom. We recommend the number before the visit so you know the price up front."],
-      ["Can I add air quality testing to a home inspection?", "Yes. Many buyers add it when the house has a finished basement, a musty smell or signs of a past leak. The samples are taken during the inspection and the lab results come back with your report."]
+      [
+        "Can an air quality test detect mold in my Hamilton home?",
+        "Yes. Air samples show the types and amounts of mold spores in the air compared with outdoors. If indoor levels are clearly higher or show types linked to water damage, there is usually a moisture source inside that the inspection then looks for."
+      ],
+      [
+        "How many air samples do I need?",
+        "At least one indoor and one outdoor. Most homes need one sample per area of concern, for example the basement and a main-floor bedroom. We recommend the number before the visit so you know the price up front."
+      ],
+      [
+        "Can I add air quality testing to a home inspection?",
+        "Yes. Many buyers add it when the house has a finished basement, a musty smell or signs of a past leak. The samples are taken during the inspection and the lab results come back with your report."
+      ]
     ],
     "links": [
-      { "label": "Mold inspection in Hamilton", "href": "/services/mold-inspection/hamilton" },
-      { "label": "Asbestos testing in Hamilton", "href": "/services/asbestos-testing/hamilton" },
-      { "label": "Home inspection in Hamilton", "href": "/locations/home-inspection-hamilton" },
-      { "label": "Home indoor air quality in Ontario", "href": "/blog/home-indoor-air-quality-ontario" }
+      {
+        "label": "Mold inspection in Hamilton",
+        "href": "/services/mold-inspection/hamilton"
+      },
+      {
+        "label": "Asbestos testing in Hamilton",
+        "href": "/services/asbestos-testing/hamilton"
+      },
+      {
+        "label": "Home inspection in Hamilton",
+        "href": "/locations/home-inspection-hamilton"
+      },
+      {
+        "label": "Home indoor air quality in Ontario",
+        "href": "/blog/home-indoor-air-quality-ontario"
+      }
     ]
   },
   "air-quality/kitchener": {
@@ -89,15 +173,36 @@
       "Moving into an older Kitchener home and planning to renovate? Have suspect materials such as old floor tiles, plaster and pipe insulation tested for asbestos before work starts."
     ],
     "questions": [
-      ["My new Kitchener home has stuffy air and window condensation. Should I test?", "Start with ventilation: check that the HRV is running and its filters are clean, and that bathroom fans vent outside. If a musty smell or condensation continues, air samples compared with outdoors show whether mold is building up indoors."],
-      ["Do home air monitors tell me if I have a mold problem?", "No. Consumer monitors show humidity, carbon dioxide, particles and VOCs, which is useful for ventilation, but they cannot measure mold spores. That needs air samples analyzed by a lab."],
-      ["How long do results take?", "Results usually take a few business days after the samples reach the lab. If you are within a purchase condition period, tell us your deadline when booking."]
+      [
+        "My new Kitchener home has stuffy air and window condensation. Should I test?",
+        "Start with ventilation: check that the HRV is running and its filters are clean, and that bathroom fans vent outside. If a musty smell or condensation continues, air samples compared with outdoors show whether mold is building up indoors."
+      ],
+      [
+        "Do home air monitors tell me if I have a mold problem?",
+        "No. Consumer monitors show humidity, carbon dioxide, particles and VOCs, which is useful for ventilation, but they cannot measure mold spores. That needs air samples analyzed by a lab."
+      ],
+      [
+        "How long do results take?",
+        "Results usually take a few business days after the samples reach the lab. If you are within a purchase condition period, tell us your deadline when booking."
+      ]
     ],
     "links": [
-      { "label": "Mold inspection in Kitchener", "href": "/services/mold-inspection/kitchener" },
-      { "label": "Asbestos testing in Kitchener", "href": "/services/asbestos-testing/kitchener" },
-      { "label": "Home inspection in Kitchener", "href": "/locations/home-inspection-kitchener" },
-      { "label": "How to test air quality in your home", "href": "/blog/how-to-test-air-quality-in-your-home" }
+      {
+        "label": "Mold inspection in Kitchener",
+        "href": "/services/mold-inspection/kitchener"
+      },
+      {
+        "label": "Asbestos testing in Kitchener",
+        "href": "/services/asbestos-testing/kitchener"
+      },
+      {
+        "label": "Home inspection in Kitchener",
+        "href": "/locations/home-inspection-kitchener"
+      },
+      {
+        "label": "How to test air quality in your home",
+        "href": "/blog/how-to-test-air-quality-in-your-home"
+      }
     ]
   },
   "air-quality/cambridge": {
@@ -109,15 +214,446 @@
       "ASADS tests and reports only. We do not sell air purifiers, duct cleaning or mold removal, so the results are independent."
     ],
     "questions": [
-      ["My Galt basement flooded last spring. Should I test the air now?", "If the basement smells musty, or the drywall, carpet or stored items got wet and were not removed or dried quickly, yes. Air samples compared with outdoors show whether mold is still affecting the air, and a moisture scan shows whether walls or floors are still damp."],
-      ["Can I add air quality testing to a home inspection in Cambridge?", "Yes. Buyers often add it for older Galt and Preston homes with finished basements or signs of past water. The samples are taken during the inspection and the lab results come with your report."],
-      ["What does an outdoor sample prove?", "Mold spores are always in outdoor air. The outdoor sample sets the normal level for that day, so the indoor results can be judged against it rather than against a guess."]
+      [
+        "My Galt basement flooded last spring. Should I test the air now?",
+        "If the basement smells musty, or the drywall, carpet or stored items got wet and were not removed or dried quickly, yes. Air samples compared with outdoors show whether mold is still affecting the air, and a moisture scan shows whether walls or floors are still damp."
+      ],
+      [
+        "Can I add air quality testing to a home inspection in Cambridge?",
+        "Yes. Buyers often add it for older Galt and Preston homes with finished basements or signs of past water. The samples are taken during the inspection and the lab results come with your report."
+      ],
+      [
+        "What does an outdoor sample prove?",
+        "Mold spores are always in outdoor air. The outdoor sample sets the normal level for that day, so the indoor results can be judged against it rather than against a guess."
+      ]
     ],
     "links": [
-      { "label": "Mold inspection in Cambridge", "href": "/services/mold-inspection/cambridge" },
-      { "label": "Asbestos testing in Cambridge", "href": "/services/asbestos-testing/cambridge" },
-      { "label": "Home inspection in Cambridge", "href": "/locations/home-inspection-cambridge" },
-      { "label": "Home indoor air quality in Ontario", "href": "/blog/home-indoor-air-quality-ontario" }
+      {
+        "label": "Mold inspection in Cambridge",
+        "href": "/services/mold-inspection/cambridge"
+      },
+      {
+        "label": "Asbestos testing in Cambridge",
+        "href": "/services/asbestos-testing/cambridge"
+      },
+      {
+        "label": "Home inspection in Cambridge",
+        "href": "/locations/home-inspection-cambridge"
+      },
+      {
+        "label": "Home indoor air quality in Ontario",
+        "href": "/blog/home-indoor-air-quality-ontario"
+      }
+    ]
+  },
+  "mold-inspection/burlington": {
+    "heading": "Mold Inspection in Burlington: Plumbing Leaks, Lakefront Moisture and Finished Basements",
+    "paragraphs": [
+      "Many Burlington mold calls start with water from inside the house. Homes built between about 1995 and 2007 in Orchard, Millcroft, Headon Forest and Palmer often have KITEC plumbing, which can leak at its brass fittings, and a slow leak inside a wall or under a floor is a common cause of hidden mold. Lakefront homes along Lakeshore Road and Shoreacres face more humid air and storm exposure, and finished basements anywhere in the city can hide damp foundation walls.",
+      "A Burlington mold inspection finds the moisture first, using a thermal camera and moisture meter around plumbing walls, under bathrooms and kitchens, along basement walls and in the attic. Where testing is needed, indoor air samples are compared with an outdoor sample and visible growth is sampled. EMSL Canada's AIHA-accredited lab analyzes the samples, and the report explains the results and the likely moisture source.",
+      "Mold inspection is $450 with thermal imaging and moisture mapping, plus $150 per air sample (plus HST). ASADS tests and reports only. We do not do mold removal, so the results are independent.",
+      "Buying in Burlington? Mold and air quality testing can be added to the same visit as a pre-purchase home inspection (houses from $450 up to 2,000 sq ft), and the inspection checks for KITEC plumbing at the same time."
+    ],
+    "questions": [
+      [
+        "Can a KITEC leak cause mold in my Burlington home?",
+        "Yes. KITEC fittings can leak slowly for months before water shows, and wet drywall or subfloor can grow mold within days. A thermal camera and moisture meter find damp areas behind walls without opening them, and air samples show whether spores are affecting the air."
+      ],
+      [
+        "Do downtown Burlington condo owners need mold testing?",
+        "Sometimes. In condos, leaks from fan coil drain pans, window seals or the unit above are common sources. If there is a musty smell or staining, a moisture check and air sampling in the unit show whether there is a problem and where it is coming from."
+      ],
+      [
+        "Do you remove mold?",
+        "No. ASADS inspects and tests only, so you get an independent report you can use to compare remediation quotes."
+      ]
+    ],
+    "links": [
+      {
+        "label": "Air quality testing in Burlington",
+        "href": "/services/air-quality/burlington"
+      },
+      {
+        "label": "Asbestos testing in Burlington",
+        "href": "/services/asbestos-testing/burlington"
+      },
+      {
+        "label": "Home inspection in Burlington",
+        "href": "/locations/home-inspection-burlington"
+      },
+      {
+        "label": "Mold testing vs mold inspection",
+        "href": "/blog/mold-testing-vs-mold-inspection"
+      }
+    ]
+  },
+  "air-quality/burlington": {
+    "heading": "Indoor Air Quality Testing in Burlington: Musty Smells, Leaks and Condo Units",
+    "paragraphs": [
+      "Burlington homeowners usually book air quality testing after a leak, for a musty smell that will not go away, or for allergy or breathing symptoms that ease away from home. In houses built from about 1995 to 2007, slow leaks from KITEC plumbing are a common hidden source of moisture. In downtown and waterfront condos, fan coil drain pans, window seals and leaks from neighbouring units are frequent causes.",
+      "An ASADS air quality test measures airborne mold spores. Samples are taken in the rooms of concern and outdoors for comparison, and EMSL Canada's AIHA-accredited lab analyzes the samples. You get the spore types and counts for each sample and a written explanation of what they mean. If the concern is a chemical, new-material or renovation smell rather than mold, tell us when booking so the right test is quoted.",
+      "Air quality testing is $350 for the visit plus $150 per sample, with at least one indoor and one outdoor sample (from $650, plus HST). It can be added to a pre-purchase home inspection or a mold inspection at the same visit.",
+      "ASADS tests and reports only. We do not sell air purifiers, duct cleaning or mold removal."
+    ],
+    "questions": [
+      [
+        "Can you test the air in a Burlington condo unit?",
+        "Yes. Samples are taken inside the unit, with an outdoor comparison sample taken outside the building, so you can see whether spore levels in the unit are higher than outside air."
+      ],
+      [
+        "How many samples will I need?",
+        "At least one indoor and one outdoor. Most homes need one indoor sample per area of concern, such as the basement and a bedroom. We confirm the number and price before the visit."
+      ],
+      [
+        "Can air quality testing be added to a home inspection?",
+        "Yes. Buyers often add it when there is a finished basement, a musty smell or signs of a past leak. The samples are taken during the inspection and the lab results come with your report."
+      ]
+    ],
+    "links": [
+      {
+        "label": "Mold inspection in Burlington",
+        "href": "/services/mold-inspection/burlington"
+      },
+      {
+        "label": "Asbestos testing in Burlington",
+        "href": "/services/asbestos-testing/burlington"
+      },
+      {
+        "label": "Home inspection in Burlington",
+        "href": "/locations/home-inspection-burlington"
+      },
+      {
+        "label": "Home indoor air quality in Ontario",
+        "href": "/blog/home-indoor-air-quality-ontario"
+      }
+    ]
+  },
+  "mold-inspection/oakville": {
+    "heading": "Mold Inspection in Oakville: Ravine Lots, Old Oakville Homes and Hidden Plumbing Leaks",
+    "paragraphs": [
+      "Oakville's mold problems often follow its geography. Ravine and creek lots through Glen Abbey, Clearview, Eastlake and River Oaks carry more soil moisture against foundations. Older homes in Old Oakville and near the lake, many built between the 1890s and 1940s, have stone or brick foundations with little waterproofing. Homes built from about 1997 to 2007 in West Oak Trails, River Oaks, Joshua Creek and Wedgewood Creek often have KITEC plumbing, whose fittings can leak slowly inside walls.",
+      "A Oakville mold inspection finds the moisture first, using a thermal camera and moisture meter along basement walls, plumbing walls, bathrooms and the attic without opening finishes. Where testing is needed, indoor air samples are compared with an outdoor sample and visible growth is sampled. EMSL Canada's AIHA-accredited lab analyzes the samples, and the report explains the results and the likely moisture source.",
+      "Mold inspection is $450 with thermal imaging and moisture mapping, plus $150 per air sample (plus HST). ASADS tests and reports only. We do not do mold removal, so the results are independent.",
+      "Buying in Oakville? Mold and air quality testing can be added to the same visit as a pre-purchase home inspection (houses from $450 up to 2,000 sq ft), plus $50 for each additional 500 sq ft."
+    ],
+    "questions": [
+      [
+        "Is mold more likely on an Oakville ravine lot?",
+        "It can be. Ravine lots often have wetter soil and more groundwater moving toward the house, which shows up as damp basement walls, white mineral deposits and musty finished basements. A moisture scan shows where water is getting in."
+      ],
+      [
+        "Should I test an older Old Oakville home for mold before buying?",
+        "If the basement is finished, the house smells musty, or there are water stains, yes. Older stone and brick foundations were rarely waterproofed, and finishes can hide damp walls. Testing can be done during the home inspection."
+      ],
+      [
+        "How long do results take?",
+        "Usually a few business days after the samples reach the lab. If you are within a purchase condition period, tell us your deadline when you book."
+      ]
+    ],
+    "links": [
+      {
+        "label": "Air quality testing in Oakville",
+        "href": "/services/air-quality/oakville"
+      },
+      {
+        "label": "Asbestos testing in Oakville",
+        "href": "/services/asbestos-testing/oakville"
+      },
+      {
+        "label": "Home inspection in Oakville",
+        "href": "/locations/home-inspection-oakville"
+      },
+      {
+        "label": "Mold testing vs mold inspection",
+        "href": "/blog/mold-testing-vs-mold-inspection"
+      }
+    ]
+  },
+  "air-quality/oakville": {
+    "heading": "Indoor Air Quality Testing in Oakville: Basements, Ravine Lots and Large Homes",
+    "paragraphs": [
+      "In Oakville, air quality testing is most often booked for a musty basement, after a leak or flood, or because someone in the home has allergy or breathing symptoms. Ravine-lot homes and older Old Oakville homes can have damp basements, and many 1997 to 2007 homes have KITEC plumbing that can leak unseen. Larger homes with several floors may need samples on more than one level to find where a problem starts.",
+      "An ASADS air quality test measures airborne mold spores. Samples are taken in the rooms of concern and outdoors for comparison, and EMSL Canada's AIHA-accredited lab analyzes the samples. You get the spore types and counts for each sample and a written explanation of what they mean. If the concern is a chemical, new-material or renovation smell rather than mold, tell us when booking so the right test is quoted.",
+      "Air quality testing is $350 for the visit plus $150 per sample, with at least one indoor and one outdoor sample (from $650, plus HST). It can be added to a pre-purchase home inspection or a mold inspection at the same visit.",
+      "ASADS tests and reports only. We do not sell air purifiers, duct cleaning or mold removal."
+    ],
+    "questions": [
+      [
+        "How many air samples does a large Oakville home need?",
+        "At least one indoor and one outdoor sample. In larger homes we usually suggest one indoor sample per floor or area of concern, for example the basement and the main living level. We confirm the number before the visit."
+      ],
+      [
+        "Can air testing find a hidden leak?",
+        "Air samples show whether mold is affecting the air; the thermal camera and moisture meter used during the visit show where the moisture is. Together they point to the source."
+      ],
+      [
+        "Can air quality testing be added to a home inspection?",
+        "Yes. Buyers often add it when there is a finished basement, a musty smell or signs of a past leak. The samples are taken during the inspection and the lab results come with your report."
+      ]
+    ],
+    "links": [
+      {
+        "label": "Mold inspection in Oakville",
+        "href": "/services/mold-inspection/oakville"
+      },
+      {
+        "label": "Asbestos testing in Oakville",
+        "href": "/services/asbestos-testing/oakville"
+      },
+      {
+        "label": "Home inspection in Oakville",
+        "href": "/locations/home-inspection-oakville"
+      },
+      {
+        "label": "Home indoor air quality in Ontario",
+        "href": "/blog/home-indoor-air-quality-ontario"
+      }
+    ]
+  },
+  "mold-inspection/vaughan": {
+    "heading": "Mold Inspection in Vaughan: New Builds, Woodbridge and Maple Homes",
+    "paragraphs": [
+      "Vaughan has a lot of newer housing, and that shapes its mold problems. In new homes in Vellore Village, Patterson and other recent communities, mold usually comes from high indoor humidity when the HRV is disconnected, unbalanced or switched off, or from grading that sends water toward the foundation. In Woodbridge and Maple, many homes built from about 1997 to 2007 have KITEC plumbing, which can leak slowly at its fittings inside walls and ceilings.",
+      "A Vaughan mold inspection finds the moisture first, using a thermal camera and moisture meter around plumbing, windows, basement walls, bathrooms and the attic. Where testing is needed, indoor air samples are compared with an outdoor sample and visible growth is sampled. EMSL Canada's AIHA-accredited lab analyzes the samples, and the report explains the results and the likely moisture source.",
+      "Mold inspection is $450 with thermal imaging and moisture mapping, plus $150 per air sample (plus HST). ASADS tests and reports only. We do not do mold removal, so the results are independent.",
+      "Buying in Vaughan? Mold and air quality testing can be added to the same visit as a pre-purchase home inspection (houses from $450 up to 2,000 sq ft). For a new build, ask about a Tarion warranty inspection so moisture problems are on record while the builder's warranty applies."
+    ],
+    "questions": [
+      [
+        "Why would a brand-new Vaughan home have mold?",
+        "New homes are built airtight. If the HRV is not connected or running properly, moisture from cooking, showers and drying building materials stays inside, and condensation forms on windows and cold corners. Mold can follow within the first year or two."
+      ],
+      [
+        "Is mold in a new home covered by Tarion?",
+        "It depends on the cause. Water getting in through the building envelope or plumbing can be a warranty item, so document it with photos, moisture readings and lab results, and report it to the builder and Tarion within the warranty period. Tarion decides each claim."
+      ],
+      [
+        "Do you remove mold?",
+        "No. ASADS inspects and tests only, so you get an independent report you can use to compare remediation quotes."
+      ]
+    ],
+    "links": [
+      {
+        "label": "Air quality testing in Vaughan",
+        "href": "/services/air-quality/vaughan"
+      },
+      {
+        "label": "Asbestos testing in Vaughan",
+        "href": "/services/asbestos-testing/vaughan"
+      },
+      {
+        "label": "Home inspection in Vaughan",
+        "href": "/locations/home-inspection-vaughan"
+      },
+      {
+        "label": "Mold testing vs mold inspection",
+        "href": "/blog/mold-testing-vs-mold-inspection"
+      }
+    ]
+  },
+  "air-quality/vaughan": {
+    "heading": "Indoor Air Quality Testing in Vaughan: New Homes, HRVs and Musty Basements",
+    "paragraphs": [
+      "Many Vaughan air quality concerns come from newer homes: stuffy air, condensation on windows, or a smell that appeared after moving in. When the HRV is off, unbalanced or disconnected, moisture and odours build up indoors. In Woodbridge and Maple, slow leaks from KITEC plumbing in homes built from about 1997 to 2007 are another common source of hidden moisture and mold.",
+      "An ASADS air quality test measures airborne mold spores. Samples are taken in the rooms of concern and outdoors for comparison, and EMSL Canada's AIHA-accredited lab analyzes the samples. You get the spore types and counts for each sample and a written explanation of what they mean. If the concern is a chemical, new-material or renovation smell rather than mold, tell us when booking so the right test is quoted.",
+      "Air quality testing is $350 for the visit plus $150 per sample, with at least one indoor and one outdoor sample (from $650, plus HST). It can be added to a pre-purchase home inspection or a mold inspection at the same visit.",
+      "ASADS tests and reports only. We do not sell air purifiers, duct cleaning or mold removal."
+    ],
+    "questions": [
+      [
+        "My new Vaughan home feels stuffy. Should I test the air?",
+        "First check that the HRV is running and its filters are clean. If a musty smell or condensation continues, air samples compared with outdoors show whether mold is building up indoors."
+      ],
+      [
+        "Do home air monitors tell me if I have mold?",
+        "No. Consumer monitors show humidity, carbon dioxide, particles and VOCs, which is useful for ventilation, but they cannot measure mold spores. That needs air samples analyzed by a lab."
+      ],
+      [
+        "Can air quality testing be added to a home inspection?",
+        "Yes. Buyers often add it when there is a finished basement, a musty smell or signs of a past leak. The samples are taken during the inspection and the lab results come with your report."
+      ]
+    ],
+    "links": [
+      {
+        "label": "Mold inspection in Vaughan",
+        "href": "/services/mold-inspection/vaughan"
+      },
+      {
+        "label": "Asbestos testing in Vaughan",
+        "href": "/services/asbestos-testing/vaughan"
+      },
+      {
+        "label": "Home inspection in Vaughan",
+        "href": "/locations/home-inspection-vaughan"
+      },
+      {
+        "label": "How to test air quality in your home",
+        "href": "/blog/how-to-test-air-quality-in-your-home"
+      }
+    ]
+  },
+  "mold-inspection/guelph": {
+    "heading": "Mold Inspection in Guelph: Ward Heritage Homes, Student Rentals and Rural Properties",
+    "paragraphs": [
+      "Guelph's housing ranges from 1840s to 1910s heritage homes in the Ward and downtown, to student rentals around the University of Guelph, to acreage homes on the rural fringe. Heritage stone and brick homes often have damp foundations and basements finished long after they were built. Rentals with many occupants produce a lot of indoor moisture from showers and cooking, and basement bedrooms without good ventilation are a common place for mold.",
+      "A Guelph mold inspection finds the moisture first, using a thermal camera and moisture meter along basement walls, around windows, in bathrooms and in the attic. Where testing is needed, indoor air samples are compared with an outdoor sample and visible growth is sampled. EMSL Canada's AIHA-accredited lab analyzes the samples, and the report explains the results and the likely moisture source.",
+      "Mold inspection is $450 with thermal imaging and moisture mapping, plus $150 per air sample (plus HST). ASADS tests and reports only. We do not do mold removal, so the results are independent.",
+      "Buying in Guelph? Mold and air quality testing can be added to the same visit as a pre-purchase home inspection (houses from $450 up to 2,000 sq ft), including investment rentals."
+    ],
+    "questions": [
+      [
+        "Should I test a Guelph student rental for mold before buying?",
+        "Yes if there are basement bedrooms, a musty smell, peeling paint in bathrooms or signs of past leaks. High occupancy means more moisture indoors, and problems can be painted over between tenants. A moisture scan and air samples show the real condition."
+      ],
+      [
+        "Can tenants or landlords in Guelph book mold testing?",
+        "Yes. Either can book. The report states what was found, where, and the lab results, which gives both sides the same facts."
+      ],
+      [
+        "Do you remove mold?",
+        "No. ASADS inspects and tests only, so you get an independent report you can use to compare remediation quotes."
+      ]
+    ],
+    "links": [
+      {
+        "label": "Air quality testing in Guelph",
+        "href": "/services/air-quality/guelph"
+      },
+      {
+        "label": "Asbestos testing in Guelph",
+        "href": "/services/asbestos-testing/guelph"
+      },
+      {
+        "label": "Home inspection in Guelph",
+        "href": "/locations/home-inspection-guelph"
+      },
+      {
+        "label": "Mold testing vs mold inspection",
+        "href": "/blog/mold-testing-vs-mold-inspection"
+      }
+    ]
+  },
+  "air-quality/guelph": {
+    "heading": "Indoor Air Quality Testing in Guelph: Heritage Homes, Rentals and Rural Properties",
+    "paragraphs": [
+      "Guelph homeowners, tenants and landlords book air quality testing for musty smells, allergy or breathing symptoms, or after a leak or flood. Heritage homes in the Ward often have damp basements, rentals near the university can build up moisture from many occupants, and rural homes around Guelph can have basements and crawl spaces that stay damp.",
+      "An ASADS air quality test measures airborne mold spores. Samples are taken in the rooms of concern and outdoors for comparison, and EMSL Canada's AIHA-accredited lab analyzes the samples. You get the spore types and counts for each sample and a written explanation of what they mean. If the concern is a chemical, new-material or renovation smell rather than mold, tell us when booking so the right test is quoted.",
+      "Air quality testing is $350 for the visit plus $150 per sample, with at least one indoor and one outdoor sample (from $650, plus HST). It can be added to a pre-purchase home inspection or a mold inspection at the same visit.",
+      "ASADS tests and reports only. We do not sell air purifiers, duct cleaning or mold removal."
+    ],
+    "questions": [
+      [
+        "Can a tenant in Guelph get an air quality test?",
+        "Yes. Tenants and landlords can both book. Indoor samples are compared with an outdoor sample, so the results are clear to both sides."
+      ],
+      [
+        "How many samples will I need?",
+        "At least one indoor and one outdoor. Most homes need one indoor sample per area of concern, such as the basement and a bedroom. We confirm the number and price before the visit."
+      ],
+      [
+        "How long do results take?",
+        "Usually a few business days after the samples reach the lab. If you are within a purchase condition period, tell us your deadline when you book."
+      ]
+    ],
+    "links": [
+      {
+        "label": "Mold inspection in Guelph",
+        "href": "/services/mold-inspection/guelph"
+      },
+      {
+        "label": "Asbestos testing in Guelph",
+        "href": "/services/asbestos-testing/guelph"
+      },
+      {
+        "label": "Home inspection in Guelph",
+        "href": "/locations/home-inspection-guelph"
+      },
+      {
+        "label": "Home indoor air quality in Ontario",
+        "href": "/blog/home-indoor-air-quality-ontario"
+      }
+    ]
+  },
+  "mold-inspection/barrie": {
+    "heading": "Mold Inspection in Barrie: Allandale Older Homes, South-End New Builds and Lakefront Properties",
+    "paragraphs": [
+      "Barrie's housing runs from early 1900s homes in Allandale, with stone or brick foundations, to newer subdivisions in the south end such as Innis Shore and Painswick, to waterfront homes around Kempenfelt Bay. Older homes tend to have damp foundations. Newer homes can trap humidity if the HRV is not working, and grading that sends water toward the foundation is a common new-build problem. Converted cottages and crawl spaces near the water often stay damp.",
+      "A Barrie mold inspection finds the moisture first, using a thermal camera and moisture meter along basement and crawl space walls, around windows, in bathrooms and in the attic. Where testing is needed, indoor air samples are compared with an outdoor sample and visible growth is sampled. EMSL Canada's AIHA-accredited lab analyzes the samples, and the report explains the results and the likely moisture source.",
+      "Mold inspection is $450 with thermal imaging and moisture mapping, plus $150 per air sample (plus HST). ASADS tests and reports only. We do not do mold removal, so the results are independent.",
+      "Buying in Barrie? Mold and air quality testing can be added to the same visit as a pre-purchase home inspection (houses from $450 up to 2,000 sq ft). Radon is also worth testing in Simcoe County; ask about a long-term radon test."
+    ],
+    "questions": [
+      [
+        "Should I test a converted cottage near Lake Simcoe for mold?",
+        "Usually yes. Seasonal homes converted for year-round use often have crawl spaces, added insulation and heating that were not designed together, which can trap moisture. A moisture scan and air samples show whether there is a problem."
+      ],
+      [
+        "Why does my newer south Barrie home have condensation and a musty smell?",
+        "Newer homes are airtight, so if the HRV is off or unbalanced, humidity builds up. Check the HRV first; if the smell continues, air samples compared with outdoors show whether mold is growing."
+      ],
+      [
+        "Do you remove mold?",
+        "No. ASADS inspects and tests only, so you get an independent report you can use to compare remediation quotes."
+      ]
+    ],
+    "links": [
+      {
+        "label": "Air quality testing in Barrie",
+        "href": "/services/air-quality/barrie"
+      },
+      {
+        "label": "Asbestos testing in Barrie",
+        "href": "/services/asbestos-testing/barrie"
+      },
+      {
+        "label": "Home inspection in Barrie",
+        "href": "/locations/home-inspection-barrie"
+      },
+      {
+        "label": "Mold testing vs mold inspection",
+        "href": "/blog/mold-testing-vs-mold-inspection"
+      }
+    ]
+  },
+  "air-quality/barrie": {
+    "heading": "Indoor Air Quality Testing in Barrie: Musty Basements, Crawl Spaces and New Homes",
+    "paragraphs": [
+      "Barrie air quality calls usually come from a musty basement or crawl space, symptoms that ease away from home, or a leak or flood. Older Allandale homes and converted waterfront cottages often have damp foundations and crawl spaces, while newer south-end homes can trap humidity when ventilation is not working well.",
+      "An ASADS air quality test measures airborne mold spores. Samples are taken in the rooms of concern and outdoors for comparison, and EMSL Canada's AIHA-accredited lab analyzes the samples. You get the spore types and counts for each sample and a written explanation of what they mean. If the concern is a chemical, new-material or renovation smell rather than mold, tell us when booking so the right test is quoted.",
+      "Air quality testing is $350 for the visit plus $150 per sample, with at least one indoor and one outdoor sample (from $650, plus HST). It can be added to a pre-purchase home inspection or a mold inspection at the same visit.",
+      "ASADS tests and reports only. We do not sell air purifiers, duct cleaning or mold removal. Radon is a separate concern in Simcoe County and needs its own long-term test; Health Canada recommends at least three months."
+    ],
+    "questions": [
+      [
+        "Does an air quality test check for radon?",
+        "No. Mold spore air samples and radon are different tests. Radon needs a long-term test of at least three months, which Health Canada recommends for every home."
+      ],
+      [
+        "Can air quality testing be added to a home inspection?",
+        "Yes. Buyers often add it when there is a finished basement, a musty smell or signs of a past leak. The samples are taken during the inspection and the lab results come with your report."
+      ],
+      [
+        "How many samples will I need?",
+        "At least one indoor and one outdoor. Most homes need one indoor sample per area of concern, such as the basement and a bedroom. We confirm the number and price before the visit."
+      ]
+    ],
+    "links": [
+      {
+        "label": "Mold inspection in Barrie",
+        "href": "/services/mold-inspection/barrie"
+      },
+      {
+        "label": "Asbestos testing in Barrie",
+        "href": "/services/asbestos-testing/barrie"
+      },
+      {
+        "label": "Home inspection in Barrie",
+        "href": "/locations/home-inspection-barrie"
+      },
+      {
+        "label": "How to test air quality in your home",
+        "href": "/blog/how-to-test-air-quality-in-your-home"
+      }
     ]
   }
 }
