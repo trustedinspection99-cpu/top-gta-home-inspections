@@ -7698,6 +7698,151 @@ export const blogPostsData: BlogPost[] = [
       <p class="mb-4 text-sm text-muted-foreground">This guide explains the regulation in plain language and is not legal advice. For the exact wording, see Ontario Regulation 278/05 on Ontario's e-Laws website.</p>
     `,
   },
+  {
+    id: 122,
+    slug: "asbestos-testing-cost-ontario",
+    title: "Asbestos Testing Cost Ontario 2026: Prices, Examples and Sample Rules",
+    metaTitle: "Asbestos Testing Cost Ontario 2026 | $350 + $110/Sample",
+    metaDescription: "Asbestos testing in Ontario: $350 visit + $110 per sample (3 materials = $680 + HST). Worked examples, Reg 278/05 sample rules, rush prices, DIY kits vs pro.",
+    category: "Asbestos",
+    date: "2026-12-13",
+    readTime: "6 min read",
+    author: "ASADS Home Inspection",
+    image: "https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=800&h=500&fit=crop",
+    featured: false,
+    excerpt: "Asbestos testing in Ontario costs $350 for the visit plus $110 per sample. Full 2026 prices, worked examples and how many samples Ontario rules require.",
+    content: `
+      <p class="mb-4">Professional asbestos testing in Ontario with ASADS costs <strong>$350 for the site visit plus $110 per sample</strong> analyzed, plus HST. A typical homeowner test of three materials, such as a popcorn ceiling, floor tile and drywall joint compound, costs <strong>$680 plus HST ($768.40)</strong>. Below are the full prices, worked examples, what changes the cost, and how many samples Ontario rules require before a renovation.</p>
+      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Asbestos Testing Prices in Ontario (2026)</h2>
+      <div class="overflow-x-auto mb-6">
+        <table class="w-full border-collapse text-sm">
+          <thead><tr class="bg-gray-100"><th class="border border-gray-300 px-4 py-2 text-left">Item</th><th class="border border-gray-300 px-4 py-2 text-left">Price</th><th class="border border-gray-300 px-4 py-2 text-left">Notes</th></tr></thead>
+          <tbody><tr><td class="border border-gray-300 px-4 py-2">Site visit</td><td class="border border-gray-300 px-4 py-2">$350</td><td class="border border-gray-300 px-4 py-2">Inspector comes to the home, identifies suspect materials and takes the samples</td></tr><tr><td class="border border-gray-300 px-4 py-2">Each sample, standard lab results</td><td class="border border-gray-300 px-4 py-2">$110</td><td class="border border-gray-300 px-4 py-2">Results in 48 to 72 hours</td></tr><tr><td class="border border-gray-300 px-4 py-2">Each sample, 24-hour rush</td><td class="border border-gray-300 px-4 py-2">$220</td><td class="border border-gray-300 px-4 py-2">For condition deadlines or contractors waiting to start</td></tr><tr><td class="border border-gray-300 px-4 py-2">Lead paint chip or dust wipe (same visit)</td><td class="border border-gray-300 px-4 py-2">$150 per sample</td><td class="border border-gray-300 px-4 py-2">Common in older homes alongside asbestos</td></tr><tr><td class="border border-gray-300 px-4 py-2">Ultimate Home Health Inspection</td><td class="border border-gray-300 px-4 py-2">$1,795</td><td class="border border-gray-300 px-4 py-2">Home inspection up to 2,000 sq ft, thermal imaging, air quality (2 indoor + 1 outdoor sample) and an asbestos survey with up to 6 samples</td></tr></tbody>
+        </table>
+      </div>
+      <p class="mb-4">All prices are before 13% HST. Samples are analyzed by EMSL Canada Inc. in Mississauga, an NVLAP-accredited asbestos laboratory (Lab Code 200877-0).</p>
+      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Worked Examples</h2>
+      <div class="overflow-x-auto mb-6">
+        <table class="w-full border-collapse text-sm">
+          <thead><tr class="bg-gray-100"><th class="border border-gray-300 px-4 py-2 text-left">Situation</th><th class="border border-gray-300 px-4 py-2 text-left">Samples</th><th class="border border-gray-300 px-4 py-2 text-left">Cost before HST</th><th class="border border-gray-300 px-4 py-2 text-left">With HST</th></tr></thead>
+          <tbody><tr><td class="border border-gray-300 px-4 py-2">Popcorn ceiling before scraping</td><td class="border border-gray-300 px-4 py-2">1</td><td class="border border-gray-300 px-4 py-2">$460</td><td class="border border-gray-300 px-4 py-2">$519.80</td></tr><tr><td class="border border-gray-300 px-4 py-2">Popcorn ceiling, floor tile and joint compound</td><td class="border border-gray-300 px-4 py-2">3</td><td class="border border-gray-300 px-4 py-2">$680</td><td class="border border-gray-300 px-4 py-2">$768.40</td></tr><tr><td class="border border-gray-300 px-4 py-2">Kitchen renovation: floor tile, adhesive layer, plaster, joint compound</td><td class="border border-gray-300 px-4 py-2">4</td><td class="border border-gray-300 px-4 py-2">$790</td><td class="border border-gray-300 px-4 py-2">$892.70</td></tr><tr><td class="border border-gray-300 px-4 py-2">Vermiculite attic insulation</td><td class="border border-gray-300 px-4 py-2">1 to 2</td><td class="border border-gray-300 px-4 py-2">$460 to $570</td><td class="border border-gray-300 px-4 py-2">$519.80 to $644.10</td></tr><tr><td class="border border-gray-300 px-4 py-2">Ruling out two materials under 90 m2 before contractor work (3 samples each)</td><td class="border border-gray-300 px-4 py-2">6</td><td class="border border-gray-300 px-4 py-2">$1,010</td><td class="border border-gray-300 px-4 py-2">$1,141.30</td></tr><tr><td class="border border-gray-300 px-4 py-2">Three materials with 24-hour rush results</td><td class="border border-gray-300 px-4 py-2">3</td><td class="border border-gray-300 px-4 py-2">$1,010</td><td class="border border-gray-300 px-4 py-2">$1,141.30</td></tr></tbody>
+        </table>
+      </div>
+      <p class="mb-4">If a sample has more than one layer, for example a floor tile and the black adhesive under it, the lab can analyze each layer separately. Each layer analyzed is billed as a sample, and we tell you before sampling when that applies.</p>
+      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">How Many Samples Do You Need?</h2>
+      <p class="mb-4">One positive sample is enough to confirm that a material contains asbestos. Proving a material does <em>not</em> contain asbestos takes more. Before renovation or demolition work by a contractor, <a href="/blog/ontario-reg-278-05-asbestos-explained" class="text-primary underline">Ontario Regulation 278/05</a> sets minimum samples for each type of material:</p>
+      <ul class="list-disc pl-6 mb-4 space-y-2"><li>Area under 90 square metres: at least 3 samples</li><li>90 to 450 square metres: at least 5 samples</li><li>Over 450 square metres: at least 7 samples</li></ul>
+      <p class="mb-4">If you only want to know whether a material contains asbestos before deciding what to do, fewer samples may be enough. We tell you which applies to your job before any samples are taken, so the price is known up front.</p>
+      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">What Changes the Price</h2>
+      <ul class="list-disc pl-6 mb-4 space-y-2"><li><strong>Number of materials.</strong> Each different material (ceiling texture, flooring, plaster, pipe wrap) needs its own sample.</li><li><strong>Whether you need to rule asbestos out.</strong> Contractor work under Reg 278/05 needs 3, 5 or 7 samples per material instead of one.</li><li><strong>Layers.</strong> Layered materials may be analyzed layer by layer.</li><li><strong>Rush results.</strong> 24-hour results are $220 per sample instead of $110.</li></ul>
+      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">DIY Test Kits vs Professional Testing</h2>
+      <p class="mb-4">Lab-only kits cost less per sample, but you take the sample yourself, which means cutting into a material that may contain asbestos, and the result is only as good as the sample. A professional visit identifies which materials are suspect, samples them with wet methods so fibres are not released, seals each sample, and gives you a lab report your contractor can use. For anything beyond a single quick check, or any work a contractor will do, professional sampling is the safer choice.</p>
+      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">When Do You Need Asbestos Testing?</h2>
+      <ul class="list-disc pl-6 mb-4 space-y-2"><li>Before renovating or demolishing anything in a home built before about 1990</li><li>Before removing popcorn or textured ceilings, old floor tiles, plaster or pipe insulation</li><li>If your attic has vermiculite insulation (grey-brown pebble-like granules); Health Canada advises not to disturb it</li><li>When buying an older home you plan to update. Samples can be taken during a <a href="/services/pre-purchase" class="text-primary underline">pre-purchase home inspection</a></li></ul>
+      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Common Questions</h2>
+      <h3 class="font-heading text-xl font-semibold mt-6 mb-3">Is asbestos testing covered by home insurance?</h3>
+      <p class="mb-4">Usually not. Testing before a renovation is treated as a cost of the work. If testing is needed because of a covered loss, such as a flood that damaged old materials, ask your insurer whether it is part of the claim.</p>
+      <h3 class="font-heading text-xl font-semibold mt-6 mb-3">How long do results take?</h3>
+      <p class="mb-4">Standard results take 48 to 72 hours after the samples reach the lab. 24-hour rush results are $220 per sample.</p>
+      <h3 class="font-heading text-xl font-semibold mt-6 mb-3">Do you remove asbestos?</h3>
+      <p class="mb-4">No. ASADS tests and reports only. If asbestos is found, the lab report and summary give abatement contractors what they need to quote the removal.</p>
+      <p class="mb-4">Book <a href="/services/asbestos-testing" class="text-primary underline">asbestos testing</a> or call (647) 801-9311. Sources: Ontario Regulation 278/05 (e-Laws); Health Canada, Vermiculite insulation containing amphibole asbestos.</p>
+    `,
+  },
+  {
+    id: 123,
+    slug: "mold-inspection-cost-ontario",
+    title: "Mold Inspection and Testing Cost Ontario 2026: Prices and Examples",
+    metaTitle: "Mold Inspection Cost Ontario 2026 | From $450 | ASADS",
+    metaDescription: "Mold inspection in Ontario: $450 with thermal imaging, plus $150 per air sample. Inspection + 3 air samples = $900 + HST. Examples, swabs and DIY kits vs pro.",
+    category: "Mold & Air Quality",
+    date: "2026-12-13",
+    readTime: "6 min read",
+    author: "ASADS Home Inspection",
+    image: "https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=800&h=500&fit=crop",
+    featured: false,
+    excerpt: "A mold inspection in Ontario costs $450 including thermal imaging, plus $150 per air sample. Full 2026 prices, examples and when testing is worth it.",
+    content: `
+      <p class="mb-4">A professional mold inspection in Ontario with ASADS costs <strong>$450</strong>, including thermal imaging and moisture mapping, plus <strong>$150 per air sample</strong>, before HST. The most common package, an inspection with two indoor air samples and one outdoor comparison sample, is <strong>$900 plus HST ($1,017)</strong>. Below are the full prices, examples, what changes the cost, and when testing is worth it.</p>
+      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Mold Inspection and Testing Prices in Ontario (2026)</h2>
+      <div class="overflow-x-auto mb-6">
+        <table class="w-full border-collapse text-sm">
+          <thead><tr class="bg-gray-100"><th class="border border-gray-300 px-4 py-2 text-left">Service</th><th class="border border-gray-300 px-4 py-2 text-left">Price</th><th class="border border-gray-300 px-4 py-2 text-left">What it includes</th></tr></thead>
+          <tbody><tr><td class="border border-gray-300 px-4 py-2">Mold inspection</td><td class="border border-gray-300 px-4 py-2">$450</td><td class="border border-gray-300 px-4 py-2">Visual inspection, thermal camera, moisture mapping and a written report on where the moisture and mold are coming from</td></tr><tr><td class="border border-gray-300 px-4 py-2">Air sample (added to the inspection)</td><td class="border border-gray-300 px-4 py-2">$150 each</td><td class="border border-gray-300 px-4 py-2">Indoor spore sample analyzed by an AIHA-accredited lab; at least one outdoor sample is used for comparison</td></tr><tr><td class="border border-gray-300 px-4 py-2">Surface swab or tape lift</td><td class="border border-gray-300 px-4 py-2">$150 each</td><td class="border border-gray-300 px-4 py-2">Identifies the mold on a visible patch</td></tr><tr><td class="border border-gray-300 px-4 py-2">Air quality testing on its own</td><td class="border border-gray-300 px-4 py-2">$350 visit + $150 per sample</td><td class="border border-gray-300 px-4 py-2">At least one indoor and one outdoor sample, from $650</td></tr><tr><td class="border border-gray-300 px-4 py-2">Post-remediation clearance testing</td><td class="border border-gray-300 px-4 py-2">Quoted by scope</td><td class="border border-gray-300 px-4 py-2">Confirms the area is clean after mold removal</td></tr></tbody>
+        </table>
+      </div>
+      <p class="mb-4">All prices are before 13% HST. Samples are analyzed by EMSL Canada Inc., accredited by AIHA-LAP under its Environmental Microbiology program (EMLAP #196142, ISO/IEC 17025).</p>
+      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Worked Examples</h2>
+      <div class="overflow-x-auto mb-6">
+        <table class="w-full border-collapse text-sm">
+          <thead><tr class="bg-gray-100"><th class="border border-gray-300 px-4 py-2 text-left">Situation</th><th class="border border-gray-300 px-4 py-2 text-left">What is done</th><th class="border border-gray-300 px-4 py-2 text-left">Cost before HST</th><th class="border border-gray-300 px-4 py-2 text-left">With HST</th></tr></thead>
+          <tbody><tr><td class="border border-gray-300 px-4 py-2">Musty basement, no visible mold</td><td class="border border-gray-300 px-4 py-2">Inspection only</td><td class="border border-gray-300 px-4 py-2">$450</td><td class="border border-gray-300 px-4 py-2">$508.50</td></tr><tr><td class="border border-gray-300 px-4 py-2">Musty basement, want to know if the air is affected</td><td class="border border-gray-300 px-4 py-2">Inspection + 1 indoor + 1 outdoor sample</td><td class="border border-gray-300 px-4 py-2">$750</td><td class="border border-gray-300 px-4 py-2">$847.50</td></tr><tr><td class="border border-gray-300 px-4 py-2">Two problem areas (basement and bedroom)</td><td class="border border-gray-300 px-4 py-2">Inspection + 2 indoor + 1 outdoor sample</td><td class="border border-gray-300 px-4 py-2">$900</td><td class="border border-gray-300 px-4 py-2">$1,017.00</td></tr><tr><td class="border border-gray-300 px-4 py-2">Visible patch to identify</td><td class="border border-gray-300 px-4 py-2">Inspection + 1 swab</td><td class="border border-gray-300 px-4 py-2">$600</td><td class="border border-gray-300 px-4 py-2">$678.00</td></tr><tr><td class="border border-gray-300 px-4 py-2">Air test only, no inspection</td><td class="border border-gray-300 px-4 py-2">1 indoor + 1 outdoor sample</td><td class="border border-gray-300 px-4 py-2">$650</td><td class="border border-gray-300 px-4 py-2">$734.50</td></tr></tbody>
+        </table>
+      </div>
+      <p class="mb-4">The number of indoor samples is decided on site from the size and layout of the home and the problem you are seeing. We confirm the number and the price before any samples are taken.</p>
+      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Inspection or Testing: Which Do You Need?</h2>
+      <p class="mb-4">A mold inspection finds the moisture and the mold. Testing measures it. If you can see the problem and know the cause, the inspection alone may be enough. Air samples are worth adding when there is a musty smell but no visible mold, when someone in the home has symptoms, after a flood, or when you need written lab results for a purchase, a landlord or tenant issue, or an insurance claim. See <a href="/blog/mold-testing-vs-mold-inspection" class="text-primary underline">mold testing vs mold inspection</a> for more.</p>
+      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">What Changes the Price</h2>
+      <ul class="list-disc pl-6 mb-4 space-y-2"><li><strong>Number of air samples.</strong> Each indoor sample is $150; larger homes with more problem areas need more.</li><li><strong>Swabs.</strong> Each visible patch sampled is $150.</li><li><strong>Inspection vs air test only.</strong> The $450 inspection includes thermal imaging and moisture mapping; an air test alone is $350 plus samples.</li><li><strong>Clearance testing</strong> after remediation is quoted by the size of the work area.</li></ul>
+      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">DIY Mold Test Kits vs Professional Testing</h2>
+      <p class="mb-4">Petri-dish kits from hardware stores are not reliable. Mold spores are always present in normal indoor and outdoor air, so almost every dish grows something. A professional test compares indoor samples with an outdoor sample taken the same day and reports spore types and counts from an accredited lab, which tells you whether indoor levels are actually elevated.</p>
+      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Common Questions</h2>
+      <h3 class="font-heading text-xl font-semibold mt-6 mb-3">Does home insurance cover mold testing?</h3>
+      <p class="mb-4">Sometimes, when the mold comes from a sudden, covered event such as a burst pipe. Most policies exclude mold from long-term leaks, humidity or poor maintenance. A written inspection report with lab results helps support a claim; check your policy and ask your insurer.</p>
+      <h3 class="font-heading text-xl font-semibold mt-6 mb-3">Do you remove mold?</h3>
+      <p class="mb-4">No. ASADS inspects and tests only, so there is no incentive to find a problem. The report explains the moisture source and what needs fixing, so you can compare remediation quotes. For removal costs, see <a href="/blog/mold-removal-cost-ontario" class="text-primary underline">mold removal cost in Ontario</a>.</p>
+      <h3 class="font-heading text-xl font-semibold mt-6 mb-3">Can mold testing be added to a home inspection?</h3>
+      <p class="mb-4">Yes. Air samples can be taken during a <a href="/services/pre-purchase" class="text-primary underline">pre-purchase home inspection</a>, and the lab results come with your report.</p>
+      <p class="mb-4">Book a <a href="/services/mold-inspection" class="text-primary underline">mold inspection</a> or call (647) 801-9311. Source: Health Canada, Addressing moisture and mould in your home.</p>
+    `,
+  },
+  {
+    id: 124,
+    slug: "air-quality-testing-cost-ontario",
+    title: "Air Quality Testing Cost Ontario 2026: Prices and What It Measures",
+    metaTitle: "Air Quality Testing Cost Ontario 2026 | From $650 | ASADS",
+    metaDescription: "Indoor air quality testing in Ontario: $350 visit + $150 per sample, 1 indoor + 1 outdoor minimum = $650 + HST. Examples, what it measures and what it does not.",
+    category: "Mold & Air Quality",
+    date: "2026-12-13",
+    readTime: "6 min read",
+    author: "ASADS Home Inspection",
+    image: "https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=800&h=500&fit=crop",
+    featured: false,
+    excerpt: "Air quality testing in Ontario costs $350 for the visit plus $150 per sample, from $650. Full 2026 prices, examples and what the test measures.",
+    content: `
+      <p class="mb-4">Professional indoor air quality testing in Ontario with ASADS costs <strong>$350 for the visit plus $150 per air sample</strong>, before HST. Every test includes at least one indoor and one outdoor sample, so the minimum is <strong>$650 plus HST ($734.50)</strong>. Below are the full prices, examples, what the test measures, and what it does not.</p>
+      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Air Quality Testing Prices in Ontario (2026)</h2>
+      <div class="overflow-x-auto mb-6">
+        <table class="w-full border-collapse text-sm">
+          <thead><tr class="bg-gray-100"><th class="border border-gray-300 px-4 py-2 text-left">Item</th><th class="border border-gray-300 px-4 py-2 text-left">Price</th><th class="border border-gray-300 px-4 py-2 text-left">Notes</th></tr></thead>
+          <tbody><tr><td class="border border-gray-300 px-4 py-2">Testing visit</td><td class="border border-gray-300 px-4 py-2">$350</td><td class="border border-gray-300 px-4 py-2">Inspector takes the samples and checks the areas of concern</td></tr><tr><td class="border border-gray-300 px-4 py-2">Each air sample</td><td class="border border-gray-300 px-4 py-2">$150</td><td class="border border-gray-300 px-4 py-2">Indoor and outdoor mold spore samples analyzed by an AIHA-accredited lab</td></tr><tr><td class="border border-gray-300 px-4 py-2">Minimum test (1 indoor + 1 outdoor)</td><td class="border border-gray-300 px-4 py-2">$650</td><td class="border border-gray-300 px-4 py-2">The outdoor sample sets the normal level for that day</td></tr><tr><td class="border border-gray-300 px-4 py-2">Mold inspection with air samples</td><td class="border border-gray-300 px-4 py-2">$450 + $150 per sample</td><td class="border border-gray-300 px-4 py-2">Adds thermal imaging and moisture mapping to find the source</td></tr><tr><td class="border border-gray-300 px-4 py-2">Ultimate Home Health Inspection</td><td class="border border-gray-300 px-4 py-2">$1,795</td><td class="border border-gray-300 px-4 py-2">Home inspection, thermal imaging, air quality (2 indoor + 1 outdoor) and an asbestos survey in one visit</td></tr></tbody>
+        </table>
+      </div>
+      <p class="mb-4">All prices are before 13% HST. Samples are analyzed by EMSL Canada Inc. (AIHA-LAP EMLAP #196142, ISO/IEC 17025).</p>
+      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Worked Examples</h2>
+      <div class="overflow-x-auto mb-6">
+        <table class="w-full border-collapse text-sm">
+          <thead><tr class="bg-gray-100"><th class="border border-gray-300 px-4 py-2 text-left">Situation</th><th class="border border-gray-300 px-4 py-2 text-left">Samples</th><th class="border border-gray-300 px-4 py-2 text-left">Cost before HST</th><th class="border border-gray-300 px-4 py-2 text-left">With HST</th></tr></thead>
+          <tbody><tr><td class="border border-gray-300 px-4 py-2">Condo or small home, one area of concern</td><td class="border border-gray-300 px-4 py-2">1 indoor + 1 outdoor</td><td class="border border-gray-300 px-4 py-2">$650</td><td class="border border-gray-300 px-4 py-2">$734.50</td></tr><tr><td class="border border-gray-300 px-4 py-2">House: basement and main floor</td><td class="border border-gray-300 px-4 py-2">2 indoor + 1 outdoor</td><td class="border border-gray-300 px-4 py-2">$800</td><td class="border border-gray-300 px-4 py-2">$904.00</td></tr><tr><td class="border border-gray-300 px-4 py-2">House: basement, main floor and a bedroom</td><td class="border border-gray-300 px-4 py-2">3 indoor + 1 outdoor</td><td class="border border-gray-300 px-4 py-2">$950</td><td class="border border-gray-300 px-4 py-2">$1,073.50</td></tr><tr><td class="border border-gray-300 px-4 py-2">Musty smell and you also want the source found</td><td class="border border-gray-300 px-4 py-2">Mold inspection + 2 indoor + 1 outdoor</td><td class="border border-gray-300 px-4 py-2">$900</td><td class="border border-gray-300 px-4 py-2">$1,017.00</td></tr></tbody>
+        </table>
+      </div>
+      <p class="mb-4">The number of indoor samples is set on site from the size and layout of the home and the problem. We confirm it and the price before sampling.</p>
+      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">What an Air Quality Test Measures</h2>
+      <p class="mb-4">An ASADS air quality test measures airborne mold spores: the types and counts in each indoor sample, compared with outdoor air on the same day. That tells you whether mold is affecting the air you breathe and roughly where. If your concern is a chemical, new-material or renovation smell rather than mold, tell us when booking so the right test can be quoted.</p>
+      <h3 class="font-heading text-xl font-semibold mt-6 mb-3">What it does not measure</h3>
+      <ul class="list-disc pl-6 mb-4 space-y-2"><li><strong>Radon.</strong> Radon needs its own long-term test; Health Canada recommends at least three months.</li><li><strong>Carbon monoxide.</strong> Use a CO alarm on every floor; it is a safety device, not a lab test.</li><li><strong>Everyday ventilation.</strong> Consumer monitors are useful for humidity, carbon dioxide, particles and VOC trends, but they cannot measure mold spores.</li></ul>
+      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">When Is Air Quality Testing Worth It?</h2>
+      <ul class="list-disc pl-6 mb-4 space-y-2"><li>A musty smell with no visible mold</li><li>Allergy or breathing symptoms that improve away from home</li><li>After a leak, a flood or water damage</li><li>Before buying a home with a finished basement or signs of past water</li><li>Landlord and tenant disagreements, where both sides need the same lab facts</li></ul>
+      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Common Questions</h2>
+      <h3 class="font-heading text-xl font-semibold mt-6 mb-3">Can an air quality test detect mold?</h3>
+      <p class="mb-4">Yes. Air samples show the mold types and amounts in the air compared with outdoors. If indoor levels are clearly higher, or show types linked to water damage, there is usually a moisture source inside, which a mold inspection then finds.</p>
+      <h3 class="font-heading text-xl font-semibold mt-6 mb-3">How long do results take?</h3>
+      <p class="mb-4">Usually a few business days after the samples reach the lab. Tell us your deadline when booking if you are in a purchase condition period.</p>
+      <h3 class="font-heading text-xl font-semibold mt-6 mb-3">Do you sell air purifiers or duct cleaning?</h3>
+      <p class="mb-4">No. ASADS tests and reports only, so the results are independent.</p>
+      <p class="mb-4">Book <a href="/services/air-quality" class="text-primary underline">air quality testing</a> or call (647) 801-9311. Read more: <a href="/blog/home-indoor-air-quality-ontario" class="text-primary underline">home indoor air quality in Ontario</a>. Sources: Health Canada, Residential indoor air quality guidelines; Health Canada, Radon.</p>
+    `,
+  },
 ];
 
 // Helper function to get blog post metadata (for listing pages)
