@@ -121,6 +121,12 @@ const haroonSchema = {
   "hasCredential": [
     {
       "@type": "EducationalOccupationalCredential",
+      "name": "InterNACHI Certified Professional Inspector (CPI)",
+      "credentialCategory": "Professional Certification",
+      "recognizedBy": { "@type": "Organization", "name": "International Association of Certified Home Inspectors (InterNACHI)", "url": "https://www.nachi.org" }
+    },
+    {
+      "@type": "EducationalOccupationalCredential",
       "name": "Thermography Certified Inspector",
       "credentialCategory": "Professional Certification"
     },
@@ -164,7 +170,7 @@ const team = [
     name: "Haroon Choudhry",
     role: "Lead Inspector & Founder",
     experience: "15+ Years Experience",
-    certs: ["Thermography"],
+    certs: ["InterNACHI CPI®", "Thermography"],
     bio: "Haroon founded ASADS with a mission to provide GTA homeowners with unmatched expertise. Having completed over 2,000 inspections, he leverages his background in structural restoration and general contracting to identify issues others miss.",
     founder: true,
   },

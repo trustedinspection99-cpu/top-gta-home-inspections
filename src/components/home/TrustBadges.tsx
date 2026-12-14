@@ -14,8 +14,8 @@ const badges = [
   },
   { 
     icon: CheckCircle, 
-    label: "InterNACHI Member", 
-    sublabel: "International Standards" 
+    label: "InterNACHI CPI®", 
+    sublabel: "Certified Professional Inspector" 
   },
   { 
     icon: Users, 

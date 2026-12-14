@@ -99,7 +99,7 @@ const specialtyServices = [
 ];
 
 const trustItems = [
-  { icon: Award,      label: "InterNACHI", sub: "Certified inspectors" },
+  { icon: Award,      label: "InterNACHI CPI®", sub: "Certified Professional Inspector" },
   { icon: Shield,     label: "Intact · $2M Liability", sub: "Fully insured" },
   { icon: FileText,   label: "Same-Day Reports",  sub: "Digital with photos" },
   { icon: Clock,      label: "7 Days a Week",     sub: "Flexible scheduling" },

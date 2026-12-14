@@ -221,7 +221,7 @@ export default function Locations() {
             </div>
             <div className="grid sm:grid-cols-3 gap-4 mt-8">
               {[
-                { icon: Award,    label: "InterNACHI member",  sub: "Follows the InterNACHI, OAHI and CAHPI Standards of Practice" },
+                { icon: Award,    label: "InterNACHI CPI®",  sub: "Follows the InterNACHI, OAHI and CAHPI Standards of Practice" },
                 { icon: FileText, label: "Same-Day Digital Reports",      sub: "Photos, severity ratings, maintenance notes — same day" },
                 { icon: Clock,    label: "7 Days a Week",                 sub: "Book online or call — confirmed instantly" },
               ].map(item => {
