@@ -21,12 +21,8 @@ export function Header() {
   return (
     <header className="sticky top-0 z-50 w-full border-b bg-background/95 backdrop-blur">
       <div className="container flex h-16 items-center justify-between">
-        <Link to="/" className="flex items-center space-x-2">
-          <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-primary text-primary-foreground font-heading font-bold text-lg">AS</div>
-          <div className="hidden sm:block">
-            <span className="font-heading font-bold text-xl text-foreground">ASADS</span>
-            <span className="text-muted-foreground text-sm block -mt-1">Home Inspection</span>
-          </div>
+        <Link to="/" className="flex items-center" aria-label="ASADS Home Inspection — home">
+          <img src="/logo.png" alt="ASADS Home Inspection" width={164} height={42} className="h-10 w-auto" />
         </Link>
 
         {/* Desktop Navigation */}
