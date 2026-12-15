@@ -151,6 +151,7 @@ const haroonSchema = {
   "email": "info@asads.ca",
   "url": "https://www.asads.ca/about",
   "sameAs": [
+    "https://www.nachi.org/certified-inspectors/haroon-choudhry-211835",
     "https://www.instagram.com/asads_home_inspection",
     "https://youtube.com/@asadshomeinspection",
     "https://x.com/AsadsInspection"
@@ -171,6 +172,7 @@ const team = [
     role: "Lead Inspector & Founder",
     experience: "15+ Years Experience",
     certs: ["InterNACHI CPI®", "Thermography"],
+    verifyUrl: "https://www.nachi.org/certified-inspectors/haroon-choudhry-211835",
     bio: "Haroon founded ASADS with a mission to provide GTA homeowners with unmatched expertise. Having completed over 2,000 inspections, he leverages his background in structural restoration and general contracting to identify issues others miss.",
     founder: true,
   },
@@ -385,6 +387,11 @@ export default function About() {
                       </span>
                     ))}
                   </div>
+                  {"verifyUrl" in member && member.verifyUrl && (
+                    <a href={member.verifyUrl} target="_blank" rel="noopener" className="inline-block mt-3 text-xs font-semibold text-primary hover:underline">
+                      Verify InterNACHI CPI® profile →
+                    </a>
+                  )}
                 </CardContent>
               </Card>
             ))}
