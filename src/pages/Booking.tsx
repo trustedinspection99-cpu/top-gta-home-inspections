@@ -16,7 +16,7 @@ import { Calendar as CalendarIcon, CheckCircle, Phone, Clock, Shield, FileText }
 import { useToast } from "@/hooks/use-toast";
 
 
-import { getCameFrom, logBookingSubmit } from "@/lib/leadSource";
+import { formError, getCameFrom, logBookingSubmit } from "@/lib/leadSource";
 import { isWithinWeek, SOON_NOTE } from "@/lib/bookingTiming";
 const inspectionTypes = [
   { value: "pre-purchase", label: "Pre-Purchase Home Inspection", price: "$450+" },
@@ -108,6 +108,7 @@ export default function Booking() {
         throw new Error("Form submission failed");
       }
     } catch (error) {
+      formError("booking page", 0);
       toast({
         title: "Error",
         description: "Failed to submit booking. Please try again or call us directly.",

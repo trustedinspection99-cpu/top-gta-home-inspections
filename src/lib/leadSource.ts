@@ -78,6 +78,52 @@ export function trackPhoneTaps() {
   }
 }
 
+/** A form submission that failed (server error or network). Sent so drop-offs caused by errors show up in GA (2026-12-15). */
+export function formError(form: string, status: number) {
+  gaEvent("form_error", { form, status });
+}
+
+let formFieldsTracked = false;
+/**
+ * Which field visitors reach before leaving a form (owner request 2026-12-15). Sends only the form and field names,
+ * never what was typed: "form_field" the first time each field is focused on a page, "form_invalid" when the browser
+ * blocks a submit for a missing required field, and "form_submit_attempt" when Submit is pressed.
+ */
+export function trackFormFields() {
+  if (formFieldsTracked) return;
+  formFieldsTracked = true;
+  try {
+    const seen = new Set<string>();
+    const formName = (f: HTMLFormElement | null) => (f ? f.id || f.getAttribute("name") || f.getAttribute("aria-label") || "form" : "none");
+    const fieldName = (el: Element) => (el as HTMLInputElement).name || el.id || el.tagName.toLowerCase();
+    document.addEventListener(
+      "focusin",
+      (e) => {
+        const el = e.target as HTMLElement | null;
+        if (!el || !el.matches?.("input, select, textarea")) return;
+        const form = el.closest("form");
+        if (!form || (el as HTMLInputElement).type === "hidden") return;
+        const key = `${window.location.pathname}|${formName(form)}|${fieldName(el)}`;
+        if (seen.has(key)) return;
+        seen.add(key);
+        gaEvent("form_field", { form_name: formName(form), field_name: fieldName(el) });
+      },
+      true,
+    );
+    document.addEventListener(
+      "invalid",
+      (e) => {
+        const el = e.target as HTMLElement | null;
+        if (el) gaEvent("form_invalid", { form_name: formName(el.closest("form")), field_name: fieldName(el) });
+      },
+      true,
+    );
+    document.addEventListener("submit", (e) => gaEvent("form_submit_attempt", { form_name: formName(e.target as HTMLFormElement) }), true);
+  } catch {
+    /* ignore */
+  }
+}
+
 export function logBookingSubmit(form: string) {
   gaEvent("generate_lead", { form });
   try {

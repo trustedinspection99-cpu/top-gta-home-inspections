@@ -234,7 +234,7 @@ export default function Services() {
         }
         priceCards={[
           { label: "Pre-Purchase", price: "From $450" },
-          { label: "Condo", price: "From $299" },
+          { label: "Condo", price: "From $399" },
           { label: "Radon Testing", price: "From $499" },
           { label: "Mold Inspection", price: "From $450" },
         ]}

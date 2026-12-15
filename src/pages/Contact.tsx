@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { gaEvent } from "@/lib/leadSource";
+import { formError, gaEvent } from "@/lib/leadSource";
 import { Link } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
 import { Layout } from "@/components/layout/Layout";
@@ -74,6 +74,7 @@ export default function Contact() {
         throw new Error("Form submission failed");
       }
     } catch {
+      formError("contact page", 0);
       toast({
         title: "Error",
         description: "Failed to send message. Please try again or call us directly.",

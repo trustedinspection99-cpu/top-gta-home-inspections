@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { gaEvent } from "@/lib/leadSource";
+import { formError, gaEvent } from "@/lib/leadSource";
 import { Helmet } from "react-helmet-async";
 import { Layout } from "@/components/layout/Layout";
 import { TrustBadges } from "@/components/home/TrustBadges";
@@ -165,9 +165,10 @@ const Index = () => {
           preferred_time: formData.time_slot,
         }),
       });
-      if (res.ok) gaEvent('generate_lead', { form: 'homepage quote form' });
+      if (res.ok) gaEvent('generate_lead', { form: 'homepage quote form' }); else formError('homepage quote form', res.status);
       setFormStatus(res.ok ? 'sent' : 'error');
     } catch {
+      formError('homepage quote form', 0);
       setFormStatus('error');
     }
   };

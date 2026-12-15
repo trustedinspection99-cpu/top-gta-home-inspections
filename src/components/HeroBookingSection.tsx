@@ -1,22 +1,22 @@
 import { useState } from "react";
 import { CheckCircle2, Star, Phone, ArrowRight, Loader2 } from "lucide-react";
 
-import { getCameFrom, logBookingSubmit } from "@/lib/leadSource";
+import { formError, getCameFrom, logBookingSubmit } from "@/lib/leadSource";
 import { isWithinWeek, SOON_NOTE } from "@/lib/bookingTiming";
 const INSPECTION_TYPES = [
   { label: "Pre-Purchase Home Inspection — From $450", value: "Pre-Purchase Home Inspection" },
   { label: "Pre-Listing Inspection — From $450", value: "Pre-Listing Inspection" },
   { label: "Condo Inspection — From $399", value: "Condo Inspection" },
-  { label: "New Construction / PDI — From $449", value: "New Construction / PDI" },
+  { label: "New Construction / PDI — From $399 (condo)", value: "New Construction / PDI" },
   { label: "Mold Inspection & Testing — From $450", value: "Mold Inspection & Testing" },
-  { label: "Radon Testing — From $499", value: "Radon Testing" },
-  { label: "Thermal Imaging — From $199", value: "Thermal Imaging" },
-  { label: "Asbestos Testing", value: "Asbestos Testing" },
-  { label: "Air Quality Testing — From $299", value: "Air Quality Testing" },
-  { label: "Well Water Testing — From $199", value: "Well Water Testing" },
-  { label: "Lead Paint Testing", value: "Lead Paint Testing" },
-  { label: "Commercial Inspection", value: "Commercial Inspection" },
-  { label: "Forensic Renovation Inspection — From $249/visit", value: "Forensic Renovation Inspection" },
+  { label: "Radon Testing", value: "Radon Testing" },
+  { label: "Thermal Imaging — From $150", value: "Thermal Imaging" },
+  { label: "Asbestos Testing — $350 + $110/sample", value: "Asbestos Testing" },
+  { label: "Air Quality Testing — From $650", value: "Air Quality Testing" },
+  { label: "Well Water Testing — $299 + $110/sample", value: "Well Water Testing" },
+  { label: "Lead Paint Testing — $350 + $150/sample", value: "Lead Paint Testing" },
+  { label: "Commercial Inspection — From $749", value: "Commercial Inspection" },
+  { label: "Forensic Renovation Inspection — $649", value: "Forensic Renovation Inspection" },
   { label: "Other / Not Sure", value: "Other / Not Sure" },
 ];
 
@@ -89,9 +89,10 @@ export function HeroBookingSection({
           came_from: getCameFrom("homepage form"),
         }),
       });
-      if (res.ok) logBookingSubmit("homepage form");
+      if (res.ok) logBookingSubmit("homepage form"); else formError("homepage form", res.status);
       setStatus(res.ok ? "sent" : "error");
     } catch {
+      formError("homepage form", 0);
       setStatus("error");
     }
   };
@@ -286,14 +287,13 @@ export function HeroBookingSection({
                   </div>
                   <div>
                     <label className="block text-xs font-semibold text-gray-600 mb-1">
-                      City <span className="text-red-500">*</span>
+                      City
                     </label>
                     <input
                       type="text"
                       name="city"
                       value={form.city}
                       onChange={handleChange}
-                      required
                       placeholder="Toronto"
                       className="w-full border border-gray-200 rounded-lg px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500"
                     />
