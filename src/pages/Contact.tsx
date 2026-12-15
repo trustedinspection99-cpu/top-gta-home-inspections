@@ -52,6 +52,13 @@ export default function Contact() {
     const form = e.currentTarget;
     const formData = new FormData(form);
 
+    // Bot filled the hidden honeypot: show success, send nothing (2026-12-15)
+    if (String(formData.get('_gotcha') || '').trim()) {
+      setIsSubmitted(true);
+      setIsSubmitting(false);
+      return;
+    }
+
     try {
       const response = await fetch('https://formspree.io/f/mnjnzzoz', {
         method: 'POST',
@@ -63,6 +70,7 @@ export default function Contact() {
           phone: formData.get('phone'),
           service: selectedService,
           message: formData.get('message'),
+          _gotcha: formData.get('_gotcha') || '',
         }),
       });
 
@@ -293,6 +301,8 @@ export default function Contact() {
                       For fastest response, call <a href="tel:6478019311" className="text-primary font-semibold">(647) 801-9311</a> or use the <Link to="/booking" className="text-primary font-semibold">booking form</Link>.
                     </p>
                     <form onSubmit={handleSubmit} className="space-y-5">
+                      {/* Honeypot (2026-12-15): hidden from people, bots fill it; Formspree drops submissions with _gotcha set */}
+                      <input type="text" name="_gotcha" tabIndex={-1} autoComplete="off" aria-hidden="true" style={{ position: "absolute", left: "-9999px", width: 1, height: 1, opacity: 0 }} />
                       <div className="grid sm:grid-cols-2 gap-4">
                         <div className="space-y-1.5">
                           <Label htmlFor="firstName">First Name *</Label>

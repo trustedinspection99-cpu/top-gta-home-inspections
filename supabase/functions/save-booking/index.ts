@@ -73,6 +73,14 @@ Deno.serve(async (req) => {
     const { service, name, phone, email, city, address, preferred_date, preferred_time, property_type, notes } = body;
     const cameFrom = cameFromText(body.came_from);
 
+    // Honeypot (2026-12-15): a hidden field people never see. Bots fill it; drop those silently.
+    if (String(body._gotcha ?? body.website_url ?? '').trim()) {
+      console.warn('save-booking honeypot hit, dropped:', String(name ?? '').slice(0, 40));
+      return new Response(JSON.stringify({ success: true, jobId: null }), {
+        headers: { ...cors, 'Content-Type': 'application/json' },
+      });
+    }
+
     if (!name || !phone || !service) {
       return new Response(JSON.stringify({ error: 'Missing required fields' }), {
         status: 400, headers: { ...cors, 'Content-Type': 'application/json' },
@@ -96,11 +104,15 @@ Deno.serve(async (req) => {
 
     if (dbError) console.error('DB error:', dbError.message);
 
+    // Work that must finish before we respond. Un-awaited fetches could be cut off when the function returned,
+    // which is the likely reason a few booking emails never arrived (Konopaski Nov 25, D'Agostini + Wawryk Dec 1).
+    const pending: Promise<unknown>[] = [];
+
     // Push notification to Haroon
     const { data: users } = await supabase
       .from('users').select('push_token').not('push_token', 'is', null);
     if (users?.length) {
-      fetch('https://exp.host/--/api/v2/push/send', {
+      pending.push(fetch('https://exp.host/--/api/v2/push/send', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
@@ -109,7 +121,7 @@ Deno.serve(async (req) => {
           body: name + ' · ' + (city || 'Ontario') + ' · ' + (preferred_date || 'Flexible'),
           sound: 'default',
         }),
-      }).catch(() => {});
+      }).catch(() => {}));
     }
 
     // Build .ics calendar invite for Haroon's email
@@ -138,11 +150,8 @@ Deno.serve(async (req) => {
       return utf8Base64(ics);
     })() : null; } catch (e) { console.error('ICS error:', String(e)); icsAttachment = null; }
 
-    // Email to Haroon
-    fetch('https://api.resend.com/emails', {
-      method: 'POST',
-      headers: { Authorization: 'Bearer ' + RESEND_API_KEY, 'Content-Type': 'application/json' },
-      body: JSON.stringify({
+    // Email to Haroon: awaited, checked and retried once (2026-12-15)
+    const ownerEmailBody = JSON.stringify({
         from: 'bookings@asads.ca',
         to: 'haroon4951@hotmail.com',
         subject: 'New Booking: ' + name + ' — ' + service,
@@ -163,13 +172,29 @@ ${job?.id ? '<li>Job ID: ' + job.id + '</li>' : ''}
         ...(icsAttachment ? {
           attachments: [{ filename: 'inspection.ics', content: icsAttachment }],
         } : {}),
-      }),
-    }).catch(() => {});
+      });
+    let ownerEmailOk = false;
+    let ownerEmailError = '';
+    for (let attempt = 1; attempt <= 2 && !ownerEmailOk; attempt++) {
+      try {
+        const r = await fetch('https://api.resend.com/emails', {
+          method: 'POST',
+          headers: { Authorization: 'Bearer ' + RESEND_API_KEY, 'Content-Type': 'application/json' },
+          body: ownerEmailBody,
+        });
+        ownerEmailOk = r.ok;
+        if (!r.ok) ownerEmailError = 'Resend ' + r.status + ': ' + (await r.text()).slice(0, 200);
+      } catch (e) {
+        ownerEmailError = String(e).slice(0, 200);
+      }
+      if (!ownerEmailOk && attempt === 1) await new Promise((res) => setTimeout(res, 1500));
+    }
+    if (!ownerEmailOk) console.error('save-booking: owner email FAILED after 2 tries:', ownerEmailError);
 
     // Confirmation to client
     if (email) {
       const firstName = name.split(' ')[0];
-      fetch('https://api.resend.com/emails', {
+      pending.push(fetch('https://api.resend.com/emails', {
         method: 'POST',
         headers: { Authorization: 'Bearer ' + RESEND_API_KEY, 'Content-Type': 'application/json' },
         body: JSON.stringify({
@@ -194,20 +219,51 @@ ${bookingDetailsHtml(service, preferred_date)}
 <p>— Haroon Choudhry<br>ASADS Home Inspection</p>
 </div></div>`,
         }),
-      }).catch(() => {});
+      }).catch(() => {}));
     }
 
     // Owner's Google Calendar: 'CALL TO CONFIRM' event (never blocks the booking)
     await addBookingToCalendar({ name, phone, email, service, city, address, preferred_date, preferred_time, notes, source: body.came_from?.booked_on || body.came_from?.form || 'website' });
 
-    // Formspree backup
-    fetch(FORMSPREE_URL, {
+    // Formspree backup (archive of every booking)
+    pending.push(fetch(FORMSPREE_URL, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify(body),
-    }).catch(() => {});
+    }).catch(() => {}));
 
-    return new Response(JSON.stringify({ success: true, jobId: job?.id ?? null }), {
+    // If the booking email to Haroon failed, alert him another way (2026-12-15):
+    // a phone push from the inspector app and a plain-text Formspree message flagged in the subject.
+    if (!ownerEmailOk) {
+      const summary = [name, phone, email || 'no email', service, [address, city].filter(Boolean).join(', ') || 'no address',
+        (preferred_date || 'Flexible') + ' ' + (preferred_time || ''), notes ? 'Notes: ' + notes : ''].filter(Boolean).join(' | ');
+      pending.push(fetch(FORMSPREE_URL, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          _subject: 'BOOKING EMAIL FAILED - call ' + name + ' (' + phone + ')',
+          name, email: email || '', phone,
+          message: 'The website booking email did not send. Booking details: ' + summary,
+        }),
+      }).catch(() => {}));
+      if (users?.length) {
+        pending.push(fetch('https://exp.host/--/api/v2/push/send', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            to: users.map((u: any) => u.push_token),
+            title: 'Booking email FAILED - call ' + name,
+            body: summary.slice(0, 180),
+            sound: 'default',
+          }),
+        }).catch(() => {}));
+      }
+    }
+
+    // Let every send finish before responding (never longer than ~8 s)
+    await Promise.race([Promise.allSettled(pending), new Promise((res) => setTimeout(res, 8000))]);
+
+    return new Response(JSON.stringify({ success: true, jobId: job?.id ?? null, emailed: ownerEmailOk }), {
       headers: { ...cors, 'Content-Type': 'application/json' },
     });
   } catch (err) {
