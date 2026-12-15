@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 220" width="860" height="220">
+<g transform="translate(10,10)"><g fill="none" stroke-linejoin="round">
+  <path d="M18 96 L100 22 L182 96" stroke="#164069" stroke-width="18" stroke-linecap="round"/>
+  <path d="M40 82 V176 H160 V82" stroke="#164069" stroke-width="14" stroke-linecap="round"/>
+  <circle cx="94" cy="118" r="29" stroke="#2E9E6A" stroke-width="12"/>
+  <path d="M116.6 140.6 L138 162" stroke="#2E9E6A" stroke-width="15" stroke-linecap="butt"/><circle cx="138" cy="162" r="7.5" fill="#2E9E6A"/>
+</g>
+</g>
+<text x="232" y="128" style="font-family:'Segoe UI',Arial,sans-serif;font-weight:700;font-size:142px;fill:#164069;letter-spacing:2px">ASADS</text>
+<text x="236" y="190" style="font-family:'Segoe UI',Arial,sans-serif;font-weight:600;font-size:46px;fill:#2E9E6A;letter-spacing:9px">HOME INSPECTION</text>
+</svg>
