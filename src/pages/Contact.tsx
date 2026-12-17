@@ -32,7 +32,6 @@ const serviceOptions = [
   "New Construction Inspection",
   "Condo Inspection",
   "Commercial Inspection",
-  "Radon Testing",
   "Mold Inspection",
   "Thermal Imaging",
   "Air Quality Testing",

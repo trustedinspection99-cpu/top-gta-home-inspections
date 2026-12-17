@@ -106,23 +106,16 @@ const mainInspections = [
 
 const specialtyServices = [
   {
-    title: "Radon Testing",
-    price: "$499+",
-    duration: "2-visit · equipment left on-site",
-    description: "Detect harmful radon gas in your home. Requires drop-off + retrieval visit.",
-    href: "/services/radon-testing",
-  },
-  {
     title: "Mold Inspection",
-    price: "$299+",
-    duration: "Visual + air sampling",
+    price: "$450",
+    duration: "Thermal imaging + moisture mapping · air sampling extra ($350 + $150/sample)",
     description: "Identify mold issues and moisture sources",
     href: "/services/mold-inspection",
   },
   {
     title: "Asbestos Testing",
-    price: "$299",
-    duration: "Lab results in 3-5 days",
+    price: "$350 + $110/sample",
+    duration: "Lab results in 48–72 hours",
     description: "Safe identification of asbestos materials",
     href: "/services/asbestos-testing",
   },
@@ -135,7 +128,7 @@ const specialtyServices = [
   },
   {
     title: "Lead Paint Testing",
-    price: "$349",
+    price: "$350 + $150/sample",
     duration: "Lab results in 5-7 days",
     description: "Protect your family from lead hazards",
     href: "/services/lead-paint-testing",
@@ -149,8 +142,8 @@ const specialtyServices = [
   },
   {
     title: "Air Quality Testing",
-    price: "$249+",
-    duration: "Indoor air analysis",
+    price: "From $650",
+    duration: "$350 visit + $150 per air sample (1 indoor + 1 outdoor minimum)",
     description: "Test for VOCs, allergens, and pollutants",
     href: "/services/air-quality",
   },
@@ -456,7 +449,7 @@ export default function Pricing() {
                 { factor: "Property size", detail: "Square footage is the primary driver. A 500 sq ft condo costs less than a 4,000 sq ft detached home because the inspector covers more area, systems, and components." },
                 { factor: "Age of the home", detail: "Older homes (pre-1980) take longer to inspect due to complex plumbing, knob-and-tube wiring, and aging systems that require more documentation." },
                 { factor: "Property type", detail: "Condos, townhouses, semi-detached, and detached homes each have different scope. Commercial properties are priced separately based on size and system complexity." },
-                { factor: "Add-on services", detail: "Radon testing ($499+ — 2 visits required), mold inspection ($450+) and asbestos testing ($350 + $110/sample) extend the inspection scope. Thermal imaging available as a $150 add-on." },
+                { factor: "Add-on services", detail: "Mold inspection ($450+) and asbestos testing ($350 + $110/sample) extend the inspection scope. Thermal imaging available as a $150 add-on." },
                 { factor: "Location", detail: "Travel time to rural properties in Ontario may add a small surcharge. Most Ontario locations are covered at the base rate." },
                 { factor: "Urgency", detail: "Same-day and rush inspections for tight closing deadlines are accommodated at no extra charge when availability allows." },
               ].map(({ factor, detail }) => (

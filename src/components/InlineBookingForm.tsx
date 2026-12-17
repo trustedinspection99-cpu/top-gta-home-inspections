@@ -12,7 +12,6 @@ const INSPECTION_TYPES = [
   { label: "Thermal Imaging — From $150", value: "Thermal Imaging" },
   { label: "Mold Inspection — from $450", value: "Mold Inspection" },
   { label: "Asbestos Testing — $350 + $110/sample", value: "Asbestos Testing" },
-  { label: "Radon Testing", value: "Radon Testing" },
   { label: "Air Quality Testing — From $650", value: "Air Quality Testing" },
   { label: "Well Water Testing — $299 + $110/sample", value: "Well Water Testing" },
   { label: "Lead Paint Testing — $350 + $150/sample", value: "Lead Paint Testing" },

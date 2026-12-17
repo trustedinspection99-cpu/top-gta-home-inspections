@@ -333,11 +333,10 @@ const Index = () => {
                       <option>Condo Inspection — From $399</option>
                       <option>New Construction / PDI — From $449</option>
                       <option>Mold Inspection & Testing — From $450</option>
-                      <option>Radon Testing — From $499</option>
                       <option>Thermal Imaging — $150 add-on / $350 standalone</option>
                       <option>Asbestos Testing — $350 + $110/sample</option>
                       <option>Commercial Inspection</option>
-                      <option>Air Quality Testing — From $299</option>
+                      <option>Air Quality Testing — From $650</option>
                       <option>Other / Not Sure</option>
                     </select>
                   </div>

@@ -9,7 +9,6 @@ const INSPECTION_TYPES = [
   { label: "Condo Inspection — From $399", value: "Condo Inspection" },
   { label: "New Construction / PDI — From $399 (condo)", value: "New Construction / PDI" },
   { label: "Mold Inspection & Testing — From $450", value: "Mold Inspection & Testing" },
-  { label: "Radon Testing", value: "Radon Testing" },
   { label: "Thermal Imaging — From $150", value: "Thermal Imaging" },
   { label: "Asbestos Testing — $350 + $110/sample", value: "Asbestos Testing" },
   { label: "Air Quality Testing — From $650", value: "Air Quality Testing" },

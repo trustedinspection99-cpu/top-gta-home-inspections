@@ -2,7 +2,7 @@
 
 > Home inspection and environmental testing company serving Toronto, the GTA and more than 100 communities across southern Ontario. Phone (647) 801-9311. Website https://www.asads.ca
 
-ASADS inspects homes for buyers, sellers and owners, and tests for asbestos, mold, air quality, radon and well water. It also does pre-delivery (PDI) inspections on new builds, and commercial building inspections. ASADS is an independent inspector; it does not do mold remediation.
+ASADS inspects homes for buyers, sellers and owners, and tests for asbestos, mold, air quality, lead paint and well water. ASADS does not offer radon testing. It also does pre-delivery (PDI) inspections on new builds, and commercial building inspections. ASADS is an independent inspector; it does not do mold remediation.
 
 ## Services
 
@@ -12,7 +12,6 @@ ASADS inspects homes for buyers, sellers and owners, and tests for asbestos, mol
 - [Designated substance survey](https://www.asads.ca/services/designated-substance-survey): before renovation or demolition
 - [Mold inspection and testing](https://www.asads.ca/services/mold-inspection)
 - [Indoor air quality testing](https://www.asads.ca/services/air-quality)
-- [Radon testing](https://www.asads.ca/services/radon-testing)
 - [Well water testing](https://www.asads.ca/services/well-water-testing)
 - [Pre-delivery inspection (PDI)](https://www.asads.ca/services/pdi-inspection): new-build homes
 - [Commercial building inspection](https://www.asads.ca/services/commercial)
