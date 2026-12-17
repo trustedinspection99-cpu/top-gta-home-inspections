@@ -434,7 +434,7 @@ export const locationData: LocationData[] = [
       ,
         "Richmond Hill's residential market blends established post-war communities in the historic downtown core with large planned suburban developments in Oak Ridges, Jefferson, and Bayview Hill. Older properties in the Richmond Hill village area may carry original clay drainage tile, cast-iron plumbing stacks, and outdated electrical panels requiring upgrade assessment. Suburban developments from the 1990s and 2000s in Oak Ridges and Bayview Hill fall within the KITEC plumbing installation window and should be specifically investigated during pre-purchase inspection.",
         "ASADS Home Inspection provides expert inspection services across Richmond Hill's diverse neighbourhoods. From heritage village properties to contemporary suburban builds, our certified inspectors document every material condition that affects property value and buyer risk. Richmond Hill buyers and sellers receive clear written reports with photographic evidence and prioritized repair guidance. Call (647) 801-9311 to book your Richmond Hill inspection with ASADS today.",
-        "Many Richmond Hill buyers also ask for testing. ASADS tests for asbestos (common in homes built before about 1990), mold and indoor air quality, radon and well water. Testing can be booked with a home inspection or on its own."]
+        "Many Richmond Hill buyers also ask for testing. ASADS tests for asbestos (common in homes built before about 1990), mold and indoor air quality, lead paint and well water. Testing can be booked with a home inspection or on its own."]
     }
   },
   {
@@ -521,7 +521,7 @@ export const locationData: LocationData[] = [
       ,
         "Bolton's residential market is anchored by a mix of older homes in the historic village core and newer suburban developments that expanded significantly from the 1990s onward. Historic centre properties along Queen Street and King Street North carry typical older-home concerns including aging electrical services, original cast-iron drainage, and masonry chimney deterioration. Newer communities may fall within the KITEC plumbing installation window, and our inspectors assess mechanical rooms and exposed plumbing locations specifically for this material during pre-purchase inspections.",
         "ASADS Home Inspection serves Bolton and surrounding Caledon communities with thorough, certified residential inspection services. Whether you're purchasing a heritage home in the village core or a newer suburban build on the town's expanding edges, ASADS provides the detailed property condition documentation you need to make an informed purchase. Call (647) 801-9311 to book your Bolton inspection with ASADS today.",
-        "Many Bolton buyers also ask for testing. ASADS tests for asbestos (common in homes built before about 1990), mold and indoor air quality, radon and well water. Testing can be booked with a home inspection or on its own."]
+        "Many Bolton buyers also ask for testing. ASADS tests for asbestos (common in homes built before about 1990), mold and indoor air quality, lead paint and well water. Testing can be booked with a home inspection or on its own."]
     }
   },
   {
@@ -701,8 +701,8 @@ export const locationData: LocationData[] = [
     city: "Barrie",
     region: "Simcoe County",
     metaTitle: "Home Inspector Barrie | Book Today From $450 | ASADS",
-    metaDescription: "Barrie home inspector from $450. Pre-purchase, radon testing, thermal imaging, same-day report. Certified ASADS inspector serving all Barrie neighbourhoods.",
-    description: "Barrie's premier certified home inspector specializing in radon gas testing, Lake Simcoe waterfront inspections, Allandale heritage homes, new construction warranty reviews & thermal imaging.",
+    metaDescription: "Barrie home inspector from $450. Pre-purchase, mold, asbestos, thermal imaging, same-day report. Certified ASADS inspector serving all Barrie neighbourhoods.",
+    description: "Barrie certified home inspector for Lake Simcoe waterfront inspections, Allandale heritage homes, new construction warranty reviews & thermal imaging.",
     neighborhoods: [
       "Downtown Barrie", "South Barrie", "East Bayfield", "Painswick North",
       "Letitia Heights", "Ardagh Bluffs", "Holly", "Allandale", "Codrington", "Innis Shore", "Sunnidale"
@@ -712,8 +712,8 @@ export const locationData: LocationData[] = [
     longitude: -79.7035,
     localInsights: [
       {
-        title: "Radon Gas Testing: A Barrie-Specific Priority",
-        content: "Barrie and the broader Simcoe County area sit on geology that makes radon gas infiltration a heightened concern compared to many southern Ontario communities. Radon — a naturally occurring radioactive gas that is the second leading cause of lung cancer in Canada — seeps from soil and rock into homes through foundation cracks, sump openings, and floor drains. Health Canada recommends testing for radon in all Canadian homes. Our Barrie inspections include radon awareness education, and we recommend long-term radon monitoring devices for all Barrie buyers as a standard precautionary measure."
+        title: "Radon in Barrie Homes",
+        content: "Barrie and the broader Simcoe County area sit on geology that makes radon gas infiltration a heightened concern compared to many southern Ontario communities. Radon — a naturally occurring radioactive gas that is the second leading cause of lung cancer in Canada — seeps from soil and rock into homes through foundation cracks, sump openings, and floor drains. Health Canada recommends testing for radon in all Canadian homes. ASADS does not offer radon testing; Health Canada recommends a long-term (3-month) radon test, which buyers can arrange after closing."
       },
       {
         title: "Lake Simcoe Waterfront & Allandale Neighbourhood",
@@ -732,7 +732,7 @@ export const locationData: LocationData[] = [
       title: "Home Inspection Experience in Barrie",
       paragraphs: [
         "Barrie has evolved dramatically from a regional service centre into one of southern Ontario's most sought-after commuter cities, driven by the Barrie GO line and the city's combination of Lake Simcoe waterfront access, urban amenities, and relative affordability compared to the Greater Toronto Area. This growth has created a dynamic housing market spanning older established neighbourhoods in Allandale and Downtown Barrie, active new construction in Innis Shore and South Barrie, and premium Lake Simcoe waterfront properties commanding prices that reflect the region's growing desirability.",
-        "Radon gas testing is a priority that distinguishes Barrie from many other Ontario markets. The Canadian Shield geology underlying portions of Simcoe County creates elevated radon potential compared to southern Ontario communities on sedimentary geology. Radon is colourless, odourless, and undetectable without testing — yet it is the leading environmental cause of lung cancer in Canada after smoking. Health Canada recommends testing in all Canadian homes, and we consider radon awareness an essential component of buyer education in every Barrie inspection we conduct.",
+        "Radon is a concern that distinguishes Barrie from many other Ontario markets. The Canadian Shield geology underlying portions of Simcoe County creates elevated radon potential compared to southern Ontario communities on sedimentary geology. Radon is colourless, odourless, and undetectable without testing — yet it is the leading environmental cause of lung cancer in Canada after smoking. Health Canada recommends testing in all Canadian homes, and buyers can arrange a long-term test after closing (ASADS does not offer radon testing).",
         "Allandale and Barrie's older established neighbourhoods contain housing stock from the early 20th century where heritage inspection concerns are genuine. The Allandale Waterfront GO station area and the surrounding established streets contain homes from the 1910s through 1950s where lead paint, aging electrical systems, galvanized plumbing, and masonry chimney deterioration require thorough assessment. The neighbourhood's character — mature trees, established streetscapes, and proximity to the waterfront — makes it highly desirable, and buyers should approach these properties with pre-purchase inspections that reflect their actual heritage age.",
         "South Barrie's new construction zones represent the opposite inspection context from Allandale's heritage homes. Innis Shore, Painswick, Holly, and the corridors along Mapleview Drive have seen substantial subdivision development catering to the GO commuter market. New construction in this zone is subject to Tarion warranty coverage, but warranty protection is only effective when buyers actively pursue deficiency documentation at prescribed milestone dates. Our Tarion inspection service provides formal reports at each warranty milestone, covering all standard construction deficiencies from grading and drainage to mechanical system commissioning.",
         "Lake Simcoe waterfront in Barrie ranges from established 1950s-era seasonal properties along Kempenfelt Bay to modern executive homes with full lake facilities. Waterfront properties require specific assessment of shoreline protection measures, dock structural conditions, and the interaction between seasonal water level fluctuation and shoreline stabilization. Ice damming on complex roof designs — a Simcoe County winter concern — and HRV system performance are additional inspection priorities for Barrie-area properties. ASADS serves Barrie buyers and sellers across the full housing spectrum. Call (647) 801-9311 to book."
@@ -1077,7 +1077,7 @@ export const locationData: LocationData[] = [
       ,
         "Thornhill's housing market straddles the York Region municipal boundary between Vaughan and Markham, encompassing a wide range of property types from mid-century brick homes in the historic Thornhill village to large executive properties in Uplands and Bayview Glen. Older properties in the village core carry typical post-war concerns, while larger suburban homes built during the 1990s and early 2000s may contain KITEC plumbing and require specific mechanical room and plumbing access point investigation.",
         "ASADS provides professional home inspections throughout Thornhill, serving both the Vaughan and Markham portions of this community. Our inspectors are experienced with the range of construction eras and property types that define Thornhill's market and deliver comprehensive written reports with clear, actionable findings. Call (647) 801-9311 to schedule your Thornhill inspection with ASADS.",
-        "Many Thornhill buyers also ask for testing. ASADS tests for asbestos (common in homes built before about 1990), mold and indoor air quality, radon and well water. Testing can be booked with a home inspection or on its own."]
+        "Many Thornhill buyers also ask for testing. ASADS tests for asbestos (common in homes built before about 1990), mold and indoor air quality, lead paint and well water. Testing can be booked with a home inspection or on its own."]
     }
   },
   {
@@ -1659,7 +1659,7 @@ export const locationData: LocationData[] = [
       ,
         "East Gwillimbury is one of York Region's fastest-growing communities, with large-scale residential development underway in Sharon, Holland Landing, and the expanding Mount Albert area. New construction in East Gwillimbury requires inspection focused on drainage performance, builder-standard system quality, and lot grading — issues that can be challenging to identify during walk-throughs of completed new builds. Older properties in Holland Landing and Sharon carry typical small-town inspection concerns including aging mechanical systems and masonry foundation conditions.",
         "ASADS Home Inspection serves East Gwillimbury with certified inspection services for both new construction and resale properties. Our inspectors are experienced assessing builder-standard systems in new developments and older housing stock in established East Gwillimbury communities. Buyers and sellers receive clear, comprehensive written reports. Call (647) 801-9311 to book your East Gwillimbury inspection with ASADS.",
-        "Many East Gwillimbury buyers also ask for testing. ASADS tests for asbestos (common in homes built before about 1990), mold and indoor air quality, radon and well water. Testing can be booked with a home inspection or on its own."]
+        "Many East Gwillimbury buyers also ask for testing. ASADS tests for asbestos (common in homes built before about 1990), mold and indoor air quality, lead paint and well water. Testing can be booked with a home inspection or on its own."]
     }
   },
   {
@@ -1740,7 +1740,7 @@ export const locationData: LocationData[] = [
       ,
         "Kleinburg's residential market is defined by premium estate properties built primarily from the 1990s onward, many of which fall within the KITEC plumbing installation window. Given the size and value of Kleinburg properties, KITEC identification and documentation is a material concern for buyers and their mortgage insurers. Estate properties on larger lots may also be served by private well and septic systems requiring full pre-purchase assessment of water system performance and septic system condition.",
         "ASADS Home Inspection delivers expert pre-purchase and pre-listing inspection services in Kleinburg and the surrounding Vaughan estate communities. Our certified inspectors are experienced with large luxury properties, complex mechanical systems, and both municipal and private servicing arrangements. Comprehensive written reports are provided following each inspection. Call (647) 801-9311 to book your Kleinburg inspection with ASADS.",
-        "Many Kleinburg buyers also ask for testing. ASADS tests for asbestos (common in homes built before about 1990), mold and indoor air quality, radon and well water. Testing can be booked with a home inspection or on its own."]
+        "Many Kleinburg buyers also ask for testing. ASADS tests for asbestos (common in homes built before about 1990), mold and indoor air quality, lead paint and well water. Testing can be booked with a home inspection or on its own."]
     }
   },
   {
@@ -4420,7 +4420,7 @@ export const locationData: LocationData[] = [
         "London is Ontario's sixth-largest city and one of the province's most active real estate markets — a diverse mix of Victorian heritage properties in the established core, post-war suburban housing, 1970s–1990s executive neighbourhoods, and ongoing new construction throughout the city's northern and eastern growth areas.",
         "Heritage properties in Old North and Wortley Village require assessment of century-old electrical, plumbing, and structural systems. The 1978–1995 era polybutylene plumbing issue affects a significant portion of London's mid-century housing stock, with insurance and financing implications buyers must understand before closing.",
         "University District investment properties require multi-unit inspection expertise covering fire separation, electrical capacity, suite conversion legality, and mold risk. Thames River flood plain properties require flood risk assessment and drainage system evaluation beyond standard inspection scope.",
-        "ASADS Home Inspection provides certified pre-purchase, pre-listing, new construction, mold, asbestos, and radon inspection services across London Ontario and surrounding Middlesex County. Call (647) 801-9311 or book online to schedule your London inspection."
+        "ASADS Home Inspection provides certified pre-purchase, pre-listing, new construction, mold, asbestos and air quality testing services across London Ontario and surrounding Middlesex County. Call (647) 801-9311 or book online to schedule your London inspection."
       ]
     }
   },

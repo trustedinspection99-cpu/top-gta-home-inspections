@@ -29,10 +29,6 @@ const homepageFaqs = [
     answer: "Our Ontario home inspections include 200+ points covering foundation, roof, electrical, plumbing, HVAC, insulation, windows, doors, and safety systems. We follow OAHI/CAHPI Standards of Practice and include thermal imaging, moisture detection, and comprehensive digital reporting.",
   },
   {
-    question: "Which home inspection services include radon testing in Ontario?",
-    answer: "Radon testing is available as an add-on service with any inspection. Ontario has varying radon levels, especially in basements. We use certified long-term testing devices and provide Health Canada-compliant reports within 48-96 hours.",
-  },
-  {
     question: "What are the biggest red flags in Ontario home inspections?",
     answer: "Top red flags in Ontario: foundation cracks from freeze-thaw cycles, knob & tube wiring (insurance issues), aluminum wiring, asbestos in older homes, mold from poor ventilation, and outdated electrical panels. These are common in Ontario's aging housing stock.",
   },
@@ -42,7 +38,7 @@ const homepageFaqs = [
   },
   {
     question: "What specialty inspections are most common in Ontario?",
-    answer: "Most requested Ontario specialty inspections: mold testing (especially in basements), asbestos testing (pre-1990 homes), radon testing, and well water testing for rural properties.",
+    answer: "Most requested Ontario specialty inspections: mold testing (especially in basements), asbestos testing (pre-1990 homes), indoor air quality testing, and well water testing for rural properties.",
   },
   {
     question: "How long does a home inspection take in Ontario?",
@@ -118,7 +114,7 @@ const localBusinessSchema = {
   "url": SITE_URL,
   "telephone": "+16478019311",
   "priceRange": "$400-$600",
-  "description": "Certified home inspector in Toronto, GTA & Ontario. Following InterNACHI, OAHI and CAHPI Standards of Practice, with 14 specialty inspection services including radon, mold & asbestos testing. Same-day digital reports.",
+  "description": "Certified home inspector in Toronto, GTA & Ontario. Following InterNACHI, OAHI and CAHPI Standards of Practice, with specialty services including mold, asbestos and air quality testing. Same-day digital reports.",
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "45 Duckworth Rd",
@@ -178,10 +174,10 @@ const Index = () => {
       <Helmet>
         <link rel="canonical" href="https://www.asads.ca/" />
         <title>Home Inspector Ontario | Home Inspection | ASADS</title>
-        <meta name="description" content="Certified home inspection across Ontario from $450. Inspections follow InterNACHI, OAHI and CAHPI Standards of Practice, same-day digital reports, 106 cities. Radon, mold & asbestos. Book online 24/7." />
+        <meta name="description" content="Certified home inspection across Ontario from $450. Inspections follow InterNACHI, OAHI and CAHPI Standards of Practice, same-day digital reports, 106 cities. Mold, asbestos & air quality. Book online 24/7." />
         {/* Open Graph */}
         <meta property="og:title" content="Home Inspection Ontario | Certified Inspector | ASADS" />
-        <meta property="og:description" content="Certified home inspection across Ontario from $450. InterNACHI, OAHI and CAHPI Standards of Practice, same-day reports, 106 cities. Radon, mold & asbestos. Book online 24/7." />
+        <meta property="og:description" content="Certified home inspection across Ontario from $450. InterNACHI, OAHI and CAHPI Standards of Practice, same-day reports, 106 cities. Mold, asbestos & air quality. Book online 24/7." />
         <meta property="og:url" content={SITE_URL} />
         <meta property="og:type" content="website" />
         <meta property="og:locale" content="en_CA" />
@@ -195,7 +191,7 @@ const Index = () => {
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:site" content="@AsadsInspection" />
         <meta name="twitter:title" content="Home Inspection Ontario | Certified Inspector | ASADS" />
-        <meta name="twitter:description" content="Certified home inspection across Ontario from $450. InterNACHI, OAHI and CAHPI Standards of Practice, same-day reports, 106 cities. Radon, mold & asbestos. Book 24/7." />
+        <meta name="twitter:description" content="Certified home inspection across Ontario from $450. InterNACHI, OAHI and CAHPI Standards of Practice, same-day reports, 106 cities. Mold, asbestos & air quality. Book 24/7." />
         <meta name="twitter:image" content={`${SITE_URL}/images/og-default.jpg`} />
         
         {/* Additional Meta Tags */}
@@ -488,7 +484,6 @@ const Index = () => {
               { name: "Pre-Listing Inspection", icon: FileText, href: "/services/pre-listing", description: "Sellers: find and fix issues before buyers do. Price confidently, close faster." },
               { name: "New Construction", icon: Construction, href: "/services/new-construction", description: "Phase and final inspections for new builds — builders miss things, we find them." },
               { name: "Condo Inspection", icon: Building, href: "/services/condo", description: "Unit-level inspection covering everything inside your condo or apartment." },
-              { name: "Radon Testing", icon: Radio, href: "/services/radon-testing", description: "Long-term radon detection for Ontario basements. Health Canada compliant reports." },
               { name: "Mold Inspection", icon: Droplets, href: "/services/mold-inspection", description: "Air quality and surface sampling — especially important in Ontario's humid climate." },
             ].map((service, index) => {
               const Icon = service.icon;

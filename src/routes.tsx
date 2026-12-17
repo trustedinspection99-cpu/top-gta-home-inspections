@@ -58,7 +58,6 @@ const NewConstruction = lazy(() => import('./pages/services/NewConstruction'));
 const PreDeliveryInspection = lazy(() => import('./pages/services/PreDeliveryInspection'));
 const Condo = lazy(() => import('./pages/services/Condo'));
 const Commercial = lazy(() => import('./pages/services/Commercial'));
-const RadonTesting = lazy(() => import('./pages/services/RadonTesting'));
 const MoldInspection = lazy(() => import('./pages/services/MoldInspection'));
 const AsbestosTesting = lazy(() => import('./pages/services/AsbestosTesting'));
 const ThermalImaging = lazy(() => import('./pages/services/ThermalImaging'));
@@ -140,7 +139,6 @@ export const routes: RouteObject[] = [
       { path: 'services/pdi-inspection', element: <PreDeliveryInspection /> },
       { path: 'services/condo', element: <Condo /> },
       { path: 'services/commercial', element: <Commercial /> },
-      { path: 'services/radon-testing', element: <RadonTesting /> },
       { path: 'services/mold-inspection', element: <MoldInspection /> },
       { path: 'services/mould-inspection', element: <Navigate to="/services/mold-inspection" replace /> },
       { path: 'services/asbestos-testing', element: <AsbestosTesting /> },

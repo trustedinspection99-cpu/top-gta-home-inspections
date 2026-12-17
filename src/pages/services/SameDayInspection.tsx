@@ -105,7 +105,7 @@ const faqs = [
   },
   {
     question: "How much does a same-day home inspection cost?",
-    answer: "Same-day inspections are priced identically to our standard inspections: condos from $399, townhouses from $450, detached homes from $450 (up to $650+ for large properties). There is no rush surcharge. Thermal imaging, mold screening, and radon testing are available as add-ons."
+    answer: "Same-day inspections are priced identically to our standard inspections: condos from $399, townhouses from $450, detached homes from $450 (up to $650+ for large properties). There is no rush surcharge. Thermal imaging, mold inspection and asbestos testing are available as add-ons."
   },
   {
     question: "How do I get my same-day inspection report?",
@@ -120,8 +120,8 @@ const faqs = [
     answer: "We cover 106 cities across Ontario including: Toronto, Mississauga, Brampton, Vaughan, Markham, Richmond Hill, Oakville, Burlington, Hamilton, Kitchener, Waterloo, Cambridge, Barrie, Oshawa, Ajax, Whitby, Pickering, Newmarket, Aurora, and more. If you're not sure we cover your area, call us — we likely do."
   },
   {
-    question: "Do you offer same-day mold inspections or radon testing?",
-    answer: "Yes for mold screenings (visual + swab testing). Radon testing requires a minimum 48-hour deployment period for accurate readings — this cannot be compressed into same-day. Asbestos testing (sample collection) can also be done same-day with lab results in 3–5 business days."
+    question: "Do you offer same-day mold inspections?",
+    answer: "Yes for mold inspections. Asbestos testing (sample collection) can also be done same-day with lab results in 3–5 business days."
   },
   {
     question: "What if I need a same-day inspection on a weekend or holiday?",
@@ -338,7 +338,7 @@ export default function SameDayInspection() {
               </tbody>
             </table>
             <p className="text-xs text-slate-500 p-4 border-t border-slate-200">
-              Thermal imaging available as a $150 add-on. Add-ons: Mold Inspection $450 · Radon Testing $499+ (2 visits required) · Asbestos Testing $350 + $110/sample
+              Thermal imaging available as a $150 add-on. Add-ons: Mold Inspection $450 · Asbestos Testing $350 + $110/sample
             </p>
           </div>
         </section>

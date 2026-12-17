@@ -13,7 +13,6 @@ const INSPECTION_TYPES = [
   'New Construction Inspection',
   'Condo Inspection',
   'Commercial Inspection',
-  'Radon Testing',
   'Mold Inspection',
   'Asbestos Testing',
   'WETT Inspection',

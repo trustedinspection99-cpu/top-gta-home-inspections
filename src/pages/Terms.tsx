@@ -45,7 +45,7 @@ export default function Terms() {
                 <li>Pre-listing inspections</li>
                 <li>New construction inspections</li>
                 <li>Condo and commercial inspections</li>
-                <li>Specialty testing (radon, mold, asbestos, lead paint, etc.)</li>
+                <li>Specialty testing (mold, air quality, asbestos, lead paint, etc.)</li>
                 <li>Thermal imaging inspections</li>
               </ul>
             </section>

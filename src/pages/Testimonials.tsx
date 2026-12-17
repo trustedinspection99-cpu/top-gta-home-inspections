@@ -15,7 +15,6 @@ const SERVICE_FILTERS = [
   "New Construction Inspection",
   "Condo Inspection",
   "Mold Inspection",
-  "Radon Testing",
   "Thermal Imaging",
   "Asbestos Testing",
   "Lead Paint Testing",

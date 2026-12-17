@@ -8,8 +8,8 @@ import {
   Microscope, ShieldCheck, ArrowRight, HelpCircle
 } from "lucide-react";
 
-const metaTitle = "Environmental Home Inspection Ontario | Mold Asbestos Radon";
-const metaDescription = "ASADS screens for mold, asbestos, radon, and air quality during home inspections across Ontario. We test during the inspection and refer to accredited labs — no conflict of interest.";
+const metaTitle = "Environmental Home Inspection Ontario | Mold Asbestos Air";
+const metaDescription = "ASADS screens for mold, asbestos, lead and air quality during home inspections across Ontario. We test during the inspection and refer to accredited labs — no conflict of interest.";
 
 const screeningItems = [
   {
@@ -27,14 +27,6 @@ const screeningItems = [
     risk: "Carcinogen. Disclosure required. Major renovation cost if disturbed.",
     serviceLink: "/services/asbestos-testing",
     serviceLabel: "Asbestos Testing",
-  },
-  {
-    issue: "Radon Gas",
-    howWeFind: "Long-term radon testing (90+ days) or short-term test devices placed during inspection. Radon is a colourless, odourless gas and cannot be detected visually.",
-    whenWeRefer: "If levels exceed Health Canada's guideline of 200 Bq/m³, we refer to certified radon mitigation contractors for sub-slab depressurization systems.",
-    risk: "Leading environmental cause of lung cancer in Canada. Mitigation typically $1,500–$3,000.",
-    serviceLink: "/services/radon-testing",
-    serviceLabel: "Radon Testing",
   },
   {
     issue: "Indoor Air Quality",
@@ -65,11 +57,11 @@ const faq = [
   },
   {
     q: "Do you recommend specific remediation contractors?",
-    a: "We recommend categories of licensed professionals (licensed abatement contractors, certified radon mitigators) but we do not have financial relationships with specific companies. We have no incentive to recommend remediation you don't need.",
+    a: "We recommend categories of licensed professionals (licensed abatement and remediation contractors) but we do not have financial relationships with specific companies. We have no incentive to recommend remediation you don't need.",
   },
   {
     q: "Can environmental testing be added on the same day as the inspection?",
-    a: "Yes. Mold air sampling, asbestos sample collection, and radon test placement can all be done during the home inspection visit. Results from lab analysis typically come back within 3–5 business days.",
+    a: "Yes. Mold air sampling and asbestos and lead sample collection can all be done during the home inspection visit. Results from lab analysis typically come back within 3–5 business days.",
   },
   {
     q: "What's the difference between asbestos testing and a Designated Substance Survey?",
@@ -120,7 +112,7 @@ export default function EnvironmentalScreening() {
             <div>
               <h1 className="text-3xl md:text-4xl font-bold mb-3">Environmental Screening During Your Home Inspection</h1>
               <p className="text-lg text-slate-300 max-w-2xl">
-                Mold, asbestos, radon, lead, and indoor air quality are health and financial risks hiding in Ontario homes — especially those built before 1990. ASADS integrates environmental screening into the inspection and directs testing to accredited labs, not in-house remediation crews.
+                Mold, asbestos, lead and poor indoor air quality are health and financial risks hiding in Ontario homes — especially those built before 1990. ASADS integrates environmental screening into the inspection and directs testing to accredited labs, not in-house remediation crews.
               </p>
             </div>
           </div>
@@ -208,7 +200,7 @@ export default function EnvironmentalScreening() {
             <div>
               <h2 className="text-2xl font-bold mb-3">ASADS Does Not Remediate. That's Intentional.</h2>
               <p className="text-slate-300 mb-4 leading-relaxed">
-                The single biggest conflict of interest in environmental inspection is when the same company that finds the problem also sells the fix. ASADS does not perform mold remediation, asbestos abatement, radon mitigation, or any repair work on properties we inspect. We collect samples, analyze findings, and refer to <strong className="text-white">independent, accredited professionals</strong> when remediation is needed.
+                The single biggest conflict of interest in environmental inspection is when the same company that finds the problem also sells the fix. ASADS does not perform mold remediation, asbestos abatement, or any repair work on properties we inspect. We collect samples, analyze findings, and refer to <strong className="text-white">independent, accredited professionals</strong> when remediation is needed.
               </p>
               <p className="text-slate-300 leading-relaxed">
                 This means our findings are never influenced by what remediation work we could sell you afterward. When we tell you there's a problem, it's because there's a problem.
@@ -249,8 +241,7 @@ export default function EnvironmentalScreening() {
               "Homes built before 1978 (lead paint risk)",
               "Properties with visible moisture staining or musty odour",
               "Basement or crawl space with water infiltration history",
-              "Rural or lower-level properties (radon accumulation risk)",
-              "Buyers with respiratory conditions or young children",
+                            "Buyers with respiratory conditions or young children",
               "Investment properties with prior tenant activity",
               "Properties near industrial sites or older commercial zones",
               "Renovation projects (disturbing materials = exposure risk)",
@@ -283,8 +274,7 @@ export default function EnvironmentalScreening() {
           <p className="text-sm text-white/60 mt-4">
             See also:{" "}
             <Link to="/services/mold-inspection" className="underline hover:text-white">Mold inspection</Link> ·{" "}
-            <Link to="/services/asbestos-testing" className="underline hover:text-white">Asbestos testing</Link> ·{" "}
-            <Link to="/services/radon-testing" className="underline hover:text-white">Radon testing</Link>
+            <Link to="/services/asbestos-testing" className="underline hover:text-white">Asbestos testing</Link>
           </p>
         </div>
       </section>

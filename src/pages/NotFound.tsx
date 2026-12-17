@@ -30,7 +30,6 @@ const NotFound = () => {
   const services = [
     { name: "Pre-Purchase Inspection", href: "/services/pre-purchase" },
     { name: "Pre-Listing Inspection", href: "/services/pre-listing" },
-    { name: "Radon Testing", href: "/services/radon-testing" },
     { name: "Mold Inspection", href: "/services/mold-inspection" },
     { name: "Condo Inspection", href: "/services/condo" },
     { name: "Commercial Inspection", href: "/services/commercial" },

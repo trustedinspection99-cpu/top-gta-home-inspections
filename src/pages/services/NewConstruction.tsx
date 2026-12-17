@@ -429,7 +429,6 @@ export default function NewConstruction() {
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
             {[
               { title: "PDI Inspection", href: "/services/pdi-inspection" },
-              { title: "Radon Testing", href: "/services/radon-testing" },
               { title: "Thermal Imaging", href: "/services/thermal-imaging" },
               { title: "Air Quality Testing", href: "/services/air-quality" },
             ].map((s) => (

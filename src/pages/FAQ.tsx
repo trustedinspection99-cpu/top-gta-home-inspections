@@ -115,10 +115,6 @@ const faqCategories = [
         answer: "Condo inspections in Ontario typically range from $325 to $475 depending on the size and floor of the unit. Because the inspection focuses on the interior unit rather than the building exterior, it is generally shorter and less expensive than a full house inspection. Contact us at (647) 801-9311 for a quote.",
       },
       {
-        question: "How much does radon testing cost in Ontario?",
-        answer: "ASADS radon testing starts from $499. Radon is a two-visit service — we drop off certified monitoring equipment at your property, leave it for the required monitoring period, then return to retrieve it and generate your certified report. This two-visit requirement and the cost of professional-grade equipment is why pricing is higher than mail-in kits. Call (647) 801-9311 to book.",
-      },
-      {
         question: "How much does a mold inspection cost?",
         answer: "Mold inspections in the GTA range from $300 to $600 for a visual inspection, with additional costs of $100 to $300 per sample for laboratory analysis. Prices vary based on the number of areas tested and whether air sampling is included. ASADS provides transparent pricing - call (647) 801-9311 for a quote.",
       },
@@ -140,7 +136,7 @@ const faqCategories = [
       },
       {
         question: "Do you offer package deals or discounts for multiple services?",
-        answer: "Yes. ASADS offers bundled pricing when you combine services - for example, a home inspection plus radon testing or thermal imaging. We also offer repeat customer discounts and referral incentives. Ask about current promotions when you call (647) 801-9311 to book.",
+        answer: "Yes. ASADS offers bundled pricing when you combine services - for example, a home inspection plus air quality or asbestos testing. We also offer repeat customer discounts and referral incentives. Ask about current promotions when you call (647) 801-9311 to book.",
       },
       {
         question: "Can I get a same-day home inspection in Toronto?",
@@ -945,51 +941,6 @@ const faqCategories = [
     ],
   },
   {
-    category: "Radon Testing",
-    questions: [
-      {
-        question: "What is radon gas?",
-        answer: "Radon is a naturally occurring radioactive gas produced by the decay of uranium in soil and rock. It is colourless, odourless, and tasteless, and seeps into homes through foundation cracks, construction joints, floor drains, and sumps. Radon is the second leading cause of lung cancer in Canada after cigarette smoking, causing approximately 3,200 deaths per year.",
-      },
-      {
-        question: "Is radon a problem in Ontario?",
-        answer: "Yes. While radon levels vary across Ontario, studies by Health Canada have found elevated radon levels in homes throughout the province. Areas with uranium-bearing geology - including parts of the Greater Toronto Area, Simcoe County, and many rural Ontario communities - are associated with higher radon potential. The only way to know your home\'s radon level is to test.",
-      },
-      {
-        question: "What is the safe radon level in Canada?",
-        answer: "Health Canada\'s guideline for radon in indoor air is 200 Becquerels per cubic metre (200 Bq/m3). If your home tests above 200 Bq/m3, Health Canada recommends remediation within 2 years. If levels exceed 600 Bq/m3, remediation within 1 year is recommended. The WHO recommends an even lower reference level of 100 Bq/m3.",
-      },
-      {
-        question: "How is radon testing done in a home?",
-        answer: "Radon testing uses a passive detector (electret or charcoal canister for short-term, or an alpha track detector for long-term testing) placed in the lowest livable space of the home, typically the basement. Long-term tests (90+ days) are recommended by Health Canada as the most accurate. Short-term tests (48-96 hours) give faster but less representative results.",
-      },
-      {
-        question: "What is the difference between short-term and long-term radon testing?",
-        answer: "Short-term radon tests run for 48 to 96 hours and provide quick results but can be significantly affected by weather, ventilation, and seasonal variation. Long-term tests run for 90 days or more (ideally over a heating season) and provide a more accurate annual average radon level. Health Canada recommends long-term testing for the most reliable assessment.",
-      },
-      {
-        question: "When is the best time to do a radon test in Ontario?",
-        answer: "The best time to conduct a radon test in Ontario is during the heating season (November through April). In winter, homes are sealed tighter and radon tends to accumulate to higher levels. Testing in summer when windows are open gives artificially low readings. For a real estate transaction, ASADS can arrange a short-term test coordinated with the inspection.",
-      },
-      {
-        question: "Can radon levels be fixed?",
-        answer: "Yes. Radon mitigation is effective and relatively affordable. The most common method is sub-slab depressurization (SSD) - a pipe is installed through the foundation slab with a fan that draws radon from beneath the slab and vents it outside before it enters the home. Radon mitigation systems in Ontario typically cost $1,500 to $3,000 installed and reduce radon levels by 80-99%.",
-      },
-      {
-        question: "Is radon testing required when buying a home in Ontario?",
-        answer: "Radon testing is not legally required in Ontario real estate transactions, but it is strongly recommended, particularly for homes with basements. ASADS includes radon testing as an add-on to every home inspection. Given that radon is the second leading cause of lung cancer, it is one of the most important health-related tests you can commission.",
-      },
-      {
-        question: "Does a new Ontario home need radon testing?",
-        answer: "Yes. While Ontario Building Code since 2016 requires radon-resistant construction features in new homes (rough-in for sub-slab depressurization), this does not guarantee low radon levels - it just makes mitigation easier if needed. A post-move-in radon test (run for at least 90 days) is recommended for all new homes.",
-      },
-      {
-        question: "Does ASADS provide radon testing and how do I add it to my inspection?",
-        answer: "Yes. ASADS provides both short-term and long-term radon testing. Short-term tests can be deployed during the home inspection and provide results within 5-7 business days. Long-term test kits can be left in the home for 90 days post-possession. Call (647) 801-9311 or mention radon testing when booking to add it to your inspection.",
-      },
-    ],
-  },
-  {
     category: "Asbestos Testing",
     questions: [
       {
@@ -1092,7 +1043,7 @@ const faqCategories = [
       },
       {
         question: "Does ASADS offer a full environmental package with the home inspection?",
-        answer: "Yes. ASADS offers customized environmental packages combining home inspection with radon testing, mold air sampling, asbestos bulk sampling, thermal imaging, and indoor air quality testing. A combined package ensures all potential environmental concerns are addressed in a single coordinated visit. Call (647) 801-9311 to discuss the right package for your property.",
+        answer: "Yes. ASADS offers customized environmental packages combining home inspection with mold air sampling, asbestos bulk sampling, thermal imaging, and indoor air quality testing. A combined package ensures all potential environmental concerns are addressed in a single coordinated visit. Call (647) 801-9311 to discuss the right package for your property.",
       },
     ],
   },
@@ -1150,16 +1101,16 @@ export default function FAQ() {
     <Layout>
       <Helmet>
         <title>Home Inspection FAQ | Common Questions Answered | ASADS</title>
-        <meta name="description" content="Answers to common Ontario home inspection questions: cost, process, what's included, radon, mold & more. Call (647) 801-9311 to book." />
+        <meta name="description" content="Answers to common Ontario home inspection questions: cost, process, what's included, mold, asbestos & more. Call (647) 801-9311 to book." />
         <link rel="canonical" href="https://www.asads.ca/faq" />
         <meta property="og:title" content="Home Inspection FAQ | Common Questions Answered | ASADS" />
-        <meta property="og:description" content="Answers to common Ontario home inspection questions: cost, process, what's included, radon, mold & more. Call (647) 801-9311 to book." />
+        <meta property="og:description" content="Answers to common Ontario home inspection questions: cost, process, what's included, mold, asbestos & more. Call (647) 801-9311 to book." />
         <meta property="og:url" content="https://www.asads.ca/faq" />
         <meta property="og:type" content="website" />
         <meta property="og:image" content="https://www.asads.ca/images/og-default.jpg" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Home Inspection FAQ | Common Questions Answered | ASADS" />
-        <meta name="twitter:description" content="Answers to common Ontario home inspection questions: cost, process, radon, mold & more." />
+        <meta name="twitter:description" content="Answers to common Ontario home inspection questions: cost, process, mold, asbestos & more." />
         <meta name="twitter:image" content="https://www.asads.ca/images/og-default.jpg" />
         <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
         <script type="application/ld+json">{JSON.stringify(breadcrumbSchema)}</script>
@@ -1167,7 +1118,7 @@ export default function FAQ() {
       <HeroBookingSection
         badge="100+ Questions Answered · Ontario Home Inspection FAQ"
         title="Home Inspection FAQ: Ontario Questions Answered"
-        subtitle="Find answers to common questions about inspections, costs, radon, mold, electrical, HVAC, and more. Can't find what you need? Call us directly."
+        subtitle="Find answers to common questions about inspections, costs, mold, asbestos, electrical, HVAC, and more. Can't find what you need? Call us directly."
         priceCards={[
           { label: "Questions", price: "100+" },
           { label: "Categories", price: `${faqCategories.length}` },
@@ -1322,8 +1273,8 @@ export default function FAQ() {
               <Link to="/services/pre-purchase" className="p-3 rounded-lg bg-muted/50 border border-border/50 hover:border-primary/50 text-sm text-center hover:bg-primary/5 transition-colors">
                 Pre-Purchase Inspection
               </Link>
-              <Link to="/services/radon-testing" className="p-3 rounded-lg bg-muted/50 border border-border/50 hover:border-primary/50 text-sm text-center hover:bg-primary/5 transition-colors">
-                Radon Testing
+              <Link to="/services/air-quality" className="p-3 rounded-lg bg-muted/50 border border-border/50 hover:border-primary/50 text-sm text-center hover:bg-primary/5 transition-colors">
+                Air Quality Testing
               </Link>
               <Link to="/services/mold-inspection" className="p-3 rounded-lg bg-muted/50 border border-border/50 hover:border-primary/50 text-sm text-center hover:bg-primary/5 transition-colors">
                 Mold Inspection

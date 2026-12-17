@@ -53,7 +53,6 @@ const eraFindings = [
       { finding: "Kitec plumbing (peak: 2001–2006)", freq: "Common in early 2000s builds", severity: "P2", note: "Still the most financially significant finding in this era. Orange/blue FlowGuard piping." },
       { finding: "Truss uplift — interior partition wall cracks", freq: "Common in large 2-storey", severity: "P3", note: "Normal seasonal movement in engineered trusses. Cosmetic but misidentified as structural." },
       { finding: "Grading — directs water toward foundation", freq: "Very common", severity: "P3", note: "Settlement of backfill over 15–20 years creates negative grade. Common contributor to sump pump reliance." },
-      { finding: "Radon levels above Health Canada guideline", freq: "10–15% of tested homes", severity: "P2", note: "Ontario geology creates radon risk province-wide. Lower-level bedrooms at highest risk." },
       { finding: "HVAC — furnace heat exchanger cracking (15+ yr units)", freq: "Occasional", severity: "P1", note: "P1 safety finding. 2000-era furnaces at 25 years are at end of heat exchanger life." },
     ],
   },
@@ -176,7 +175,6 @@ export default function WhatWeFind() {
               { number: "97%", label: "of Ontario homes inspected have at least one deficiency finding" },
               { number: "~30%", label: "of pre-2010 homes have a P1 (unsafe/urgent) finding" },
               { number: "68%", label: "of pre-1985 homes have suspected or confirmed asbestos-containing materials" },
-              { number: "10–15%", label: "of tested Ontario homes have radon above Health Canada's 200 Bq/m³ guideline" },
             ].map((item, i) => (
               <div key={i}>
                 <div className="text-3xl font-black text-blue-700 mb-1">{item.number}</div>
@@ -325,7 +323,7 @@ export default function WhatWeFind() {
               </div>
             ))}
           </div>
-          <p className="text-xs text-slate-400 mt-4">Environmental screening (mold, radon, asbestos, lead, IAQ) can be added to any ASADS inspection. <Link to="/bundled-inspection" className="text-primary hover:underline">See bundled testing options →</Link></p>
+          <p className="text-xs text-slate-400 mt-4">Environmental testing (mold, asbestos, lead, indoor air quality) can be added to any ASADS inspection. <Link to="/bundled-inspection" className="text-primary hover:underline">See bundled testing options →</Link></p>
         </div>
       </section>
 

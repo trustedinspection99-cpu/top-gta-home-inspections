@@ -214,7 +214,6 @@ export default function WellWaterTesting() {
       ]}
       relatedServices={[
         { title: "Pre-Purchase Inspection", href: "/services/pre-purchase" },
-        { title: "Radon Testing", href: "/services/radon-testing" },
         { title: "Mold Inspection", href: "/services/mold-inspection" },
         { title: "Air Quality Testing", href: "/services/air-quality" },
       ]}

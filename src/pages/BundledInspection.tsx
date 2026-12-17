@@ -8,8 +8,8 @@ import {
   DollarSign, Thermometer, Wind, Microscope, Droplets, Flame, ArrowRight
 } from "lucide-react";
 
-const metaTitle = "Bundled Home Inspection Ontario | Mold Radon Asbestos Same Day";
-const metaDescription = "Book your home inspection plus mold, radon, asbestos, or air quality testing in one visit. ASADS bundles specialty tests with every inspection across Ontario. Same-day results.";
+const metaTitle = "Bundled Home Inspection Ontario | Mold Asbestos Air Same Day";
+const metaDescription = "Book your home inspection plus mold, asbestos, lead or air quality testing in one visit. ASADS bundles specialty tests with every inspection across Ontario. Same-day results.";
 
 const addOns = [
   {
@@ -31,16 +31,6 @@ const addOns = [
     what: "Air cassette samples collected from inside the home and a control sample from outside. Sent to an AIHA-accredited lab. Results show spore types and counts compared to outdoor baseline.",
     why: "Recommended when there is visible mould, a musty odour, moisture history, or when any household member has respiratory sensitivities. Pre-1985 homes with poor attic ventilation.",
     link: "/services/mold-inspection",
-  },
-  {
-    icon: Wind,
-    name: "Radon Testing",
-    included: false,
-    price: "From $199",
-    time: "Test device placed during inspection · Long-term 90-day result or short-term 48-hr available",
-    what: "C-NRPP certified radon testing using approved measurement devices. Radon is a colourless, odourless radioactive gas — the leading environmental cause of lung cancer in Canada.",
-    why: "Recommended for all lower-level or below-grade living areas, rural properties, and homes in areas with known elevated geological radon. Health Canada guideline: 200 Bq/m³.",
-    link: "/services/radon-testing",
   },
   {
     icon: Droplets,
@@ -101,15 +91,15 @@ const bundles = [
   },
   {
     name: "Environmental Bundle",
-    description: "Full environmental screening — mold, radon, and asbestos in one visit.",
-    includes: ["Full home inspection + thermal imaging", "Mold air sampling (2 samples)", "Radon test device placement", "Asbestos sample collection (2 samples)", "Same-day report + lab analysis on all samples"],
+    description: "Full environmental screening — mold, air quality and asbestos in one visit.",
+    includes: ["Full home inspection + thermal imaging", "Mold air sampling (2 samples)", "Asbestos sample collection (2 samples)", "Same-day report + lab analysis on all samples"],
     price: "From $849",
     bestFor: "Buyers with health sensitivities, rural properties, lower-level living areas, or homes with visible moisture history.",
   },
   {
     name: "Rural / Well Water Bundle",
     description: "For rural properties with private well water supply.",
-    includes: ["Full home inspection + thermal imaging", "Well water bacterial + chemical analysis", "Radon test placement", "Same-day report"],
+    includes: ["Full home inspection + thermal imaging", "Well water bacterial analysis", "Same-day report"],
     price: "From $699",
     bestFor: "Rural Ontario properties — Barrie, Simcoe County, Prince Edward County, Grey Bruce, Northumberland.",
   },
@@ -161,7 +151,7 @@ export default function BundledInspection() {
             <div>
               <h1 className="text-3xl md:text-4xl font-bold mb-3">Home Inspection + Specialty Testing in One Visit</h1>
               <p className="text-lg text-slate-300 max-w-2xl">
-                Mold testing, radon, asbestos, lead paint and well water testing can all be done during the same appointment as your home inspection. One booking, one visit, one coordinated report — no separate scheduling with multiple vendors.
+                Mold, air quality, asbestos, lead paint and well water testing can all be done during the same appointment as your home inspection. One booking, one visit, one coordinated report — no separate scheduling with multiple vendors.
               </p>
             </div>
           </div>
@@ -291,7 +281,7 @@ export default function BundledInspection() {
             <div>
               <h2 className="text-xl font-bold mb-2">Lab Analysis Is Always Independent</h2>
               <p className="text-slate-300 text-sm leading-relaxed mb-3">
-                Every sample ASADS collects goes to an <strong className="text-white">accredited third-party lab</strong> — AIHA-accredited for mold, CALA-accredited for asbestos, C-NRPP certified for radon. ASADS does not operate its own lab. We collect, they analyze.
+                Every sample ASADS collects goes to an <strong className="text-white">accredited third-party lab</strong> — AIHA-accredited for mold, NVLAP-accredited for asbestos. ASADS does not operate its own lab. We collect, they analyze.
               </p>
               <p className="text-slate-300 text-sm leading-relaxed">
                 We also don't perform remediation. If a test result warrants action, we refer to independent licensed contractors with no financial relationship to ASADS. The test result is the test result — there's no financial incentive for us to find or exaggerate problems.
@@ -311,7 +301,6 @@ export default function BundledInspection() {
           <div className="grid sm:grid-cols-2 md:grid-cols-3 gap-3 text-sm">
             {[
               { trigger: "Built before 1985", tests: "Asbestos, lead paint — both were in common use" },
-              { trigger: "Basement or lower-level bedrooms", tests: "Radon accumulates in lowest occupied space" },
               { trigger: "Attic with bathroom fan venting in", tests: "Mold air sampling — chronic moisture source" },
               { trigger: "Visible water staining or musty smell", tests: "Mold air sampling to confirm and quantify" },
               { trigger: "Rural property with private well", tests: "Well water bacterial + chemical analysis" },

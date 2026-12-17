@@ -46,7 +46,7 @@ const blogDates     = extractField(blogRaw, 'date');
 // Service slugs — hardcoded list matching serviceDefinitions in serviceCityData.ts
 const serviceSlugs = [
   'pre-purchase', 'pre-listing', 'condo', 'new-construction', 'commercial',
-  'thermal-imaging', 'mold-inspection', 'asbestos-testing', 'radon-testing',
+  'thermal-imaging', 'mold-inspection', 'asbestos-testing',
   'well-water-testing', 'lead-paint-testing', 'air-quality',
   'insurance-inspection',
   // sewer-scope excluded: not offered by ASADS (redirects to pre-purchase)
@@ -83,7 +83,7 @@ lines.push('');
 // Service pages
 const servicePages = [
   'pre-purchase', 'pre-listing', 'new-construction', 'pdi-inspection', 'condo', 'commercial',
-  'radon-testing', 'mold-inspection', 'asbestos-testing', 'thermal-imaging',
+  'mold-inspection', 'asbestos-testing', 'thermal-imaging',
   'lead-paint-testing', 'well-water-testing', 'air-quality',
   'same-day-home-inspection', 'designated-substance-survey', 'insurance-inspection', 'contractor-oversight',
   // sewer-scope: not offered — redirects to /services/pre-purchase

@@ -30,14 +30,6 @@ const defaultTestimonials: Testimonial[] = [
     service: "Home Inspection",
   },
   {
-    name: "Jennifer L.",
-    location: "Brampton",
-    rating: 5,
-    text: "The radon testing service was eye-opening. They explained everything clearly and helped us understand our options. Great customer service from start to finish.",
-    date: "September 2024",
-    service: "Radon Testing",
-  },
-  {
     name: "David K.",
     location: "Vaughan",
     rating: 5,

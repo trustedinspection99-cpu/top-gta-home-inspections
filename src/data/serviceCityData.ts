@@ -59,7 +59,6 @@ export const serviceDefinitions: ServiceDef[] = [
     relatedServices: [
       { name: "Thermal Imaging", slug: "thermal-imaging" },
       { name: "Mold Inspection", slug: "mold-inspection" },
-      { name: "Radon Testing", slug: "radon-testing" },
     ],
   },
   {
@@ -102,7 +101,6 @@ export const serviceDefinitions: ServiceDef[] = [
       { name: "Pre-Purchase Inspection", slug: "pre-purchase" },
       { name: "Mold Inspection", slug: "mold-inspection" },
       { name: "Thermal Imaging", slug: "thermal-imaging" },
-      { name: "Radon Testing", slug: "radon-testing" },
     ],
   },
   {
@@ -187,7 +185,6 @@ export const serviceDefinitions: ServiceDef[] = [
     relatedServices: [
       { name: "Pre-Purchase Inspection", slug: "pre-purchase" },
       { name: "Thermal Imaging", slug: "thermal-imaging" },
-      { name: "Radon Testing", slug: "radon-testing" },
       { name: "Air Quality Testing", slug: "air-quality" },
     ],
   },
@@ -278,7 +275,6 @@ export const serviceDefinitions: ServiceDef[] = [
       { name: "Pre-Purchase Inspection", slug: "pre-purchase" },
       { name: "Mold Inspection", slug: "mold-inspection" },
       { name: "Air Quality Testing", slug: "air-quality" },
-      { name: "Radon Testing", slug: "radon-testing" },
     ],
   },
   {
@@ -370,47 +366,6 @@ export const serviceDefinitions: ServiceDef[] = [
     ],
   },
   {
-    slug: "radon-testing",
-    name: "Radon Testing",
-    shortName: "Radon Testing",
-    price: "From $149",
-    duration: "90-Day Long-Term Test (Recommended)",
-    metaTitleTemplate: "Radon Testing {city} | Health Canada Certified | ASADS",
-    metaDescTemplate:
-      "Radon testing in {city} from $149. Long-term & short-term options. Health Canada guidelines, certified detectors, written report. Call (647) 801-9311.",
-    heroTitle: "Radon Testing in {city}",
-    whatWeCheck: [
-      "Long-term radon measurement (90+ days, recommended)",
-      "Short-term radon screening (2–7 days)",
-      "Ground-floor & basement radon levels",
-      "Seasonal variation assessment",
-      "Health Canada 200 Bq/m³ guideline comparison",
-      "Mitigation recommendation if above guideline",
-      "Certified Fantech/RadonAway detector calibration",
-      "Written report with Bq/m³ readings",
-    ],
-    whyItMatters:
-      "Radon is the second leading cause of lung cancer in Canada, responsible for approximately 3,300 deaths per year — and it is completely invisible and odourless. {city} and the broader Ontario region sit on granite and shale geology that produces elevated radon concentrations in soil gas, which then enters homes through foundation cracks, floor drains, and construction joints. Health Canada's guideline is 200 Bq/m³, and the WHO recommends action at 100 Bq/m³. Testing is the only way to know your home's level. Short-term tests over 2–7 days are available for real estate transactions, but long-term testing over 90+ days provides the most accurate annual average — important because radon levels in {city} vary seasonally, typically rising in winter when homes are sealed. If your home tests above the guideline, active soil depressurization (ASD) mitigation systems reliably reduce radon by 80–99% and are installed by licensed radon mitigation contractors. ASADS provides certified Health Canada-compliant detectors, full written reports with your Bq/m³ reading compared against Health Canada and WHO guidelines, and guidance on next steps if mitigation is needed. Radon testing is increasingly requested by {city} buyers as part of purchase conditions alongside standard home inspections.",
-    processSteps: [
-      { title: "Deploy Certified Detector", body: "A Health Canada-certified long-term alpha track detector is placed in the lowest livable area of your home." },
-      { title: "90-Day Monitoring", body: "The detector passively records radon levels over 90 days to establish a reliable annual average." },
-      { title: "Lab Analysis", body: "Detector is sent to an accredited Canadian lab for reading. Results in 2–3 weeks after retrieval." },
-      { title: "Written Report", body: "Report documents your result vs. Health Canada's 200 Bq/m³ guideline with mitigation recommendations if needed." },
-    ],
-    faqs: [
-      { q: "How much radon is safe in {city}?", a: "Health Canada's action guideline is 200 Bq/m³ — at or above this level, active soil depressurization (ASD) mitigation is recommended. The World Health Organization recommends action at 100 Bq/m³, recognizing that lung cancer risk increases proportionally with radon exposure at any concentration. Roughly 7% of Canadian homes exceed Health Canada's guideline. Ontario's granite and shale geology produces elevated soil gas radon in many regions, and {city} properties should be individually tested rather than assumed safe. There is no level at which radon exposure carries zero risk, which is why testing and mitigation where warranted are the responsible approach." },
-      { q: "How long does radon testing take?", a: "Long-term testing using a certified alpha track detector takes 90+ days and is the most accurate method, providing a reliable annual average radon level for your {city} home. This is the Health Canada-recommended approach for homeowners. Short-term testing over 2–7 days is available for real estate transactions where a closing deadline requires faster results — these tests provide a useful screening result but are less accurate because radon levels fluctuate seasonally. In Ontario, radon levels typically rise in winter when homes are sealed, making winter long-term tests the most representative of peak exposure." },
-      { q: "What happens if radon is high?", a: "If your {city} home tests above Health Canada's 200 Bq/m³ guideline, active soil depressurization (ASD) is the recommended mitigation approach. An ASD system involves drilling through the basement slab, inserting a PVC pipe, and using a continuously running fan to draw radon-laden soil gas from beneath the foundation and exhaust it safely above the roofline before it can enter the home. ASD systems reliably reduce radon levels by 80–99% and are installed by licensed radon mitigation contractors. Costs in Ontario typically run $1,500–$3,000 depending on foundation type and system complexity. ASADS provides mitigation guidance and can coordinate post-mitigation confirmation testing." },
-      { q: "Is radon testing required to buy a home in {city}?", a: "Radon testing is not legally required as a condition of purchasing a home in {city} or anywhere in Ontario. However, it is strongly recommended — particularly for homes with basements and lower-level living space, which are common throughout {city}'s residential stock. Radon is completely invisible and odourless; there is no way to detect elevated levels without testing. As awareness of radon risks grows in Ontario, more {city} buyers are including radon testing as a purchase condition alongside the standard home inspection. A $149 long-term test is modest protection against a carcinogen that causes approximately 3,300 Canadian lung cancer deaths per year." },
-    ],
-    relatedServices: [
-      { name: "Pre-Purchase Inspection", slug: "pre-purchase" },
-      { name: "Air Quality Testing", slug: "air-quality" },
-      { name: "Mold Inspection", slug: "mold-inspection" },
-      { name: "Thermal Imaging", slug: "thermal-imaging" },
-    ],
-  },
-  {
     slug: "well-water-testing",
     name: "Well Water Testing",
     shortName: "Well Water Testing",
@@ -448,7 +403,6 @@ export const serviceDefinitions: ServiceDef[] = [
     ],
     relatedServices: [
       { name: "Pre-Purchase Inspection", slug: "pre-purchase" },
-      { name: "Radon Testing", slug: "radon-testing" },
       { name: "Air Quality Testing", slug: "air-quality" },
       { name: "Mold Inspection", slug: "mold-inspection" },
     ],
@@ -514,7 +468,6 @@ export const serviceDefinitions: ServiceDef[] = [
       "Formaldehyde",
       "Mold spore concentration",
       "Allergens — dust mite, pet dander",
-      "Radon pre-screening",
       "Humidity & temperature mapping",
       "HVAC filtration effectiveness",
     ],
@@ -534,7 +487,6 @@ export const serviceDefinitions: ServiceDef[] = [
     ],
     relatedServices: [
       { name: "Mold Inspection", slug: "mold-inspection" },
-      { name: "Radon Testing", slug: "radon-testing" },
       { name: "Asbestos Testing", slug: "asbestos-testing" },
       { name: "Thermal Imaging", slug: "thermal-imaging" },
     ],
@@ -628,7 +580,6 @@ export const serviceDefinitions: ServiceDef[] = [
       { name: "New Construction Inspection", slug: "new-construction" },
       { name: "Pre-Purchase Inspection", slug: "pre-purchase" },
       { name: "Thermal Imaging", slug: "thermal-imaging" },
-      { name: "Radon Testing", slug: "radon-testing" },
     ],
   },
   {

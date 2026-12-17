@@ -179,59 +179,6 @@ export const blogPostsData: BlogPost[] = [
     `,
   },
   {
-    id: 4,
-    slug: "radon-testing-importance",
-    title: "Radon Testing: What Every Homeowner Should Know",
-    metaTitle: "Radon Testing Guide for Ontario Homeowners | ASADS",
-    metaDescription: "Radon is the second leading cause of lung cancer. Learn why radon testing is essential for your family's health and safety in Ontario homes.",
-    excerpt: "Radon is the second leading cause of lung cancer. Learn why radon testing is essential for your family's health and safety.",
-    category: "Health & Safety",
-    author: "ASADS Team",
-    date: "2023-12-28",
-    readTime: "7 min read",
-    image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&h=500&fit=crop",
-    featured: false,
-    content: `
-      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">The Invisible Threat in Your Home</h2>
-      <p class="mb-4">Radon is a naturally occurring radioactive gas that seeps up from the ground and can accumulate to dangerous levels inside homes. It's colorless, odorless, and tasteless—making testing the only way to know if your home has a radon problem.</p>
-      
-      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Health Risks of Radon Exposure</h2>
-      <p class="mb-4">According to Health Canada, radon is the second leading cause of lung cancer after smoking and the leading cause among non-smokers. Long-term exposure to elevated radon levels significantly increases your risk of developing lung cancer.</p>
-      
-      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Radon in the Greater Toronto Area</h2>
-      <p class="mb-4">While radon levels vary widely, any home can have elevated radon regardless of age, construction type, or location. Certain areas of the GTA have higher natural radon levels due to soil composition. The only way to know your home's radon level is to test.</p>
-      
-      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Understanding Radon Levels</h2>
-      <p class="mb-4">Radon is measured in becquerels per cubic metre (Bq/m³). Health Canada's guideline level is 200 Bq/m³. If your home tests above this level, remediation is recommended. However, even levels below 200 Bq/m³ carry some risk—the lower, the better.</p>
-      
-      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">How Radon Enters Homes</h2>
-      <p class="mb-4">Radon enters homes through:</p>
-      <ul class="list-disc pl-6 mb-4 space-y-2">
-        <li>Cracks in foundation floors and walls</li>
-        <li>Construction joints</li>
-        <li>Gaps around service pipes</li>
-        <li>Support posts</li>
-        <li>Window casements at or below grade</li>
-        <li>Sump pump openings</li>
-      </ul>
-      
-      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Testing Options</h2>
-      <p class="mb-4">There are two main types of radon tests:</p>
-      <ul class="list-disc pl-6 mb-4 space-y-2">
-        <li><strong>Short-term tests (2-7 days)</strong> - Good for real estate transactions and initial screening</li>
-        <li><strong>Long-term tests (3+ months)</strong> - Provide a more accurate annual average</li>
-      </ul>
-      <p class="mb-4">For real estate transactions, we provide short-term testing with continuous electronic monitors that measure hourly readings over the testing period.</p>
-      
-      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Radon Mitigation</h2>
-      <p class="mb-4">If elevated radon is found, the good news is that mitigation is effective and relatively affordable. Most homes can be remediated for $2,000-$4,000 through sub-slab depressurization systems that vent radon outside before it enters the home.</p>
-      
-      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">When to Test</h2>
-      <p class="mb-4">Health Canada recommends testing every home. Consider testing when buying or selling, after major renovations, or if you've never tested before. Regular testing every few years is also advisable as radon levels can change over time.</p>
-      <p class="mb-4">Protect your family — book <a href="/services/radon-testing" class="text-primary underline font-medium">certified radon testing in Ontario</a> with ASADS. Long-term Health Canada-compliant lab reports. <a href="/booking" class="text-primary underline font-medium">Book online today.</a></p>
-    `,
-  },
-  {
     id: 5,
     slug: "winter-home-maintenance-checklist",
     title: "Winter Home Maintenance Checklist for GTA Homeowners",
@@ -311,7 +258,7 @@ export const blogPostsData: BlogPost[] = [
       
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Conclusion</h2>
       <p class="mb-4">A few hours of preparation now can prevent major headaches during winter. If you're unsure about your home's readiness for winter, consider scheduling a seasonal maintenance inspection.</p>
-      <p class="mb-4">Book a <a href="/services/pre-purchase" class="text-primary underline font-medium">home inspection</a> or explore our <a href="/services/radon-testing" class="text-primary underline font-medium">radon testing</a> and <a href="/services/mold-inspection" class="text-primary underline font-medium">mold inspection</a> services for complete winter peace of mind.</p>
+      <p class="mb-4">Book a <a href="/services/pre-purchase" class="text-primary underline font-medium">home inspection</a> or explore our <a href="/services/air-quality" class="text-primary underline font-medium">air quality testing</a> and <a href="/services/mold-inspection" class="text-primary underline font-medium">mold inspection</a> services for complete winter peace of mind.</p>
     `,
   },
   {
@@ -1774,71 +1721,6 @@ export const blogPostsData: BlogPost[] = [
     `,
   },
   {
-    id: 30,
-    slug: "radon-gas-ontario-buyers-guide",
-    title: "Radon Gas in Ontario Homes: A Buyer's Complete Guide",
-    metaTitle: "Radon Gas Ontario Homes | Testing & Mitigation | ASADS",
-    metaDescription: "Radon is the #1 cause of lung cancer in non-smokers. Ontario has pockets of elevated radon across the GTA. Learn how to test and what mitigation costs.",
-    excerpt: "Radon gas is the leading cause of lung cancer among non-smokers in Canada. Ontario has areas of elevated radon risk, and many GTA homes have never been tested. Here's what buyers need to know.",
-    category: "Mold & Air Quality",
-    author: "ASADS Team",
-    date: "2025-01-05",
-    readTime: "8 min read",
-    image: "https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=800&h=500&fit=crop",
-    featured: false,
-    content: `
-      <div class="bg-primary/10 border-l-4 border-primary p-4 mb-6 rounded-r-lg">
-        <p class="font-semibold mb-1">Radon Testing in Ontario — ASADS Home Inspection</p>
-        <p class="text-sm text-gray-700">ASADS Home Inspection offers certified 48-hour electronic radon testing across Ontario — accepted by Health Canada, real estate lawyers, and lenders. Available as a standalone test (from $150) or add-on to any pre-purchase inspection. Radon Measurement Professional certified. Serving Toronto, Hamilton, Kitchener-Waterloo, Barrie, and 100+ Ontario cities. Call <a href="tel:+16478019311" class="text-primary font-medium">(647) 801-9311</a> or <a href="/booking" class="text-primary font-medium">book online at asads.ca</a>.</p>
-      </div>
-      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">What Is Radon and Why Does It Matter in Ontario?</h2>
-      <p class="mb-4">Radon is a naturally occurring radioactive gas produced by the decay of uranium in soil and rock. It is colourless, odourless, and tasteless — completely undetectable without a test. Radon enters homes through cracks in foundations, sump pits, floor drains, and construction joints, then accumulates in basements and lower floors.</p>
-      <p class="mb-4">Radon is the <strong>leading cause of lung cancer in non-smokers in Canada</strong>, responsible for an estimated 3,200 deaths annually. Health Canada estimates that approximately 7% of Canadian homes exceed the national guideline of 200 Bq/m³. In certain geological areas of Ontario — including parts of the Canadian Shield north of Toronto, and some areas within the GTA itself — radon concentrations can be significantly elevated.</p>
-
-      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Ontario Radon Risk: What the Data Shows</h2>
-      <p class="mb-4">Health Canada's national radon survey identified elevated readings in multiple Ontario communities. While Toronto proper has a moderate geological risk profile, areas in Durham Region, York Region, and communities north of the GTA (Barrie, Orillia, Collingwood) have documented elevated radon levels due to granite-rich geology. Importantly, radon varies significantly from house to house even within the same neighbourhood — a neighbour's low result does not predict your home's reading.</p>
-      <p class="mb-4">The only way to know whether a specific home has elevated radon is to test it.</p>
-
-      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">How Radon Testing Works</h2>
-
-      <h3 class="font-heading text-xl font-semibold mt-6 mb-3">Short-Term Testing (48-Hour Electronic Monitor)</h3>
-      <p class="mb-4">For real estate transactions, a 48-hour electronic radon monitor is the most practical option. A calibrated electronic device is placed in the lowest livable area of the home (typically the basement) for a minimum of 48 hours with windows and doors closed. Results are available immediately at the end of the test period. This method meets Health Canada's guidelines for short-term measurement and is accepted by most lenders and buyers as a condition of purchase result.</p>
-
-      <h3 class="font-heading text-xl font-semibold mt-6 mb-3">Long-Term Testing (90-Day Alpha Track)</h3>
-      <p class="mb-4">A small alpha track detector is placed in the basement for 90 days to 1 year. Long-term testing provides the most accurate representation of annual average radon exposure because radon levels fluctuate significantly with weather, soil conditions, and seasonal air pressure changes. Health Canada recommends long-term testing for the most definitive results. This method is ideal for existing homeowners who are not under time pressure.</p>
-
-      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Understanding Your Radon Results</h2>
-      <p class="mb-4">Health Canada's Radon Guideline thresholds for action:</p>
-      <ul class="list-disc pl-6 mb-4 space-y-2">
-        <li><strong>Below 100 Bq/m³:</strong> Low risk — no action required</li>
-        <li><strong>100–200 Bq/m³:</strong> Moderate — consider mitigation within 2 years</li>
-        <li><strong>Above 200 Bq/m³:</strong> Elevated — Health Canada recommends mitigation within 1 year. This is the national guideline threshold.</li>
-        <li><strong>Above 600 Bq/m³:</strong> High — consider mitigation within several months; limit time spent in affected areas</li>
-      </ul>
-      <p class="mb-4">The World Health Organization (WHO) recommends a lower threshold of 100 Bq/m³ — stricter than Canada's current guideline. Many health advocates and real estate professionals in Canada now recommend addressing readings above 100 Bq/m³.</p>
-
-      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Radon Mitigation: What It Involves and What It Costs</h2>
-      <p class="mb-4">The most effective and widely used radon mitigation method is <strong>Active Soil Depressurization (ASD)</strong> — also called sub-slab depressurization. A licensed radon mitigator drills through the concrete floor slab, inserts a pipe, and runs it to the exterior where a continuously running fan creates negative pressure under the slab, drawing radon out before it can enter the home.</p>
-      <p class="mb-4">This system is:</p>
-      <ul class="list-disc pl-6 mb-4 space-y-2">
-        <li>Highly effective — typically reduces radon levels by 80–99%</li>
-        <li>Professionally installed in a single day</li>
-        <li>Running cost of approximately $30–$60/year in electricity</li>
-        <li>Cost in Ontario: typically <strong>$1,500–$3,000</strong> for a standard installation</li>
-      </ul>
-
-      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Radon Testing in Real Estate Transactions</h2>
-      <p class="mb-4">As awareness of radon grows, radon testing is increasingly being requested as a condition in Ontario real estate offers. If radon is found above 200 Bq/m³:</p>
-      <ul class="list-disc pl-6 mb-4 space-y-2">
-        <li>Request a seller concession to fund mitigation installation before closing</li>
-        <li>Negotiate a holdback of $2,500–$3,500 to cover installation costs</li>
-        <li>Book a post-mitigation retest 30 days after installation to confirm effectiveness before releasing any holdback</li>
-      </ul>
-      <p class="mb-4">ASADS provides 48-hour electronic radon testing as a standalone service or add-on to any pre-purchase inspection across Toronto and the GTA. Results are included in the inspection report with Health Canada guideline comparisons. Call (647) 801-9311 to book.</p>
-      <p class="mb-4">Protect your family from radon. Book <a href="/services/radon-testing" class="text-primary underline font-medium">certified radon testing in Ontario</a> — long-term Health Canada compliant testing available standalone or as an add-on. <a href="/booking" class="text-primary underline font-medium">Book today.</a></p>
-    `,
-  },
-  {
     id: 31,
     slug: "asbestos-insurance-ontario",
     title: "How Insurance Companies Handle Asbestos Discovery in Ontario Homes",
@@ -2368,7 +2250,7 @@ export const blogPostsData: BlogPost[] = [
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Radon Gas: Barrie's Geology Creates Real Risk</h2>
       <p class="mb-4">Barrie sits on Canadian Shield-influenced geology with significant granite and uranium-bearing rock deposits in the surrounding region. This geology contributes to elevated radon gas potential across Simcoe County. Radon is a naturally occurring radioactive gas that enters homes through foundation cracks, floor drains, and gaps around utility penetrations. It is the second leading cause of lung cancer in Canada after smoking, and it is entirely invisible and odourless. Health Canada recommends testing all homes, but the geological context around Barrie makes radon testing especially important.</p>
-      <p class="mb-4">Our <a href="/services/radon-testing">radon testing service</a> uses long-term alpha-track detectors placed in the lowest livable level of the home for 90 days to provide a statistically valid result. We also offer short-term testing for buyers who need results within their condition period. If you are buying any home in Barrie—new or old—radon testing is strongly recommended.</p>
+      <p class="mb-4">Health Canada recommends a long-term radon test of at least three months, placed in the lowest lived-in level of the home. ASADS does not offer radon testing, so arrange it separately (for example with a long-term test kit). If you are buying any home in Barrie—new or old—radon testing is strongly recommended.</p>
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Allandale: Older Stock with Classic Age-Related Issues</h2>
       <p class="mb-4">Allandale is one of Barrie's oldest residential neighbourhoods, with homes dating from the early 1900s through the 1960s. These properties have the character that attracts buyers seeking alternatives to cookie-cutter subdivision homes, but they carry corresponding inspection complexity. Knob-and-tube wiring, galvanized plumbing, original single-pane windows, and undersized insulation are all standard findings in Allandale. Foundation types range from rubble stone to early poured concrete, with varying degrees of deterioration and water infiltration risk. Our <a href="/services/pre-purchase">pre-purchase inspection</a> for Allandale properties includes a thorough assessment of all primary systems and realistic cost estimates for necessary upgrades.</p>
@@ -2661,7 +2543,7 @@ export const blogPostsData: BlogPost[] = [
       </ul>
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Radon and Air Quality in Richmond Hill</h2>
-      <p class="mb-4">While Richmond Hill is not in a high-radon geology zone like Barrie, Health Canada recommends radon testing for all homes in Canada. Our <a href="/services/radon-testing">radon testing service</a> provides both short-term options suitable for conditional periods and long-term tests for the most accurate results. We also offer air quality testing for Richmond Hill buyers concerned about VOCs, mold spores, or allergens in homes with visible moisture histories or strong odours.</p>
+      <p class="mb-4">While Richmond Hill is not in a high-radon geology zone like Barrie, Health Canada recommends radon testing for all homes in Canada. ASADS does not offer radon testing, so arrange a long-term test separately. We do offer air quality testing for Richmond Hill buyers concerned about VOCs, mold spores, or allergens in homes with visible moisture histories or strong odours.</p>
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Book a Certified Home Inspector in Richmond Hill</h2>
       <p class="mb-4">ASADS certified home inspectors serve all Richmond Hill communities including Mill Pond, Bayview Hill, Jefferson, Elgin Mills, Crosby, Westbrook, and the Yonge Street condo corridor. Call (647) 801-9311 to schedule your Richmond Hill home inspection with an experienced, certified inspector.</p>
@@ -2707,7 +2589,7 @@ export const blogPostsData: BlogPost[] = [
       </ul>
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Radon Testing in Newmarket</h2>
-      <p class="mb-4">Newmarket is in Simcoe County's transition zone where radon levels can exceed Health Canada's guideline of 200 Bq/m³ in some properties. Our <a href="/services/radon-testing">radon testing service</a> provides certified radon measurement that is particularly recommended for any Newmarket home with a basement or crawl space. Short-term tests can be completed within the typical conditional period, while long-term tests provide the most accurate annual average measurement.</p>
+      <p class="mb-4">Newmarket is in Simcoe County's transition zone where radon levels can exceed Health Canada's guideline of 200 Bq/m³ in some properties. A long-term radon test is particularly recommended for any Newmarket home with a basement or crawl space. ASADS does not offer radon testing, so arrange it separately.</p>
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Book a Certified Home Inspector in Newmarket</h2>
       <p class="mb-4">ASADS certified home inspectors serve all Newmarket communities including the heritage Main Street area, Stonehaven, Summerhill Estates, Glenway, Armitage, and the Bayview Avenue corridor. We provide same-day digital reports, thermal imaging as standard equipment, and a full suite of add-on testing services. Call (647) 801-9311 to book your certified home inspection in Newmarket today.</p>
@@ -4616,7 +4498,7 @@ export const blogPostsData: BlogPost[] = [
         <li><strong>Pest inspection</strong> — for wood-destroying insects and rodents</li>
         <li><strong>Environmental testing</strong> — lead paint, underground oil tanks, urea formaldehyde insulation</li>
       </ul>
-      <p class="mb-4">ASADS offers many of these as add-on services during the same visit — including <a href="/services/asbestos-testing" class="text-primary underline">asbestos testing</a>, <a href="/services/mold-inspection" class="text-primary underline">mold inspection</a>, and <a href="/services/radon-testing" class="text-primary underline">radon testing</a>.</p>
+      <p class="mb-4">ASADS offers many of these as add-on services during the same visit — including <a href="/services/asbestos-testing" class="text-primary underline">asbestos testing</a>, <a href="/services/mold-inspection" class="text-primary underline">mold inspection</a> and <a href="/services/air-quality" class="text-primary underline">air quality testing</a>.</p>
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">How Long Does a Home Inspection Take?</h2>
       <p class="mb-4">Inspection time depends on the size, age, and condition of the property:</p>
@@ -7180,54 +7062,6 @@ export const blogPostsData: BlogPost[] = [
     `,
   },
   {
-    id: 111,
-    slug: "radon-levels-canada-explained",
-    title: "Radon Levels in Canada: What Your Test Result Means",
-    metaTitle: "Radon Levels in Canada: What Your Result Means | ASADS",
-    metaDescription: "What is a safe radon level in Canada? The 200 Bq/m³ guideline, a levels chart, how soon to act at each level, and short-term vs long-term tests.",
-    excerpt: "Health Canada's radon guideline is 200 Bq/m³. Here is what your number means, how soon to act, and why a two-day reading is not your annual average.",
-    category: "Health & Safety",
-    author: "ASADS Home Inspection",
-    date: "2026-10-31",
-    readTime: "7 min read",
-    image: "https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=800&h=500&fit=crop",
-    featured: false,
-    content: `
-      <p class="mb-4">Radon is measured in becquerels per cubic metre (Bq/m³). The number on your test report only means something once you know what the guideline is, how long the test ran, and what you are expected to do about the result. Here is how to read it.</p>
-      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">What Is a Safe Radon Level in Canada?</h2>
-      <p class="mb-4">Health Canada's guideline is <strong>200 Bq/m³</strong>, measured as an annual average in the parts of a home people normally use. There is no level of radon with zero risk: lung cancer risk rises with both the concentration and the years of exposure, so lower is always better. The guideline is the point at which Health Canada recommends taking action.</p>
-      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Radon Levels Chart: What Your Result Means</h2>
-      <div class="overflow-x-auto mb-6"><table class="w-full text-sm border-collapse"><thead><tr><th class="text-left p-3 border-b font-semibold">Long-term result</th><th class="text-left p-3 border-b font-semibold">What it means</th><th class="text-left p-3 border-b font-semibold">Health Canada recommendation</th></tr></thead><tbody><tr><td class="p-3 border-b">Below 200 Bq/m³</td><td class="p-3 border-b">Under the Canadian guideline</td><td class="p-3 border-b">No action required. You can still choose to lower it</td></tr><tr><td class="p-3 border-b">200 to 600 Bq/m³</td><td class="p-3 border-b">Above the guideline</td><td class="p-3 border-b">Reduce the level within 2 years</td></tr><tr><td class="p-3 border-b">Above 600 Bq/m³</td><td class="p-3 border-b">Well above the guideline</td><td class="p-3 border-b">Reduce the level within 1 year</td></tr></tbody></table></div>
-      <p class="mb-4">These timelines apply to a long-term result. A high short-term reading is a reason to follow up, not a final answer.</p>
-      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Radon Levels in Other Units and Countries</h2>
-      <p class="mb-4">If you read American articles or use an imported monitor, you may see picocuries per litre (pCi/L). One pCi/L equals 37 Bq/m³.</p>
-      <div class="overflow-x-auto mb-6"><table class="w-full text-sm border-collapse"><thead><tr><th class="text-left p-3 border-b font-semibold">Reference level</th><th class="text-left p-3 border-b font-semibold">Bq/m³</th><th class="text-left p-3 border-b font-semibold">pCi/L</th></tr></thead><tbody><tr><td class="p-3 border-b">Health Canada guideline</td><td class="p-3 border-b">200</td><td class="p-3 border-b">about 5.4</td></tr><tr><td class="p-3 border-b">United States EPA action level</td><td class="p-3 border-b">about 148</td><td class="p-3 border-b">4</td></tr><tr><td class="p-3 border-b">World Health Organization reference level</td><td class="p-3 border-b">100</td><td class="p-3 border-b">about 2.7</td></tr></tbody></table></div>
-      <p class="mb-4">A home that passes in Canada can still be above the American or WHO figures, so check which standard an article or device is using.</p>
-      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Why Radon Levels Change From Day to Day</h2>
-      <p class="mb-4">Radon levels are not steady. They rise and fall with weather, wind, soil moisture and how the house is being run. They are usually higher in the heating season, when windows are closed and the warm air rising through the house draws soil gas in through the foundation. That is why one or two days of data cannot tell you your annual average.</p>
-      <ul class="list-disc pl-6 mb-4 space-y-2"><li><strong>Season:</strong> levels are generally highest from fall through winter</li><li><strong>Floor:</strong> levels are usually highest on the lowest lived-in floor</li><li><strong>House changes:</strong> new windows, air sealing, a new furnace or a finished basement can all change the result</li><li><strong>The neighbours' result:</strong> it tells you little, because two houses side by side can test very differently</li></ul>
-      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Short-Term vs Long-Term Radon Tests</h2>
-      <p class="mb-4">Health Canada recommends a long-term test of at least 3 months, ideally during the heating season, in the lowest part of the home that is regularly used. A longer test gives a better estimate of your annual average.</p>
-      <p class="mb-4">A short-term digital monitor reading is still useful, for example during a home purchase, when you cannot wait three months. It shows you the level and how it swings hour by hour, and it can flag a home that needs a long-term test. Just do not treat a two-day number as your annual average.</p>
-      <p class="mb-4">Our <a href="/services/radon-testing" class="text-primary underline font-medium">radon testing service</a> offers both a 48-hour digital test and a 91-day alpha track test, carried out by C-NRPP certified inspectors.</p>
-      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">What to Do If Your Radon Level Is High</h2>
-      <ul class="list-disc pl-6 mb-4 space-y-2"><li><strong>Confirm it</strong> with a long-term test if you only have a short-term reading</li><li><strong>Do not panic.</strong> The risk comes from years of exposure, and the timelines above give you time to plan</li><li><strong>Use a C-NRPP certified mitigation professional.</strong> The most common fix is sub-slab depressurization, which vents soil gas outdoors before it enters the house</li><li><strong>Retest after the work</strong> to confirm the level has dropped</li></ul>
-      <p class="mb-4">For more on radon when buying a home, see our <a href="/blog/radon-gas-ontario-buyers-guide" class="text-primary underline font-medium">radon guide for Ontario home buyers</a>.</p>
-      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Radon Levels: Common Questions</h2>
-      <h3 class="font-heading text-xl font-semibold mt-6 mb-3">What is a normal radon level in a house?</h3>
-      <p class="mb-4">It varies widely by home and area, even on the same street. The only way to know your level is to test. The Canadian guideline is 200 Bq/m³.</p>
-      <h3 class="font-heading text-xl font-semibold mt-6 mb-3">Is 100 Bq/m³ of radon safe?</h3>
-      <p class="mb-4">It is under the Canadian guideline of 200 Bq/m³, so Health Canada does not call for action. It is at the World Health Organization's reference level, and some homeowners choose to lower it. Any reduction lowers long-term risk.</p>
-      <h3 class="font-heading text-xl font-semibold mt-6 mb-3">Is 200 Bq/m³ of radon dangerous?</h3>
-      <p class="mb-4">It is the level at which Health Canada recommends action. The risk builds over years of exposure, so it is not an emergency, but a long-term result above 200 should be reduced within 2 years.</p>
-      <h3 class="font-heading text-xl font-semibold mt-6 mb-3">Can I live in a house with high radon?</h3>
-      <p class="mb-4">Yes, while you arrange a fix. Radon is a long-term exposure risk. Follow the Health Canada timelines, and spend less time in the basement until it is resolved if that is practical.</p>
-      <h3 class="font-heading text-xl font-semibold mt-6 mb-3">Do new homes have radon?</h3>
-      <p class="mb-4">They can. Radon comes from the soil under the house, not from its age. New, well-sealed homes can have high levels too.</p>
-      <p class="mb-4">Want to know your number? <a href="/booking" class="text-primary underline font-medium">Book a radon test</a> or call (647) 801-9311.</p>
-    `,
-  },
-  {
     id: 112,
     slug: "asbestos-test-kit-vs-professional-testing",
     title: "Asbestos Test Kit vs Professional Testing: Which Do You Need?",
@@ -7439,7 +7273,7 @@ export const blogPostsData: BlogPost[] = [
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Step 2: Problems That Need Their Own Test</h2>
       <ul class="list-disc pl-6 mb-4 space-y-2">
         <li><strong>Carbon monoxide:</strong> a general air monitor is not a substitute for a CO alarm. Ontario requires CO alarms in homes with a fuel-burning appliance, fireplace or attached garage.</li>
-        <li><strong>Radon:</strong> you can't smell or see it, and air quality monitors don't measure it. Health Canada recommends a long-term test of at least three months, ideally in fall and winter. See <a href="/blog/radon-levels-canada-explained" class="text-primary underline font-medium">radon levels explained</a>.</li>
+        <li><strong>Radon:</strong> you can't smell or see it, and air quality monitors don't measure it. Health Canada recommends a long-term test of at least three months, ideally in fall and winter.</li>
         <li><strong>Mold:</strong> monitors don't detect mold. Petri-dish kits have limits too; see <a href="/blog/mold-test-kit-vs-professional-mold-testing" class="text-primary underline font-medium">mold test kit vs professional testing</a>.</li>
         <li><strong>Specific chemicals</strong> such as formaldehyde: these need sampling and laboratory analysis to identify and measure.</li>
       </ul>
@@ -7454,45 +7288,6 @@ export const blogPostsData: BlogPost[] = [
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">When to Call a Professional</h2>
       <p class="mb-4">Professional indoor air quality testing makes sense when symptoms continue after the simple fixes, when you suspect hidden mold, after a flood or major renovation, when buying a home, or when you need written results for a landlord, employer or insurer. A professional assessment combines an inspection of the home's moisture and ventilation with air samples analysed by an accredited laboratory.</p>
       <p class="mb-4">For what inspectors look for in Ontario homes, see our guide to <a href="/blog/home-indoor-air-quality-ontario" class="text-primary underline font-medium">home indoor air quality in Ontario</a>. To book, see <a href="/services/air-quality" class="text-primary underline font-medium">air quality testing</a> or call (647) 801-9311.</p>
-    `,
-  },
-  {
-    id: 117,
-    slug: "radon-poisoning-symptoms",
-    title: "Radon Poisoning Symptoms: What to Watch For and How to Test",
-    metaTitle: "Radon Poisoning Symptoms: Signs & How to Test | ASADS",
-    metaDescription: "Radon has no early warning signs. What radon exposure does to the lungs, the symptoms doctors watch for, who is most at risk, and how to test your home.",
-    excerpt: "Radon has no smell and no early symptoms. What long-term exposure does, the lung symptoms to take seriously, and why a radon test is the only way to know.",
-    category: "Health & Safety",
-    author: "ASADS Home Inspection",
-    date: "2026-11-05",
-    readTime: "6 min read",
-    image: "https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=800&h=500&fit=crop",
-    featured: false,
-    content: `
-      <p class="mb-4">People often search for "radon poisoning symptoms" expecting a list like the flu or carbon monoxide poisoning. Radon does not work that way. It has no smell, no colour and no immediate symptoms. The harm builds slowly over years of breathing it in, and the only way to know whether your home has a problem is to test it.</p>
-      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Are There Early Symptoms of Radon Exposure?</h2>
-      <p class="mb-4">No. Radon does not cause headaches, nausea, rashes or fatigue, and you cannot feel it. Health Canada describes radon as the leading cause of lung cancer in people who have never smoked, and the second leading cause overall after smoking. That risk comes from long-term exposure, usually over many years, not from a short visit to a home with high levels.</p>
-      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">What Long-Term Exposure Can Lead To</h2>
-      <p class="mb-4">When radon is breathed in, it breaks down into radioactive particles that can damage the cells lining the lungs. Over time that damage can lead to lung cancer. The symptoms people sometimes call "radon poisoning symptoms" are really the symptoms of lung cancer, which can include:</p>
-      <ul class="list-disc pl-6 mb-4 space-y-2">
-        <li>a cough that does not go away or gets worse</li>
-        <li>coughing up blood</li>
-        <li>shortness of breath or wheezing</li>
-        <li>chest pain, especially when breathing deeply or coughing</li>
-        <li>hoarseness, repeated chest infections, or unexplained weight loss and tiredness</li>
-      </ul>
-      <p class="mb-4">These symptoms have many possible causes. Anyone who has them should see a doctor. A doctor cannot test you for radon exposure, so the practical step for your household is to test the home.</p>
-      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Who Is Most at Risk?</h2>
-      <ul class="list-disc pl-6 mb-4 space-y-2">
-        <li><strong>Smokers and former smokers:</strong> smoking and radon together raise lung cancer risk far more than either alone.</li>
-        <li><strong>People who spend a lot of time in the basement or ground floor,</strong> where radon levels are usually highest.</li>
-        <li><strong>Long-term occupants:</strong> the risk depends on the level and on how many years you live with it.</li>
-      </ul>
-      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">How to Find Out If Your Home Has Radon</h2>
-      <p class="mb-4">Radon levels vary from house to house, even on the same street, so a neighbour's result does not tell you about yours. Health Canada recommends a long-term test of at least three months, ideally in fall and winter when windows are closed. If the result is above the guideline of 200 becquerels per cubic metre (Bq/m³), the next step is radon mitigation, usually a sub-slab depressurization system installed by a certified professional. See <a href="/blog/radon-levels-canada-explained" class="text-primary underline font-medium">radon levels in Canada explained</a> for what each result means.</p>
-      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Testing Your Home</h2>
-      <p class="mb-4">You can use a long-term test kit yourself, or have the home tested professionally, which is useful when buying a home or when you need a documented result. See our <a href="/services/radon-testing" class="text-primary underline font-medium">radon testing</a> service, or call (647) 801-9311.</p>
     `,
   },
   {

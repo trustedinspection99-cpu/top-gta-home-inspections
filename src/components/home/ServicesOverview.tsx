@@ -49,12 +49,6 @@ const mainServices = [
 
 const specialtyServices = [
   {
-    icon: Thermometer,
-    title: "Radon Testing",
-    description: "Protect your family from this invisible cancer-causing gas.",
-    href: "/services/radon-testing",
-  },
-  {
     icon: Search,
     title: "Mold Inspection",
     description: "Identify hidden mold growth and potential health hazards.",

@@ -79,7 +79,6 @@ const featuredServices = [
   { name: "New Construction", slug: "new-construction" },
   { name: "Commercial Inspection", slug: "commercial" },
   { name: "Mold Inspection", slug: "mold-inspection" },
-  { name: "Radon Testing", slug: "radon-testing" },
   { name: "Air Quality Testing", slug: "air-quality" },
   { name: "Asbestos Testing", slug: "asbestos-testing" },
   { name: "Thermal Imaging", slug: "thermal-imaging" },
@@ -460,7 +459,7 @@ export function LocationPageTemplate({
                     </tbody>
                   </table>
                 </div>
-                <p className="mt-4 text-xs text-muted-foreground">* thermal imaging available as a $150 add-on. Add-ons: Radon $499+ (2 visits) · Asbestos from $249. <Link to="/pricing" className="text-primary underline">Full pricing →</Link></p>
+                <p className="mt-4 text-xs text-muted-foreground">* thermal imaging available as a $150 add-on. Add-ons: Asbestos $350 + $110/sample · Mould inspection $450. <Link to="/pricing" className="text-primary underline">Full pricing →</Link></p>
               </div>
 
               {/* What We Inspect */}
@@ -611,7 +610,7 @@ export function LocationPageTemplate({
               </div>
               <div className="bg-background p-6 rounded-xl border border-border/50">
                 <h3 className="font-bold text-lg mb-2">What does a home inspection in {city} include?</h3>
-                <p className="text-muted-foreground">Our {city} home inspections cover 400+ checkpoints including roof, foundation, plumbing, electrical, HVAC, insulation, windows, doors, and structural components. We also offer optional add-ons like radon testing, mold inspection, and thermal imaging.</p>
+                <p className="text-muted-foreground">Our {city} home inspections cover 400+ checkpoints including roof, foundation, plumbing, electrical, HVAC, insulation, windows, doors, and structural components. We also offer optional add-ons like mold inspection, asbestos testing and air quality testing.</p>
               </div>
               <div className="bg-background p-6 rounded-xl border border-border/50">
                 <h3 className="font-bold text-lg mb-2">Are ASADS home inspectors certified in {city}?</h3>

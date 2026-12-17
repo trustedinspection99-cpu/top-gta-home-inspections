@@ -25,7 +25,6 @@ const services = [
   { name: "New Construction Inspection", href: "/services/new-construction" },
   { name: "Condo Inspection", href: "/services/condo" },
   { name: "Commercial Inspection", href: "/services/commercial" },
-  { name: "Radon Testing", href: "/services/radon-testing" },
   { name: "Mold Inspection", href: "/services/mold-inspection" },
   { name: "Asbestos Testing", href: "/services/asbestos-testing" },
   { name: "Thermal Imaging", href: "/services/thermal-imaging" },

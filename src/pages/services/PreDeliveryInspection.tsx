@@ -259,7 +259,6 @@ export default function PreDeliveryInspection() {
       relatedServices={[
         { title: "New Construction Inspection", href: "/services/new-construction" },
         { title: "Pre-Purchase Inspection", href: "/services/pre-purchase" },
-        { title: "Radon Testing", href: "/services/radon-testing" },
         { title: "Air Quality Testing", href: "/services/air-quality" },
       ]}
     />

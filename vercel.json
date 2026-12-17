@@ -16,6 +16,16 @@
   ],
   "redirects": [
     { "source": "/:path+/", "destination": "/:path+", "permanent": true },
+    { "source": "/services/radon-testing", "destination": "/services", "permanent": true },
+    { "source": "/services/radon-testing/:city", "destination": "/services", "permanent": true },
+    { "source": "/blog/radon-testing-importance", "destination": "/blog", "permanent": true },
+    { "source": "/blog/radon-testing-importance/:city", "destination": "/blog", "permanent": true },
+    { "source": "/blog/radon-gas-ontario-buyers-guide", "destination": "/blog", "permanent": true },
+    { "source": "/blog/radon-gas-ontario-buyers-guide/:city", "destination": "/blog", "permanent": true },
+    { "source": "/blog/radon-levels-canada-explained", "destination": "/blog", "permanent": true },
+    { "source": "/blog/radon-levels-canada-explained/:city", "destination": "/blog", "permanent": true },
+    { "source": "/blog/radon-poisoning-symptoms", "destination": "/blog", "permanent": true },
+    { "source": "/blog/radon-poisoning-symptoms/:city", "destination": "/blog", "permanent": true },
     { "source": "/services/wett", "destination": "/services", "permanent": true },
     { "source": "/services/wett/:city", "destination": "/services", "permanent": true },
     { "source": "/blog/wett-inspection-wood-burning", "destination": "/blog", "permanent": true },
@@ -675,7 +685,7 @@
     },
     {
       "source": "/radon",
-      "destination": "/services/radon-testing",
+      "destination": "/services",
       "permanent": true
     },
     {
@@ -870,7 +880,7 @@
     },
     {
       "source": "/blog/radon-guide",
-      "destination": "/blog/radon-testing-importance",
+      "destination": "/blog",
       "permanent": true
     },
     {

@@ -42,7 +42,6 @@ const organizationSchema = {
     "Pre-Listing Inspection",
     "Condo Inspection",
     "Commercial Property Inspection",
-    "Radon Testing",
     "Mold Inspection",
     "Thermal Imaging"
   ],
@@ -132,18 +131,13 @@ const haroonSchema = {
     },
     {
       "@type": "EducationalOccupationalCredential",
-      "name": "Radon Measurement Professional",
-      "credentialCategory": "Professional Certification"
-    },
-    {
-      "@type": "EducationalOccupationalCredential",
       "name": "Mold Assessment Technician",
       "credentialCategory": "Professional Certification"
     }
   ],
   "knowsAbout": [
     "Home Inspection", "Pre-Purchase Home Inspection", "Pre-Listing Inspection",
-    "Thermal Imaging", "Radon Testing", "Mold Inspection",
+    "Thermal Imaging", "Indoor Air Quality Testing", "Mold Inspection",
     "Asbestos Testing", "Commercial Property Inspection", "Structural Assessment",
     "Kitec Plumbing", "Aluminum Wiring", "Knob and Tube Wiring"
   ],
@@ -161,7 +155,6 @@ const haroonSchema = {
 const certifications = [
   "Follows InterNACHI, OAHI and CAHPI Standards of Practice",
   "Thermography Certified",
-  "Radon Measurement Professional",
   "Mold Assessment Technician",
   "Termite & Wood-Destroying Insect (WDI) Certified",
 ];
@@ -304,7 +297,7 @@ export default function About() {
                   {[
                     "Follows InterNACHI, OAHI and CAHPI Standards of Practice",
                     "Former Principal Contractor — Aro Construction Inc.",
-                    "Thermography & Radon Certified",
+                    "Thermal imaging and moisture mapping on every inspection",
                     "15+ years in structural restoration & contracting",
                   ].map(cred => (
                     <li key={cred} className="flex items-start gap-2.5 text-sm text-muted-foreground">
@@ -430,7 +423,6 @@ export default function About() {
                 { label: "Pre-Listing Inspection",    href: "/services/pre-listing" },
                 { label: "Condo Inspection",          href: "/services/condo" },
                 { label: "New Construction / PDI",    href: "/services/new-construction" },
-                { label: "Radon Testing",             href: "/services/radon-testing" },
                 { label: "Mold Inspection",           href: "/services/mold-inspection" },
                 { label: "Asbestos Testing",          href: "/services/asbestos-testing" },
                 { label: "Thermal Imaging",           href: "/services/thermal-imaging" },
