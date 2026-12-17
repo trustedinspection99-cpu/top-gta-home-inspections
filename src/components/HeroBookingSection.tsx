@@ -3,6 +3,7 @@ import { CheckCircle2, Star, Phone, ArrowRight, Loader2 } from "lucide-react";
 
 import { formError, getCameFrom, logBookingSubmit } from "@/lib/leadSource";
 import { isWithinWeek, SOON_NOTE } from "@/lib/bookingTiming";
+import { matchService } from "@/lib/matchService";
 const INSPECTION_TYPES = [
   { label: "Pre-Purchase Home Inspection — From $450", value: "Pre-Purchase Home Inspection" },
   { label: "Pre-Listing Inspection — From $450", value: "Pre-Listing Inspection" },
@@ -14,6 +15,7 @@ const INSPECTION_TYPES = [
   { label: "Air Quality Testing — From $650", value: "Air Quality Testing" },
   { label: "Well Water Testing — $299 + $110/sample", value: "Well Water Testing" },
   { label: "Lead Paint Testing — $350 + $150/sample", value: "Lead Paint Testing" },
+  { label: "Designated Substance Survey (DSS) — Quoted per building", value: "Designated Substance Survey (DSS)" },
   { label: "Commercial Inspection — From $749", value: "Commercial Inspection" },
   { label: "Forensic Renovation Inspection — $649", value: "Forensic Renovation Inspection" },
   { label: "Other / Not Sure", value: "Other / Not Sure" },
@@ -52,7 +54,7 @@ export function HeroBookingSection({
   formTitle = "Get a Free Quote",
 }: HeroBookingSectionProps) {
   const [form, setForm] = useState({
-    service: defaultService,
+    service: matchService(defaultService, INSPECTION_TYPES.map((t) => t.value)),
     name: "",
     phone: "",
     email: "",
