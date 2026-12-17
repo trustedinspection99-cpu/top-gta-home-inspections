@@ -3,7 +3,6 @@
 // Supabase → Edge Functions → scout-booking → Edit
 
 import Anthropic from 'npm:@anthropic-ai/sdk';
-import { bookingDetailsHtml } from '../_shared/bookingDetails.ts';
 import { createClient } from 'https://esm.sh/@supabase/supabase-js@2';
 
 const anthropic = new Anthropic({ apiKey: Deno.env.get('ANTHROPIC_API_KEY') });
@@ -36,17 +35,22 @@ PRICES (all prices are before 13% HST; always show the price, the HST and the to
 - Home inspection (pre-purchase or pre-listing), house up to 2,000 sq ft: $450
   - Add $50 for every additional 500 sq ft (2,001–2,500: $500; 2,501–3,000: $550; 3,001–3,500: $600; and so on)
 - Condo apartment or condo townhouse inspection: $399
-- PDI / new construction inspection: $450
-- Forensic or renovation inspection: $450
-- Mould inspection (visual and moisture assessment): $350
-- Indoor air quality / mould air testing: $350 site visit + $150 per air sample
+- PDI / new construction inspection: $499 for a new house of about 2,000 sq ft, thermal imaging included; about 3,200 sq ft: $549. All three Tarion inspections (PDI, 30-day and year-end) as a package: $1,199. For a new condo, ask the size and say we will confirm the price when we call.
+- Forensic or renovation inspection: $649
+- Multi-unit building: $1,200 for the building (exterior, roof, structure, common areas) + $300 per unit
+- Mould inspection: $450, including thermal imaging, moisture mapping and a written report
+  - Air sampling added to a mould inspection or any other inspection: a separate $350 air sampling service + $150 per air sample (at least one indoor and one outdoor sample). Example: mould inspection + 2 indoor + 1 outdoor = $450 + $350 + 3 x $150 = $1,250 + HST. Never quote air samples without the $350 air sampling service line.
+- Indoor air quality / mould air testing on its own: $350 site visit + $150 per air sample
   - There is always at least one outdoor reference sample and at least one indoor sample, so the minimum is 2 samples: $350 + $300 = $650 + HST
   - The inspector decides how many indoor samples are needed on site, based on the size and layout of the home and the problem being investigated. Never promise a fixed number of samples; give the minimum and explain that more may be needed.
-- Asbestos testing: $350 site visit + $110 per sample analysed (the number of samples depends on the materials found on site)
-- Lead paint, water or well water testing: $299 site visit + laboratory fee, confirmed when we call
+- Asbestos testing: $350 site visit + $110 per sample analysed (the number of samples depends on the materials found on site; at least 3 samples per material). 24-hour rush lab: $220 per sample. Added to a home inspection it is still its own $350 asbestos line + $110 per sample.
+- Designated substance survey (DSS, before renovation or demolition): $350 site visit + $110 per asbestos sample + $150 per lead paint chip
+- Lead paint testing: $350 site visit + $150 per paint chip or dust-wipe sample
+- Well water testing (E. coli and total coliform bacteria): $299 site visit + $220 per water sample. Other water tests (metals, nitrates, etc.) are quoted when we call.
 - Thermal imaging: $150 add-on with a home inspection; $350 on its own
 - Commercial inspection: from $749 + HST; the exact price is quoted after we know the building size and type
-- We do not offer sewer scope inspections.
+- We do not offer sewer scope inspections, radon testing or WETT (wood stove / fireplace) inspections. If asked, say politely that we do not offer that service. Do not recommend other companies.
+- Appointments start at 10:00 AM or later. If someone asks for an earlier time, offer 10:00 AM.
 
 Example quote format:
 "Air quality testing: $350 site visit + 2 samples x $150 = $650, plus HST $84.50 = $734.50. The inspector may recommend more indoor samples on site at $150 each."
@@ -64,7 +68,7 @@ client_phone: [phone]
 client_email: [email]
 total_price: [subtotal + HST = total]
 END_BOOKING
-- Then tell them their booking request has been received and that we will call or email to confirm the exact date and time. Do not say the appointment is confirmed.
+- Then tell them their booking is confirmed for the day they asked for, and that they will get a confirmation email. If we cannot make that date, we will call them to arrange the nearest available date; if they do not hear from us, the appointment is confirmed. If they gave no date, say we will call to set one. To cancel or reschedule, they can call (647) 801-9311.
 - If they correct a detail afterwards (for example their email), output the BOOKING_READY block again with the correction and say the earlier request has been updated.`;
 
 // Extract booking details from the conversation
@@ -175,17 +179,9 @@ Deno.serve(async (req) => {
   }
 
   // If booking complete, send confirmation emails
-  if (isBookingComplete && details.client_email && RESEND_API_KEY) {
-    await fetch('https://api.resend.com/emails', {
-      method: 'POST',
-      headers: { 'Authorization': `Bearer ${RESEND_API_KEY}`, 'Content-Type': 'application/json' },
-      body: JSON.stringify({
-        from: 'bookings@asads.ca',
-        to: details.client_email,
-        subject: `We received your booking request — ${details.address ?? 'Your Property'} (not confirmed yet)`,
-        html: `<div style="font-family:Arial,sans-serif;max-width:600px;margin:0 auto"><p>Hi ${details.client_name ?? 'there'},</p><p>Thank you, we have received your booking request. Here is what you asked for:</p><ul><li><strong>Service:</strong> ${details.inspection_type ?? ''}</li><li><strong>Preferred date:</strong> ${details.inspection_date ?? 'Flexible'}</li><li><strong>Address:</strong> ${details.address ?? ''}</li>${details.price ? `<li><strong>Quoted price:</strong> ${details.price}</li>` : ''}</ul>${bookingDetailsHtml(details.inspection_type ?? '', details.inspection_date)}<p>For urgent bookings or questions, call <a href="tel:+16478019311">(647) 801-9311</a>.</p><p>— Haroon Choudhry<br>ASADS Home Inspection</p></div>`,
-      }),
-    });
+  // Client confirmation email + owner calendar event come from send-booking-confirmation, which the
+  // chat widgets call on BOOKING_READY. This function used to email the client too (duplicate, removed 2026-12-17).
+  if (isBookingComplete && RESEND_API_KEY) {
     await fetch('https://api.resend.com/emails', {
       method: 'POST',
       headers: { 'Authorization': `Bearer ${RESEND_API_KEY}`, 'Content-Type': 'application/json' },

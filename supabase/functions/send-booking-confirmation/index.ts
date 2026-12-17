@@ -1,5 +1,5 @@
 import { serve } from "https://deno.land/std@0.168.0/http/server.ts";
-import { bookingDetailsHtml } from "../_shared/bookingDetails.ts";
+import { bookingDetailsHtml, prettyDate } from "../_shared/bookingDetails.ts";
 import { addBookingToCalendar } from "../_shared/googleCalendar.ts";
 
 const CORS_HEADERS = {
@@ -14,6 +14,7 @@ serve(async (req) => {
   try {
     const { address, city, inspection_type, preferred_date, client_name, client_phone, client_email, total_price } = await req.json();
 
+    const hasDate = !!preferred_date && !/^(flexible|any|asap)$/i.test(String(preferred_date).trim());
     const RESEND_KEY = Deno.env.get("RESEND_API_KEY");
     if (!RESEND_KEY) {
       return new Response(JSON.stringify({ error: "RESEND_API_KEY not set" }), { headers: CORS_HEADERS, status: 500 });
@@ -43,11 +44,11 @@ serve(async (req) => {
 <body>
   <div class="wrap">
     <div class="header">
-      <h1>Booking Request Received</h1>
+      <h1>${hasDate ? 'Your Booking Is Confirmed' : 'Booking Request Received'}</h1>
       <p>ASADS Home Inspection · (647) 801-9311</p>
     </div>
     <div class="body">
-      <p style="color:#374151;font-size:15px;margin:0 0 20px">Hi ${client_name}, thank you, we have received your booking request. It is not confirmed yet: we will call or email you to confirm the date and time.</p>
+      <p style="color:#374151;font-size:15px;margin:0 0 20px">Hi ${client_name}, thank you for booking with ASADS Home Inspection. Here are your booking details:</p>
       <div class="row"><span class="label">Property</span><span class="value">${address}, ${city}</span></div>
       <div class="row"><span class="label">Service</span><span class="value">${inspection_type}</span></div>
       <div class="row"><span class="label">Preferred date/time</span><span class="value">${preferred_date}</span></div>
@@ -56,7 +57,7 @@ serve(async (req) => {
       ${bookingDetailsHtml(inspection_type, preferred_date)}
       <div class="cta"><a href="tel:+16478019311">Questions? Call (647) 801-9311</a></div>
     </div>
-    <div class="footer">ASADS Home Inspection · OAHI & InterNACHI Certified · asads.ca</div>
+    <div class="footer">ASADS Home Inspection · InterNACHI Certified Professional Inspector (CPI®) · asads.ca</div>
   </div>
 </body>
 </html>`;
@@ -87,13 +88,13 @@ serve(async (req) => {
         body: JSON.stringify({
           from: "ASADS Home Inspection <bookings@asads.ca>",
           to: [client_email],
-          subject: `We received your booking request — ${address}, ${city} (not confirmed yet)`,
+          subject: hasDate ? `Your booking is confirmed — ${address}, ${prettyDate(preferred_date)}` : `We received your booking request — ${address}, ${city}`,
           html: clientHtml,
         }),
       });
     }
 
-    // Owner's Google Calendar: 'CALL TO CONFIRM' event (never blocks the booking)
+    // Owner's Google Calendar: '✅ BOOKED' or '📞 CALL TO SET DATE' event (never blocks the booking)
     await addBookingToCalendar({ name: client_name, phone: client_phone, email: client_email, service: inspection_type, city, address, preferred_date, source: 'chat assistant' });
 
     // Notify admin

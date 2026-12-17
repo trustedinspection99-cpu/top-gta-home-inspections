@@ -188,7 +188,7 @@ export default function BookWithScoutPage() {
             </div>
           </div>
 
-          <p className="text-xs text-center text-gray-400">We'll call to confirm your appointment. Questions? Call (647) 801-9311.</p>
+          <p className="text-xs text-center text-gray-400">Your date is booked. We only call if we need to change it. Questions? Call (647) 801-9311.</p>
 
           <div className="flex gap-3">
             <Button asChild variant="outline" className="flex-1">
