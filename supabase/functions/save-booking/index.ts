@@ -1,5 +1,5 @@
 import { createClient } from 'https://esm.sh/@supabase/supabase-js@2';
-import { bookingDetailsHtml } from '../_shared/bookingDetails.ts';
+import { bookingDetailsHtml, prettyDate } from '../_shared/bookingDetails.ts';
 import { addBookingToCalendar } from '../_shared/googleCalendar.ts';
 
 const supabase = createClient(
@@ -200,14 +200,16 @@ ${job?.id ? '<li>Job ID: ' + job.id + '</li>' : ''}
         body: JSON.stringify({
           from: 'bookings@asads.ca',
           to: email,
-          subject: 'We received your booking request — ' + service + ' (not confirmed yet)',
+          subject: (preferred_date && !/^(flexible|any|asap)$/i.test(String(preferred_date).trim()))
+            ? 'Your booking is confirmed — ' + service + ', ' + prettyDate(preferred_date)
+            : 'We received your booking request — ' + service,
           html: `<div style="font-family:Arial,sans-serif;max-width:600px;margin:0 auto">
 <div style="background:#1d4ed8;padding:24px 32px;border-radius:12px 12px 0 0">
 <p style="color:#fff;font-size:20px;font-weight:900;margin:0">ASADS Home Inspection</p>
 </div>
 <div style="background:#fff;padding:32px;border:1px solid #e2e8f0;border-top:0;border-radius:0 0 12px 12px">
 <p>Hi ${firstName},</p>
-<p>Thank you, we have received your booking request. Here is what you asked for:</p>
+<p>Thank you for booking with ASADS Home Inspection. Here are your booking details:</p>
 <ul>
 <li><strong>Service:</strong> ${service}</li>
 <li><strong>Preferred date:</strong> ${preferred_date || 'Flexible'}</li>

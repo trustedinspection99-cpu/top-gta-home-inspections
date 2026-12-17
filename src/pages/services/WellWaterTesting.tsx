@@ -4,7 +4,7 @@ import { ServicePageTemplate } from "@/components/services/ServicePageTemplate";
 
 export default function WellWaterTesting() {
   const pageTitle = "Private Well Water Testing Ontario | E.coli & Arsenic | ASADS";
-  const metaDescription = "MOH-certified well water test for E.coli, bacteria, nitrates & arsenic. Private wells, cottages & rural Ontario. Sterile kit, accredited lab results. From $199.";
+  const metaDescription = "MOH-certified well water test for E.coli, bacteria, nitrates & arsenic. Private wells, cottages & rural Ontario. Sterile kit, accredited lab results. $299 + $220 per sample.";
 
   return (
     <ServicePageTemplate
@@ -14,7 +14,7 @@ export default function WellWaterTesting() {
       heroTitle="Well Water Testing & Drinking Water Quality Test — MOH Accredited Lab"
       heroSubtitle="Protect your family from invisible contaminants. Certified well water testing for E.coli, bacteria, nitrates, and arsenic across Ontario — private wells, rural properties, and cottages. MOH-accredited lab, results within 5–7 business days."
       icon={Droplets}
-      price="From $199"
+      price="$299 + $220/sample"
       duration="Sample Collection + Lab Time"
       description={
         <div className="space-y-6">
@@ -201,7 +201,7 @@ export default function WellWaterTesting() {
         },
         {
           question: "How much does well water testing cost in Ontario?",
-          answer: "Well water testing in Ontario starts from $199 for bacteria-only analysis (E.coli & total coliform). Our Real Estate Full Analysis package — which includes bacteria, nitrates, arsenic, lead, hardness, and all lender-required parameters — is from $299. Includes sterile kit, sample collection, accredited lab analysis, and the written potability certificate. Call (647) 801-9311."
+          answer: "Well water testing is $299 for the visit plus $220 per water sample (plus HST), analysed by an accredited laboratory for E. coli and total coliform bacteria. Other parameters, such as nitrates, arsenic or lead, are quoted on request. Call (647) 801-9311."
         },
         {
           question: "What happens if my well water fails the test?",

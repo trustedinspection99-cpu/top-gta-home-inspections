@@ -13,3 +13,6 @@ export function isWithinWeek(date: string | Date | null | undefined): boolean {
 }
 
 export const SOON_NOTE = 'Your preferred date is within the next 7 days. Please call us at (647) 801-9311 so we can confirm availability.';
+
+// Owner rule 2026-12-17: bookings are confirmed for the requested date; we only call if we cannot make it.
+export const BOOKED_NOTE = "We have your booking for the date you picked and you'll get a confirmation email. If we can't make that date, we'll call you to arrange the nearest available one. If you don't hear from us, your appointment is confirmed.";

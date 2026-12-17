@@ -2,7 +2,7 @@ import { useState } from "react";
 import { CheckCircle2, Star, Phone, ArrowRight, Loader2 } from "lucide-react";
 
 import { formError, getCameFrom, logBookingSubmit } from "@/lib/leadSource";
-import { isWithinWeek, SOON_NOTE } from "@/lib/bookingTiming";
+import { BOOKED_NOTE } from "@/lib/bookingTiming";
 import { matchService } from "@/lib/matchService";
 const INSPECTION_TYPES = [
   { label: "Pre-Purchase Home Inspection — From $450", value: "Pre-Purchase Home Inspection" },
@@ -13,7 +13,7 @@ const INSPECTION_TYPES = [
   { label: "Thermal Imaging — From $150", value: "Thermal Imaging" },
   { label: "Asbestos Testing — $350 + $110/sample", value: "Asbestos Testing" },
   { label: "Air Quality Testing — From $650", value: "Air Quality Testing" },
-  { label: "Well Water Testing — $299 + $110/sample", value: "Well Water Testing" },
+  { label: "Well Water Testing — $299 + $220/sample", value: "Well Water Testing" },
   { label: "Lead Paint Testing — $350 + $150/sample", value: "Lead Paint Testing" },
   { label: "Designated Substance Survey (DSS) — Quoted per building", value: "Designated Substance Survey (DSS)" },
   { label: "Commercial Inspection — From $749", value: "Commercial Inspection" },
@@ -203,9 +203,8 @@ export function HeroBookingSection({
             {status === "sent" ? (
               <div className="py-6 text-center">
                 <CheckCircle2 className="h-12 w-12 text-green-500 mx-auto mb-3" />
-                <p className="font-bold text-xl text-gray-900 mb-2">Booking Request Received!</p>
-                <p className="text-gray-500 text-sm">We'll call you within 30 minutes to confirm your booking.</p>
-                {isWithinWeek(form.preferred_date) && <p className="text-sm font-semibold text-amber-700 bg-amber-50 border border-amber-200 rounded-lg p-2 mt-2">{SOON_NOTE}</p>}
+                <p className="font-bold text-xl text-gray-900 mb-2">You're Booked!</p>
+                <p className="text-gray-500 text-sm">{BOOKED_NOTE}</p>
               </div>
             ) : (
               <form onSubmit={handleSubmit} className="space-y-3">
@@ -333,7 +332,7 @@ export function HeroBookingSection({
                 </button>
 
                 <p className="text-xs text-gray-400 text-center">
-                  No payment required · We'll call to confirm within 30 minutes
+                  No payment required · We only call if your date needs to change
                 </p>
               </form>
             )}

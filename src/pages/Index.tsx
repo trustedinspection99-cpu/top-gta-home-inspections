@@ -5,7 +5,7 @@ import { Layout } from "@/components/layout/Layout";
 import { TrustBadges } from "@/components/home/TrustBadges";
 import { TestimonialsSection } from "@/components/home/TestimonialsSection";
 import { SITE_URL } from "@/lib/seo";
-import { isWithinWeek, SOON_NOTE } from "@/lib/bookingTiming";
+import { BOOKED_NOTE } from "@/lib/bookingTiming";
 import { 
   CheckCircle2, Shield, Clock, MapPin, Search, Calendar,
   Home, Zap, Droplets, Thermometer, Construction, 
@@ -252,7 +252,7 @@ const Index = () => {
                   { label: "Pre-Purchase Inspection", price: "From $450", href: "/services/pre-purchase" },
                   { label: "Pre-Listing Inspection", price: "From $450", href: "/services/pre-listing" },
                   { label: "Condo Inspection", price: "From $399", href: "/services/condo" },
-                  { label: "New Construction / PDI", price: "From $449", href: "/services/new-construction" },
+                  { label: "New Construction / PDI", price: "From $499", href: "/services/new-construction" },
                 ].map(s => (
                   <a key={s.label} href={s.href} className="bg-white/10 border border-white/20 rounded-lg px-3 py-2 text-sm hover:bg-white/20 transition-colors">
                     <span className="text-blue-200">{s.label} — </span>
@@ -280,15 +280,15 @@ const Index = () => {
                 <span className="text-xs font-semibold text-green-600 uppercase tracking-wide">Same-Day Availability</span>
               </div>
               <h2 className="text-xl font-extrabold text-slate-900 mb-1">Book Your Inspection</h2>
-              <p className="text-sm text-gray-500 mb-5">Send your request below. We will call or email you to confirm your date and time.</p>
+              <p className="text-sm text-gray-500 mb-5">Pick your date below. We keep it, and only call if we need to move it to the nearest available date.</p>
 
               {formStatus === 'sent' ? (
                 <div className="py-4">
                   <div className="flex items-center gap-2 mb-4">
                     <CheckCircle2 className="h-6 w-6 text-green-500 shrink-0" />
-                    <p className="font-bold text-lg text-gray-900">Booking Request Received</p>
+                    <p className="font-bold text-lg text-gray-900">You're Booked</p>
                   </div>
-                  {isWithinWeek(formData.preferred_date) && <p className="text-sm font-semibold text-amber-700 bg-amber-50 border border-amber-200 rounded-lg p-2 mt-2">{SOON_NOTE}</p>}
+                  <p className="text-sm text-gray-600 mb-3">{BOOKED_NOTE}</p>
                   <div className="bg-gray-50 rounded-xl border border-gray-200 divide-y divide-gray-200 text-sm mb-4">
                     {formData.service && (
                       <div className="flex justify-between px-4 py-2.5">
@@ -331,7 +331,7 @@ const Index = () => {
                       <option>Pre-Purchase Home Inspection — From $450</option>
                       <option>Pre-Listing Inspection — From $450</option>
                       <option>Condo Inspection — From $399</option>
-                      <option>New Construction / PDI — From $449</option>
+                      <option>New Construction / PDI — From $499</option>
                       <option>Mold Inspection & Testing — From $450</option>
                       <option>Thermal Imaging — $150 add-on / $350 standalone</option>
                       <option>Asbestos Testing — $350 + $110/sample</option>
@@ -429,7 +429,7 @@ const Index = () => {
                   {formStatus === 'error' && (
                     <p className="text-red-500 text-xs text-center">Something went wrong. Call us at (647) 801-9311.</p>
                   )}
-                  <p className="text-xs text-gray-400 text-center">We'll call or email you to confirm your date and time</p>
+                  <p className="text-xs text-gray-400 text-center">We only call if your date needs to change</p>
                 </form>
               )}
             </div>

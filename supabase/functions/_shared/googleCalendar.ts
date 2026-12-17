@@ -1,4 +1,4 @@
-// Adds each new ASADS booking REQUEST to the owner's Google Calendar as a "CALL TO CONFIRM" event (owner request 2026-11-25).
+// Adds each new ASADS booking to the owner's Google Calendar: "✅ BOOKED" (client told it is confirmed; call only if the date does not work) or "📞 CALL TO SET DATE" when no date was chosen (owner rule 2026-12-17; was "CALL TO CONFIRM" from 2026-11-25).
 // Setup (once): the owner shares their Google Calendar with the service account (permission: "Make changes to events"),
 // and two Supabase secrets are set: GOOGLE_SA_JSON_B64 (base64 of the key file) and GOOGLE_CALENDAR_ID (the calendar's address).
 // Never throws and never delays a booking by more than a few seconds: if anything fails, the booking and its emails still go out.
@@ -76,7 +76,9 @@ export async function addBookingToCalendar(r: Req): Promise<void> {
     const token = await accessToken(sa);
     const { start, flexible } = startLocal(r.preferred_date, r.preferred_time);
     const lines = [
-      'Booking REQUEST: not confirmed yet. Call the client to confirm the date and time.',
+      flexible
+        ? 'NEW BOOKING, no date chosen: call the client to set a date.'
+        : 'NEW BOOKING: the client was told it is CONFIRMED for this date. Call them ONLY if you cannot make it, to arrange the nearest available date.',
       '',
       `Client: ${r.name ?? ''}`,
       `Phone: ${r.phone ?? ''}`,
@@ -88,7 +90,7 @@ export async function addBookingToCalendar(r: Req): Promise<void> {
       r.source ? `Booked via: ${r.source}` : '',
     ].filter((l) => l !== '');
     const event = {
-      summary: `📞 CALL TO CONFIRM – ${r.name ?? 'Client'} – ${r.service ?? 'Inspection'}${r.city ? ' – ' + r.city : ''}`,
+      summary: `${flexible ? '📞 CALL TO SET DATE' : '✅ BOOKED'} – ${r.name ?? 'Client'} – ${r.service ?? 'Inspection'}${r.city ? ' – ' + r.city : ''}`,
       location: [r.address, r.city].filter(Boolean).join(', '),
       description: lines.join('\n'),
       start: { dateTime: start, timeZone: TZ },

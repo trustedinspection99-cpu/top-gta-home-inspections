@@ -17,24 +17,24 @@ import { useToast } from "@/hooks/use-toast";
 
 
 import { formError, getCameFrom, logBookingSubmit } from "@/lib/leadSource";
-import { isWithinWeek, SOON_NOTE } from "@/lib/bookingTiming";
+import { BOOKED_NOTE } from "@/lib/bookingTiming";
 const inspectionTypes = [
   { value: "pre-purchase", label: "Pre-Purchase Home Inspection", price: "$450+" },
   { value: "pre-listing", label: "Pre-Listing Inspection", price: "$450+" },
-  { value: "new-construction", label: "New Construction Inspection", price: "$449+" },
+  { value: "new-construction", label: "New Construction Inspection", price: "$499+" },
   { value: "condo", label: "Condo Inspection", price: "$399+" },
   { value: "commercial", label: "Commercial Inspection", price: "Custom" },
   { value: "mold", label: "Mold Inspection", price: "$450+" },
   { value: "thermal", label: "Thermal Imaging (Standalone)", price: "Quoted" },
   { value: "asbestos", label: "Asbestos Testing", price: "$350 + $110/sample" },
-  { value: "lead-paint", label: "Lead Paint Testing", price: "$349+" },
+  { value: "lead-paint", label: "Lead Paint Testing", price: "$350 + $150/sample" },
   { value: "air-quality", label: "Air Quality Testing", price: "$650+" },
-  { value: "well-water", label: "Well Water Testing", price: "$199+" },
-  { value: "contractor-oversight", label: "Forensic Renovation Inspection", price: "$249+/visit" },
+  { value: "well-water", label: "Well Water Testing", price: "$299 + $220/sample" },
+  { value: "contractor-oversight", label: "Forensic Renovation Inspection", price: "$649" },
 ];
 
 const timeSlots = [
-  "8:00 AM", "9:00 AM", "10:00 AM", "11:00 AM",
+  "10:00 AM", "11:00 AM",
   "12:00 PM", "1:00 PM", "2:00 PM", "3:00 PM", "4:00 PM"
 ];
 
@@ -100,7 +100,7 @@ export default function Booking() {
         logBookingSubmit("booking page");
         toast({
           title: "Booking Request Received",
-          description: isWithinWeek(date) ? SOON_NOTE : "We will call or email you within one business day to confirm your date and time.",
+          description: BOOKED_NOTE,
         });
         setStep(4);
       } else {
@@ -410,8 +410,8 @@ export default function Booking() {
                 <div className="grid sm:grid-cols-2 gap-4 max-w-md mx-auto mb-8">
                   <div className="bg-primary/10 rounded-lg p-4 text-center">
                     <Phone className="h-5 w-5 text-primary mx-auto mb-2" />
-                    <p className="text-sm font-medium text-primary">Confirmation Call</p>
-                    <p className="text-xs text-muted-foreground mt-1">Your request is received. We will call or email you within one business day to confirm your date and time.</p>
+                    <p className="text-sm font-medium text-primary">You're Booked</p>
+                    <p className="text-xs text-muted-foreground mt-1">{BOOKED_NOTE}</p>
                   </div>
                   <div className="bg-primary/10 rounded-lg p-4 text-center">
                     <FileText className="h-5 w-5 text-primary mx-auto mb-2" />
@@ -430,7 +430,7 @@ export default function Booking() {
 
           <div className="grid md:grid-cols-4 gap-6 mt-12">
             {[
-              { icon: Phone, title: "We Confirm Your Time", desc: "We'll call or email you within one business day to confirm your date and time" },
+              { icon: Phone, title: "Your Date Is Booked", desc: "We keep the date you pick. We only call if we need to move it to the nearest available date" },
               { icon: Clock, title: "Same-Day Booking", desc: "Appointments often available same day" },
               { icon: FileText, title: "24-Hour Reports", desc: "Digital report within 24 hours" },
               { icon: Shield, title: "Certified Inspectors", desc: "Inspections follow InterNACHI, OAHI and CAHPI Standards of Practice" },

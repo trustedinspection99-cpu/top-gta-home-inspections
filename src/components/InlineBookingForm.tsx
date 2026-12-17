@@ -3,7 +3,7 @@ import { CheckCircle, Loader2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 import { formError, getCameFrom, logBookingSubmit } from "@/lib/leadSource";
-import { isWithinWeek, SOON_NOTE } from "@/lib/bookingTiming";
+import { BOOKED_NOTE } from "@/lib/bookingTiming";
 import { matchService } from "@/lib/matchService";
 const INSPECTION_TYPES = [
   { label: "Pre-Purchase Inspection — from $450", value: "Pre-Purchase Inspection" },
@@ -14,7 +14,7 @@ const INSPECTION_TYPES = [
   { label: "Mold Inspection — from $450", value: "Mold Inspection" },
   { label: "Asbestos Testing — $350 + $110/sample", value: "Asbestos Testing" },
   { label: "Air Quality Testing — From $650", value: "Air Quality Testing" },
-  { label: "Well Water Testing — $299 + $110/sample", value: "Well Water Testing" },
+  { label: "Well Water Testing — $299 + $220/sample", value: "Well Water Testing" },
   { label: "Lead Paint Testing — $350 + $150/sample", value: "Lead Paint Testing" },
   { label: "Designated Substance Survey (DSS) — Quoted per building", value: "Designated Substance Survey (DSS)" },
   { label: "Commercial Inspection — From $749", value: "Commercial Inspection" },
@@ -72,9 +72,8 @@ export function InlineBookingForm({ defaultService = "", city }: InlineBookingFo
     return (
       <div className="py-4 text-center">
         <CheckCircle className="h-10 w-10 text-green-500 mx-auto mb-2" />
-        <p className="font-bold text-lg text-foreground mb-1">Quote Request Received!</p>
-        <p className="text-muted-foreground text-sm">We'll call you within 30 minutes to confirm.</p>
-        {isWithinWeek(form.preferred_date) && <p className="text-sm font-semibold text-amber-700 bg-amber-50 border border-amber-200 rounded-lg p-2 mt-2">{SOON_NOTE}</p>}
+        <p className="font-bold text-lg text-foreground mb-1">You're Booked!</p>
+        <p className="text-muted-foreground text-sm">{BOOKED_NOTE}</p>
       </div>
     );
   }

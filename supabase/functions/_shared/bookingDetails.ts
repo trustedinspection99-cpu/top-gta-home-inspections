@@ -1,5 +1,5 @@
 // What a client should expect for each service, shown in the "booking request received" email.
-// Prices: owner rate card, confirmed 2026-11-12 (all plus 13% HST). Radon is left unpriced:
+// Prices: owner rate card (memory asads-rate-card), aligned 2026-12-17 (all plus 13% HST). Radon is left unpriced:
 // the website shows two different starting prices, so the price is confirmed on the call.
 // Owner rule (2026-11-25): bookings are REQUESTS until ASADS confirms a date by phone or email.
 // Owner rule (2026-11-25, later): never mention where ASADS is based or that visits are planned by area;
@@ -33,7 +33,10 @@ const TABLE: Record<string, Details> = {
   },
   'new-construction': {
     title: 'New Construction / PDI Inspection',
-    price: ['$450.'],
+    price: [
+      '$499 for a new home of about 2,000 sq ft, thermal imaging included. Larger homes are quoted by size, and condos are priced separately.',
+      'All three Tarion inspections (PDI, 30-day and year-end) as a package: $1,199.',
+    ],
     expect: [
       'Please confirm the builder\'s PDI date and time with us as early as possible, since PDI slots are set by the builder.',
       'We check the home against Tarion standards and help you list deficiencies before you sign.',
@@ -42,7 +45,7 @@ const TABLE: Record<string, Details> = {
   },
   'forensic': {
     title: 'Forensic / Renovation Inspection',
-    price: ['$450.'],
+    price: ['$649.'],
     expect: [
       'Please tell us about the problem or the renovation work before the visit, and have any drawings, permits or contractor quotes ready.',
       'Your photo report is usually emailed the same day.',
@@ -51,8 +54,8 @@ const TABLE: Record<string, Details> = {
   'mold': {
     title: 'Mould Inspection',
     price: [
-      'Visual mould inspection: $350.',
-      'If air sampling is needed, it is $350 for the visit plus $150 per air sample. We always take at least one outdoor and one indoor sample (minimum $650). The inspector decides the number of indoor samples on site, based on the size, layout and problem.',
+      'Mould inspection: $450, including thermal imaging, moisture mapping and a written report.',
+      'If air sampling is added, it is $350 for the sampling service plus $150 per air sample. We always take at least one outdoor and one indoor sample. The inspector decides the number of indoor samples on site, based on the size, layout and problem.',
     ],
     expect: [
       'Please do not clean, paint over or disturb the affected areas before the visit.',
@@ -83,7 +86,7 @@ const TABLE: Record<string, Details> = {
   },
   'lead': {
     title: 'Lead Paint Testing',
-    price: ['$299 plus the laboratory fee.'],
+    price: ['$350 for the visit plus $150 per paint chip or dust-wipe sample analysed by the laboratory.'],
     expect: [
       'Please do not sand, scrape or disturb painted surfaces before the visit.',
       'Laboratory results usually take about one week. ' + LAB_PAYMENT,
@@ -91,7 +94,7 @@ const TABLE: Record<string, Details> = {
   },
   'water': {
     title: 'Well Water / Water Testing',
-    price: ['$299 plus the laboratory fee.'],
+    price: ['$299 for the visit plus $220 per water sample analysed by the laboratory.'],
     expect: [
       'Please do not use water treatment or chlorinate the well for at least 48 hours before sampling.',
       'Laboratory results usually take a few days to one week. ' + LAB_PAYMENT,
@@ -103,6 +106,14 @@ const TABLE: Record<string, Details> = {
     expect: [
       'Radon testing needs two visits: one to set up the test device and one to collect it.',
       'Keep windows and doors closed as much as possible while the test is running.',
+    ],
+  },
+  'dss': {
+    title: 'Designated Substance Survey',
+    price: ['$350 for the visit plus $110 per asbestos sample and $150 per lead paint chip analysed by the laboratory. Asbestos needs at least 3 samples per material (O. Reg. 278/05).'],
+    expect: [
+      'Please tell us which areas will be renovated or demolished, and make sure we can reach them.',
+      'Laboratory results usually take about one week. ' + LAB_PAYMENT,
     ],
   },
   'thermal': {
@@ -119,6 +130,7 @@ const TABLE: Record<string, Details> = {
 
 export function serviceKey(service: string): string | null {
   const s = (service || '').toLowerCase();
+  if (s.includes('designated substance') || /dss/.test(s)) return 'dss';
   if (s.includes('asbestos')) return 'asbestos';
   if (s.includes('air quality')) return 'air-quality';
   if (s.includes('mold') || s.includes('mould')) return 'mold';
@@ -138,25 +150,32 @@ export function serviceKey(service: string): string | null {
 const esc = (v: unknown) => String(v ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]!));
 const list = (items: string[]) => '<ul style="margin:6px 0 16px;padding-left:20px">' + items.map((i) => `<li style="margin:4px 0">${esc(i)}</li>`).join('') + '</ul>';
 
-function daysUntil(date: string | null | undefined): number | null {
-  if (!date) return null;
-  const s = /^\d{4}-\d{2}-\d{2}$/.test(date) ? date + 'T12:00:00' : date.replace(/(\d+)(st|nd|rd|th)/i, '$1');
-  const d = new Date(s);
-  return isNaN(d.getTime()) ? null : (d.getTime() - Date.now()) / 86400000;
+/**
+ * HTML block: booking notice, then price and what to expect.
+ * Owner rule (2026-12-17, replaces the 2026-11-25 "not confirmed yet" flow): the booking is
+ * confirmed for the requested date. We only call if we cannot make that date, to arrange the
+ * nearest available one. No call = confirmed.
+ */
+/** "2026-12-22" -> "Tuesday, December 22, 2026"; anything else is returned as given. */
+export function prettyDate(date: string | null | undefined): string {
+  const v = String(date ?? '').trim();
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(v)) return v;
+  const d = new Date(v + 'T12:00:00Z');
+  return isNaN(d.getTime()) ? v : d.toLocaleDateString('en-CA', { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
 }
 
-/** HTML block: not-yet-confirmed notice (owner scheduling rules 2026-11-25), then price and what to expect. */
 export function bookingDetailsHtml(service: string, preferredDate?: string | null): string {
   const key = serviceKey(service);
   const d = key ? TABLE[key] : null;
-  const days = daysUntil(preferredDate);
-  const soon = days !== null && days < 7;
-  const timing = soon
-    ? '<p style="margin:0;color:#78350f"><b>Your preferred date is within the next 7 days.</b> Please call us at <a href="tel:+16478019311">(647) 801-9311</a> so we can confirm availability.</p>'
-    : '<p style="margin:0;color:#78350f">We will contact you to confirm your date and time. If your preferred date is not available, we will offer the closest one.</p>';
-  const notice = `<div style="background:#fffbeb;border:1px solid #fcd34d;border-radius:8px;padding:14px 16px;margin:16px 0">
-<p style="margin:0 0 6px;font-weight:700;color:#92400e">Your appointment is not confirmed yet</p>
-${timing}
+  const hasDate = !!preferredDate && !/^(flexible|any|asap)?$/i.test(String(preferredDate).trim());
+  const body = hasDate
+    ? `<p style="margin:0 0 6px;font-weight:700;color:#166534">Your booking is confirmed for ${esc(prettyDate(preferredDate))}</p>
+<p style="margin:0;color:#14532d">We have your request and we will be there on the day you asked for. If we cannot make that date, we will call you to arrange the nearest available date. <b>If you do not hear from us, your appointment is confirmed.</b></p>`
+    : `<p style="margin:0 0 6px;font-weight:700;color:#166534">We have your booking request</p>
+<p style="margin:0;color:#14532d">You did not choose a date, so we will call you to set one.</p>`;
+  const notice = `<div style="background:#f0fdf4;border:1px solid #86efac;border-radius:8px;padding:14px 16px;margin:16px 0">
+${body}
+<p style="margin:8px 0 0;color:#14532d">Appointments start at 10:00 AM or later. To cancel or reschedule, please call us at <a href="tel:+16478019311">(647) 801-9311</a>.</p>
 </div>`;
   if (!d) return notice;
   return notice +

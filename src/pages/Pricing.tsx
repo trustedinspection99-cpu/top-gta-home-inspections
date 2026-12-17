@@ -135,8 +135,8 @@ const specialtyServices = [
   },
   {
     title: "Well Water Testing",
-    price: "$199",
-    duration: "Comprehensive panel",
+    price: "$299 + $220/sample",
+    duration: "Bacteria (E. coli + total coliform), accredited lab",
     description: "Ensure safe drinking water quality",
     href: "/services/well-water-testing",
   },
