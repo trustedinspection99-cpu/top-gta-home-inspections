@@ -93,7 +93,7 @@ export async function addBookingToCalendar(r: Req): Promise<void> {
       r.source ? `Booked via: ${r.source}` : '',
     ].filter((l) => l !== '');
     const event = {
-      summary: `${flexible ? '📞 CALL TO SET DATE' : '✅ BOOKED'} – ${r.name ?? 'Client'} – ${r.service ?? 'Inspection'}${r.city ? ' – ' + r.city : ''}`,
+      summary: `${String(r.notes ?? '').startsWith('⚠ UNIT') ? '⚠ UNIT # MISSING – ' : ''}${flexible ? '📞 CALL TO SET DATE' : '✅ BOOKED'} – ${r.name ?? 'Client'} – ${r.service ?? 'Inspection'}${r.city ? ' – ' + r.city : ''}`,
       location: [r.address, r.city].filter(Boolean).join(', '),
       description: lines.join('\n'),
       start: { dateTime: start, timeZone: TZ },

@@ -70,7 +70,13 @@ Deno.serve(async (req) => {
 
   try {
     const body = await req.json();
-    const { service, name, phone, email, city, address, preferred_date, preferred_time, property_type, notes } = body;
+    const { service, name, phone, email, city, address: rawAddress, preferred_date, preferred_time, property_type, notes: rawNotes } = body;
+    // Unit / suite # (added 2026-12-18 after a condo PDI arrived with no unit and the client never replied).
+    const unit = String(body.unit ?? '').trim().replace(/^(unit|suite|apt\.?|#)\s*/i, '');
+    const address = unit ? `Unit ${unit}, ${rawAddress || ''}`.replace(/, $/, '') : rawAddress;
+    const isCondo = /condo|apartment/i.test(`${service} ${property_type ?? ''}`);
+    const unitMissing = isCondo && !unit;
+    const notes = unitMissing ? `⚠ UNIT # MISSING: call the client for the unit number and meeting point. ${rawNotes ?? ''}`.trim() : rawNotes;
     const cameFrom = cameFromText(body.came_from);
 
     // Honeypot (2026-12-15): a hidden field people never see. Bots fill it; drop those silently.
@@ -161,6 +167,7 @@ Deno.serve(async (req) => {
 <li>Email: ${email || '—'}</li>
 <li>Service: ${service}</li>
 <li>Address: ${address || '—'}</li>
+${unitMissing ? '<li><strong style="color:#b91c1c">⚠ UNIT # MISSING: call the client for the unit number and meeting point</strong></li>' : ''}
 <li>City: ${city || '—'}</li>
 <li>Date: ${preferred_date || 'Flexible'}</li>
 <li>Time: ${preferred_time || 'Any time'}</li>

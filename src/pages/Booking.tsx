@@ -55,6 +55,7 @@ export default function Booking() {
     squareFootage: "",
     propertyAge: "",
     address: "",
+    unit: "",
     city: "",
     postalCode: "",
     firstName: "",
@@ -88,6 +89,7 @@ export default function Booking() {
           email: formData.email || "",
           city: formData.city || "",
           address: formData.address || "",
+          unit: formData.unit || "",
           property_type: formData.propertyType || "",
           preferred_date: date ? format(date, "PPP") : "Flexible",
           preferred_time: formData.timeSlot || "Any time",
@@ -120,7 +122,7 @@ export default function Booking() {
 
   const canProceed = () => {
     if (step === 1) return formData.inspectionType && date && formData.timeSlot;
-    if (step === 2) return formData.propertyType && formData.address && formData.city;
+    if (step === 2) return formData.propertyType && formData.address && formData.city && (!/condo/i.test(formData.propertyType) || formData.unit.trim());
     if (step === 3) return formData.firstName && formData.lastName && formData.email && formData.phone;
     return true;
   };
@@ -312,9 +314,15 @@ export default function Booking() {
                           <Input id="booking-sqft" name="squareFootage" placeholder="e.g., 2000" value={formData.squareFootage} onChange={(e) => handleInputChange("squareFootage", e.target.value)} />
                         </div>
                       </div>
-                      <div className="space-y-2">
-                        <Label htmlFor="booking-address">Property Address *</Label>
-                        <Input id="booking-address" name="address" autoComplete="street-address" placeholder="Street address" value={formData.address} onChange={(e) => handleInputChange("address", e.target.value)} />
+                      <div className="grid grid-cols-3 gap-4">
+                        <div className="space-y-2 col-span-2">
+                          <Label htmlFor="booking-address">Property Address *</Label>
+                          <Input id="booking-address" name="address" autoComplete="street-address" placeholder="Street address" value={formData.address} onChange={(e) => handleInputChange("address", e.target.value)} />
+                        </div>
+                        <div className="space-y-2">
+                          <Label htmlFor="booking-unit">Unit / Suite #{/condo/i.test(formData.propertyType) ? " *" : ""}</Label>
+                          <Input id="booking-unit" name="unit" autoComplete="address-line2" placeholder={/condo/i.test(formData.propertyType) ? "Required for condos" : "If any"} value={formData.unit} onChange={(e) => handleInputChange("unit", e.target.value)} />
+                        </div>
                       </div>
                       <div className="grid md:grid-cols-2 gap-6">
                         <div className="space-y-2">
@@ -398,7 +406,7 @@ export default function Booking() {
                   </div>
                   <div className="flex justify-between">
                     <span className="text-muted-foreground">Address</span>
-                    <span className="font-medium text-right">{formData.address}, {formData.city}</span>
+                    <span className="font-medium text-right">{formData.unit ? `Unit ${formData.unit}, ` : ""}{formData.address}, {formData.city}</span>
                   </div>
                   <div className="border-t pt-3 flex justify-between">
                     <span className="text-muted-foreground">Confirmation sent to</span>
@@ -422,7 +430,7 @@ export default function Booking() {
 
                 <div className="flex justify-center gap-4">
                   <Button asChild><a href="tel:+16478019311"><Phone className="mr-2 h-4 w-4" />Call Us Now</a></Button>
-                  <Button variant="outline" onClick={() => { setStep(1); setFormData({ inspectionType: "", timeSlot: "", propertyType: "", squareFootage: "", propertyAge: "", address: "", city: "", postalCode: "", firstName: "", lastName: "", email: "", phone: "", notes: "" }); setDate(undefined); }}>Book Another</Button>
+                  <Button variant="outline" onClick={() => { setStep(1); setFormData({ inspectionType: "", timeSlot: "", propertyType: "", squareFootage: "", unit: "", propertyAge: "", address: "", city: "", postalCode: "", firstName: "", lastName: "", email: "", phone: "", notes: "" }); setDate(undefined); }}>Book Another</Button>
                 </div>
               </CardContent>
             </Card>

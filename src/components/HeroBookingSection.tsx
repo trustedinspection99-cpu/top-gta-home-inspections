@@ -59,6 +59,7 @@ export function HeroBookingSection({
     phone: "",
     email: "",
     address: "",
+    unit: "",
     city: city || "",
     preferred_date: "",
   });
@@ -85,6 +86,7 @@ export function HeroBookingSection({
           phone: form.phone,
           email: form.email || "",
           address: form.address || "",
+          unit: form.unit || "",
           city: form.city || "",
           preferred_date: form.preferred_date || "Flexible",
           came_from: getCameFrom("homepage form"),
@@ -271,6 +273,23 @@ export function HeroBookingSection({
                     className="w-full border border-gray-200 rounded-lg px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500"
                   />
                 </div>
+
+                {/* Unit / Suite (condos: needed to get into the building) */}
+                {/condo|pdi|new construction/i.test(form.service) && (
+                  <div>
+                    <label className="block text-xs font-semibold text-gray-600 mb-1">Unit / Suite #{/condo/i.test(form.service) ? " *" : " (condos)"}</label>
+                    <input
+                      type="text"
+                      name="unit"
+                      value={form.unit}
+                      onChange={handleChange}
+                      required={/condo/i.test(form.service)}
+                      autoComplete="address-line2"
+                      placeholder="e.g. 1205"
+                      className="w-full border border-gray-200 rounded-lg px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500"
+                    />
+                  </div>
+                )}
 
                 {/* Address + City */}
                 <div className="grid grid-cols-2 gap-3">

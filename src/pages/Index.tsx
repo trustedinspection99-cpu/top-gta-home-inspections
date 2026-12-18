@@ -141,7 +141,7 @@ const localBusinessSchema = {
 };
 
 const Index = () => {
-  const [formData, setFormData] = useState({ name: '', email: '', phone: '', city: '', service: '', preferred_date: '', time_slot: '' });
+  const [formData, setFormData] = useState({ name: '', email: '', phone: '', city: '', unit: '', service: '', preferred_date: '', time_slot: '' });
   const [formStatus, setFormStatus] = useState<'idle' | 'sending' | 'sent' | 'error'>('idle');
 
   const handleQuoteSubmit = async (e: React.FormEvent) => {
@@ -157,6 +157,7 @@ const Index = () => {
           phone: formData.phone,
           service: formData.service || 'Not specified',
           city: formData.city,
+          unit: formData.unit,
           preferred_date: formData.preferred_date || 'Flexible',
           preferred_time: formData.time_slot,
         }),
@@ -336,16 +337,30 @@ const Index = () => {
                       <option>Other / Not Sure</option>
                     </select>
                   </div>
-                  <div>
-                    <label className="block text-xs font-semibold text-gray-600 mb-1">Property Address *</label>
-                    <input
-                      type="text"
-                      required
-                      placeholder="123 Main St, Toronto, ON"
-                      value={formData.city}
-                      onChange={e => setFormData(p => ({ ...p, city: e.target.value }))}
-                      className="w-full border border-gray-200 rounded-lg px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500"
-                    />
+                  <div className="grid grid-cols-3 gap-3">
+                    <div className="col-span-2">
+                      <label className="block text-xs font-semibold text-gray-600 mb-1">Property Address *</label>
+                      <input
+                        type="text"
+                        required
+                        placeholder="123 Main St, Toronto, ON"
+                        value={formData.city}
+                        onChange={e => setFormData(p => ({ ...p, city: e.target.value }))}
+                        className="w-full border border-gray-200 rounded-lg px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500"
+                      />
+                    </div>
+                    <div>
+                      <label className="block text-xs font-semibold text-gray-600 mb-1">Unit #{/condo/i.test(formData.service) ? ' *' : ''}</label>
+                      <input
+                        type="text"
+                        required={/condo/i.test(formData.service)}
+                        autoComplete="address-line2"
+                        placeholder={/condo/i.test(formData.service) ? 'Required' : 'If any'}
+                        value={formData.unit}
+                        onChange={e => setFormData(p => ({ ...p, unit: e.target.value }))}
+                        className="w-full border border-gray-200 rounded-lg px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500"
+                      />
+                    </div>
                   </div>
                   <div className="grid grid-cols-2 gap-3">
                     <div>
