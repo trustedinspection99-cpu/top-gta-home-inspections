@@ -147,6 +147,36 @@ export function serviceKey(service: string): string | null {
   return null;
 }
 
+/** What to bring on site, per service (owner 2026-12-17: calendar events must show the full scope). */
+const BRING: Record<string, string> = {
+  'pre-purchase': 'thermal camera, moisture meter, ladder, outlet tester, gas detector, flashlight',
+  'pre-listing': 'thermal camera, moisture meter, ladder, outlet tester, gas detector, flashlight',
+  'condo': 'thermal camera, moisture meter, outlet tester, flashlight',
+  'new-construction': 'thermal camera, moisture meter, outlet/GFCI tester, laser measure, flashlight, sticky dots',
+  'forensic': 'thermal camera, moisture meter, ladder, flashlight, camera',
+  'mold': 'thermal camera, moisture meter, Air-O-Cell pump + cassettes (if air sampling), chain of custody',
+  'air-quality': 'Air-O-Cell pump + calibrator, cassettes (+1 spare), chain of custody, camera',
+  'asbestos': 'asbestos sampling kit (bags, labels, spray bottle, wipes), respirator/PPE, chain of custody, camera',
+  'dss': 'asbestos sampling kit, lead paint chip kit, respirator/PPE, chain of custody, ladder, camera',
+  'lead': 'lead paint chip / dust-wipe kit, PPE, chain of custody, camera',
+  'water': 'sterile water bottles (Caduceon), cooler + ice packs, chain of custody',
+  'thermal': 'thermal camera, moisture meter',
+  'commercial': 'thermal camera, moisture meter, ladder, outlet tester, flashlight',
+};
+
+/** Plain-text scope block for the owner's calendar event: price, on-site notes and what to bring. */
+export function bookingScopeText(service: string): string {
+  const key = serviceKey(service);
+  const d = key ? TABLE[key] : null;
+  if (!d || !key) return 'SCOPE: service not recognised. Check the booking and call the client.';
+  return [
+    `SCOPE: ${d.title}`,
+    'PRICE (plus HST):', ...d.price.map((x) => '• ' + x),
+    'CLIENT WAS TOLD:', ...d.expect.map((x) => '• ' + x),
+    `BRING: ${BRING[key] ?? 'standard kit'}`,
+  ].join('\n');
+}
+
 const esc = (v: unknown) => String(v ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]!));
 const list = (items: string[]) => '<ul style="margin:6px 0 16px;padding-left:20px">' + items.map((i) => `<li style="margin:4px 0">${esc(i)}</li>`).join('') + '</ul>';
 
