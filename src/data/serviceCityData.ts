@@ -111,7 +111,7 @@ export const serviceDefinitions: ServiceDef[] = [
     duration: "1.5–2.5 Hours",
     metaTitleTemplate: "Condo Inspection {city} | Infrared Same-Day Service",
     metaDescTemplate:
-      "Certified condo inspection in {city}. Fan coil units, balcony, parking & status certificate review. Same-day digital report. Call (647) 801-9311.",
+      "Certified condo inspection in {city}. Fan coil units, balcony, windows, plumbing & electrical. Same-day digital report. Call (647) 801-9311.",
     heroTitle: "Condo Inspection in {city}",
     whatWeCheck: [
       "Fan coil HVAC unit & condensate drain",
@@ -123,7 +123,7 @@ export const serviceDefinitions: ServiceDef[] = [
       "Kitchen & bathroom conditions",
       "Parking space & locker condition",
       "Building common area observations",
-      "Status certificate review guidance",
+      "Building items to raise with your lawyer",
     ],
     whyItMatters:
       "Buying a condo in {city} comes with a unique set of risks that a standard house inspection does not address. The in-suite systems — particularly the fan coil HVAC unit, its condensate drain, and the balcony membrane — are your financial responsibility after closing, yet they are frequently overlooked by buyers in fast-moving {city} condo markets. Fan coil failures in high-rise buildings can cost $4,000–$8,000 to replace and are one of the most common insurance claims in {city} condo units. Balcony membrane failures cause water intrusion into the suite below, creating disputes and repair costs that can reach tens of thousands of dollars. Beyond the physical inspection, understanding what the status certificate reveals about reserve fund adequacy and pending special assessments is critical — a building with an underfunded reserve in {city} can result in a sudden five-figure special assessment landing on the new owner. ASADS condo inspectors are trained specifically on {city}'s high-rise and mid-rise building systems, providing you with a complete picture of both the physical unit and the financial health signals from the building's documentation.",
@@ -131,11 +131,11 @@ export const serviceDefinitions: ServiceDef[] = [
       { title: "Book with Unit Details", body: "Provide floor, building age, and any known concerns when booking." },
       { title: "In-Suite Inspection", body: "Inspector covers every accessible area of the unit plus visible building elements." },
       { title: "Fan Coil Assessment", body: "The fan coil unit, drain pan, and condensate lines are checked — a common source of costly repairs." },
-      { title: "Same-Day Report", body: "Photo-rich PDF delivered same day, including status certificate review notes." },
+      { title: "Same-Day Report", body: "Photo-rich PDF report, usually delivered the same day." },
     ],
     faqs: [
       { q: "Is a condo inspection worth it in {city}?", a: "Absolutely. The fan coil HVAC unit alone costs $4,000–$8,000 to replace, and it is your responsibility after closing — not the condo corporation's. Balcony membrane failures can exceed $20,000 and generate disputes with the unit below. Window seal failures in high-rise buildings are common and costly to remediate. In {city}'s fast-moving condo market, buyers often skip inspections, leaving these risks undetected. An ASADS condo inspection for $399 identifies these issues before your purchase is final, giving you negotiating leverage or the knowledge to walk away." },
-      { q: "Do you review the status certificate?", a: "We provide detailed guidance on interpreting the status certificate — a document that many {city} condo buyers receive but do not fully understand. Key items to examine include the reserve fund balance versus the reserve fund study forecast, any pending or recently passed special assessments, the corporation's monthly financial statements, and active litigation involving the building. An underfunded reserve in a {city} building is a strong predictor of a near-term special assessment, which can land on a new owner as a surprise five-figure bill. We flag these warning signs clearly in our report so you can make an informed decision." },
+      { q: "Do you review the status certificate?", a: "No. The status certificate is a legal and financial document, and reviewing it is the job of your real estate lawyer, not part of our inspection. What we do is inspect the unit and note any building items we can see, such as balcony, window or parking concerns, so you can raise them with your lawyer and the condo corporation. Items your lawyer will usually check include the reserve fund balance against the reserve fund study, any special assessments, and any pending litigation involving the {city} building." },
       { q: "How is a condo inspection different from a house inspection?", a: "A condo inspection in {city} focuses on systems and surfaces within the unit boundary plus observable building elements — not the common elements managed by the corporation. The HVAC assessment centres on the in-suite fan coil unit, its condensate drain, and ventilation rather than a central furnace and roof. We inspect the balcony membrane, in-suite electrical panel, plumbing fixtures, windows, and all interior surfaces. Building-wide systems like roofing, elevators, and parking structure are outside our direct scope but are addressed indirectly through the status certificate review and visible common-area observations." },
       { q: "How long does a condo inspection take?", a: "Most condo inspections in {city} take 1.5–2.5 hours. A typical one-bedroom or one-bedroom-plus-den unit runs 1.5 hours. A two- or three-bedroom unit in an older {city} mid-rise where more building-related deficiencies are expected runs closer to 2–2.5 hours. The debrief and report walkthrough are included in that time. We deliver the photo-documented PDF report the same day so you have everything you need for your real estate lawyer and financing approval." },
     ],

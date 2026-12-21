@@ -1061,7 +1061,7 @@ export const locationData: LocationData[] = [
       },
       {
         title: "Yonge Street Corridor Condo Inspections",
-        content: "Thornhill's Yonge Street corridor has seen significant high-rise condominium development over the past two decades, creating a growing inventory of resale condo units requiring pre-purchase inspection. Fan coil HVAC units — common in these towers — require assessment of actuator condition, condensate drain performance, and secondary drain pan integrity. Balcony membrane waterproofing, underground parking garage slab conditions, and common element mechanical room access are all components of our comprehensive Thornhill condo inspection service, supported by reserve fund contribution analysis from the status certificate."
+        content: "Thornhill's Yonge Street corridor has seen significant high-rise condominium development over the past two decades, creating a growing inventory of resale condo units requiring pre-purchase inspection. Fan coil HVAC units — common in these towers — require assessment of actuator condition, condensate drain performance, and secondary drain pan integrity. Balcony membrane waterproofing, underground parking garage slab conditions, and common element mechanical room access are all components of our comprehensive Thornhill condo inspection service. Your lawyer reviews the status certificate and reserve fund separately."
       },
       {
         title: "Pre-Listing Thornhill Seller Inspections",

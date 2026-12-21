@@ -79,7 +79,7 @@ const mainInspections = [
       "Appliance functionality check",
       "Balcony/terrace assessment",
       "Common area observations",
-      "Status certificate review tips",
+      "Building items to raise with your lawyer",
       "Same-day report",
     ],
     href: "/services/condo",
