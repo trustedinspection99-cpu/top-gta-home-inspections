@@ -2888,8 +2888,8 @@ export const blogPostsData: BlogPost[] = [
     slug: "home-inspection-cost-kitchener",
     title: "Home Inspection Cost Kitchener 2026 — Pricing Guide",
     metaTitle: "Home Inspection Cost Kitchener 2026 | ASADS",
-    metaDescription: "Home inspection in Kitchener from $299 to $499+. Radon testing recommended in Waterloo Region. Certified inspectors, thermal imaging, same-day report.",
-    excerpt: "Kitchener home inspection costs from $299 to $499+. Learn about radon risk in Waterloo Region, new subdivision issues, and what inspectors look for in Kitchener homes.",
+    metaDescription: "Home inspection in Kitchener from $399 to $550+. Radon testing recommended in Waterloo Region. Certified inspectors, thermal imaging, same-day report.",
+    excerpt: "Kitchener home inspection costs from $399 to $550+. Learn about radon risk in Waterloo Region, new subdivision issues, and what inspectors look for in Kitchener homes.",
     category: "Pricing",
     author: "ASADS Team",
     date: "2026-03-27",
@@ -3130,7 +3130,7 @@ export const blogPostsData: BlogPost[] = [
       </ul>
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">How Much Does a Home Inspection Cost in Waterloo?</h2>
-      <p class="mb-4">Home inspection costs in Waterloo range from $299 for a small condo unit to $550+ for a large detached home. ASADS pricing:</p>
+      <p class="mb-4">Home inspection costs in Waterloo range from $399 for a condo unit to $550+ for a large detached home. ASADS pricing:</p>
       <ul class="list-disc pl-6 mb-4 space-y-2">
         <li>Condo inspection: From $399</li>
         <li>Townhouse or semi-detached: From $450</li>
@@ -3258,7 +3258,7 @@ export const blogPostsData: BlogPost[] = [
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Book Your Toronto Condo Inspection Today</h2>
       <p class="mb-4">ASADS Home Inspection serves all Toronto condo buildings — from King West and Liberty Village to CityPlace, the Distillery District, Midtown, North York, Scarborough, and Etobicoke. Our certified inspectors understand Toronto's condo market and the specific systems and risks in each building era.</p>
-      <p class="mb-4">Same-day availability · From $299 · Digital report same day · Available 7 days a week</p>
+      <p class="mb-4">Same-day availability · From $399 · Digital report same day · Available 7 days a week</p>
       <p class="mb-4">Call <a href="tel:+16478019311" class="text-primary hover:underline">(647) 801-9311</a> or <a href="/booking" class="text-primary hover:underline">book your Toronto condo inspection online</a>.</p>
       <p class="mb-4">See also: <a href="/locations/home-inspection-toronto" class="text-primary hover:underline">Toronto Home Inspection Services</a> | <a href="/services/condo/toronto" class="text-primary hover:underline">Condo Inspection Toronto</a> | <a href="/services/pre-purchase/toronto" class="text-primary hover:underline">Pre-Purchase Inspection Toronto</a> | <a href="/pricing" class="text-primary hover:underline">Full Inspection Pricing</a></p>
     `,
@@ -3323,8 +3323,8 @@ export const blogPostsData: BlogPost[] = [
       <table class="w-full border-collapse border border-gray-300 mb-6">
         <thead><tr class="bg-gray-100"><th class="border border-gray-300 p-3 text-left">Service</th><th class="border border-gray-300 p-3 text-left">Price</th></tr></thead>
         <tbody>
-          <tr><td class="border border-gray-300 p-3">Visual inspection + moisture mapping</td><td class="border border-gray-300 p-3">From $299</td></tr>
-          <tr><td class="border border-gray-300 p-3">Air sampling (2 indoor + 1 outdoor control)</td><td class="border border-gray-300 p-3">From $299 (lab fees included)</td></tr>
+          <tr><td class="border border-gray-300 p-3">Visual inspection + moisture mapping</td><td class="border border-gray-300 p-3">From $450</td></tr>
+          <tr><td class="border border-gray-300 p-3">Air sampling (2 indoor + 1 outdoor control)</td><td class="border border-gray-300 p-3">$800 ($350 visit + $150 per sample, lab fees included)</td></tr>
           <tr><td class="border border-gray-300 p-3">Surface swab sampling (per sample)</td><td class="border border-gray-300 p-3">From $99</td></tr>
           <tr><td class="border border-gray-300 p-3">Thermal imaging add-on</td><td class="border border-gray-300 p-3">From $199</td></tr>
           <tr><td class="border border-gray-300 p-3">Full mold inspection (visual + air + thermal)</td><td class="border border-gray-300 p-3">From $699</td></tr>
@@ -3875,7 +3875,7 @@ export const blogPostsData: BlogPost[] = [
       <p class="mb-4">If you are buying a pre-1990 Ontario home, an asbestos inspection adds peace of mind and negotiating leverage. Knowing the location and condition of any ACMs before you purchase allows you to negotiate appropriately, budget for future renovation costs, and plan renovations safely.</p>
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Book Asbestos Testing in Ontario</h2>
-      <p class="mb-4">ASADS provides asbestos testing across Ontario; samples are analyzed by EMSL Canada, an NVLAP-accredited laboratory. Our inspection includes visual assessment of suspect materials, collection of bulk samples, submission to an accredited laboratory, and a written report with results and recommendations. Starting from $299 with same-day report delivery.</p>
+      <p class="mb-4">ASADS provides asbestos testing across Ontario; samples are analyzed by EMSL Canada, an NVLAP-accredited laboratory. Our inspection includes visual assessment of suspect materials, collection of bulk samples, submission to an accredited laboratory, and a written report with results and recommendations. Starting from $350 plus $110 per sample analyzed by the lab.</p>
       <p class="mb-4"><a href="/services/asbestos-testing" class="text-primary hover:underline">Asbestos Testing Ontario</a> | <a href="/services/asbestos-testing/toronto" class="text-primary hover:underline">Toronto</a> | <a href="/services/asbestos-testing/hamilton" class="text-primary hover:underline">Hamilton</a> | <a href="/services/asbestos-testing/mississauga" class="text-primary hover:underline">Mississauga</a></p>
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Frequently Asked Questions: Asbestos in Canadian Homes</h2>
@@ -3893,7 +3893,7 @@ export const blogPostsData: BlogPost[] = [
       <p class="mb-4">Yes, if the asbestos-containing materials are intact and not being disturbed. Non-friable asbestos does not release fibres in normal living conditions. The risk increases significantly when materials are disturbed during renovation or demolition. Friable (crumbling) asbestos should be addressed promptly by a licensed abatement contractor.</p>
 
       <h3 class="font-heading text-xl font-semibold mt-6 mb-3">Do I need asbestos testing when buying a house in Ontario?</h3>
-      <p class="mb-4">Testing is not legally required for a home purchase in Ontario, but it is strongly recommended for pre-1990 homes, especially if you plan to renovate. Knowing whether asbestos is present allows you to negotiate appropriately and plan renovation work safely. ASADS asbestos testing starts from $299 with same-day report delivery.</p>
+      <p class="mb-4">Testing is not legally required for a home purchase in Ontario, but it is strongly recommended for pre-1990 homes, especially if you plan to renovate. Knowing whether asbestos is present allows you to negotiate appropriately and plan renovation work safely. ASADS asbestos testing is $350 for the visit plus $110 per sample analyzed by the lab.</p>
 
       <h3 class="font-heading text-xl font-semibold mt-6 mb-3">What does asbestos abatement cost in Ontario?</h3>
       <p class="mb-4">Asbestos abatement costs in Ontario vary widely. Small areas (pipe insulation in one section) may cost $1,500–$3,000. Attic vermiculite removal commonly runs $3,000–$8,000 or more. Full textured ceiling removal in a 2,000 sq ft home can run $4,000–$10,000. Get testing first — non-friable ACMs may be safely encapsulated rather than removed.</p>
@@ -3941,7 +3941,7 @@ export const blogPostsData: BlogPost[] = [
       <p class="mb-4">Proper mold remediation requires containment — polyethylene barriers isolating the work area — and HEPA air scrubbers running continuously. This prevents cross-contamination to other areas of the home. Containment setup typically adds $500–$1,500 to any project.</p>
 
       <h3 class="font-heading text-xl font-semibold mt-6 mb-3">4. Clearance Air Testing After Remediation</h3>
-      <p class="mb-4">For larger remediation projects, clearance testing (post-remediation air sampling) is required to confirm that spore counts have returned to acceptable levels. This is typically conducted by an independent inspector — not the remediation company — at a cost of $299–$499. Without clearance testing, you cannot confirm the remediation was successful.</p>
+      <p class="mb-4">For larger remediation projects, clearance testing (post-remediation air sampling) is required to confirm that spore counts have returned to acceptable levels. This is typically conducted by an independent inspector — not the remediation company — at ASADS, $350 for the visit plus $150 per air sample. Without clearance testing, you cannot confirm the remediation was successful.</p>
 
       <h3 class="font-heading text-xl font-semibold mt-6 mb-3">5. Moisture Source Resolution</h3>
       <p class="mb-4">Remediation without fixing the moisture source is temporary. If the leak, condensation problem, or drainage issue that caused the mold is not resolved, mold returns within weeks. Source resolution costs — plumbing repair, exterior waterproofing, attic ventilation improvement — must be factored into total project cost and are often separate from remediation.</p>
@@ -3954,11 +3954,11 @@ export const blogPostsData: BlogPost[] = [
       <p class="mb-4">Mold remediation is covered by Ontario home insurance only when the mold resulted from a sudden, accidental event covered by your policy — such as a burst pipe or appliance failure. Mold from long-term moisture infiltration, poor ventilation, or maintenance neglect is almost always excluded from coverage.</p>
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Cost of Not Testing: The Hidden Risk</h2>
-      <p class="mb-4">Many Ontario homeowners discover extensive mold during renovation — only after contractors have opened walls. What started as a kitchen update becomes a $12,000 remediation project when contaminated insulation and subfloor are exposed. A <strong>$299 mold inspection before renovation</strong> identifies affected areas so you can plan and budget accurately, not discover problems mid-project.</p>
+      <p class="mb-4">Many Ontario homeowners discover extensive mold during renovation — only after contractors have opened walls. What started as a kitchen update becomes a $12,000 remediation project when contaminated insulation and subfloor are exposed. A <strong>$450 mold inspection before renovation</strong> identifies affected areas so you can plan and budget accurately, not discover problems mid-project.</p>
       <p class="mb-4">For home buyers: a mold inspection finding that reveals $4,000–$8,000 in remediation need gives you negotiating leverage far exceeding the inspection cost.</p>
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Book an Independent Mold Inspection in Ontario</h2>
-      <p class="mb-4">Before spending thousands on remediation, get an independent assessment. ASADS provides AIHA-accredited air sampling across all 109 Ontario service areas — same-day report, no conflict of interest. Starting from $299.</p>
+      <p class="mb-4">Before spending thousands on remediation, get an independent assessment. ASADS provides AIHA-accredited air sampling across all 109 Ontario service areas — no conflict of interest. Mould inspection from $450; air sampling is $350 plus $150 per sample.</p>
       <p class="mb-4"><a href="/services/mold-inspection" class="text-primary hover:underline">Mold Inspection Ontario</a> | <a href="/services/mold-inspection/toronto" class="text-primary hover:underline">Toronto</a> | <a href="/services/mold-inspection/hamilton" class="text-primary hover:underline">Hamilton</a> | <a href="/services/mold-inspection/mississauga" class="text-primary hover:underline">Mississauga</a> | <a href="/booking" class="text-primary hover:underline">Book Online</a></p>
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Frequently Asked Questions: Mold Removal Cost Ontario</h2>
@@ -3976,7 +3976,7 @@ export const blogPostsData: BlogPost[] = [
       <p class="mb-4">Small-to-moderate remediation jobs (bathroom, under-sink, small basement section) typically take 1–3 days. Attic mold remediation commonly takes 2–4 days. Extensive multi-area projects can take 1–2 weeks. Post-remediation clearance testing should follow 24–48 hours after completion to allow air to settle.</p>
 
       <h3 class="font-heading text-xl font-semibold mt-6 mb-3">What's the difference between mold testing and mold inspection?</h3>
-      <p class="mb-4">A mold inspection is a visual assessment by a certified inspector looking for signs of mold growth, moisture, and conducive conditions. Mold testing involves collecting air samples or bulk samples and submitting them to an accredited lab for spore identification and concentration measurement. ASADS combines both — visual inspection plus AIHA-accredited air sampling — in a single service starting from $299.</p>
+      <p class="mb-4">A mold inspection is a visual assessment by a certified inspector looking for signs of mold growth, moisture, and conducive conditions. Mold testing involves collecting air samples or bulk samples and submitting them to an accredited lab for spore identification and concentration measurement. ASADS combines both — visual inspection plus AIHA-accredited air sampling — with the mould inspection from $450 and air sampling available for $350 plus $150 per sample.</p>
 
       <h3 class="font-heading text-xl font-semibold mt-6 mb-3">How do I find a reputable mold remediation company in Ontario?</h3>
       <p class="mb-4">Look for companies with IICRC (Institute of Inspection, Cleaning and Restoration Certification) S520 certification and appropriate liability insurance. Get at least 3 quotes from different contractors. Use an independent testing company (not the same company doing remediation) to verify results before and after remediation is complete.</p>

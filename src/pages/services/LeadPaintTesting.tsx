@@ -2,8 +2,8 @@ import { Pipette, ShieldAlert, FileSearch, HardHat, AlertTriangle, Thermometer }
 import { ServicePageTemplate } from "@/components/services/ServicePageTemplate";
 
 export default function LeadPaintTesting() {
-  const pageTitle = "Lead Paint Testing Ontario | Lab-Tested | From $299 | ASADS";
-  const metaDescription = "Lead paint testing across Ontario for older homes. Paint samples analyzed by an accredited lab, with a written report. From $299 + HST. Call (647) 801-9311.";
+  const pageTitle = "Lead Paint Testing Ontario | Lab-Tested | From $350 | ASADS";
+  const metaDescription = "Lead paint testing across Ontario for older homes. Paint samples analyzed by an accredited lab, with a written report. From $350 + HST. Call (647) 801-9311.";
 
   return (
     <ServicePageTemplate
@@ -13,7 +13,7 @@ export default function LeadPaintTesting() {
       heroTitle="Lead Paint Testing — Ontario"
       heroSubtitle="Lead paint testing for older homes across Ontario. On-site screening and paint samples analyzed by an accredited laboratory, with a written report you can use for renovation planning."
       icon={Pipette}
-      price="From $299 + lab"
+      price="From $350 + lab"
       duration="1-3 Hours"
       description={
         <div className="space-y-6">
@@ -183,7 +183,7 @@ export default function LeadPaintTesting() {
         },
         {
           question: "How much does lead paint testing cost in Ontario?",
-          answer: "Lead paint testing is $299 + HST for the visit, plus $110 + HST per paint sample analyzed by the lab. For example, 3 samples would be $299 + $330 = $629 + HST. Call (647) 801-9311 for a quote."
+          answer: "Lead paint testing is $350 + HST for the visit, plus $150 + HST per paint chip or dust-wipe sample analyzed by the lab. For example, 3 samples would be $350 + $450 = $800 + HST. Call (647) 801-9311 for a quote."
         },
         {
           question: "How does ASADS test for lead paint?",

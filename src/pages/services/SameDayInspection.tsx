@@ -167,7 +167,7 @@ export default function SameDayInspection() {
       "@type": "Offer",
       "availability": "https://schema.org/InStock",
       "priceCurrency": "CAD",
-      "priceRange": "$299-$599"
+      "priceRange": "$399-$649"
     },
     "areaServed": {
       "@type": "State",

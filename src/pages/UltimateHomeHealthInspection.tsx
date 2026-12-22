@@ -255,7 +255,7 @@ export default function UltimateHomeHealthInspection() {
           <div className="mt-6 text-sm text-slate-600">
             <p className="font-semibold mb-2">Not included in the package (available separately):</p>
             <ul className="space-y-1">
-              <li className="flex items-start gap-2"><X className="w-4 h-4 text-slate-400 mt-0.5" /> Lead paint testing: $299 + HST plus lab fees</li>
+              <li className="flex items-start gap-2"><X className="w-4 h-4 text-slate-400 mt-0.5" /> Lead paint testing: $350 + HST plus $150 per sample</li>
             </ul>
           </div>
         </div>

@@ -424,7 +424,7 @@ export function LocationPageTemplate({
                       <tr className="bg-white hover:bg-slate-50 transition-colors">
                         <td className="p-3 font-medium">Condo / Apartment</td>
                         <td className="p-3 text-muted-foreground">Any size</td>
-                        <td className="p-3 text-right font-bold text-primary">From $299</td>
+                        <td className="p-3 text-right font-bold text-primary">From $399</td>
                       </tr>
                       <tr className="bg-white hover:bg-slate-50 transition-colors">
                         <td className="p-3 font-medium">Townhouse</td>
@@ -453,8 +453,8 @@ export function LocationPageTemplate({
                       </tr>
                       <tr className="bg-blue-50 border-t-2 border-primary">
                         <td className="p-3 font-medium text-primary">Mold Inspection</td>
-                        <td className="p-3 text-muted-foreground">Air sampling + lab</td>
-                        <td className="p-3 text-right font-bold text-primary">From $299</td>
+                        <td className="p-3 text-muted-foreground">Visual inspection + moisture mapping</td>
+                        <td className="p-3 text-right font-bold text-primary">From $450</td>
                       </tr>
                     </tbody>
                   </table>

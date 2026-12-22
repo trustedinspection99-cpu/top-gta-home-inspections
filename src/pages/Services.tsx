@@ -69,7 +69,7 @@ const mainServices = [
     description: "Specialized in-suite inspection — Kitec plumbing, fan coil units, balcony membranes, and everything the status certificate doesn't tell you.",
     href: "/services/condo",
     features: ["Kitec plumbing audit", "Fan coil & HVAC check", "Balcony & window seals", "HOA vs. owner liability map"],
-    price: "From $299",
+    price: "From $399",
     popular: false,
   },
   {
@@ -84,10 +84,10 @@ const mainServices = [
 ];
 
 const specialtyServices = [
-  { icon: Droplets,      title: "Mold Inspection",       description: "Air sampling + visual inspection. AIHA-accredited lab results. We don't do remediation — fully independent.", href: "/services/mold-inspection",      price: "From $299", duration: "2–3 hrs" },
+  { icon: Droplets,      title: "Mold Inspection",       description: "Air sampling + visual inspection. AIHA-accredited lab results. We don't do remediation — fully independent.", href: "/services/mold-inspection",      price: "From $450", duration: "2–3 hrs" },
   { icon: ThermometerSun,title: "Thermal Imaging",       description: "FLIR infrared finds hidden moisture, insulation gaps, and electrical hotspots without opening a single wall. Included in all inspections.",  href: "/services/thermal-imaging",     price: "Included", duration: "Standalone quoted" },
-  { icon: Wind,          title: "Air Quality Testing",   description: "VOCs, CO2, particulates & allergens. AIHA-accredited lab. Residential & commercial. Written report.",             href: "/services/air-quality",         price: "From $299", duration: "2–4 hrs" },
-  { icon: ShieldAlert,   title: "Asbestos Testing",      description: "Bulk sampling, O.Reg 278/05 compliant, accredited lab results. Pre-1990 homes & renovation projects.",           href: "/services/asbestos-testing",    price: "From $299", duration: "Lab 3–5 days" },
+  { icon: Wind,          title: "Air Quality Testing",   description: "VOCs, CO2, particulates & allergens. AIHA-accredited lab. Residential & commercial. Written report.",             href: "/services/air-quality",         price: "From $650", duration: "2–4 hrs" },
+  { icon: ShieldAlert,   title: "Asbestos Testing",      description: "Bulk sampling, O.Reg 278/05 compliant, accredited lab results. Pre-1990 homes & renovation projects.",           href: "/services/asbestos-testing",    price: "From $350 + lab", duration: "Lab 3–5 days" },
   { icon: FlaskConical,  title: "Lead Paint Testing",    description: "Paint samples analyzed by an accredited lab. Essential for pre-1980 homes, renovations, and child safety.",                    href: "/services/lead-paint-testing",  price: "From $199", duration: "Lab 5–7 days" },
   { icon: Waves,         title: "Well Water Testing",    description: "MOH-certified test for E.coli, bacteria, nitrates & arsenic. Private wells, cottages & rural Ontario.",          href: "/services/well-water-testing",  price: "From $199", duration: "Lab 5–7 days" },
   { icon: Package,       title: "PDI Inspection",         description: "Independent pre-delivery inspection before Tarion closing. We catch builder deficiencies before you take possession.",                href: "/services/pdi-inspection",      price: "From $349", duration: "2–3 hrs" },

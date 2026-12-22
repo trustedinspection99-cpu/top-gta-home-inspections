@@ -281,7 +281,7 @@ export const serviceDefinitions: ServiceDef[] = [
     slug: "mold-inspection",
     name: "Mold Inspection & Testing",
     shortName: "Mold Inspection",
-    price: "From $299",
+    price: "From $450",
     duration: "2–3 Hours + Lab Analysis",
     metaTitleTemplate: "Mold Inspection {city} | AIHA Lab Testing | ASADS",
     metaDescTemplate:
@@ -324,7 +324,7 @@ export const serviceDefinitions: ServiceDef[] = [
     slug: "asbestos-testing",
     name: "Asbestos Testing",
     shortName: "Asbestos Testing",
-    price: "From $299",
+    price: "From $350 + lab",
     duration: "1–2 Hours + Lab Analysis",
     metaTitleTemplate: "Asbestos Testing {city} | O.Reg 278/05 | ASADS",
     metaDescTemplate:
@@ -411,7 +411,7 @@ export const serviceDefinitions: ServiceDef[] = [
     slug: "lead-paint-testing",
     name: "Lead Paint Testing",
     shortName: "Lead Paint Testing",
-    price: "From $299 + lab",
+    price: "From $350 + lab",
     duration: "1–2 Hours",
     metaTitleTemplate: "Lead Paint Testing {city} | Lab-Tested | ASADS",
     metaDescTemplate:
@@ -454,11 +454,11 @@ export const serviceDefinitions: ServiceDef[] = [
     slug: "air-quality",
     name: "Air Quality Testing",
     shortName: "Air Quality Testing",
-    price: "From $299",
+    price: "From $650",
     duration: "2–3 Hours",
     metaTitleTemplate: "Air Quality Testing {city} | VOCs & Allergens | ASADS",
     metaDescTemplate:
-      "Indoor air quality testing in {city}. VOCs, particulates, CO2 & allergens. AIHA-accredited lab. Residential & commercial from $299. Call (647) 801-9311.",
+      "Indoor air quality testing in {city}. VOCs, particulates, CO2 & allergens. AIHA-accredited lab. Residential & commercial from $650. Call (647) 801-9311.",
     heroTitle: "Air Quality Testing in {city}",
     whatWeCheck: [
       "Volatile Organic Compounds (VOCs)",
@@ -573,7 +573,7 @@ export const serviceDefinitions: ServiceDef[] = [
       { q: "Do I need an inspector at my PDI in {city}?", a: "You are not legally required to bring an inspector, but it is one of the most valuable steps you can take in a new home purchase in {city}. The builder's PDI representative is employed by the builder — their role is to facilitate a smooth handover and process paperwork, not to advocate for your interests or help you find deficiencies. An independent ASADS inspector attends as your advocate: systematically documenting deficiencies in every room, ensuring each item is properly recorded on the builder's official PDI form before you sign, and capturing photographic evidence of every finding. First-time buyers without an inspector typically document 5–15 items; our inspectors typically document 30–80." },
       { q: "What is covered under Tarion warranty in {city}?", a: "Tarion administers Ontario's mandatory new home warranty for all new homes built by registered builders in {city}. The warranty provides: 1 year of coverage on workmanship and materials (items must be submitted on the PDI form or the 30-day and 1-year forms); 2 years on electrical, plumbing, and heating distribution systems, water penetration of the building envelope, and certain structural elements; and 7 years on major structural defects. Tarion also provides deposit protection up to $60,000. Warranty claims are only accepted if submitted in writing within the correct window — items discovered but not documented in time become the homeowner's responsibility, which is why independent inspection at every milestone is essential." },
       { q: "How many deficiencies are typical in a {city} new home PDI?", a: "ASADS inspectors typically document 30–80 deficiency items in a new construction home in {city} at PDI. The range depends on builder quality control, subcontractor management, and the complexity of the home. Common findings include: drywall nail pops, tape separation at wall-ceiling joints, window hardware that doesn't operate correctly, HRV duct balancing incomplete, exterior grading that pitches toward the foundation, caulking gaps at plumbing and electrical penetrations, garage-to-house fire separation issues, and minor HVAC commissioning deficiencies. Every item documented at PDI costs the builder to fix. Every item missed becomes your out-of-pocket expense after closing." },
-      { q: "How much does a PDI inspection cost in {city}?", a: "PDI inspection in {city} starts from $349 for a standard single-family detached home. Townhomes and semi-detached homes typically run $299–$349. Condo unit PDIs are priced from $279. Larger custom homes or those with complex mechanical systems may be quoted higher based on size and scope. The inspection includes our inspector attending your full PDI walkthrough with the builder, systematic deficiency documentation with photos, and a same-day written report with all findings. Considering that each documented deficiency item costs the builder to fix — not you — the PDI inspection fee typically saves ten to fifty times its cost in avoided post-closing repairs." },
+      { q: "How much does a PDI inspection cost in {city}?", a: "PDI inspection in {city} is $499 + HST for a new home of about 2,000 sq ft, with thermal imaging included. Condo unit PDIs are $399 + HST. Larger custom homes or those with complex mechanical systems may be quoted higher based on size and scope. The inspection includes our inspector attending your full PDI walkthrough with the builder, systematic deficiency documentation with photos, and a same-day written report with all findings. Considering that each documented deficiency item costs the builder to fix — not you — the PDI inspection fee typically saves ten to fifty times its cost in avoided post-closing repairs." },
       { q: "Can I use ASADS for Tarion 30-day and 1-year inspections too?", a: "Yes — ASADS provides PDI, 30-day Tarion, and 1-year Tarion warranty inspections throughout {city}. Booking all three milestones with the same inspector provides valuable continuity: your inspector knows the specific deficiencies documented at PDI, can verify which items were repaired by the builder, identify new deficiencies that have emerged in the first year, and ensure your warranty claim submissions are complete and correctly timed. The 30-day form is your first post-possession submission window; the 1-year form is your final opportunity for workmanship and material claims before the 2-year envelope and mechanical window begins. Missing either deadline has real financial consequences." },
     ],
     relatedServices: [
