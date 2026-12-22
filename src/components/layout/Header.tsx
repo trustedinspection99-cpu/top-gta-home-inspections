@@ -61,12 +61,6 @@ export function Header() {
           <Button asChild className="hidden sm:inline-flex">
             <Link to="/booking">Book Inspection</Link>
           </Button>
-          <Button asChild variant="outline" size="sm" className="hidden sm:inline-flex border-blue-300 text-blue-700 hover:bg-blue-50">
-            <Link to={portalLink()} className="flex items-center gap-1.5">
-              {user ? <LayoutDashboard className="h-3.5 w-3.5" /> : <LogIn className="h-3.5 w-3.5" />}
-              {user ? "Portal" : "Sign In"}
-            </Link>
-          </Button>
           
           <Button variant="ghost" size="icon" className="lg:hidden" onClick={() => setMobileMenuOpen(!mobileMenuOpen)} aria-label={mobileMenuOpen ? "Close menu" : "Open menu"}>
             {mobileMenuOpen ? <X className="h-5 w-5" aria-hidden="true" /> : <Menu className="h-5 w-5" aria-hidden="true" />}
@@ -88,12 +82,6 @@ export function Header() {
             <div className="pt-4 border-t space-y-2">
               <Button asChild className="w-full">
                 <Link to="/booking" onClick={() => setMobileMenuOpen(false)}>Book Inspection</Link>
-              </Button>
-              <Button asChild variant="outline" className="w-full border-blue-300 text-blue-700">
-                <Link to={portalLink()} onClick={() => setMobileMenuOpen(false)} className="flex items-center justify-center gap-2">
-                  {user ? <LayoutDashboard className="h-4 w-4" /> : <LogIn className="h-4 w-4" />}
-                  {user ? "My Portal" : "Sign In"}
-                </Link>
               </Button>
             </div>
           </nav>

@@ -6,73 +6,334 @@
     {
       "source": "/blog/:slug/:city",
       "headers": [
-        { "key": "X-Robots-Tag", "value": "noindex, follow" }
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, follow"
+        }
       ]
     }
   ],
   "rewrites": [
-    { "source": "/api/(.*)", "destination": "/api/$1" },
-    { "source": "/(.*)", "destination": "/index.html" }
+    {
+      "source": "/api/(.*)",
+      "destination": "/api/$1"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
   ],
   "redirects": [
-    { "source": "/:path+/", "destination": "/:path+", "permanent": true },
-    { "source": "/services/radon-testing", "destination": "/services", "permanent": true },
-    { "source": "/services/radon-testing/:city", "destination": "/services", "permanent": true },
-    { "source": "/blog/radon-testing-importance", "destination": "/blog", "permanent": true },
-    { "source": "/blog/radon-testing-importance/:city", "destination": "/blog", "permanent": true },
-    { "source": "/blog/radon-gas-ontario-buyers-guide", "destination": "/blog", "permanent": true },
-    { "source": "/blog/radon-gas-ontario-buyers-guide/:city", "destination": "/blog", "permanent": true },
-    { "source": "/blog/radon-levels-canada-explained", "destination": "/blog", "permanent": true },
-    { "source": "/blog/radon-levels-canada-explained/:city", "destination": "/blog", "permanent": true },
-    { "source": "/blog/radon-poisoning-symptoms", "destination": "/blog", "permanent": true },
-    { "source": "/blog/radon-poisoning-symptoms/:city", "destination": "/blog", "permanent": true },
-    { "source": "/services/wett", "destination": "/services", "permanent": true },
-    { "source": "/services/wett/:city", "destination": "/services", "permanent": true },
-    { "source": "/blog/wett-inspection-wood-burning", "destination": "/blog", "permanent": true },
-    { "source": "/blog/wett-inspection-wood-burning/:city", "destination": "/blog", "permanent": true },
-    { "source": "/blog/what-is-wett-inspection", "destination": "/blog", "permanent": true },
-    { "source": "/blog/what-is-wett-inspection/:city", "destination": "/blog", "permanent": true },
-    { "source": "/blog/wett-inspection-cost-ontario", "destination": "/blog", "permanent": true },
-    { "source": "/blog/wett-inspection-cost-ontario/:city", "destination": "/blog", "permanent": true },
-    { "source": "/blog/who-offers-wett-inspection-ontario", "destination": "/blog", "permanent": true },
-    { "source": "/blog/who-offers-wett-inspection-ontario/:city", "destination": "/blog", "permanent": true },
-    { "source": "/locations/home-inspection-alton", "destination": "/locations/home-inspection-caledon", "permanent": true },
-    { "source": "/locations/home-inspection-angus", "destination": "/locations/home-inspection-essa", "permanent": true },
-    { "source": "/locations/home-inspection-ballinafad", "destination": "/locations/home-inspection-halton-hills", "permanent": true },
-    { "source": "/locations/home-inspection-byron", "destination": "/locations/home-inspection-london-ontario", "permanent": true },
-    { "source": "/locations/home-inspection-coldwater", "destination": "/locations/home-inspection-severn", "permanent": true },
-    { "source": "/locations/home-inspection-cookstown", "destination": "/locations/home-inspection-innisfil", "permanent": true },
-    { "source": "/locations/home-inspection-courtice", "destination": "/locations/home-inspection-clarington", "permanent": true },
-    { "source": "/locations/home-inspection-creemore", "destination": "/locations/home-inspection-clearview", "permanent": true },
-    { "source": "/locations/home-inspection-crystal-beach", "destination": "/locations/home-inspection-fort-erie", "permanent": true },
-    { "source": "/locations/home-inspection-elmvale", "destination": "/locations/home-inspection-springwater", "permanent": true },
-    { "source": "/locations/home-inspection-elora", "destination": "/locations/home-inspection-centre-wellington", "permanent": true },
-    { "source": "/locations/home-inspection-glen-williams", "destination": "/locations/home-inspection-halton-hills", "permanent": true },
-    { "source": "/locations/home-inspection-goodwood", "destination": "/locations/home-inspection-uxbridge", "permanent": true },
-    { "source": "/locations/home-inspection-gormley", "destination": "/locations/home-inspection-stouffville", "permanent": true },
-    { "source": "/locations/home-inspection-greenbank", "destination": "/locations/home-inspection-scugog", "permanent": true },
-    { "source": "/locations/home-inspection-grey-highlands", "destination": "/locations/home-inspection-collingwood", "permanent": true },
-    { "source": "/locations/home-inspection-holland-landing", "destination": "/locations/home-inspection-east-gwillimbury", "permanent": true },
-    { "source": "/locations/home-inspection-inglewood", "destination": "/locations/home-inspection-caledon", "permanent": true },
-    { "source": "/locations/home-inspection-jacksons-point", "destination": "/locations/home-inspection-sutton", "permanent": true },
-    { "source": "/locations/home-inspection-jordan-station", "destination": "/locations/home-inspection-lincoln", "permanent": true },
-    { "source": "/locations/home-inspection-listowel", "destination": "/locations/home-inspection-minto", "permanent": true },
-    { "source": "/locations/home-inspection-midhurst", "destination": "/locations/home-inspection-springwater", "permanent": true },
-    { "source": "/locations/home-inspection-mount-albert", "destination": "/locations/home-inspection-east-gwillimbury", "permanent": true },
-    { "source": "/locations/home-inspection-newcastle", "destination": "/locations/home-inspection-clarington", "permanent": true },
-    { "source": "/locations/home-inspection-nobleton", "destination": "/locations/home-inspection-king-city", "permanent": true },
-    { "source": "/locations/home-inspection-oro-medonte", "destination": "/locations/home-inspection-orillia", "permanent": true },
-    { "source": "/locations/home-inspection-pefferlaw", "destination": "/locations/home-inspection-georgina", "permanent": true },
-    { "source": "/locations/home-inspection-port-hope", "destination": "/locations/home-inspection-cobourg", "permanent": true },
-    { "source": "/locations/home-inspection-queensville", "destination": "/locations/home-inspection-east-gwillimbury", "permanent": true },
-    { "source": "/locations/home-inspection-ramara", "destination": "/locations/home-inspection-orillia", "permanent": true },
-    { "source": "/locations/home-inspection-roches-point", "destination": "/locations/home-inspection-keswick", "permanent": true },
-    { "source": "/locations/home-inspection-schomberg", "destination": "/locations/home-inspection-king-city", "permanent": true },
-    { "source": "/locations/home-inspection-sharon", "destination": "/locations/home-inspection-east-gwillimbury", "permanent": true },
-    { "source": "/locations/home-inspection-sunderland", "destination": "/locations/home-inspection-brock", "permanent": true },
-    { "source": "/locations/home-inspection-tottenham", "destination": "/locations/home-inspection-new-tecumseth", "permanent": true },
-    { "source": "/locations/home-inspection-udora", "destination": "/locations/home-inspection-georgina", "permanent": true },
-    { "source": "/locations/home-inspection-willow-beach", "destination": "/locations/home-inspection-sutton", "permanent": true },
+    {
+      "source": "/:path+/",
+      "destination": "/:path+",
+      "permanent": true
+    },
+    {
+      "source": "/trusted-realtors",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/signup/realtor",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/signup",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/login",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/services/radon-testing",
+      "destination": "/services",
+      "permanent": true
+    },
+    {
+      "source": "/services/radon-testing/:city",
+      "destination": "/services",
+      "permanent": true
+    },
+    {
+      "source": "/blog/radon-testing-importance",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/radon-testing-importance/:city",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/radon-gas-ontario-buyers-guide",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/radon-gas-ontario-buyers-guide/:city",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/radon-levels-canada-explained",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/radon-levels-canada-explained/:city",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/radon-poisoning-symptoms",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/radon-poisoning-symptoms/:city",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/services/wett",
+      "destination": "/services",
+      "permanent": true
+    },
+    {
+      "source": "/services/wett/:city",
+      "destination": "/services",
+      "permanent": true
+    },
+    {
+      "source": "/blog/wett-inspection-wood-burning",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/wett-inspection-wood-burning/:city",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/what-is-wett-inspection",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/what-is-wett-inspection/:city",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/wett-inspection-cost-ontario",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/wett-inspection-cost-ontario/:city",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/who-offers-wett-inspection-ontario",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/who-offers-wett-inspection-ontario/:city",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/locations/home-inspection-alton",
+      "destination": "/locations/home-inspection-caledon",
+      "permanent": true
+    },
+    {
+      "source": "/locations/home-inspection-angus",
+      "destination": "/locations/home-inspection-essa",
+      "permanent": true
+    },
+    {
+      "source": "/locations/home-inspection-ballinafad",
+      "destination": "/locations/home-inspection-halton-hills",
+      "permanent": true
+    },
+    {
+      "source": "/locations/home-inspection-byron",
+      "destination": "/locations/home-inspection-london-ontario",
+      "permanent": true
+    },
+    {
+      "source": "/locations/home-inspection-coldwater",
+      "destination": "/locations/home-inspection-severn",
+      "permanent": true
+    },
+    {
+      "source": "/locations/home-inspection-cookstown",
+      "destination": "/locations/home-inspection-innisfil",
+      "permanent": true
+    },
+    {
+      "source": "/locations/home-inspection-courtice",
+      "destination": "/locations/home-inspection-clarington",
+      "permanent": true
+    },
+    {
+      "source": "/locations/home-inspection-creemore",
+      "destination": "/locations/home-inspection-clearview",
+      "permanent": true
+    },
+    {
+      "source": "/locations/home-inspection-crystal-beach",
+      "destination": "/locations/home-inspection-fort-erie",
+      "permanent": true
+    },
+    {
+      "source": "/locations/home-inspection-elmvale",
+      "destination": "/locations/home-inspection-springwater",
+      "permanent": true
+    },
+    {
+      "source": "/locations/home-inspection-elora",
+      "destination": "/locations/home-inspection-centre-wellington",
+      "permanent": true
+    },
+    {
+      "source": "/locations/home-inspection-glen-williams",
+      "destination": "/locations/home-inspection-halton-hills",
+      "permanent": true
+    },
+    {
+      "source": "/locations/home-inspection-goodwood",
+      "destination": "/locations/home-inspection-uxbridge",
+      "permanent": true
+    },
+    {
+      "source": "/locations/home-inspection-gormley",
+      "destination": "/locations/home-inspection-stouffville",
+      "permanent": true
+    },
+    {
+      "source": "/locations/home-inspection-greenbank",
+      "destination": "/locations/home-inspection-scugog",
+      "permanent": true
+    },
+    {
+      "source": "/locations/home-inspection-grey-highlands",
+      "destination": "/locations/home-inspection-collingwood",
+      "permanent": true
+    },
+    {
+      "source": "/locations/home-inspection-holland-landing",
+      "destination": "/locations/home-inspection-east-gwillimbury",
+      "permanent": true
+    },
+    {
+      "source": "/locations/home-inspection-inglewood",
+      "destination": "/locations/home-inspection-caledon",
+      "permanent": true
+    },
+    {
+      "source": "/locations/home-inspection-jacksons-point",
+      "destination": "/locations/home-inspection-sutton",
+      "permanent": true
+    },
+    {
+      "source": "/locations/home-inspection-jordan-station",
+      "destination": "/locations/home-inspection-lincoln",
+      "permanent": true
+    },
+    {
+      "source": "/locations/home-inspection-listowel",
+      "destination": "/locations/home-inspection-minto",
+      "permanent": true
+    },
+    {
+      "source": "/locations/home-inspection-midhurst",
+      "destination": "/locations/home-inspection-springwater",
+      "permanent": true
+    },
+    {
+      "source": "/locations/home-inspection-mount-albert",
+      "destination": "/locations/home-inspection-east-gwillimbury",
+      "permanent": true
+    },
+    {
+      "source": "/locations/home-inspection-newcastle",
+      "destination": "/locations/home-inspection-clarington",
+      "permanent": true
+    },
+    {
+      "source": "/locations/home-inspection-nobleton",
+      "destination": "/locations/home-inspection-king-city",
+      "permanent": true
+    },
+    {
+      "source": "/locations/home-inspection-oro-medonte",
+      "destination": "/locations/home-inspection-orillia",
+      "permanent": true
+    },
+    {
+      "source": "/locations/home-inspection-pefferlaw",
+      "destination": "/locations/home-inspection-georgina",
+      "permanent": true
+    },
+    {
+      "source": "/locations/home-inspection-port-hope",
+      "destination": "/locations/home-inspection-cobourg",
+      "permanent": true
+    },
+    {
+      "source": "/locations/home-inspection-queensville",
+      "destination": "/locations/home-inspection-east-gwillimbury",
+      "permanent": true
+    },
+    {
+      "source": "/locations/home-inspection-ramara",
+      "destination": "/locations/home-inspection-orillia",
+      "permanent": true
+    },
+    {
+      "source": "/locations/home-inspection-roches-point",
+      "destination": "/locations/home-inspection-keswick",
+      "permanent": true
+    },
+    {
+      "source": "/locations/home-inspection-schomberg",
+      "destination": "/locations/home-inspection-king-city",
+      "permanent": true
+    },
+    {
+      "source": "/locations/home-inspection-sharon",
+      "destination": "/locations/home-inspection-east-gwillimbury",
+      "permanent": true
+    },
+    {
+      "source": "/locations/home-inspection-sunderland",
+      "destination": "/locations/home-inspection-brock",
+      "permanent": true
+    },
+    {
+      "source": "/locations/home-inspection-tottenham",
+      "destination": "/locations/home-inspection-new-tecumseth",
+      "permanent": true
+    },
+    {
+      "source": "/locations/home-inspection-udora",
+      "destination": "/locations/home-inspection-georgina",
+      "permanent": true
+    },
+    {
+      "source": "/locations/home-inspection-willow-beach",
+      "destination": "/locations/home-inspection-sutton",
+      "permanent": true
+    },
     {
       "source": "/locations/toronto",
       "destination": "/locations/home-inspection-toronto",
@@ -908,54 +1169,250 @@
       "destination": "/locations/home-inspection-brampton",
       "permanent": true
     },
-    { "source": "/index.html", "destination": "/", "permanent": true },
-    { "source": "/blog/new-construction-inspection", "destination": "/blog/new-construction-inspection-importance", "permanent": true },
-    { "source": "/blog/mold-prevention-homeowners", "destination": "/blog/mold-prevention-tips", "permanent": true },
-    { "source": "/blog/first-time-buyer-inspection", "destination": "/blog/first-time-home-buyer-inspection-guide", "permanent": true },
-    { "source": "/services/mold-testing-toronto", "destination": "/services/mold-inspection", "permanent": true },
-    { "source": "/services/wett-inspection-toronto", "destination": "/services", "permanent": true },
-    { "source": "/services/home-inspection-scarborough", "destination": "/locations/home-inspection-scarborough", "permanent": true },
-    { "source": "/services/condo-inspection", "destination": "/services/condo", "permanent": true },
-    { "source": "/services/plumbing-inspection", "destination": "/", "permanent": true },
-    { "source": "/services/septic-inspection", "destination": "/", "permanent": true },
-    { "source": "/services/home-inspection-toronto.html", "destination": "/locations/home-inspection-toronto", "permanent": true },
-    { "source": "/services/home-inspection-scarborough.html", "destination": "/locations/home-inspection-scarborough", "permanent": true },
-    { "source": "/services/home-inspection-markham.html", "destination": "/locations/home-inspection-markham", "permanent": true },
-    { "source": "/services/home-inspection-brampton.html", "destination": "/locations/home-inspection-brampton", "permanent": true },
-    { "source": "/services/home-inspection-ajax.html", "destination": "/locations/home-inspection-ajax", "permanent": true },
-    { "source": "/services/home-inspection-kitchener.html", "destination": "/locations/home-inspection-kitchener", "permanent": true },
-    { "source": "/services/home-inspection-richmond-hill.html", "destination": "/locations/home-inspection-richmond-hill", "permanent": true },
-    { "source": "/services/home-inspection-burlington.html", "destination": "/locations/home-inspection-burlington", "permanent": true },
-    { "source": "/services/home-inspection-oshawa.html", "destination": "/locations/home-inspection-oshawa", "permanent": true },
-    { "source": "/services/home-inspection-hamilton.html", "destination": "/locations/home-inspection-hamilton", "permanent": true },
-    { "source": "/services/home-inspection-newmarket.html", "destination": "/locations/home-inspection-newmarket", "permanent": true },
-    { "source": "/services/home-inspection-whitby.html", "destination": "/locations/home-inspection-whitby", "permanent": true },
-    { "source": "/services/home-inspection-etobicoke.html", "destination": "/locations/home-inspection-etobicoke", "permanent": true },
-    { "source": "/services/home-inspection-cambridge.html", "destination": "/locations/home-inspection-cambridge", "permanent": true },
-    { "source": "/services/home-inspection-bradford.html", "destination": "/locations/home-inspection-bradford", "permanent": true },
-    { "source": "/services/home-inspection-vaughan.html", "destination": "/locations/home-inspection-vaughan", "permanent": true },
-    { "source": "/services/home-inspection-north-york.html", "destination": "/locations/home-inspection-north-york", "permanent": true },
-    { "source": "/services/home-inspection-pickering.html", "destination": "/locations/home-inspection-pickering", "permanent": true },
-    { "source": "/services/home-inspection-oakville.html", "destination": "/locations/home-inspection-oakville", "permanent": true },
-    { "source": "/services/home-inspection-aurora.html", "destination": "/locations/home-inspection-aurora", "permanent": true },
-    { "source": "/services/home-inspection-waterloo.html", "destination": "/locations/home-inspection-waterloo", "permanent": true },
-    { "source": "/services/home-inspection-milton.html", "destination": "/locations/home-inspection-milton", "permanent": true },
-    { "source": "/services/home-inspection.html", "destination": "/services/pre-purchase", "permanent": true },
-    { "source": "/services/pre-purchase-inspection.html", "destination": "/services/pre-purchase", "permanent": true },
-    { "source": "/services/condo-inspection.html", "destination": "/services/condo", "permanent": true },
-    { "source": "/services/infrared-thermal-imaging.html", "destination": "/services/thermal-imaging", "permanent": true },
-    { "source": "/services/30-day-warranty-inspection.html", "destination": "/services/pre-purchase", "permanent": true },
-    { "source": "/services/same-day-reports.html", "destination": "/services/pre-purchase", "permanent": true },
-    { "source": "/services/seasonal-inspection.html", "destination": "/services/pre-purchase", "permanent": true },
-    { "source": "/services/tenants-inspection.html", "destination": "/services/pre-purchase", "permanent": true },
-    { "source": "/services/fence-deck.html", "destination": "/", "permanent": true },
-    { "source": "/services/property-maintenance.html", "destination": "/", "permanent": true },
-    { "source": "/services/power-washing.html", "destination": "/", "permanent": true },
-    { "source": "/services/snow-removal.html", "destination": "/", "permanent": true },
-    { "source": "/services/handyman.html", "destination": "/", "permanent": true },
-    { "source": "/services/painting.html", "destination": "/", "permanent": true },
-    { "source": "/services/leaf-cleanup.html", "destination": "/", "permanent": true },
-    { "source": "/services/electrical.html", "destination": "/", "permanent": true },
-    { "source": "/services/services/annual-maintenance-inspection.html", "destination": "/", "permanent": true }
+    {
+      "source": "/index.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/new-construction-inspection",
+      "destination": "/blog/new-construction-inspection-importance",
+      "permanent": true
+    },
+    {
+      "source": "/blog/mold-prevention-homeowners",
+      "destination": "/blog/mold-prevention-tips",
+      "permanent": true
+    },
+    {
+      "source": "/blog/first-time-buyer-inspection",
+      "destination": "/blog/first-time-home-buyer-inspection-guide",
+      "permanent": true
+    },
+    {
+      "source": "/services/mold-testing-toronto",
+      "destination": "/services/mold-inspection",
+      "permanent": true
+    },
+    {
+      "source": "/services/wett-inspection-toronto",
+      "destination": "/services",
+      "permanent": true
+    },
+    {
+      "source": "/services/home-inspection-scarborough",
+      "destination": "/locations/home-inspection-scarborough",
+      "permanent": true
+    },
+    {
+      "source": "/services/condo-inspection",
+      "destination": "/services/condo",
+      "permanent": true
+    },
+    {
+      "source": "/services/plumbing-inspection",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/services/septic-inspection",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/services/home-inspection-toronto.html",
+      "destination": "/locations/home-inspection-toronto",
+      "permanent": true
+    },
+    {
+      "source": "/services/home-inspection-scarborough.html",
+      "destination": "/locations/home-inspection-scarborough",
+      "permanent": true
+    },
+    {
+      "source": "/services/home-inspection-markham.html",
+      "destination": "/locations/home-inspection-markham",
+      "permanent": true
+    },
+    {
+      "source": "/services/home-inspection-brampton.html",
+      "destination": "/locations/home-inspection-brampton",
+      "permanent": true
+    },
+    {
+      "source": "/services/home-inspection-ajax.html",
+      "destination": "/locations/home-inspection-ajax",
+      "permanent": true
+    },
+    {
+      "source": "/services/home-inspection-kitchener.html",
+      "destination": "/locations/home-inspection-kitchener",
+      "permanent": true
+    },
+    {
+      "source": "/services/home-inspection-richmond-hill.html",
+      "destination": "/locations/home-inspection-richmond-hill",
+      "permanent": true
+    },
+    {
+      "source": "/services/home-inspection-burlington.html",
+      "destination": "/locations/home-inspection-burlington",
+      "permanent": true
+    },
+    {
+      "source": "/services/home-inspection-oshawa.html",
+      "destination": "/locations/home-inspection-oshawa",
+      "permanent": true
+    },
+    {
+      "source": "/services/home-inspection-hamilton.html",
+      "destination": "/locations/home-inspection-hamilton",
+      "permanent": true
+    },
+    {
+      "source": "/services/home-inspection-newmarket.html",
+      "destination": "/locations/home-inspection-newmarket",
+      "permanent": true
+    },
+    {
+      "source": "/services/home-inspection-whitby.html",
+      "destination": "/locations/home-inspection-whitby",
+      "permanent": true
+    },
+    {
+      "source": "/services/home-inspection-etobicoke.html",
+      "destination": "/locations/home-inspection-etobicoke",
+      "permanent": true
+    },
+    {
+      "source": "/services/home-inspection-cambridge.html",
+      "destination": "/locations/home-inspection-cambridge",
+      "permanent": true
+    },
+    {
+      "source": "/services/home-inspection-bradford.html",
+      "destination": "/locations/home-inspection-bradford",
+      "permanent": true
+    },
+    {
+      "source": "/services/home-inspection-vaughan.html",
+      "destination": "/locations/home-inspection-vaughan",
+      "permanent": true
+    },
+    {
+      "source": "/services/home-inspection-north-york.html",
+      "destination": "/locations/home-inspection-north-york",
+      "permanent": true
+    },
+    {
+      "source": "/services/home-inspection-pickering.html",
+      "destination": "/locations/home-inspection-pickering",
+      "permanent": true
+    },
+    {
+      "source": "/services/home-inspection-oakville.html",
+      "destination": "/locations/home-inspection-oakville",
+      "permanent": true
+    },
+    {
+      "source": "/services/home-inspection-aurora.html",
+      "destination": "/locations/home-inspection-aurora",
+      "permanent": true
+    },
+    {
+      "source": "/services/home-inspection-waterloo.html",
+      "destination": "/locations/home-inspection-waterloo",
+      "permanent": true
+    },
+    {
+      "source": "/services/home-inspection-milton.html",
+      "destination": "/locations/home-inspection-milton",
+      "permanent": true
+    },
+    {
+      "source": "/services/home-inspection.html",
+      "destination": "/services/pre-purchase",
+      "permanent": true
+    },
+    {
+      "source": "/services/pre-purchase-inspection.html",
+      "destination": "/services/pre-purchase",
+      "permanent": true
+    },
+    {
+      "source": "/services/condo-inspection.html",
+      "destination": "/services/condo",
+      "permanent": true
+    },
+    {
+      "source": "/services/infrared-thermal-imaging.html",
+      "destination": "/services/thermal-imaging",
+      "permanent": true
+    },
+    {
+      "source": "/services/30-day-warranty-inspection.html",
+      "destination": "/services/pre-purchase",
+      "permanent": true
+    },
+    {
+      "source": "/services/same-day-reports.html",
+      "destination": "/services/pre-purchase",
+      "permanent": true
+    },
+    {
+      "source": "/services/seasonal-inspection.html",
+      "destination": "/services/pre-purchase",
+      "permanent": true
+    },
+    {
+      "source": "/services/tenants-inspection.html",
+      "destination": "/services/pre-purchase",
+      "permanent": true
+    },
+    {
+      "source": "/services/fence-deck.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/services/property-maintenance.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/services/power-washing.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/services/snow-removal.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/services/handyman.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/services/painting.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/services/leaf-cleanup.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/services/electrical.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/services/services/annual-maintenance-inspection.html",
+      "destination": "/",
+      "permanent": true
+    }
   ]
 }
