@@ -305,7 +305,7 @@ export default function WhatWeFind() {
       <section className="py-10 bg-slate-50">
         <div className="container mx-auto px-4 max-w-5xl">
           <h2 className="text-xl font-bold mb-4">What a Home Inspection Cannot Determine</h2>
-          <p className="text-slate-500 text-sm mb-5">An inspection is a visual assessment of accessible components at a point in time. ASADS inspectors follow OAHI/CAHPI Standards of Practice, which define the scope and its limitations.</p>
+          <p className="text-slate-500 text-sm mb-5">An inspection is a visual assessment of accessible components at a point in time. ASADS follows the InterNACHI Standards of Practice, which define the scope and its limitations.</p>
           <div className="grid sm:grid-cols-2 md:grid-cols-3 gap-3 text-sm">
             {[
               "Concealed or latent defects behind finished surfaces",

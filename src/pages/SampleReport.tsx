@@ -228,7 +228,7 @@ export default function SampleReport() {
               <div><p className="text-slate-400 text-xs uppercase tracking-wide mb-0.5">Inspection Date</p><p className="font-semibold">Sample report</p></div>
               <div><p className="text-slate-400 text-xs uppercase tracking-wide mb-0.5">Duration on site</p><p className="font-semibold">3 hrs 10 min</p></div>
               <div><p className="text-slate-400 text-xs uppercase tracking-wide mb-0.5">Report delivered</p><p className="font-semibold">Same day, 4:22 PM</p></div>
-              <div><p className="text-slate-400 text-xs uppercase tracking-wide mb-0.5">Inspector</p><p className="font-semibold">ASADS — InterNACHI, OAHI and CAHPI Standards of Practice</p></div>
+              <div><p className="text-slate-400 text-xs uppercase tracking-wide mb-0.5">Inspector</p><p className="font-semibold">ASADS — InterNACHI Standards of Practice</p></div>
             </div>
             {/* Priority summary badges */}
             <div className="grid grid-cols-4 gap-3 pt-4 border-t">
@@ -431,9 +431,9 @@ export default function SampleReport() {
               <div>
                 <p className="font-bold text-lg">ASADS Home Inspection Inspector</p>
                 <p className="text-sm text-slate-600 mt-1 leading-relaxed">
-                  Follows InterNACHI, OAHI and CAHPI Standards of Practice<br />
+                  Follows InterNACHI Standards of Practice<br />
                   Licensed under the Ontario Home Inspection Act, 2017<br />
-                  OAHI/CAHPI 2023 National Standards Compliant<br />
+                  InterNACHI Standards of Practice<br />
                   Insured by Intact Insurance (E&O &amp; General Liability)<br />
                   (647) 801-9311 · info@asads.ca · asads.ca
                 </p>
@@ -443,7 +443,7 @@ export default function SampleReport() {
               <p className="font-semibold mb-1 text-yellow-800">90-Day Inspection Warranty</p>
               If a covered defect is discovered following the inspection that was accessible and should have been reported, ASADS Home Inspection will work to make it right. Contact (647) 801-9311 or info@asads.ca.
             </div>
-            <p className="text-xs text-slate-400">Report Reference: ASADS-YYMMDD-CITY · © ASADS Home Inspection. Report prepared per OAHI Standards of Practice.</p>
+            <p className="text-xs text-slate-400">Report Reference: ASADS-YYMMDD-CITY · © ASADS Home Inspection. Report prepared per the InterNACHI Standards of Practice.</p>
           </div>
         </div>
       </section>
@@ -455,7 +455,7 @@ export default function SampleReport() {
           <div className="grid sm:grid-cols-2 md:grid-cols-3 gap-4">
             {[
               { icon: FileText, label: "Cover page", desc: "Property address, inspection type, date, inspector, and P1/P2/P3 count at a glance." },
-              { icon: FileText, label: "Scope & notices", desc: "Standards of practice (OAHI/CAHPI 2023), scope limitations, and what is not included." },
+              { icon: FileText, label: "Scope & notices", desc: "Standards of Practice (InterNACHI), scope limitations, and what is not included." },
               { icon: FileText, label: "Table of contents", desc: "All sections listed with finding counts — so buyers can navigate directly to the findings that matter." },
               { icon: AlertCircle, label: "Executive summary table", desc: "All deficiencies sorted P1→P2→P3 with location and recommendation in one reference table." },
               { icon: Camera, label: "Section-by-section findings", desc: "Observation, Implication, Recommendation format. Every deficiency photo-documented." },
@@ -483,7 +483,7 @@ export default function SampleReport() {
       <section className="py-12 bg-primary text-white">
         <div className="container mx-auto px-4 max-w-3xl text-center">
           <h2 className="text-2xl font-bold mb-3">Book Your Inspection — Report Delivered the Same Day</h2>
-          <p className="text-white/80 mb-6">InterNACHI, OAHI and CAHPI Standards of Practice. E&O insured. Thermal imaging add-on ($150). Serving the GTA and all of Ontario.</p>
+          <p className="text-white/80 mb-6">InterNACHI Standards of Practice. E&O insured. Thermal imaging add-on ($150). Serving the GTA and all of Ontario.</p>
           <div className="flex flex-wrap gap-4 justify-center">
             <Link to="/booking" className="bg-white text-primary font-semibold px-6 py-3 rounded-lg hover:bg-slate-100 transition-colors">Book Online</Link>
             <a href="tel:+16478019311" className="flex items-center gap-2 border-2 border-white text-white font-semibold px-6 py-3 rounded-lg hover:bg-white/10 transition-colors">

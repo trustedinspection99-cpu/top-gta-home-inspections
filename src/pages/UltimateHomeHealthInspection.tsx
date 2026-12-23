@@ -51,7 +51,7 @@ const compare = [
 ];
 
 const steps = [
-  { icon: Home, title: "Full home inspection", detail: "Roof, exterior, structure, electrical, heating and cooling, plumbing, insulation, ventilation and interior, following the InterNACHI and OAHI/CAHPI Standards of Practice." },
+  { icon: Home, title: "Full home inspection", detail: "Roof, exterior, structure, electrical, heating and cooling, plumbing, insulation, ventilation and interior, following the InterNACHI Standards of Practice." },
   { icon: Thermometer, title: "Thermal imaging and moisture readings", detail: "An infrared scan finds hidden moisture, missing insulation and heat loss. Moisture meter readings confirm what the camera shows." },
   { icon: Wind, title: "Air quality testing", detail: "Air samples from two indoor areas and one outdoor comparison sample show whether mould spore levels inside are higher than outside." },
   { icon: Microscope, title: "Asbestos survey", detail: "Suspect materials such as ceiling texture, floor tiles, drywall compound, plaster and pipe insulation are sampled following Ontario Regulation 278/05." },
@@ -222,7 +222,7 @@ export default function UltimateHomeHealthInspection() {
             <div>
               <h2 className="text-xl font-bold mb-3">Testing Done Properly</h2>
               <ul className="space-y-2 text-slate-300 text-sm">
-                <li>• Every inspection follows the InterNACHI and OAHI/CAHPI Standards of Practice.</li>
+                <li>• Every inspection follows the InterNACHI Standards of Practice.</li>
                 <li>• Asbestos materials are sampled following Ontario Regulation 278/05, so a "no asbestos" result can be relied on.</li>
                 <li>• Every air test includes an outdoor comparison sample.</li>
                 <li>• All samples go to an independent accredited laboratory with a chain of custody.</li>

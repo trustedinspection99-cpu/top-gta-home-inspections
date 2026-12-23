@@ -175,7 +175,7 @@ export function ServicePageTemplate({
 
       {/* Hero with inline booking form */}
       <HeroBookingSection
-        badge="ASADS Inspection Services · InterNACHI, OAHI and CAHPI Standards of Practice"
+        badge="ASADS Inspection Services · InterNACHI Certified Professional Inspector (CPI®)"
         title={heroTitle}
         subtitle={
           <>

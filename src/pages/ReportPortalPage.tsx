@@ -173,7 +173,7 @@ export default function ReportPortalPage() {
           ASADS Home Inspection · Certified &amp; Insured · (647) 801-9311
         </p>
         <p style={{ color: '#64748b', fontSize: 12, margin: 0 }}>
-          Report generated in accordance with OAHI, InterNACHI, and CAHPI/NHICC Standards of Practice.
+          Report generated in accordance with the InterNACHI Standards of Practice.
           This report is for the sole use of the named client.
         </p>
       </div>

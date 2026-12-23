@@ -226,7 +226,7 @@ export default function Pricing() {
         </div>
         <div className="container mx-auto px-4 max-w-3xl text-center relative z-10">
           <div className="inline-flex items-center gap-2 bg-blue-700/40 backdrop-blur-sm px-4 py-2 rounded-full mb-5 border border-blue-600/50 text-sm font-medium">
-            Transparent Pricing · No Hidden Fees · InterNACHI, OAHI and CAHPI Standards of Practice
+            Transparent Pricing · No Hidden Fees · InterNACHI Standards of Practice
           </div>
           <h1 className="text-4xl md:text-5xl font-extrabold mb-4 tracking-tight leading-tight">
             Home Inspection Cost in Ontario
@@ -543,7 +543,7 @@ export default function Pricing() {
                   "400+ checkpoints documented with photos",
                   "Severity ratings on every finding",
                   "Same-day delivery — typically within 2 hours",
-                  "Inspections follow InterNACHI, OAHI and CAHPI Standards of Practice",
+                  "Inspections follow InterNACHI Standards of Practice",
                   "Fully insured — Intact · $2M liability",
                 ].map(item => (
                   <li key={item} className="flex items-center gap-3 text-blue-100 text-sm">

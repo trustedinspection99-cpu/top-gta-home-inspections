@@ -614,12 +614,12 @@ export function buildReportHtml(
       <div class="cover-logo-icon">🔍</div>
       <div>
         <div class="cover-logo-text">ASADS Home Inspection</div>
-        <div class="cover-logo-sub">InterNACHI Standards of Practice · OAHI/CAHPI Standards · Intact Insurance</div>
+        <div class="cover-logo-sub">InterNACHI Standards of Practice · Intact Insurance</div>
       </div>
     </div>
     <div class="cover-cert">
       <strong>Ontario Home Inspection Act, 2017</strong><br>
-      OAHI/CAHPI 2023 National Standards<br>
+      InterNACHI Standards of Practice<br>
       Insured by Intact Insurance<br>
       (647) 801-9311 · info@asads.ca
     </div>
@@ -652,7 +652,7 @@ export function buildReportHtml(
   </div>
 
   <div class="cover-footer">
-    <span>Prepared per OAHI Standards of Practice &amp; CAHPI 2023 National Standards</span>
+    <span>Prepared per the InterNACHI Standards of Practice</span>
     <span>asads.ca · Cambridge, ON</span>
   </div>
 </div>
@@ -665,8 +665,8 @@ export function buildReportHtml(
   </div>
   <h1>Important Notices &amp; Scope of Inspection</h1>
   <div class="notice" style="margin-bottom:20px;">
-    <div class="notice-title">OAHI/CAHPI Standard Disclaimer</div>
-    This report was prepared in accordance with the Standards of Practice of the Ontario Association of Home Inspectors (OAHI) and the Canadian Association of Home &amp; Property Inspectors (CAHPI) 2023 National Standards. This inspection is not technically exhaustive. It will not identify concealed conditions or latent defects. Systems and components are reported on as observed at the time of inspection only.
+    <div class="notice-title">Standard Disclaimer</div>
+    This report was prepared in accordance with the InterNACHI (International Association of Certified Home Inspectors) Standards of Practice. This inspection is not technically exhaustive. It will not identify concealed conditions or latent defects. Systems and components are reported on as observed at the time of inspection only.
   </div>
   <div class="notice yellow" style="margin-bottom:20px;">
     <div class="notice-title">What This Inspection Does NOT Include</div>
@@ -746,7 +746,7 @@ ${notInspectedHtml}
           Home Inspector · ASADS Home Inspection<br>
           Follows InterNACHI Standards of Practice<br>
           Licensed under the <strong>Ontario Home Inspection Act, 2017</strong><br>
-          OAHI · CAHPI National Standards Compliant<br>
+          InterNACHI Standards of Practice<br>
           Insured by Intact Insurance (E&amp;O &amp; General Liability)<br>
           Criminal Background Verified
         </div>
@@ -759,7 +759,7 @@ ${notInspectedHtml}
     <!-- Declaration -->
     <h3 style="font-size:14px;font-weight:700;color:var(--blue);margin-bottom:10px;">Inspector Declaration</h3>
     <p style="font-size:13px;line-height:1.8;color:#334155;margin-bottom:12px;">
-      I, <strong>${getInspectorName(job.inspector)}</strong>, declare that this report accurately reflects the observations made during the inspection of the property located at <strong>${fullAddress}</strong>, conducted on <strong>${job.inspectionDate}</strong>. The inspection was performed in accordance with the Standards of Practice of the Ontario Association of Home Inspectors (OAHI) and the requirements of the Ontario Home Inspection Act, 2017.
+      I, <strong>${getInspectorName(job.inspector)}</strong>, declare that this report accurately reflects the observations made during the inspection of the property located at <strong>${fullAddress}</strong>, conducted on <strong>${job.inspectionDate}</strong>. The inspection was performed in accordance with the InterNACHI (International Association of Certified Home Inspectors) Standards of Practice.
     </p>
     <p style="font-size:13px;line-height:1.8;color:#334155;margin-bottom:24px;">
       This report is the property of ASADS Home Inspection and the named client. It is not transferable and may not be relied upon by any party other than the named client without the express written consent of ASADS Home Inspection.

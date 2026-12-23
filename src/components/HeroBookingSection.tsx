@@ -43,7 +43,7 @@ interface HeroBookingSectionProps {
 }
 
 export function HeroBookingSection({
-  badge = "InterNACHI, OAHI and CAHPI Standards of Practice · Serving Ontario Since 2009",
+  badge = "InterNACHI Certified Professional Inspector (CPI®) · Serving Ontario Since 2009",
   title,
   subtitle,
   showStars = true,
@@ -139,7 +139,7 @@ export function HeroBookingSection({
                   ))}
                 </div>
                 <span className="font-bold text-white text-lg">4.9</span>
-                <span className="text-blue-200 text-sm">· Rated by clients on Google · InterNACHI, OAHI and CAHPI Standards of Practice</span>
+                <span className="text-blue-200 text-sm">· Rated by clients on Google · InterNACHI Certified Professional Inspector (CPI®)</span>
               </div>
             )}
 

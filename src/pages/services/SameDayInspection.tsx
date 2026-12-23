@@ -101,7 +101,7 @@ const faqs = [
   },
   {
     question: "Is a same-day home inspection as thorough as a scheduled one?",
-    answer: "Yes — 100%. Our same-day inspections follow the identical InterNACHI, OAHI and CAHPI Standards of Practice as all our inspections: 400+ checkpoints, thermal imaging available, foundation to roof. The only difference is the timeline. We never rush or cut corners to meet a same-day request."
+    answer: "Yes — 100%. Our same-day inspections follow the identical InterNACHI Standards of Practice as all our inspections: 400+ checkpoints, thermal imaging available, foundation to roof. The only difference is the timeline. We never rush or cut corners to meet a same-day request."
   },
   {
     question: "How much does a same-day home inspection cost?",
@@ -222,7 +222,7 @@ export default function SameDayInspection() {
         <div className="container mx-auto px-4">
           <div className="flex flex-wrap justify-center gap-6 text-sm font-medium text-slate-700">
             {[
-              { icon: Shield, text: "InterNACHI, OAHI and CAHPI Standards of Practice" },
+              { icon: Shield, text: "InterNACHI Standards of Practice" },
               { icon: Clock, text: "7 Days a Week, 7am–10pm" },
               { icon: Zap, text: "No Rush Surcharge" },
               { icon: FileText, text: "Report in 2 Hours" },

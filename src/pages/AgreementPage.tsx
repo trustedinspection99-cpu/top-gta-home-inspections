@@ -134,7 +134,7 @@ export default function AgreementPage() {
 
                 <h3 style={{ color: '#1e293b', fontSize: 14, marginTop: 20, marginBottom: 8 }}>1. Scope of Inspection</h3>
                 <p style={{ color: '#475569', fontSize: 13, lineHeight: 1.7 }}>
-                  The inspection is a visual, non-invasive examination of the readily accessible components of the property as listed above. The inspection is performed in accordance with the Standards of Practice of the Ontario Association of Home Inspectors (OAHI), InterNACHI (International Association of Certified Home Inspectors), and CAHPI/NHICC (Canadian Association of Home &amp; Property Inspectors / National Home Inspector Certification Council).
+                  The inspection is a visual, non-invasive examination of the readily accessible components of the property as listed above. The inspection is performed in accordance with the InterNACHI (International Association of Certified Home Inspectors) Standards of Practice.
                 </p>
                 <p style={{ color: '#475569', fontSize: 13, lineHeight: 1.7 }}>
                   The inspection includes, where accessible and visible: roofing, exterior, structural/foundation, electrical, heating, cooling, plumbing, interior, insulation &amp; ventilation, and life safety components.
