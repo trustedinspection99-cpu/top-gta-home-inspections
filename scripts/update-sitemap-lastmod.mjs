@@ -38,7 +38,6 @@ const staticPages = {
   '/about': 'src/pages/About.tsx',
   '/services': 'src/pages/Services.tsx',
   '/locations': 'src/pages/Locations.tsx',
-  '/testimonials': 'src/pages/Testimonials.tsx',
   '/faq': 'src/pages/FAQ.tsx',
   '/pricing': 'src/pages/Pricing.tsx',
   '/booking': 'src/pages/Booking.tsx',

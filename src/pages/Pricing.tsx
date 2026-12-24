@@ -513,7 +513,6 @@ export default function Pricing() {
             <span className="text-border">•</span>
             <Link to="/locations" className="text-muted-foreground hover:text-primary transition-colors">Service Areas</Link>
             <span className="text-border">•</span>
-            <Link to="/testimonials" className="text-muted-foreground hover:text-primary transition-colors">Testimonials</Link>
             <span className="text-border">•</span>
             <Link to="/about" className="text-muted-foreground hover:text-primary transition-colors">About Us</Link>
             <span className="text-border">•</span>

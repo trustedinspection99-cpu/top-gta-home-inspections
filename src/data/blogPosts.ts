@@ -1601,7 +1601,7 @@ export const blogPostsData: BlogPost[] = [
         <li>Inspectors who do not welcome client attendance</li>
       </ul>
       <p class="mb-4">ASADS home inspectors are HCRA licensed, fully insured, and include thermal imaging with every pre-purchase inspection. Same-day reports and bilingual service available across Toronto, Mississauga, Brampton, Markham, Oshawa, Vaughan, and the entire GTA. Book at (647) 801-9311.</p>
-      <p class="mb-4">ASADS inspections follow the InterNACHI Standards of Practice. <a href="/about" class="text-primary underline font-medium">Learn about our team</a>, read our <a href="/testimonials" class="text-primary underline font-medium">client reviews</a>, or <a href="/booking" class="text-primary underline font-medium">book your inspection today.</a></p>
+      <p class="mb-4">ASADS inspections follow the InterNACHI Standards of Practice. <a href="/about" class="text-primary underline font-medium">Learn about ASADS</a> or <a href="/booking" class="text-primary underline font-medium">book your inspection today.</a></p>
     `,
   },
   {

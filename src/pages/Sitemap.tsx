@@ -10,7 +10,6 @@ const mainPages = [
   { name: "Services", href: "/services" },
   { name: "Locations", href: "/locations" },
   { name: "Blog", href: "/blog" },
-  { name: "Testimonials", href: "/testimonials" },
   { name: "FAQ", href: "/faq" },
   { name: "Pricing", href: "/pricing" },
   { name: "Book Online", href: "/booking" },

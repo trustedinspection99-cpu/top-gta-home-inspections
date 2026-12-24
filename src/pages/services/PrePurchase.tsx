@@ -325,36 +325,6 @@
      "url": serviceUrl,
      "paymentAccepted": "Cash, E-Transfer, Direct Deposit",
      "openingHours": "Mo-Su 07:00-22:00",
-     "review": [
-       {
-         "@type": "Review",
-         "author": {
-           "@type": "Person",
-           "name": "Sarah Thompson"
-         },
-         "datePublished": "2025-01-15",
-         "reviewBody": "Extremely thorough inspection saved us from buying a home with major foundation issues. The inspector spent over 3 hours examining every detail and provided a comprehensive report same day.",
-         "reviewRating": {
-           "@type": "Rating",
-           "ratingValue": 5,
-           "bestRating": "5"
-         }
-       },
-       {
-         "@type": "Review",
-         "author": {
-           "@type": "Person",
-           "name": "Michael Chen"
-         },
-         "datePublished": "2025-01-08",
-         "reviewBody": "Professional service from start to finish. The inspector was patient with all my questions and explained everything in terms I could understand. Report was detailed with clear photos.",
-         "reviewRating": {
-           "@type": "Rating",
-           "ratingValue": 5,
-           "bestRating": "5"
-         }
-       }
-     ],
      "hasOfferCatalog": {
        "@type": "OfferCatalog",
        "name": "Pre-Purchase Inspection Services",

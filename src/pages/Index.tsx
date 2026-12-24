@@ -3,7 +3,6 @@ import { formError, gaEvent } from "@/lib/leadSource";
 import { Helmet } from "react-helmet-async";
 import { Layout } from "@/components/layout/Layout";
 import { TrustBadges } from "@/components/home/TrustBadges";
-import { TestimonialsSection } from "@/components/home/TestimonialsSection";
 import { SITE_URL } from "@/lib/seo";
 import { BOOKED_NOTE } from "@/lib/bookingTiming";
 import { 
@@ -892,7 +891,6 @@ const Index = () => {
       </section>
 
       {/* 8. SOCIAL PROOF & TESTIMONIALS */}
-      <TestimonialsSection />
 
       {/* ONTARIO SERVICE AREAS */}
       <section className="py-20 bg-primary text-white">

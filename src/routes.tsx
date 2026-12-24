@@ -39,7 +39,6 @@ const Contact = lazy(() => import('./pages/Contact'));
 const Services = lazy(() => import('./pages/Services'));
 const Blog = lazy(() => import('./pages/Blog'));
 const BlogPost = lazy(() => import('./pages/BlogPost'));
-const Testimonials = lazy(() => import('./pages/Testimonials'));
 const FAQ = lazy(() => import('./pages/FAQ'));
 const Locations = lazy(() => import('./pages/Locations'));
 const LocationDetail = lazy(() => import('./pages/LocationDetail'));
@@ -121,7 +120,6 @@ export const routes: RouteObject[] = [
       { path: 'blog', element: <Blog /> },
       { path: 'blog/:slug', element: <BlogPost /> },
       { path: 'blog/:blogSlug/:citySlug', element: <BlogCityPage /> },
-      { path: 'testimonials', element: <Testimonials /> },
       { path: 'faq', element: <FAQ /> },
       { path: 'locations', element: <Locations /> },
       { path: 'locations/:slug', element: <LocationDetail /> },

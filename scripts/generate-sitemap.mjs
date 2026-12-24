@@ -68,7 +68,6 @@ lines.push(url('/about', '0.8'));
 lines.push(url('/services', '0.9'));
 lines.push(url('/locations', '0.9'));
 lines.push(url('/blog', '0.7', 'weekly', [...blogDates].sort().pop() || TODAY));
-lines.push(url('/testimonials', '0.7'));
 lines.push(url('/faq', '0.6'));
 lines.push(url('/pricing', '0.8'));
 lines.push(url('/booking', '0.9'));

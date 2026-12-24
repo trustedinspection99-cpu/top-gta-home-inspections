@@ -442,8 +442,6 @@ export default function About() {
               <span className="text-border">•</span>
               <Link to="/locations"    className="text-primary hover:underline">Service Areas</Link>
               <span className="text-border">•</span>
-              <Link to="/testimonials" className="text-primary hover:underline">Customer Reviews</Link>
-              <span className="text-border">•</span>
               <Link to="/faq"          className="text-primary hover:underline">FAQ</Link>
               <span className="text-border">•</span>
               <Link to="/our-promise"  className="text-primary hover:underline">Independence Promise</Link>
