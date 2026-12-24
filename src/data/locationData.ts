@@ -2444,13 +2444,21 @@ export const locationData: LocationData[] = [
     city: "Kitchener",
     region: "Waterloo Region",
     metaTitle: "Home Inspector Kitchener | From $450 | ASADS",
-    metaDescription: "Certified home inspector Kitchener from $450. Pre-purchase, mold testing, thermal imaging, same-day PDF report. Doon, Laurelwood, Bridgeport & Huron Park.",
-    description: "Kitchener's premier certified inspector specializing in smart home pre-purchase inspections, new construction warranty reviews & thermal imaging diagnostics.",
+    metaDescription: "Home inspection in Kitchener from $450 + HST by an InterNACHI Certified Professional Inspector based in Cambridge. Add air quality or asbestos testing.",
+    description: "Home inspector serving Kitchener from nearby Cambridge: pre-purchase, condo and new-home (PDI) inspections, with thermal imaging, air quality and asbestos testing on the same visit.",
     neighborhoods: ["Downtown Kitchener", "Doon", "Forest Hill", "Laurelwood", "Huron Park", "Bridgeport"],
     phoneNumber: "(647) 801-9311",
     latitude: 43.4516,
     longitude: -80.4924,
     localInsights: [
+      {
+        title: "Your Home Inspector for Kitchener, Based in Cambridge",
+        content: "ASADS Home Inspection is based in Cambridge and regularly inspects homes in Kitchener and the rest of Waterloo Region and Wellington County. Every inspection is done by Haroon Choudhry, an InterNACHI Certified Professional Inspector (CPI®), to the InterNACHI Standards of Practice. A standard home inspection is $450 + HST for homes up to 2,000 sq ft (+$50 for each extra 500 sq ft). Condo inspections are $399 + HST, and a pre-delivery (PDI) inspection of a new home is $499 + HST with thermal imaging included. You receive a written report with photos. Fireplaces and wood stoves are looked at visually only."
+      },
+      {
+        title: "Inspection and Lab Testing in One Visit",
+        content: "You can add environmental testing to the same visit instead of booking separate companies: thermal imaging $150; air quality testing $350 + $150 per air sample, with at least one indoor and one outdoor sample (from $650); and asbestos sampling $350 + $110 per sample. Asbestos samples are analyzed by EMSL Canada, an NVLAP-accredited laboratory, and mould and air samples by EMSL Canada's AIHA-LAP accredited microbiology laboratory. The Ultimate Home Health Inspection combines a home inspection up to 2,000 sq ft, thermal imaging and moisture readings, air quality testing (2 indoor + 1 outdoor sample) and an asbestos survey with up to 6 samples for $1,795 + HST. ASADS tests and reports only. We do not do mould or asbestos removal."
+      },
       {
         title: "Kitchener Heritage Home Inspections: Victoria Park & Centreville",
         content: "Kitchener's established residential neighbourhoods surrounding Victoria Park, Centreville, and Chicopee contain housing from the 1910s through 1950s where pre-purchase inspection must address the full range of heritage-era concerns. Lead-based paint is present in virtually every unrestored older Kitchener home on interior woodwork, exterior trim, and painted brick surfaces. Original knob-and-tube electrical wiring remains active in many properties — a condition that increasingly affects insurance eligibility as Ontario insurers tighten underwriting requirements. Galvanized water supply piping approaching end-of-life results in reduced water pressure and sediment issues at fixtures. Federal Pacific and Pushmatic electrical panels common in 1940s and 1950s Kitchener builds require replacement before closing on insurance grounds alone. Our heritage-era inspection expertise covers all these systems with documented findings and prioritized recommendations."
@@ -2491,14 +2499,22 @@ export const locationData: LocationData[] = [
     slug: "home-inspection-waterloo",
     city: "Waterloo",
     region: "Waterloo Region",
-    metaTitle: "Home Inspection Waterloo ON | From $450 | Same-Day",
-    metaDescription: "Certified home inspector Waterloo, ON from $450. University district rentals, Uptown heritage homes, Beechwood estates. Thermal imaging, same-day report.",
-    description: "Waterloo's trusted certified inspector for student rental property inspections, tech executive estate assessments & thermal imaging diagnostics.",
+    metaTitle: "Home Inspection Waterloo ON | From $450 | ASADS",
+    metaDescription: "Home inspection in Waterloo from $450 + HST by an InterNACHI Certified Professional Inspector based in Cambridge. Uptown, Beechwood and more. Add lab testing.",
+    description: "Home inspector serving Waterloo from nearby Cambridge: pre-purchase, condo and new-home (PDI) inspections, with thermal imaging, air quality and asbestos testing on the same visit.",
     neighborhoods: ["University District", "Uptown Waterloo", "Lincoln Heights", "Westmount", "Beechwood", "Lakeshore North", "Colonial Acres"],
     phoneNumber: "(647) 801-9311",
     latitude: 43.4668,
     longitude: -80.5529,
     localInsights: [
+      {
+        title: "Your Home Inspector for Waterloo, Based in Cambridge",
+        content: "ASADS Home Inspection is based in Cambridge and regularly inspects homes in Waterloo and the rest of Waterloo Region and Wellington County. Every inspection is done by Haroon Choudhry, an InterNACHI Certified Professional Inspector (CPI®), to the InterNACHI Standards of Practice. A standard home inspection is $450 + HST for homes up to 2,000 sq ft (+$50 for each extra 500 sq ft). Condo inspections are $399 + HST, and a pre-delivery (PDI) inspection of a new home is $499 + HST with thermal imaging included. You receive a written report with photos. Fireplaces and wood stoves are looked at visually only."
+      },
+      {
+        title: "Inspection and Lab Testing in One Visit",
+        content: "You can add environmental testing to the same visit instead of booking separate companies: thermal imaging $150; air quality testing $350 + $150 per air sample, with at least one indoor and one outdoor sample (from $650); and asbestos sampling $350 + $110 per sample. Asbestos samples are analyzed by EMSL Canada, an NVLAP-accredited laboratory, and mould and air samples by EMSL Canada's AIHA-LAP accredited microbiology laboratory. The Ultimate Home Health Inspection combines a home inspection up to 2,000 sq ft, thermal imaging and moisture readings, air quality testing (2 indoor + 1 outdoor sample) and an asbestos survey with up to 6 samples for $1,795 + HST. ASADS tests and reports only. We do not do mould or asbestos removal."
+      },
       {
         title: "Waterloo Student Rental Investment Inspections: University District",
         content: "Waterloo's university district — the high-density rental corridors along University Avenue, Columbia Street, and Erb Street West surrounding the University of Waterloo and Wilfrid Laurier campuses — hosts hundreds of converted single-family homes and purpose-built rental properties that attract investor buyers seeking stable university-driven demand. Pre-purchase inspection of Waterloo student rentals must account for years of above-average occupancy wear: plumbing systems stressed by multi-occupant use, electrical panels with added unauthorized circuits, mechanical systems with deferred maintenance histories, and fire separation between converted units that may not meet current Ontario Building Code requirements. Our investment property inspection service documents all deficiencies with remediation cost estimates, giving Waterloo student housing investors accurate capital cost projections before purchase commitment."
@@ -2539,14 +2555,22 @@ export const locationData: LocationData[] = [
     slug: "home-inspection-guelph",
     city: "Guelph",
     region: "Waterloo Region",
-    metaTitle: "Home Inspector Guelph | From $450 | Commercial & Residential",
-    metaDescription: "Book home inspection Guelph from $450. Commercial & residential. Thermal imaging, same-day report. Serving Old University, Grange Hill East & West Acres.",
-    description: "Guelph's premier certified inspector specializing in student rental property, commercial property, and rural estate pre-purchase inspections with thermal imaging.",
+    metaTitle: "Home Inspector Guelph | From $450 | ASADS",
+    metaDescription: "Home inspection in Guelph from $450 + HST by an InterNACHI Certified Professional Inspector based in Cambridge. Add air quality or asbestos testing.",
+    description: "Home inspector serving Guelph from nearby Cambridge: pre-purchase, condo and new-home (PDI) inspections, with thermal imaging, air quality and asbestos testing on the same visit.",
     neighborhoods: ["Old University", "Grange Hill East", "West Acres", "Short Hills", "Arkell", "Ward", "Exhibition Park", "Kortright Hills", "Preservation", "Clairfields", "Hanlon Creek"],
     phoneNumber: "(647) 801-9311",
     latitude: 43.5448,
     longitude: -80.2482,
     localInsights: [
+      {
+        title: "Your Home Inspector for Guelph, Based in Cambridge",
+        content: "ASADS Home Inspection is based in Cambridge and regularly inspects homes in Guelph and the rest of Waterloo Region and Wellington County. Every inspection is done by Haroon Choudhry, an InterNACHI Certified Professional Inspector (CPI®), to the InterNACHI Standards of Practice. A standard home inspection is $450 + HST for homes up to 2,000 sq ft (+$50 for each extra 500 sq ft). Condo inspections are $399 + HST, and a pre-delivery (PDI) inspection of a new home is $499 + HST with thermal imaging included. You receive a written report with photos. Fireplaces and wood stoves are looked at visually only."
+      },
+      {
+        title: "Inspection and Lab Testing in One Visit",
+        content: "You can add environmental testing to the same visit instead of booking separate companies: thermal imaging $150; air quality testing $350 + $150 per air sample, with at least one indoor and one outdoor sample (from $650); and asbestos sampling $350 + $110 per sample. Asbestos samples are analyzed by EMSL Canada, an NVLAP-accredited laboratory, and mould and air samples by EMSL Canada's AIHA-LAP accredited microbiology laboratory. The Ultimate Home Health Inspection combines a home inspection up to 2,000 sq ft, thermal imaging and moisture readings, air quality testing (2 indoor + 1 outdoor sample) and an asbestos survey with up to 6 samples for $1,795 + HST. ASADS tests and reports only. We do not do mould or asbestos removal."
+      },
       {
         title: "Guelph Student Rental Inspections: University District & Old University",
         content: "Guelph's university district — the residential streets surrounding the University of Guelph campus in the Old University and Exhibition Park neighbourhoods — hosts a dense concentration of student rental properties ranging from original Victorian homes converted to multi-unit occupancy to purpose-built rooming houses. Pre-purchase inspection of these investment properties demands specific attention to fire separation compliance between converted units, electrical panel capacity for above-average shared occupancy loads, plumbing systems stressed by multi-occupant use patterns, and HVAC maintenance deferrals common in rental property management. Legal rooming house designation requires specific safety system verification including interconnected smoke and carbon monoxide detection, emergency egress compliance, and fire separation between sleeping areas. Our investment property inspection service provides Guelph student housing investors with documented condition assessment and remediation cost estimates."
@@ -3305,17 +3329,25 @@ export const locationData: LocationData[] = [
     slug: "home-inspection-cambridge",
     city: "Cambridge",
     region: "Waterloo Region",
-    metaTitle: "Home Inspection Cambridge | Commercial & Certified | ASADS",
-    metaDescription: "Home inspection in Cambridge from $450. Certified inspector, infrared imaging and a same-day report. Serving Galt, Preston and Hespeler.",
-    description: "Cambridge's premier new construction inspector specializing in subdivision warranty inspections, family home pre-purchase & thermal imaging diagnostics.",
+    metaTitle: "Home Inspection Cambridge ON | From $450 | ASADS",
+    metaDescription: "Home inspection in Cambridge from $450 + HST by a local InterNACHI Certified Professional Inspector. Galt, Preston, Hespeler. Add air quality or asbestos tests.",
+    description: "Cambridge-based home inspector for pre-purchase, condo and new-home (PDI) inspections, with thermal imaging, air quality and asbestos testing available on the same visit.",
     neighborhoods: ["Galt West", "Preston Heights", "Hespeler", "North Dumfries", "Furnivall", "Blair", "Saginaw", "Hespeler North", "Coronation Boulevard", "Shades Mills"],
     phoneNumber: "(647) 801-9311",
     latitude: 43.3603,
     longitude: -80.3112,
     localInsights: [
       {
+        title: "Your Local Cambridge Home Inspector",
+        content: "ASADS Home Inspection is based in Cambridge. Every inspection is done by Haroon Choudhry, an InterNACHI Certified Professional Inspector (CPI®), to the InterNACHI Standards of Practice. A standard home inspection is $450 + HST for homes up to 2,000 sq ft (+$50 for each extra 500 sq ft). Condo inspections are $399 + HST, and a pre-delivery (PDI) inspection of a new home is $499 + HST with thermal imaging included. You receive a written report with photos. Fireplaces and wood stoves are looked at visually only."
+      },
+      {
+        title: "Inspection and Lab Testing in One Visit",
+        content: "You can add environmental testing to the same visit instead of booking separate companies: thermal imaging $150; air quality testing $350 + $150 per air sample, with at least one indoor and one outdoor sample (from $650); and asbestos sampling $350 + $110 per sample. Asbestos samples are analyzed by EMSL Canada, an NVLAP-accredited laboratory, and mould and air samples by EMSL Canada's AIHA-LAP accredited microbiology laboratory. The Ultimate Home Health Inspection combines a home inspection up to 2,000 sq ft, thermal imaging and moisture readings, air quality testing (2 indoor + 1 outdoor sample) and an asbestos survey with up to 6 samples for $1,795 + HST. ASADS tests and reports only. We do not do mould or asbestos removal."
+      },
+      {
         title: "Galt Heritage & Preston Homes: KITEC & Century-Home Concerns",
-        content: "Cambridge's three former communities present distinct inspection priorities. Galt's historic core along Water Street and Grand Avenue contains limestone and Credit Valley sandstone homes from the 1840s through 1900s, where shallow rubble foundations, galvanized plumbing, and knob-and-tube wiring require thorough assessment. Preston Heights and the broader Preston area offer 1940s to 1960s bungalows and two-storey homes that commonly contain cast-iron drain stacks approaching end of life and asbestos-containing materials in floor tiles, pipe insulation, and drywall joint compound. Hespeler properties from the 1990s through 2007 fall within the KITEC plumbing installation window — ASADS identifies KITEC's distinctive orange-and-blue plastic piping at the water heater and panel connections during every inspection of homes from this period."
+        content: "Cambridge's three former communities present distinct inspection priorities. Galt's historic core along Water Street and Grand Avenue contains limestone homes from the 1840s through 1900s, where shallow rubble foundations, galvanized plumbing, and knob-and-tube wiring require thorough assessment. Preston Heights and the broader Preston area offer 1940s to 1960s bungalows and two-storey homes that commonly contain cast-iron drain stacks approaching end of life and asbestos-containing materials in floor tiles, pipe insulation, and drywall joint compound. Hespeler properties from the 1990s through 2007 fall within the KITEC plumbing installation window — ASADS identifies KITEC's distinctive orange-and-blue plastic piping at the water heater and panel connections during every inspection of homes from this period."
       },
       {
         title: "Thermal Imaging Cambridge Homes & New Developments",
@@ -3338,7 +3370,7 @@ export const locationData: LocationData[] = [
       title: "Home Inspection Services in Cambridge, Ontario",
       paragraphs: [
         "Cambridge is a tri-community city in Waterloo Region, formed by the amalgamation of Galt, Preston, and Hespeler. Each former town retains its own distinct character and housing stock, which means home inspectors working in Cambridge must be equipped to assess properties ranging from stone mill-era buildings in Galt's downtown core to contemporary suburban subdivisions on the city's north and west edges.",
-        "Galt is the historic heart of Cambridge and contains some of the finest limestone and Credit Valley sandstone commercial and residential architecture in southwestern Ontario. Homes in the Galt core and adjacent streets date from the 1840s through early 1900s and regularly present foundation concerns due to shallow stone footings, masonry mortar deterioration, and the effects of the Grand River floodplain. Buyers considering heritage Galt properties should ensure thorough foundation assessment and moisture penetration evaluation is performed, as remediation costs can be substantial.",
+        "Galt is the historic heart of Cambridge and contains some of the finest limestone commercial and residential architecture in southwestern Ontario. Homes in the Galt core and adjacent streets date from the 1840s through early 1900s and regularly present foundation concerns due to shallow stone footings, masonry mortar deterioration, and the effects of the Grand River floodplain. Buyers considering heritage Galt properties should ensure thorough foundation assessment and moisture penetration evaluation is performed, as remediation costs can be substantial.",
         "Preston Heights and the broader Preston area offer a mix of 1940s–1960s bungalows and two-storey homes. These properties commonly contain original cast iron drain stacks approaching end of life, galvanized steel supply lines, and in some cases knob-and-tube electrical systems in older sections. Asbestos-containing materials — including floor tiles, pipe insulation, and drywall joint compound — are frequently encountered in pre-1980 Cambridge homes and must be evaluated before any renovation or purchase decision.",
         "Hespeler's residential fabric is younger on average, with significant development in the 1980s through 2000s. KITEC plumbing (orange or red PEX with brass fittings) is a documented concern in homes of this era. Class action settlements have long since concluded, but buyers of Hespeler homes built between 1995 and 2007 should investigate whether KITEC was used and budget for replacement if present. ASADS identifies KITEC at the water heater and panel connections during every inspection of homes from this period.",
         "Cambridge's newer subdivisions in areas like Hespeler North and subdivisions near the 401 corridor have grown rapidly in the last decade. ASADS performs Tarion pre-delivery inspections and third-party new construction warranty inspections to catch installation deficiencies before the builder warranty expires. From HRV commissioning to spray foam vapour barrier continuity, we document deficiencies in writing so buyers can enforce corrections through the Tarion warranty process. Across all of Cambridge's communities, ASADS delivers detailed, actionable inspection reports to protect buyers and sellers."
@@ -3719,7 +3751,7 @@ export const locationData: LocationData[] = [
     localInsights: [
       {
         title: "Fergus & Elora Limestone Heritage Home Inspections",
-        content: "Fergus and Elora contain some of Ontario's finest examples of mid-19th-century limestone architecture, with residential properties dating from the 1840s through 1880s lining the streets of both communities. These limestone and Credit Valley sandstone homes require specialized inspection of shallow stone foundations, masonry mortar deterioration, and interior drainage conditions — particularly in Elora's designated heritage conservation district where modification options are restricted. Original knob-and-tube electrical systems, galvanized plumbing, and cast-iron drainage are common in older village core properties, alongside chimney deterioration in both limestone and later brick additions. Buyers of heritage Centre Wellington properties should ensure thorough foundation moisture assessment is performed, as remediation in heritage-designated areas involves specific material and method constraints."
+        content: "Fergus and Elora contain some of Ontario's finest examples of mid-19th-century limestone architecture, with residential properties dating from the 1840s through 1880s lining the streets of both communities. These limestone homes require specialized inspection of shallow stone foundations, masonry mortar deterioration, and interior drainage conditions — particularly in Elora's designated heritage conservation district where modification options are restricted. Original knob-and-tube electrical systems, galvanized plumbing, and cast-iron drainage are common in older village core properties, alongside chimney deterioration in both limestone and later brick additions. Buyers of heritage Centre Wellington properties should ensure thorough foundation moisture assessment is performed, as remediation in heritage-designated areas involves specific material and method constraints."
       },
       {
         title: "Centre Wellington Rural Properties: Thermal Imaging & Geothermal",
