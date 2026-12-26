@@ -8,6 +8,7 @@
 import { readFileSync, writeFileSync, mkdirSync } from 'fs';
 import { resolve, dirname } from 'path';
 import { fileURLToPath } from 'url';
+import { serviceCityBody, locationBody } from './prerender-body.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, '..');
@@ -50,6 +51,8 @@ const blogs     = extractPairs(blogRaw,     'slug', 'metaTitle', 'metaDescriptio
 // JavaScript (ChatGPT, Perplexity) can read the article. Same title and content
 // that BlogPost.tsx renders. Protected blogs are added only with the owner's OK.
 const articleAllowlist = new Set(JSON.parse(readFileSync(resolve(__dirname, 'prerender-article-allowlist.json'), 'utf8')).blogs);
+// Guard: on Dec 17 2026 this file was accidentally emptied and no blog had readable HTML for 9 days.
+if (articleAllowlist.size < 50) throw new Error(`prerender-article-allowlist.json has only ${articleAllowlist.size} blogs - expected the full list`);
 const blogArticles = {};
 {
   const slugMatches = [...blogRaw.matchAll(/slug:\s*"([^"]+)"/g)];
@@ -527,7 +530,11 @@ for (const page of pages) {
     html = html.replace(/<div id="root">[\s\S]*?<\/div>/, () => `<div id="root"><article style="max-width:48rem;margin:0 auto;padding:1rem"><h1 style="font-size:1.5rem;font-weight:700">${esc(article.title)}</h1><p>${esc(article.byline)}</p>${article.content}</article>${linksHtml}</div>`);
   } else {
     const tk = trustKind(parts);
-    const trust = localHtml(parts) + (tk ? trustHtml(tk) : (page.path === '/company-facts' ? factsHtml() : '')) + questionsHtml(parts);
+    // Service x city and city pages: full body text from the same data the React page renders (owner approved 2026-12-26).
+    const body = parts[0] === 'services' && parts.length === 3 ? serviceCityBody(parts[1], parts[2])
+      : parts[0] === 'locations' && parts.length === 2 ? locationBody(parts[1]) : '';
+    if ((parts[0] === 'services' && parts.length === 3 || parts[0] === 'locations' && parts.length === 2) && !body) throw new Error(`no body text for ${page.path}`);
+    const trust = (body ? '' : localHtml(parts)) + (tk ? trustHtml(tk) : (page.path === '/company-facts' ? factsHtml() : '')) + body + questionsHtml(parts);
     html = html.replace(/<div id="root">[\s\S]*?<\/div>/, () => `<div id="root"><h1 style="font-size:1.5rem;font-weight:700;padding:1rem">${h1}</h1>${trust}${linksHtml}</div>`);
   }
 

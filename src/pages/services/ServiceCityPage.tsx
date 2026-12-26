@@ -257,7 +257,7 @@ export default function ServiceCityPage() {
                   {service.whatWeCheck.map((item) => (
                     <div key={item} className="flex items-start gap-3 p-4 rounded-lg bg-muted/50">
                       <CheckCircle className="h-5 w-5 text-accent flex-shrink-0 mt-0.5" />
-                      <span className="text-foreground">{item}</span>
+                      <span className="text-foreground">{fill(item, city)}</span>
                     </div>
                   ))}
                 </div>
@@ -277,9 +277,9 @@ export default function ServiceCityPage() {
                         </span>
                         <div>
                           <h3 className="font-heading font-semibold text-lg text-foreground mb-1">
-                            {step.title}
+                            {fill(step.title, city)}
                           </h3>
-                          <p className="text-muted-foreground">{step.body}</p>
+                          <p className="text-muted-foreground">{fill(step.body, city)}</p>
                         </div>
                       </CardContent>
                     </Card>
