@@ -25,6 +25,11 @@
   ],
   "redirects": [
     {
+      "source": "/services/termite-inspection",
+      "destination": "/services",
+      "permanent": true
+    },
+    {
       "source": "/testimonials",
       "destination": "/",
       "permanent": true

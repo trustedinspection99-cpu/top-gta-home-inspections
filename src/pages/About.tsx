@@ -156,7 +156,6 @@ const certifications = [
   "Follows InterNACHI Standards of Practice",
   "Thermography Certified",
   "Mold Assessment Technician",
-  "Termite & Wood-Destroying Insect (WDI) Certified",
 ];
 
 const team = [

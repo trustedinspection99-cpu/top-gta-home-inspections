@@ -119,7 +119,6 @@ const staticPages = [
   { path: '/ultimate-home-health-inspection', title: 'Home Inspection Package | Mold, Asbestos & Water | ASADS', desc: 'Home inspection package with mold, air quality, asbestos and well water testing in one visit. From $1,795 + HST across Ontario. Call (647) 801-9311.' },
   { path: '/what-we-find',             title: 'What Home Inspectors Find in Ontario | ASADS Data',            desc: 'What do Ontario home inspectors actually find? ASADS data on common deficiencies by home era, property type, and region. Real findings, real frequency.' },
   { path: '/services/insurance-home-inspection', title: 'Insurance Home Inspection Ontario | Insurer Required', desc: 'Ontario insurer requiring a home inspection before coverage? ASADS provides insurance-compliant inspections for older homes. Same-day report. Call (647) 801-9311.' },
-  { path: '/services/termite-inspection', title: 'Termite Inspection Ontario | Wood-Destroying Pest Inspection', desc: 'Termite and wood-destroying insect inspection in Ontario. Certified WDI inspector, same-day report. No pest control affiliation. Call (647) 801-9311.' },
 ];
 
 // ─── Build page map ───────────────────────────────────────────────────────────

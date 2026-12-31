@@ -102,7 +102,6 @@ const BundledInspection = lazy(() => import('./pages/BundledInspection'));
 const UltimateHomeHealthInspection = lazy(() => import('./pages/UltimateHomeHealthInspection'));
 const WhatWeFind = lazy(() => import('./pages/WhatWeFind'));
 const InsuranceInspection = lazy(() => import('./pages/services/InsuranceInspection'));
-const TermiteInspection = lazy(() => import('./pages/services/TermiteInspection'));
 
 // Public client-facing pages (no auth required)
 const AgreementPage = lazy(() => import('./pages/AgreementPage'));
@@ -150,7 +149,6 @@ export const routes: RouteObject[] = [
       { path: 'services/same-day-home-inspection', element: <SameDayInspection /> },
       { path: 'services/insurance-inspection', element: <InsuranceInspection /> },
       { path: 'services/insurance-home-inspection', element: <InsuranceInspection /> },
-      { path: 'services/termite-inspection', element: <TermiteInspection /> },
       { path: 'services/:serviceSlug/:citySlug', element: <ServiceCityPage /> },
 
       // AI visibility / brand pages
