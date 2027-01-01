@@ -23,8 +23,8 @@ const mainInspections = [
       "Foundation and structural evaluation",
       "Electrical and plumbing systems check",
       "HVAC system inspection",
-      "Same-day digital report with photos",
-      "Highly rated by clients on Google",
+      "Digital report with photos",
+      "Priority ratings on every finding",
     ],
     href: "/services/pre-purchase",
     popular: true,
@@ -45,7 +45,7 @@ const mainInspections = [
       "Comprehensive condition report",
       "Repair recommendations",
       "Increase buyer confidence",
-      "Same-day report delivery",
+      "Report you can share with buyers",
     ],
     href: "/services/pre-listing",
   },
@@ -80,7 +80,7 @@ const mainInspections = [
       "Balcony/terrace assessment",
       "Common area observations",
       "Building items to raise with your lawyer",
-      "Same-day report",
+      "Digital report with photos",
     ],
     href: "/services/condo",
   },
@@ -97,7 +97,7 @@ const mainInspections = [
       "Commercial HVAC evaluation",
       "Electrical systems review",
       "Life safety systems check",
-      "ADA compliance observations",
+      "Accessibility observations",
       "Detailed commercial report",
     ],
     href: "/services/commercial",
@@ -121,9 +121,9 @@ const specialtyServices = [
   },
   {
     title: "Thermal Imaging",
-    price: "Included",
-    duration: "Free in all inspections",
-    description: "FLIR infrared included with every inspection. Standalone-only booking quoted separately.",
+    price: "$150 add-on",
+    duration: "$350 on its own",
+    description: "Infrared scan to find hidden moisture, missing insulation and electrical hot spots.",
     href: "/services/thermal-imaging",
   },
   {
@@ -174,7 +174,7 @@ export default function Pricing() {
           "name": inspection.title,
           "description": inspection.description
         },
-        "priceSpecification": inspection.prices.map(p => ({
+        "priceSpecification": inspection.prices.filter(p => /\d/.test(p.price)).map(p => ({
           "@type": "UnitPriceSpecification",
           "name": p.size,
           "price": p.price.replace(/[^0-9]/g, ''),
@@ -196,10 +196,10 @@ export default function Pricing() {
   return (
     <Layout>
       <Helmet>
-        <title>Home Inspection Cost Ontario | Condos $399, Homes $450 | ASADS</title>
+        <title>Home Inspection Cost Ontario | Homes $450, Condos $399</title>
         <meta
           name="description"
-          content="Compare home inspection prices in Ontario. Homes from $450, condos $399. Infrared imaging + same-day report included. No hidden fees. Book online."
+          content="Home inspection cost in Ontario: $450 + HST for a house up to 2,000 sq ft, $399 for a condo. Mould from $450, asbestos $350 + $110 per sample."
         />
         <link rel="canonical" href="https://www.asads.ca/pricing" />
         <meta property="og:site_name" content="ASADS Home Inspection" />
@@ -232,14 +232,14 @@ export default function Pricing() {
             Home Inspection Cost in Ontario
           </h1>
           <p className="text-lg text-blue-100 mb-6 leading-relaxed">
-            Homes from $450 (up to 2,000 sq ft). Condos $399. All inspections include same-day digital reports with photos, severity ratings, and repair guidance. Thermal imaging available as a $150 add-on.
+            A home inspection in Ontario with ASADS costs $450 + HST for a house up to 2,000 sq ft, plus $50 for each extra 500 sq ft. Condo inspections are $399 + HST. Every inspection includes a written digital report with photos, priority ratings and repair guidance. Thermal imaging is a $150 add-on.
           </p>
           <div className="flex flex-wrap justify-center gap-3 mb-8">
             {[
               { label: "Pre-Purchase", price: "From $450" },
               { label: "Condo", price: "$399" },
               { label: "New Construction", price: "From $499" },
-              { label: "Thermal Imaging", price: "Included Free" },
+              { label: "Thermal Imaging", price: "+$150" },
             ].map((c) => (
               <div key={c.label} className="bg-white/10 border border-white/20 rounded-lg px-3 py-2 text-sm">
                 <span className="text-blue-200">{c.label} — </span>
@@ -268,7 +268,7 @@ export default function Pricing() {
               Inspection Packages & Pricing
             </h2>
             <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-              Prices vary by property size and complexity. All packages include a same-day digital report.
+              Prices vary by property size and complexity. Every package includes a written digital report with photos.
             </p>
           </div>
 
@@ -451,7 +451,7 @@ export default function Pricing() {
                 { factor: "Property type", detail: "Condos, townhouses, semi-detached, and detached homes each have different scope. Commercial properties are priced separately based on size and system complexity." },
                 { factor: "Add-on services", detail: "Mold inspection ($450+) and asbestos testing ($350 + $110/sample) extend the inspection scope. Thermal imaging available as a $150 add-on." },
                 { factor: "Location", detail: "Travel time to rural properties in Ontario may add a small surcharge. Most Ontario locations are covered at the base rate." },
-                { factor: "Urgency", detail: "Same-day and rush inspections for tight closing deadlines are accommodated at no extra charge when availability allows." },
+                { factor: "Urgency", detail: "Rush bookings for tight closing deadlines are accommodated at no extra charge when the schedule allows." },
               ].map(({ factor, detail }) => (
                 <div key={factor} className="flex gap-3">
                   <Check className="h-5 w-5 text-primary flex-shrink-0 mt-0.5" />
@@ -469,24 +469,24 @@ export default function Pricing() {
             <div className="space-y-5">
               {[
                 {
-                  q: "How much does a home inspection cost in Ontario in 2026?",
-                  a: "In Ontario, a standard pre-purchase home inspection costs $450 for homes up to 2,000 sq ft, plus $50 for each extra 500 sq ft. Condos are $399. Prices are based on size: condos and small homes (under 1,500 sq ft) start at $349–$399; larger detached homes (2,500–3,500 sq ft) run $499–$549. Commercial inspections are priced by quote."
+                  q: "How much does a home inspection cost in Ontario?",
+                  a: "At ASADS, a pre-purchase home inspection costs $450 + HST for a house up to 2,000 sq ft, plus $50 for each extra 500 sq ft. Condo inspections are $399 + HST. Commercial inspections are quoted per building."
                 },
                 {
                   q: "Is a home inspection worth the cost in Ontario?",
-                  a: "Yes. A $450–$600 inspection routinely uncovers deficiencies that cost thousands to repair — aging electrical panels ($3,000–$8,000), roof replacement ($10,000–$25,000), or failing sewer laterals ($5,000–$20,000). Ontario buyers frequently negotiate credits 5–10x the inspection cost based on our findings."
+                  a: "For most buyers, yes. A $450–$600 inspection can uncover problems that cost thousands to repair, such as an aging electrical panel, a roof near the end of its life or hidden moisture. Many buyers use the findings to negotiate repairs or a lower price."
                 },
                 {
                   q: "What is the cheapest home inspection in Ontario?",
-                  a: "Condo inspections are $399. For houses, the price is $450 for homes up to 2,000 sq ft, plus $50 for each extra 500 sq ft. Be cautious of very low quotes — inspectors below $250 for houses typically use abbreviated checklists and offer minimal liability protection."
+                  a: "Condo inspections are $399. For houses, the price is $450 for homes up to 2,000 sq ft, plus $50 for each extra 500 sq ft. Be cautious of very low quotes, and ask what the report includes before you book."
                 },
                 {
                   q: "Do home inspection prices include a written report?",
-                  a: "Yes — all ASADS inspections include a same-day digital report with photographs, severity ratings (Safety/Monitor/Improvement), and repair recommendations. Reports are delivered by secure cloud link and are formatted for sharing directly with your realtor or lawyer."
+                  a: "Yes. Every ASADS inspection includes a written digital report with photographs, priority ratings and repair recommendations, sent after the inspection. It is formatted to share with your realtor or lawyer."
                 },
                 {
-                  q: "Can I get a same-day home inspection in Ontario?",
-                  a: "Yes. ASADS offers same-day booking and same-day report delivery across Ontario. Call (647) 801-9311 or book online — we accommodate urgent inspection requests for tight closing deadlines 7 days a week."
+                  q: "How soon can I book a home inspection?",
+                  a: "We accommodate urgent bookings for tight closing deadlines whenever the schedule allows. Call (647) 801-9311 or book online."
                 },
                 {
                   q: "How much does a mold inspection cost in Ontario?",
@@ -526,22 +526,15 @@ export default function Pricing() {
         <div className="container">
           <div className="max-w-4xl mx-auto grid lg:grid-cols-2 gap-12 items-center">
             <div>
-              <div className="flex items-center gap-2 mb-5">
-                {[1,2,3,4,5].map(i => (
-                  <svg key={i} className="h-6 w-6 fill-yellow-400 text-yellow-400" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                ))}
-                <span className="text-white font-bold text-xl ml-1">4.9</span>
-                <span className="text-blue-200 text-sm ml-1">· client reviews</span>
-              </div>
               <h2 className="text-3xl font-bold mb-4">Ready to Book Your Inspection?</h2>
               <p className="text-blue-100 text-lg mb-6 leading-relaxed">
-                Ontario's most-reviewed home inspection team. Same-day reports, 106 cities, 7 days a week.
+                Home inspections and environmental testing across Ontario.
               </p>
               <ul className="space-y-3 mb-8">
                 {[
-                  "400+ checkpoints documented with photos",
+                  "Findings documented with photos",
                   "Severity ratings on every finding",
-                  "Same-day delivery — typically within 2 hours",
+                  "Written report after every inspection",
                   "Inspections follow InterNACHI Standards of Practice",
                   "Fully insured — Intact · $2M liability",
                 ].map(item => (
@@ -559,7 +552,7 @@ export default function Pricing() {
             <div className="bg-white rounded-2xl p-6 text-gray-900 shadow-2xl">
               <div className="flex items-center gap-2 mb-1">
                 <div className="h-2 w-2 rounded-full bg-green-500 animate-pulse" />
-                <span className="text-xs font-semibold text-green-600 uppercase tracking-wide">Same-Day Availability</span>
+                <span className="text-xs font-semibold text-green-600 uppercase tracking-wide">Book Online</span>
               </div>
               <h3 className="text-xl font-extrabold text-slate-900 mb-4">Book Your Inspection</h3>
               <InlineBookingForm />

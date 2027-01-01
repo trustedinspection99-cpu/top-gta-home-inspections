@@ -4072,11 +4072,12 @@ export const blogPostsData: BlogPost[] = [
     excerpt: "Canadian homes built before 1990 may contain asbestos in dozens of building materials. This timeline shows when it was used and where to look in your home.",
     category: "Asbestos",
     author: "ASADS Home Inspection",
-    date: "2026-04-12",
+    date: "2027-01-01",
     readTime: "8 min read",
     image: "https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=800&h=500&fit=crop",
     featured: false,
     content: `
+      <div class="bg-blue-50 border-l-4 border-blue-600 p-4 mb-6 rounded"><p class="mb-2"><strong>Quick answer:</strong> Asbestos was used in Canadian homes from the 1920s until about 1990. Use peaked during the post-war building boom of the 1950s to 1970s and was phased out through the 1980s. Canada's near-total ban, the Prohibition of Asbestos and Products Containing Asbestos Regulations, took effect in 2018. Ontario does not have a separate ban date: the federal rules apply, and Ontario regulates how asbestos is handled during renovation and demolition.</p><p class="mb-0">If your home was built before 1990, have suspect materials tested by a lab before you renovate.</p></div>
       <p class="mb-4">If your home was built before 1990, there is a meaningful chance it contains asbestos-containing materials (ACMs). Canada was one of the world's largest producers and consumers of asbestos throughout the 20th century, and the mineral was incorporated into dozens of common building products — many of which are still in place in Ontario homes today.</p>
       <p class="mb-4">Understanding when asbestos was used, in which materials, and what to do if you find it is essential for any homeowner, renovator, or buyer of an older property.</p>
 
@@ -6269,13 +6270,13 @@ export const blogPostsData: BlogPost[] = [
   {
     id: 100,
     slug: "home-inspection-checklist-ontario-2026",
-    title: "Ontario Home Inspection Checklist 2026: What Gets Inspected",
-    metaTitle: "Ontario Home Inspection Checklist 2026 | Complete Guide",
-    metaDescription: "Complete home inspection checklist for Ontario 2026. All 9 systems inspectors evaluate, what they look for, and what Ontario-specific items get extra attention.",
-    excerpt: "What exactly does a home inspector check in Ontario? This complete 2026 checklist covers all 9 systems, Ontario-specific concerns, and what buyers and sellers need to know.",
+    title: "Ontario Home Inspection Checklist 2027: What Gets Inspected",
+    metaTitle: "Ontario Home Inspection Checklist 2027 | Complete Guide",
+    metaDescription: "Complete home inspection checklist for Ontario 2027. All 9 systems inspectors evaluate, what they look for, and what Ontario-specific items get extra attention.",
+    excerpt: "What exactly does a home inspector check in Ontario? This complete 2027 checklist covers all 9 systems, Ontario-specific concerns, and what buyers and sellers need to know.",
     category: "Buying Tips",
     author: "ASADS Team",
-    date: "2026-04-13",
+    date: "2027-01-01",
     readTime: "9 min read",
     image: "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800&h=500&fit=crop",
     featured: false,
