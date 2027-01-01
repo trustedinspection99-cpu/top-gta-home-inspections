@@ -2342,5 +2342,91 @@
         "href": "/blog/air-quality-testing-cost-ontario"
       }
     ]
+  },
+  "mold-inspection/brampton": {
+    "heading": "Mold Inspection in Brampton: Bramalea Homes, Basement Units and Newer Subdivisions",
+    "paragraphs": [
+      "Brampton's housing runs from the original Bramalea neighbourhoods, built from the late 1960s onward, to the large subdivisions in the north of the city built over the last 25 years. Many Brampton homes also have a finished basement or a second unit. Basements are where most mold problems start: a foundation crack, a window well that fills with water or a past flood can leave moisture behind drywall and carpet that nobody can see.",
+      "In newer Brampton homes, mold is more often caused by indoor humidity than by leaks: tight construction, bathroom fans that are not vented outside, and condensation on windows and in the attic. In a basement unit, cooking, showers and drying laundry in a small space add moisture, so the ventilation is checked as well as the walls.",
+      "A Brampton mold inspection uses a thermal camera and moisture meter to find wet areas behind finished walls, under floors and around windows without opening them. Where testing is needed, indoor air samples are compared with an outdoor sample and visible growth is sampled. EMSL Canada's AIHA-accredited lab analyzes the samples, and the written report explains the results and where the moisture is coming from.",
+      "Mold inspection is $450 with thermal imaging and moisture mapping (plus HST). If air samples are needed, air sampling is added at $350 plus $150 per sample, with at least one indoor and one outdoor sample. ASADS inspects and tests only. We do not do mold removal, so there is no reason to find a problem that is not there."
+    ],
+    "questions": [
+      [
+        "Should I test for mold before renting out a basement unit?",
+        "If there has been a leak or flood, a musty smell or staining at the bottom of the walls, yes. A moisture scan shows whether the walls and floor behind the finishes are wet, and air samples show whether spore levels inside are higher than outside. The report documents the condition of the unit at that date."
+      ],
+      [
+        "My Brampton home is only a few years old. Can it still have mold?",
+        "Yes. In newer homes mold usually comes from humidity: condensation on windows, a bathroom fan that vents into the attic, or a basement that was finished before the concrete dried. The inspection checks ventilation and humidity before any samples are taken."
+      ],
+      [
+        "Can you test the air for mold and also check for asbestos in an older Bramalea home?",
+        "Yes. Homes from the 1960s and 1970s can have asbestos in older flooring, plaster, textured ceilings or pipe insulation. Mold testing and asbestos sampling can be done in the same visit, with each lab result reported separately."
+      ]
+    ],
+    "links": [
+      {
+        "label": "Air quality testing in Brampton",
+        "href": "/services/air-quality/brampton"
+      },
+      {
+        "label": "Asbestos testing in Brampton",
+        "href": "/services/asbestos-testing/brampton"
+      },
+      {
+        "label": "Home inspection in Brampton",
+        "href": "/locations/home-inspection-brampton"
+      },
+      {
+        "label": "Mold testing vs mold inspection",
+        "href": "/blog/mold-testing-vs-mold-inspection"
+      },
+      {
+        "label": "Mold inspection cost in Ontario",
+        "href": "/blog/mold-inspection-cost-ontario"
+      }
+    ]
+  },
+  "insurance-inspection/cambridge": {
+    "heading": "Insurance Home Inspection in Cambridge: Older Galt, Preston and Hespeler Homes",
+    "paragraphs": [
+      "Insurers most often ask for an inspection on older homes, and Cambridge has many of them. Galt's historic core has stone and brick homes from the 1800s and early 1900s, and Preston and Hespeler have many homes from the 1940s to the 1970s. These are the ages where insurers look for knob-and-tube wiring, fuse panels, aluminum branch wiring, galvanized steel water pipes, an oil tank, or a roof near the end of its life.",
+      "An insurance inspection in Cambridge is a shorter, focused visit. The inspector records the roof covering and its condition, the electrical panel and the type of wiring that can be seen, the water supply and drain pipe materials, the age and condition of the furnace and water heater, and any visible signs of water coming in at the foundation. Photos of labels and panels are included so your broker can see what was found.",
+      "The written report goes to you, not to your insurer. You review it first and decide what to send to your broker. If something your insurer is concerned about is found, such as active knob-and-tube wiring, the report states what was seen and recommends evaluation by the right licensed trade, such as an electrician.",
+      "Buying in Cambridge? A full pre-purchase home inspection covers the same items and much more, and the report can be shared with your insurer too (houses from $450 up to 2,000 sq ft)."
+    ],
+    "questions": [
+      [
+        "Why did my insurer ask for an inspection on my Cambridge home?",
+        "The most common reasons are the age of the home, a change of ownership, or a feature on the insurer's list such as knob-and-tube wiring, a fuse panel, galvanized plumbing, oil heating or an older roof. Ask your broker which items the insurer wants documented, and tell us when you book."
+      ],
+      [
+        "Is an insurance inspection the same as a home inspection?",
+        "No. An insurance inspection focuses on the roof, electrical, plumbing, heating and visible water problems that insurers ask about. A pre-purchase home inspection covers the whole house and is the better choice if you are buying."
+      ],
+      [
+        "Does the inspection tell me whether my insurer will cover the home?",
+        "No. The insurer makes that decision. The report documents the condition of the items that were visible on the day of the inspection so your broker has the information the insurer asked for."
+      ]
+    ],
+    "links": [
+      {
+        "label": "Home inspection in Cambridge",
+        "href": "/locations/home-inspection-cambridge"
+      },
+      {
+        "label": "Pre-purchase inspection in Cambridge",
+        "href": "/services/pre-purchase/cambridge"
+      },
+      {
+        "label": "Thermal imaging inspection",
+        "href": "/services/thermal-imaging"
+      },
+      {
+        "label": "Mold inspection in Cambridge",
+        "href": "/services/mold-inspection/cambridge"
+      }
+    ]
   }
 }
