@@ -741,7 +741,7 @@ export const blogPostsData: BlogPost[] = [
     id: 14,
     slug: "negotiating-after-inspection",
     title: "How to Negotiate After a Home Inspection: A Buyer's Guide",
-    metaTitle: "How to Negotiate After a Home Inspection in Ontario (2026)",
+    metaTitle: "How to Negotiate After a Home Inspection in Ontario (2027)",
     metaDescription: "Inspector found defects? Use these proven strategies to negotiate repair credits, price reductions, or seller fixes in Ontario real estate.",
     excerpt: "Inspection found issues? Learn strategies for negotiating repairs, credits, or price reductions with sellers.",
     category: "Buying Tips",
@@ -1471,8 +1471,8 @@ export const blogPostsData: BlogPost[] = [
   {
     id: 26,
     slug: "home-inspection-cost-ontario",
-    title: "How Much Does a Home Inspection Cost in Ontario? (2026 Complete Guide)",
-    metaTitle: "Ontario Home Inspection Cost 2026 | Pricing Guide | ASADS",
+    title: "How Much Does a Home Inspection Cost in Ontario? (2027 Complete Guide)",
+    metaTitle: "Ontario Home Inspection Cost 2027 | Pricing Guide | ASADS",
     metaDescription: "Home inspections in Ontario cost $400–$800+ depending on property size, age, and services included. Learn what affects pricing and what to look for.",
     excerpt: "Home inspections in Ontario range from $400 to $800+ depending on property type and what's included. Here's a complete breakdown of inspection pricing across the GTA.",
     category: "Buying Tips",
@@ -1483,7 +1483,7 @@ export const blogPostsData: BlogPost[] = [
     featured: false,
     content: `
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">What Does a Home Inspection Cost in Ontario?</h2>
-      <p class="mb-4">In 2026, the typical cost of a standard residential home inspection in Ontario ranges from <strong>$400 to $650</strong> for a detached or semi-detached home. The most important factor is not finding the cheapest inspection — it's finding an inspector qualified to protect your largest investment. Here's what drives pricing and what you should expect for your money.</p>
+      <p class="mb-4">In 2027, the typical cost of a standard residential home inspection in Ontario ranges from <strong>$400 to $650</strong> for a detached or semi-detached home. The most important factor is not finding the cheapest inspection — it's finding an inspector qualified to protect your largest investment. Here's what drives pricing and what you should expect for your money.</p>
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Factors That Affect Home Inspection Cost</h2>
 
@@ -2678,8 +2678,8 @@ export const blogPostsData: BlogPost[] = [
   {
     id: 50,
     slug: "home-inspection-cost-toronto",
-    title: "Home Inspection Cost Toronto (2026): Prices by Home Type",
-    metaTitle: "Home Inspection Cost Toronto 2026: $399-$600+ | ASADS",
+    title: "Home Inspection Cost Toronto (2027): Prices by Home Type",
+    metaTitle: "Home Inspection Cost Toronto 2027: $399-$600+ | ASADS",
     metaDescription: "Toronto home inspection prices for condos, semis and detached homes, why older Toronto homes need a careful inspection, and what the price includes.",
     excerpt: "Toronto home inspections cost $399 to $600+ by home type. Prices, what older Toronto homes need checked, what is included and common add-ons.",
     category: "Pricing",
@@ -2737,8 +2737,8 @@ export const blogPostsData: BlogPost[] = [
   {
     id: 51,
     slug: "home-inspection-cost-mississauga",
-    title: "Home Inspection Cost Mississauga 2026 — Full Pricing Guide",
-    metaTitle: "Home Inspection Cost Mississauga 2026 | ASADS",
+    title: "Home Inspection Cost Mississauga 2027 — Full Pricing Guide",
+    metaTitle: "Home Inspection Cost Mississauga 2027 | ASADS",
     metaDescription: "Home inspection cost in Mississauga: condos from $399, detached from $399. Thermal imaging add-on ($150). Same-day report. Certified inspectors. (647) 801-9311.",
     excerpt: "Mississauga home inspection costs: condos from $399, townhouses from $450, detached homes from $450. Learn what's included and what adds to the price in Mississauga.",
     category: "Pricing",
@@ -2787,8 +2787,8 @@ export const blogPostsData: BlogPost[] = [
   {
     id: 52,
     slug: "home-inspection-cost-brampton",
-    title: "Home Inspection Cost Brampton 2026 — Prices & What's Included",
-    metaTitle: "Home Inspection Cost Brampton 2026 | ASADS",
+    title: "Home Inspection Cost Brampton 2027 — Prices & What's Included",
+    metaTitle: "Home Inspection Cost Brampton 2027 | ASADS",
     metaDescription: "Home inspection in Brampton from $399 (condos) to $600+ (large detached). Certified inspectors, thermal imaging add-on ($150), same-day report. Call (647) 801-9311.",
     excerpt: "Brampton home inspection costs explained — from $399 for condos to $600+ for large detached homes. Covers what inspectors look for in Brampton's 1990s–2000s housing stock.",
     category: "Pricing",
@@ -2835,8 +2835,8 @@ export const blogPostsData: BlogPost[] = [
   {
     id: 53,
     slug: "home-inspection-cost-hamilton",
-    title: "Home Inspection Cost Hamilton 2026 — What to Budget",
-    metaTitle: "Home Inspection Cost Hamilton 2026 | ASADS",
+    title: "Home Inspection Cost Hamilton 2027 — What to Budget",
+    metaTitle: "Home Inspection Cost Hamilton 2027 | ASADS",
     metaDescription: "Home inspection cost in Hamilton from $450 to $600+. Victorian-era homes in the lower city need thorough inspection. Certified inspectors, same-day report.",
     excerpt: "Hamilton home inspection costs range from $399 (condos) to $600+ (large detached). Learn what drives cost in Hamilton's unique mix of Victorian heritage and new builds.",
     category: "Pricing",
@@ -2886,8 +2886,8 @@ export const blogPostsData: BlogPost[] = [
   {
     id: 54,
     slug: "home-inspection-cost-kitchener",
-    title: "Home Inspection Cost Kitchener 2026 — Pricing Guide",
-    metaTitle: "Home Inspection Cost Kitchener 2026 | ASADS",
+    title: "Home Inspection Cost Kitchener 2027 — Pricing Guide",
+    metaTitle: "Home Inspection Cost Kitchener 2027 | ASADS",
     metaDescription: "Home inspection in Kitchener from $399 to $550+. Radon testing recommended in Waterloo Region. Certified inspectors, thermal imaging, same-day report.",
     excerpt: "Kitchener home inspection costs from $399 to $550+. Learn about radon risk in Waterloo Region, new subdivision issues, and what inspectors look for in Kitchener homes.",
     category: "Pricing",
@@ -2928,8 +2928,8 @@ export const blogPostsData: BlogPost[] = [
   {
     id: 55,
     slug: "home-inspection-cost-markham",
-    title: "Home Inspection Cost Markham 2026 — Buyer's Guide",
-    metaTitle: "Home Inspection Cost Markham 2026 | ASADS",
+    title: "Home Inspection Cost Markham 2027 — Buyer's Guide",
+    metaTitle: "Home Inspection Cost Markham 2027 | ASADS",
     metaDescription: "Home inspection in Markham from $450 to $600+. KITEC plumbing prevalent in 1995–2007 builds. Certified inspectors, same-day report. Call (647) 801-9311.",
     excerpt: "Markham home inspection costs: condos from $399, detached from $450. KITEC plumbing is the top concern in Markham's 1990s–2000s communities. Here's what you need to know.",
     category: "Pricing",
@@ -2973,8 +2973,8 @@ export const blogPostsData: BlogPost[] = [
   {
     id: 56,
     slug: "home-inspection-cost-oakville",
-    title: "Home Inspection Cost Oakville 2026 — Full Price Guide",
-    metaTitle: "Home Inspection Cost Oakville 2026 | ASADS",
+    title: "Home Inspection Cost Oakville 2027 — Full Price Guide",
+    metaTitle: "Home Inspection Cost Oakville 2027 | ASADS",
     metaDescription: "Home inspection in Oakville from $450 to $650+. Heritage lakefront homes and large north Oakville builds both covered. Certified inspectors, same-day report.",
     excerpt: "Oakville home inspection costs from $450 to $650+. South Oakville heritage homes and north Oakville executive builds require different approaches — here's what to know.",
     category: "Pricing",
@@ -3024,8 +3024,8 @@ export const blogPostsData: BlogPost[] = [
   {
     id: 57,
     slug: "home-inspection-cost-barrie",
-    title: "Home Inspection Cost Barrie 2026 — What to Expect",
-    metaTitle: "Home Inspection Cost Barrie 2026 | ASADS",
+    title: "Home Inspection Cost Barrie 2027 — What to Expect",
+    metaTitle: "Home Inspection Cost Barrie 2027 | ASADS",
     metaDescription: "Home inspection in Barrie from $450 to $499+. Simcoe County high-radon zone — testing strongly recommended. Certified inspectors, same-day report.",
     excerpt: "Barrie home inspection costs from $450 to $550+. Simcoe County is a high-radon zone. Learn what inspectors find in Barrie's mix of lakefront cottages, 1990s builds, and new subdivisions.",
     category: "Pricing",
@@ -3151,8 +3151,8 @@ export const blogPostsData: BlogPost[] = [
   {
     id: 59,
     slug: "condo-inspection-toronto-guide",
-    title: "Condo Inspection Toronto: Complete Buyer's Guide (2026)",
-    metaTitle: "Condo Inspection Toronto | Buyer's Guide 2026",
+    title: "Condo Inspection Toronto: Complete Buyer's Guide (2027)",
+    metaTitle: "Condo Inspection Toronto | Buyer's Guide 2027",
     metaDescription: "Complete guide to condo inspections in Toronto. Fan coil units, status certificates, building era risks, and what to inspect before buying a Toronto condo. From $399.",
     excerpt: "Buying a Toronto condo without an inspection is one of the riskiest moves in real estate. Here's exactly what a certified condo inspector looks for — and why fan coil units matter more than you think.",
     category: "City Guides",
@@ -3430,7 +3430,7 @@ export const blogPostsData: BlogPost[] = [
   {
     id: 62,
     slug: "home-inspection-north-york",
-    title: "Home Inspection North York: What Buyers Need to Know in 2026",
+    title: "Home Inspection North York: What Buyers Need to Know in 2027",
     metaTitle: "Home Inspection North York | Local Buyer's Guide",
     metaDescription: "Home inspection guide for North York buyers. Learn what inspectors find in Willowdale, Bayview Village, Don Mills homes — knob-and-tube, asbestos, UFFI.",
     excerpt: "North York's housing stock spans six decades of construction — from 1950s post-war bungalows to 2020s luxury infills. Each era comes with its own inspection priorities.",
@@ -3698,18 +3698,18 @@ export const blogPostsData: BlogPost[] = [
   {
     id: 65,
     slug: "home-inspection-cost-ontario-2026",
-    title: "Home Inspection Cost Ontario 2026: Full Price Breakdown",
-    metaTitle: "Home Inspection Cost Ontario 2026 | ASADS",
-    metaDescription: "How much does a home inspection cost in Ontario? Full 2026 price breakdown by home size, add-ons (mold, radon, asbestos), and what's included. Book from $450.",
+    title: "Home Inspection Cost Ontario 2027: Full Price Breakdown",
+    metaTitle: "Home Inspection Cost Ontario 2027 | ASADS",
+    metaDescription: "How much does a home inspection cost in Ontario? Full 2027 price breakdown by home size, add-ons (mold, asbestos), and what's included. Book from $450.",
     category: "Home Inspection Tips",
     date: "2026-04-12",
     readTime: "7 min read",
     author: "ASADS Home Inspection",
-    excerpt: "Home inspection costs in Ontario range from $450 to $700+ depending on home size and add-on services. Here's the complete 2026 price breakdown.",
+    excerpt: "Home inspection costs in Ontario range from $450 to $700+ depending on home size and add-on services. Here's the complete 2027 price breakdown.",
     content: `
-      <p class="mb-4">Home inspection costs in Ontario in 2026 typically range from <strong>$450 to $700+</strong> for a standard single-family home, depending on size, age, and any add-on services. Understanding exactly what you're paying for — and what's included — helps you make a better decision when booking an inspector.</p>
+      <p class="mb-4">Home inspection costs in Ontario in 2027 typically range from <strong>$450 to $700+</strong> for a standard single-family home, depending on size, age, and any add-on services. Understanding exactly what you're paying for — and what's included — helps you make a better decision when booking an inspector.</p>
 
-      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Home Inspection Cost Ontario: By Home Size (2026)</h2>
+      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Home Inspection Cost Ontario: By Home Size (2027)</h2>
       <p class="mb-4">The most common pricing factor is square footage. Larger homes take longer to inspect and therefore cost more. Here's what you can expect to pay in Ontario:</p>
 
       <div class="overflow-x-auto mb-6">
@@ -3747,7 +3747,7 @@ export const blogPostsData: BlogPost[] = [
 
       <div class="overflow-x-auto mb-6">
         <table class="w-full border-collapse text-sm">
-          <thead><tr class="bg-gray-100"><th class="border border-gray-300 px-4 py-2 text-left">Add-On Service</th><th class="border border-gray-300 px-4 py-2 text-left">Cost (Ontario, 2026)</th><th class="border border-gray-300 px-4 py-2 text-left">Who Needs It</th></tr></thead>
+          <thead><tr class="bg-gray-100"><th class="border border-gray-300 px-4 py-2 text-left">Add-On Service</th><th class="border border-gray-300 px-4 py-2 text-left">Cost (Ontario, 2027)</th><th class="border border-gray-300 px-4 py-2 text-left">Who Needs It</th></tr></thead>
           <tbody>
             <tr><td class="border border-gray-300 px-4 py-2">Mold Inspection (Air Sampling)</td><td class="border border-gray-300 px-4 py-2">$450 + $350 + $150/air sample</td><td class="border border-gray-300 px-4 py-2">Musty smell, water history, finished basement</td></tr>
             <tr class="bg-gray-50"><td class="border border-gray-300 px-4 py-2">Asbestos Testing</td><td class="border border-gray-300 px-4 py-2">$350 + $110/sample</td><td class="border border-gray-300 px-4 py-2">Pre-1985 homes, renovation plans</td></tr>
@@ -3902,22 +3902,22 @@ export const blogPostsData: BlogPost[] = [
   {
     id: 67,
     slug: "mold-removal-cost-ontario",
-    title: "Mold Removal Cost Ontario 2026: What You'll Actually Pay",
-    metaTitle: "Mold Removal Cost Ontario 2026 | ASADS",
-    metaDescription: "Mold removal costs in Ontario range from $500 to $25,000+. Full 2026 breakdown by location, area size, and what affects the final price. Get tested first.",
+    title: "Mold Removal Cost Ontario 2027: What You'll Actually Pay",
+    metaTitle: "Mold Removal Cost Ontario 2027 | ASADS",
+    metaDescription: "Mold removal costs in Ontario range from $500 to $25,000+. Full 2027 breakdown by location, area size, and what affects the final price. Get tested first.",
     category: "Mold & Air Quality",
     date: "2026-04-12",
     readTime: "7 min read",
     author: "ASADS Home Inspection",
     excerpt: "Mold removal in Ontario ranges from $500 for small bathroom patches to $25,000+ for extensive attic or basement contamination. Here's the full breakdown.",
     content: `
-      <p class="mb-4">Mold removal costs in Ontario vary widely — from <strong>$500 for a small bathroom patch</strong> to <strong>$25,000+ for extensive attic or basement contamination</strong>. The key cost drivers are the size of the affected area, the type of material involved, and whether the moisture source has been addressed. This guide gives you accurate 2026 pricing so you can budget appropriately and avoid overpaying.</p>
+      <p class="mb-4">Mold removal costs in Ontario vary widely — from <strong>$500 for a small bathroom patch</strong> to <strong>$25,000+ for extensive attic or basement contamination</strong>. The key cost drivers are the size of the affected area, the type of material involved, and whether the moisture source has been addressed. This guide gives you accurate 2027 pricing so you can budget appropriately and avoid overpaying.</p>
 
-      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Mold Removal Cost Ontario: By Location and Severity (2026)</h2>
+      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Mold Removal Cost Ontario: By Location and Severity (2027)</h2>
 
       <div class="overflow-x-auto mb-6">
         <table class="w-full border-collapse text-sm">
-          <thead><tr class="bg-gray-100"><th class="border border-gray-300 px-4 py-2 text-left">Location / Scenario</th><th class="border border-gray-300 px-4 py-2 text-left">Typical Cost (Ontario 2026)</th><th class="border border-gray-300 px-4 py-2 text-left">Notes</th></tr></thead>
+          <thead><tr class="bg-gray-100"><th class="border border-gray-300 px-4 py-2 text-left">Location / Scenario</th><th class="border border-gray-300 px-4 py-2 text-left">Typical Cost (Ontario 2027)</th><th class="border border-gray-300 px-4 py-2 text-left">Notes</th></tr></thead>
           <tbody>
             <tr><td class="border border-gray-300 px-4 py-2">Small surface mold (bathroom tile, under sink)</td><td class="border border-gray-300 px-4 py-2">$500 – $1,500</td><td class="border border-gray-300 px-4 py-2">Often DIY-manageable if under 1 sq metre and source resolved</td></tr>
             <tr class="bg-gray-50"><td class="border border-gray-300 px-4 py-2">Crawl space mold (joists, subfloor)</td><td class="border border-gray-300 px-4 py-2">$1,500 – $4,000</td><td class="border border-gray-300 px-4 py-2">Access difficulty adds cost; vapour barrier replacement common</td></tr>
@@ -5277,9 +5277,9 @@ export const blogPostsData: BlogPost[] = [
     id: 87,
     slug: "is-home-inspection-mandatory-ontario",
     title: "Is a Home Inspection Mandatory in Ontario? What Buyers Must Know",
-    metaTitle: "Is Home Inspection Mandatory in Ontario? 2026 Guide",
+    metaTitle: "Is Home Inspection Mandatory in Ontario? 2027 Guide",
     metaDescription: "Home inspections are not legally required in Ontario — but waiving one can cost you tens of thousands. Here's what the law says and what buyers should do.",
-    excerpt: "No, a home inspection is not legally mandatory in Ontario — but skipping one is one of the costliest mistakes a buyer can make. Here's the full picture for 2026.",
+    excerpt: "No, a home inspection is not legally mandatory in Ontario — but skipping one is one of the costliest mistakes a buyer can make. Here's the full picture for 2027.",
     category: "Buying Tips",
     author: "ASADS Team",
     date: "2026-04-13",
@@ -5288,7 +5288,7 @@ export const blogPostsData: BlogPost[] = [
     featured: false,
     content: `
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Is a Home Inspection Legally Required in Ontario?</h2>
-      <p class="mb-4">No. As of 2026, <strong>home inspections are not legally mandatory</strong> when buying a property in Ontario. There is no provincial law, regulation, or municipal bylaw that requires a buyer to obtain a home inspection before completing a real estate purchase.</p>
+      <p class="mb-4">No. As of 2027, <strong>home inspections are not legally mandatory</strong> when buying a property in Ontario. There is no provincial law, regulation, or municipal bylaw that requires a buyer to obtain a home inspection before completing a real estate purchase.</p>
       <p class="mb-4">Ontario's <em>Home Inspection Act, 2017</em> received Royal Assent — but has never been proclaimed into force. The Act would have introduced licensing requirements for home inspectors and standard reporting requirements, but implementation was repeatedly delayed and remains pending. As a result, the home inspection industry in Ontario is currently self-regulated through voluntary associations like InterNACHI Canada and OAHI (Ontario Association of Home Inspectors).</p>
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Do Mortgage Lenders Require a Home Inspection in Ontario?</h2>
@@ -6089,8 +6089,8 @@ export const blogPostsData: BlogPost[] = [
   {
     id: 97,
     slug: "home-inspection-cost-vaughan",
-    title: "Home Inspection Cost in Vaughan, Ontario (2026 Prices)",
-    metaTitle: "Home Inspection Cost Vaughan 2026 | ASADS",
+    title: "Home Inspection Cost in Vaughan, Ontario (2027 Prices)",
+    metaTitle: "Home Inspection Cost Vaughan 2027 | ASADS",
     metaDescription: "Home inspection prices in Vaughan: condos from $399, semis from $450, detached from $449. Same-day reports, thermal imaging add-on ($150). Book ASADS online.",
     excerpt: "Home inspection costs in Vaughan range from $399 for condos to $500–$600+ for larger detached homes. Here's exactly what's included and how to book.",
     category: "Pricing",
@@ -6101,7 +6101,7 @@ export const blogPostsData: BlogPost[] = [
     featured: false,
     content: `
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">How Much Does a Home Inspection Cost in Vaughan?</h2>
-      <p class="mb-4">Home inspection costs in Vaughan, Ontario typically range from <strong>$399 to $600+</strong> for a standard residential inspection in 2026. Pricing depends primarily on property type and square footage.</p>
+      <p class="mb-4">Home inspection costs in Vaughan, Ontario typically range from <strong>$399 to $600+</strong> for a standard residential inspection in 2027. Pricing depends primarily on property type and square footage.</p>
 
       <h3 class="font-heading text-xl font-semibold mt-6 mb-3">ASADS Home Inspection Prices in Vaughan</h3>
       <ul class="list-disc pl-6 mb-4 space-y-2">
@@ -6144,8 +6144,8 @@ export const blogPostsData: BlogPost[] = [
   {
     id: 98,
     slug: "home-inspection-cost-guelph",
-    title: "Home Inspection Cost in Guelph, Ontario (2026 Prices)",
-    metaTitle: "Home Inspection Cost Guelph 2026 | From $450 | ASADS",
+    title: "Home Inspection Cost in Guelph, Ontario (2027 Prices)",
+    metaTitle: "Home Inspection Cost Guelph 2027 | From $450 | ASADS",
     metaDescription: "Home inspection prices in Guelph: from $450 for standard homes. Thermal imaging add-on ($150). Same-day report. InterNACHI Standards of Practice. Book ASADS online today.",
     excerpt: "Home inspection costs in Guelph range from $450 for standard detached homes to $550+ for larger properties. Same-day reports always included; thermal imaging is a $150 add-on.",
     category: "Pricing",
@@ -6156,7 +6156,7 @@ export const blogPostsData: BlogPost[] = [
     featured: false,
     content: `
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">How Much Does a Home Inspection Cost in Guelph?</h2>
-      <p class="mb-4">Home inspections in Guelph, Ontario cost between <strong>$450 and $600+</strong> for most standard residential properties in 2026. Guelph's housing mix of century homes, mid-century ranchers, and newer subdivision housing means inspection complexity varies significantly by age and property type.</p>
+      <p class="mb-4">Home inspections in Guelph, Ontario cost between <strong>$450 and $600+</strong> for most standard residential properties in 2027. Guelph's housing mix of century homes, mid-century ranchers, and newer subdivision housing means inspection complexity varies significantly by age and property type.</p>
 
       <h3 class="font-heading text-xl font-semibold mt-6 mb-3">ASADS Home Inspection Prices in Guelph</h3>
       <ul class="list-disc pl-6 mb-4 space-y-2">
@@ -6551,8 +6551,8 @@ export const blogPostsData: BlogPost[] = [
   {
     id: 103,
     slug: "home-inspection-cost-ajax",
-    title: "Home Inspection Cost in Ajax, Ontario (2026 Prices)",
-    metaTitle: "Home Inspection Cost Ajax 2026 | From $450 | ASADS",
+    title: "Home Inspection Cost in Ajax, Ontario (2027 Prices)",
+    metaTitle: "Home Inspection Cost Ajax 2027 | From $450 | ASADS",
     metaDescription: "Home inspection prices in Ajax, Ontario: from $450 for standard detached homes. Same-day report, thermal imaging add-on ($150). InterNACHI Standards of Practice. Book online.",
     excerpt: "Home inspection costs in Ajax range from $399 for condos to $500–$549 for detached homes. Same-day reports always included; thermal imaging is a $150 add-on with ASADS.",
     category: "Pricing",
@@ -6562,8 +6562,8 @@ export const blogPostsData: BlogPost[] = [
     image: "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800&h=500&fit=crop",
     featured: false,
     content: `
-      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Home Inspection Prices in Ajax, Ontario (2026)</h2>
-      <p class="mb-4">A home inspection in Ajax, Ontario costs between <strong>$399 and $600+</strong> in 2026, depending on property type and size. Ajax's housing mix includes post-1980 subdivisions, lakefront properties, and some older stock near the historic downtown core.</p>
+      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Home Inspection Prices in Ajax, Ontario (2027)</h2>
+      <p class="mb-4">A home inspection in Ajax, Ontario costs between <strong>$399 and $600+</strong> in 2027, depending on property type and size. Ajax's housing mix includes post-1980 subdivisions, lakefront properties, and some older stock near the historic downtown core.</p>
 
       <h3 class="font-heading text-xl font-semibold mt-6 mb-3">ASADS Home Inspection Prices in Ajax</h3>
       <ul class="list-disc pl-6 mb-4 space-y-2">
@@ -6605,9 +6605,9 @@ export const blogPostsData: BlogPost[] = [
   {
     id: 104,
     slug: "home-inspection-cost-whitby",
-    title: "Home Inspection Cost in Whitby, Ontario (2026 Prices)",
-    metaTitle: "Home Inspection Cost Whitby 2026 | From $450 | ASADS",
-    metaDescription: "Home inspection prices in Whitby, Ontario 2026: from $450 for detached homes. Thermal imaging add-on ($150), same-day digital report. Book ASADS online today.",
+    title: "Home Inspection Cost in Whitby, Ontario (2027 Prices)",
+    metaTitle: "Home Inspection Cost Whitby 2027 | From $450 | ASADS",
+    metaDescription: "Home inspection prices in Whitby, Ontario 2027: from $450 for detached homes. Thermal imaging add-on ($150), digital report. Book ASADS online today.",
     excerpt: "Home inspection costs in Whitby range from $399 for condos to $500–$600 for larger homes. ASADS serves all of Whitby with thermal imaging and same-day reports.",
     category: "Pricing",
     author: "ASADS Team",
@@ -6617,7 +6617,7 @@ export const blogPostsData: BlogPost[] = [
     featured: false,
     content: `
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Home Inspection Cost in Whitby, Ontario</h2>
-      <p class="mb-4">In 2026, a home inspection in Whitby, Ontario typically costs <strong>$399 to $600+</strong> depending on the property type and square footage. Whitby's housing market is predominantly detached subdivision homes, with a growing condo and townhouse sector along major corridors and near the GO station.</p>
+      <p class="mb-4">In 2027, a home inspection in Whitby, Ontario typically costs <strong>$399 to $600+</strong> depending on the property type and square footage. Whitby's housing market is predominantly detached subdivision homes, with a growing condo and townhouse sector along major corridors and near the GO station.</p>
 
       <h3 class="font-heading text-xl font-semibold mt-6 mb-3">ASADS Pricing for Whitby Inspections</h3>
       <ul class="list-disc pl-6 mb-4 space-y-2">
@@ -6646,8 +6646,8 @@ export const blogPostsData: BlogPost[] = [
   {
     id: 105,
     slug: "home-inspection-cost-newmarket",
-    title: "Home Inspection Cost in Newmarket, Ontario (2026 Prices)",
-    metaTitle: "Home Inspection Cost Newmarket 2026 | ASADS",
+    title: "Home Inspection Cost in Newmarket, Ontario (2027 Prices)",
+    metaTitle: "Home Inspection Cost Newmarket 2027 | ASADS",
     metaDescription: "Home inspection prices in Newmarket: from $450 for standard homes. Thermal imaging add-on ($150). Same-day report. Inspections follow InterNACHI Standards of Practice. Book online.",
     excerpt: "Home inspection costs in Newmarket range from $399 for condos to $500–$600+ for larger detached homes. ASADS serves all of Newmarket and York Region.",
     category: "Pricing",
@@ -6658,7 +6658,7 @@ export const blogPostsData: BlogPost[] = [
     featured: false,
     content: `
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Home Inspection Prices in Newmarket, Ontario</h2>
-      <p class="mb-4">Home inspection costs in Newmarket range from <strong>$399 to $600+</strong> in 2026. Newmarket's housing stock includes mature 1960s–1990s detached homes in established neighbourhoods (Glenway, Woodland Hill, Gorham-College Manor), newer townhouse developments, and condominiums near the Yonge Street corridor.</p>
+      <p class="mb-4">Home inspection costs in Newmarket range from <strong>$399 to $600+</strong> in 2027. Newmarket's housing stock includes mature 1960s–1990s detached homes in established neighbourhoods (Glenway, Woodland Hill, Gorham-College Manor), newer townhouse developments, and condominiums near the Yonge Street corridor.</p>
 
       <h3 class="font-heading text-xl font-semibold mt-6 mb-3">ASADS Inspection Prices in Newmarket</h3>
       <ul class="list-disc pl-6 mb-4 space-y-2">
@@ -6921,7 +6921,7 @@ export const blogPostsData: BlogPost[] = [
       <h3 class="font-heading text-xl font-semibold mt-6 mb-3">3. Total Affected Area</h3>
       <p class="mb-4">Health Canada and the Canada Mortgage and Housing Corporation (CMHC) use 1 square metre as a general threshold — areas under this size can typically be addressed by a homeowner. Areas over 1 m² should involve a qualified remediation contractor. Full attic mould — affecting 50–200+ m² of sheathing — is a significant remediation project.</p>
 
-      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Mould Remediation Costs in Ontario (2025–2026)</h2>
+      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Mould Remediation Costs in Ontario (2027–2027)</h2>
       <p class="mb-4">Actual costs vary based on scope, access, and species — but realistic ranges for common scenarios:</p>
       <ul class="list-disc pl-6 mb-4 space-y-2">
         <li><strong>Small isolated areas (under sink, around window):</strong> $500–$1,500. Often includes containment, cleaning, antimicrobial treatment, affected drywall replacement.</li>
@@ -6961,7 +6961,7 @@ export const blogPostsData: BlogPost[] = [
     id: 109,
     slug: "canadian-home-inspection-guide-what-to-expect",
     title: "Canadian Home Inspection Guide: What to Expect, What's Covered, and How to Choose an Inspector",
-    metaTitle: "Canadian Home Inspection Guide 2026 | What to Expect",
+    metaTitle: "Canadian Home Inspection Guide 2027 | What to Expect",
     metaDescription: "Complete guide to home inspections in Canada — what's included, provincial licensing, how to choose an inspector, and what to do with the report.",
     excerpt: "Everything Canadian home buyers need to know about the home inspection process — from booking to report, what's covered, and how to choose a qualified inspector in your province.",
     category: "Buying Tips",
@@ -6982,7 +6982,7 @@ export const blogPostsData: BlogPost[] = [
         <li><strong>Alberta:</strong> Licensed — regulated under the Government Organization Act with mandatory licensing and standards.</li>
         <li><strong>Ontario:</strong> <strong>Not yet licensed.</strong> The Home Inspection Act, 2017 was passed but never proclaimed in force. There is currently no mandatory licensing for home inspectors in Ontario. Credentials from InterNACHI or OAHI are the only quality signals.</li>
         <li><strong>Quebec:</strong> Regulated — inspectors must be members of AIBQ (Association des inspecteurs en bâtiments du Québec) or another recognized organization.</li>
-        <li><strong>Other provinces:</strong> Generally unregulated. Manitoba, Saskatchewan, Nova Scotia, New Brunswick, PEI, Newfoundland — no mandatory licensing as of 2026.</li>
+        <li><strong>Other provinces:</strong> Generally unregulated. Manitoba, Saskatchewan, Nova Scotia, New Brunswick, PEI, Newfoundland — no mandatory licensing as of 2027.</li>
       </ul>
       <p class="mb-4">The absence of mandatory licensing in Ontario makes credentials more important, not less. When there's no regulatory floor, any person can call themselves a home inspector. Certification from recognized bodies provides the quality assurance that licensing would otherwise require.</p>
 
@@ -7039,7 +7039,7 @@ export const blogPostsData: BlogPost[] = [
         <li><strong>Time on site</strong> — a proper inspection of a standard detached home takes 2.5–4 hours. Anyone finishing in 90 minutes is not being thorough.</li>
       </ul>
 
-      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Home Inspection Costs Across Canada (2025–2026)</h2>
+      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Home Inspection Costs Across Canada (2027–2027)</h2>
       <ul class="list-disc pl-6 mb-4 space-y-2">
         <li><strong>Condo / stacked townhouse:</strong> $399–$450</li>
         <li><strong>Semi-detached or row townhouse:</strong> $380–$480</li>
@@ -7497,8 +7497,8 @@ export const blogPostsData: BlogPost[] = [
   {
     id: 122,
     slug: "asbestos-testing-cost-ontario",
-    title: "Asbestos Testing Cost Ontario 2026: Prices, Examples and Sample Rules",
-    metaTitle: "Asbestos Testing Cost Ontario 2026 | $350 + $110/Sample",
+    title: "Asbestos Testing Cost Ontario 2027: Prices, Examples and Sample Rules",
+    metaTitle: "Asbestos Testing Cost Ontario 2027 | $350 + $110/Sample",
     metaDescription: "Asbestos testing in Ontario: $350 visit + $110 per sample (3 materials = $680 + HST). Worked examples, Reg 278/05 sample rules, rush prices, DIY kits vs pro.",
     category: "Asbestos",
     date: "2026-12-13",
@@ -7506,10 +7506,10 @@ export const blogPostsData: BlogPost[] = [
     author: "ASADS Home Inspection",
     image: "https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=800&h=500&fit=crop",
     featured: false,
-    excerpt: "Asbestos testing in Ontario costs $350 for the visit plus $110 per sample. Full 2026 prices, worked examples and how many samples Ontario rules require.",
+    excerpt: "Asbestos testing in Ontario costs $350 for the visit plus $110 per sample. Full 2027 prices, worked examples and how many samples Ontario rules require.",
     content: `
       <p class="mb-4">Professional asbestos testing in Ontario with ASADS costs <strong>$350 for the site visit plus $110 per sample</strong> analyzed, plus HST. A typical homeowner test of three materials, such as a popcorn ceiling, floor tile and drywall joint compound, costs <strong>$680 plus HST ($768.40)</strong>. Below are the full prices, worked examples, what changes the cost, and how many samples Ontario rules require before a renovation.</p>
-      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Asbestos Testing Prices in Ontario (2026)</h2>
+      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Asbestos Testing Prices in Ontario (2027)</h2>
       <div class="overflow-x-auto mb-6">
         <table class="w-full border-collapse text-sm">
           <thead><tr class="bg-gray-100"><th class="border border-gray-300 px-4 py-2 text-left">Item</th><th class="border border-gray-300 px-4 py-2 text-left">Price</th><th class="border border-gray-300 px-4 py-2 text-left">Notes</th></tr></thead>
@@ -7548,8 +7548,8 @@ export const blogPostsData: BlogPost[] = [
   {
     id: 123,
     slug: "mold-inspection-cost-ontario",
-    title: "Mold Inspection and Testing Cost Ontario 2026: Prices and Examples",
-    metaTitle: "Mold Inspection Cost Ontario 2026 | From $450 | ASADS",
+    title: "Mold Inspection and Testing Cost Ontario 2027: Prices and Examples",
+    metaTitle: "Mold Inspection Cost Ontario 2027 | From $450 | ASADS",
     metaDescription: "Mold inspection Ontario: $450 with thermal imaging. Air sampling adds $350 + $150/sample; 3 samples = $1,250 + HST. Examples, swabs, DIY kits vs pro.",
     category: "Mold & Air Quality",
     date: "2026-12-13",
@@ -7557,10 +7557,10 @@ export const blogPostsData: BlogPost[] = [
     author: "ASADS Home Inspection",
     image: "https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=800&h=500&fit=crop",
     featured: false,
-    excerpt: "A mold inspection in Ontario costs $450 including thermal imaging; air sampling adds $350 plus $150 per sample. Full 2026 prices and examples.",
+    excerpt: "A mold inspection in Ontario costs $450 including thermal imaging; air sampling adds $350 plus $150 per sample. Full 2027 prices and examples.",
     content: `
       <p class="mb-4">A professional mold inspection in Ontario with ASADS costs <strong>$450</strong>, including thermal imaging and moisture mapping, before HST. If air samples are needed, air sampling is added at <strong>$350 plus $150 per sample</strong>. The most common package, an inspection with two indoor air samples and one outdoor comparison sample, is <strong>$1,250 plus HST ($1,412.50)</strong>. Below are the full prices, examples, what changes the cost, and when testing is worth it.</p>
-      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Mold Inspection and Testing Prices in Ontario (2026)</h2>
+      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Mold Inspection and Testing Prices in Ontario (2027)</h2>
       <div class="overflow-x-auto mb-6">
         <table class="w-full border-collapse text-sm">
           <thead><tr class="bg-gray-100"><th class="border border-gray-300 px-4 py-2 text-left">Service</th><th class="border border-gray-300 px-4 py-2 text-left">Price</th><th class="border border-gray-300 px-4 py-2 text-left">What it includes</th></tr></thead>
@@ -7595,8 +7595,8 @@ export const blogPostsData: BlogPost[] = [
   {
     id: 124,
     slug: "air-quality-testing-cost-ontario",
-    title: "Air Quality Testing Cost Ontario 2026: Prices and What It Measures",
-    metaTitle: "Air Quality Testing Cost Ontario 2026 | From $650 | ASADS",
+    title: "Air Quality Testing Cost Ontario 2027: Prices and What It Measures",
+    metaTitle: "Air Quality Testing Cost Ontario 2027 | From $650 | ASADS",
     metaDescription: "Indoor air quality testing in Ontario: $350 visit + $150 per sample, 1 indoor + 1 outdoor minimum = $650 + HST. Examples, what it measures and what it does not.",
     category: "Mold & Air Quality",
     date: "2026-12-13",
@@ -7604,10 +7604,10 @@ export const blogPostsData: BlogPost[] = [
     author: "ASADS Home Inspection",
     image: "https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=800&h=500&fit=crop",
     featured: false,
-    excerpt: "Air quality testing in Ontario costs $350 for the visit plus $150 per sample, from $650. Full 2026 prices, examples and what the test measures.",
+    excerpt: "Air quality testing in Ontario costs $350 for the visit plus $150 per sample, from $650. Full 2027 prices, examples and what the test measures.",
     content: `
       <p class="mb-4">Professional indoor air quality testing in Ontario with ASADS costs <strong>$350 for the visit plus $150 per air sample</strong>, before HST. Every test includes at least one indoor and one outdoor sample, so the minimum is <strong>$650 plus HST ($734.50)</strong>. Below are the full prices, examples, what the test measures, and what it does not.</p>
-      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Air Quality Testing Prices in Ontario (2026)</h2>
+      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Air Quality Testing Prices in Ontario (2027)</h2>
       <div class="overflow-x-auto mb-6">
         <table class="w-full border-collapse text-sm">
           <thead><tr class="bg-gray-100"><th class="border border-gray-300 px-4 py-2 text-left">Item</th><th class="border border-gray-300 px-4 py-2 text-left">Price</th><th class="border border-gray-300 px-4 py-2 text-left">Notes</th></tr></thead>
