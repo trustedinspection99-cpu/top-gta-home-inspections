@@ -65,6 +65,29 @@ const GROUP1: [string, string, string[], string?][] = [
 ];
 
 const manualExtras: Record<string, CityExtra> = {
+  // Owner approved linking 2027-01-01: these pages rank for other cities' searches, so they link to those cities' pages.
+  "air-quality/brampton": {
+    ...airExtra("Brampton", "brampton"),
+    links: [
+      { label: "Mold inspection in Brampton", href: "/services/mold-inspection/brampton" },
+      { label: "Air quality testing in Mississauga", href: "/services/air-quality/mississauga" },
+      { label: "Air quality testing in Hamilton", href: "/services/air-quality/hamilton" },
+      { label: "Air quality testing in Cambridge", href: "/services/air-quality/cambridge" },
+      { label: "How to test air quality in your home", href: "/blog/how-to-test-air-quality-in-your-home" },
+    ],
+  },
+  "asbestos-testing/east-york": {
+    heading: "Asbestos Testing in East York and Nearby Areas",
+    paragraphs: [
+      "ASADS collects asbestos samples from suspect materials in East York homes, such as popcorn ceilings, plaster, floor tiles and pipe insulation, and sends them to an independent accredited laboratory under a chain of custody. We test and report only; we do not do removal.",
+    ],
+    links: [
+      { label: "Asbestos testing in Scarborough", href: "/services/asbestos-testing/scarborough" },
+      { label: "Asbestos testing in Markham", href: "/services/asbestos-testing/markham" },
+      { label: "Asbestos testing in Toronto", href: "/services/asbestos-testing/toronto" },
+      { label: "Asbestos testing cost in Ontario", href: "/blog/asbestos-testing-cost-ontario" },
+    ],
+  },
   "condo/toronto": {
     heading: "Condo Inspection in Toronto: What Is Checked and What It Costs",
     paragraphs: [

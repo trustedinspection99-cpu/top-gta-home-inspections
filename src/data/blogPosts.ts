@@ -1466,6 +1466,7 @@ export const blogPostsData: BlogPost[] = [
       </ul>
       <p class="mb-4">The cost of a DSS is trivial relative to the fines, liability, and worker compensation claims that can result from proceeding without one. Contact ASADS at (647) 801-9311 to arrange a designated substance assessment for your renovation or demolition project anywhere in the GTA.</p>
       <p class="mb-4">Planning a renovation? Book an <a href="/services/asbestos-testing" class="text-primary underline font-medium">asbestos inspection and designated substance survey</a> before work begins. O.Reg 278/05 compliant reports across Ontario. <a href="/booking" class="text-primary underline font-medium">Schedule today.</a></p>
+      <p class="mb-4"><strong>Related:</strong> <a href="/services/designated-substance-survey" class="text-primary underline">Designated substance survey (DSS) in Ontario</a></p>
     `,
   },
   {
@@ -2229,6 +2230,7 @@ export const blogPostsData: BlogPost[] = [
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Book a Certified Home Inspector in Hamilton</h2>
       <p class="mb-4">ASADS certified home inspectors serve all Hamilton neighbourhoods including Durand, Locke Street, Westdale, Kirkendall, Strathcona, Stipeley, Crown Point, and the Hamilton Mountain communities. Our inspectors are experienced with Hamilton's unique heritage housing challenges and deliver clear, actionable reports. Call (647) 801-9311 to book your Hamilton home inspection.</p>
+      <p class="mb-4"><strong>Related:</strong> <a href="/locations/home-inspection-hamilton" class="text-primary underline">Home inspection in Hamilton</a> · <a href="/services/mold-inspection/hamilton" class="text-primary underline">Mould inspection in Hamilton</a> · <a href="/services/air-quality/hamilton" class="text-primary underline">Air quality testing in Hamilton</a></p>
     `,
   },
   {
@@ -2273,6 +2275,7 @@ export const blogPostsData: BlogPost[] = [
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Book a Certified Home Inspector in Barrie</h2>
       <p class="mb-4">ASADS certified home inspectors serve all Barrie neighbourhoods including Allandale, Ardagh Bluffs, Innishore, Holly, Painswick, Sunnidale, and the Kempenfelt Bay waterfront. We provide same-day digital reports and radon test add-on packages. Call (647) 801-9311 to schedule your Barrie home inspection today.</p>
+      <p class="mb-4"><strong>Related:</strong> <a href="/locations/home-inspection-barrie" class="text-primary underline">Home inspection in Barrie</a></p>
     `,
   },
   {
@@ -2968,6 +2971,7 @@ export const blogPostsData: BlogPost[] = [
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Book a Markham Home Inspection</h2>
       <p class="mb-4">We inspect all Markham communities including Cornell, Berczy Village, Angus Glen, Unionville, Cathedraltown, and Milliken. Same-day availability most weekdays.</p>
       <p class="mb-4">Visit our <a href="/locations/home-inspection-markham" class="text-primary underline font-medium">Markham home inspection page</a>, view <a href="/pricing" class="text-primary underline font-medium">full pricing</a>, or <a href="/booking" class="text-primary underline font-medium">book online</a>. Call (647) 801-9311.</p>
+      <p class="mb-4"><strong>Related:</strong> <a href="/services/mold-inspection/markham" class="text-primary underline">Mould inspection in Markham</a> · <a href="/services/asbestos-testing/markham" class="text-primary underline">Asbestos testing in Markham</a></p>
     `,
   },
   {
@@ -3336,6 +3340,7 @@ export const blogPostsData: BlogPost[] = [
       <p class="mb-4">ASADS Home Inspection provides certified mold testing across all Toronto neighbourhoods — Downtown, Midtown, North York, Scarborough, Etobicoke, East York, The Beaches, Leslieville, Roncesvalles, and beyond. Same-day availability, lab results within 48 hours, full written report.</p>
       <p class="mb-4">Call <a href="tel:+16478019311" class="text-primary hover:underline">(647) 801-9311</a> or <a href="/booking" class="text-primary hover:underline">book your mold inspection online</a>.</p>
       <p class="mb-4">See also: <a href="/services/mold-inspection/toronto" class="text-primary hover:underline">Mold Inspection Toronto Service Page</a> | <a href="/locations/home-inspection-toronto" class="text-primary hover:underline">Toronto Home Inspection</a> | <a href="/services/air-quality/toronto" class="text-primary hover:underline">Air Quality Testing Toronto</a></p>
+      <p class="mb-4"><strong>Related:</strong> <a href="/services/mold-inspection" class="text-primary underline">Mould inspection in Ontario</a> · <a href="/services/mold-inspection/vaughan" class="text-primary underline">Mould inspection in Vaughan</a> · <a href="/services/mold-inspection/markham" class="text-primary underline">Mould inspection in Markham</a> · <a href="/services/mold-inspection/etobicoke" class="text-primary underline">Mould inspection in Etobicoke</a></p>
     `,
   },
   {
@@ -3980,6 +3985,7 @@ export const blogPostsData: BlogPost[] = [
 
       <h3 class="font-heading text-xl font-semibold mt-6 mb-3">How do I find a reputable mold remediation company in Ontario?</h3>
       <p class="mb-4">Look for companies with IICRC (Institute of Inspection, Cleaning and Restoration Certification) S520 certification and appropriate liability insurance. Get at least 3 quotes from different contractors. Use an independent testing company (not the same company doing remediation) to verify results before and after remediation is complete.</p>
+      <p class="mb-4"><strong>Related:</strong> <a href="/blog/mold-inspection-cost-ontario" class="text-primary underline">Mould inspection and testing cost in Ontario</a></p>
     `,
   },
   {
@@ -4853,6 +4859,7 @@ export const blogPostsData: BlogPost[] = [
         <li>Stachybotrys (black mold) at any detectable indoor level warrants investigation, as it is not normally present in outdoor air</li>
       </ul>
       <p class="mb-4">Your inspector will interpret lab results in the context of outdoor control samples, the time of year (outdoor spore counts vary seasonally in Ontario), and the specific spore types detected.</p>
+      <p class="mb-4"><strong>Related:</strong> <a href="/services/mold-inspection" class="text-primary underline">Mould inspection and testing in Ontario</a> · <a href="/services/mold-inspection/cambridge" class="text-primary underline">Mould inspection in Cambridge</a> · <a href="/services/mold-inspection/brampton" class="text-primary underline">Mould inspection in Brampton</a> · <a href="/services/air-quality/hamilton" class="text-primary underline">Air quality testing in Hamilton</a></p>
     `,
   },
 
@@ -6198,6 +6205,7 @@ export const blogPostsData: BlogPost[] = [
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Book a Home Inspection in Guelph</h2>
       <p class="mb-4">ASADS serves Guelph and the surrounding Wellington County region, including Fergus, Elora, Rockwood, and Puslinch. Our inspectors are based in the Waterloo Region and typically available for same-day or next-day bookings in Guelph.</p>
       <p class="mb-4">See our <a href="/locations/home-inspection-guelph" class="text-primary underline font-medium">Guelph home inspection page</a> for more information. Call <strong>(647) 801-9311</strong> or <a href="/booking" class="text-primary underline font-medium">book online</a>.</p>
+      <p class="mb-4"><strong>Related:</strong> <a href="/services/mold-inspection/guelph" class="text-primary underline">Mould inspection in Guelph</a> · <a href="/services/asbestos-testing/guelph" class="text-primary underline">Asbestos testing in Guelph</a></p>
     `,
   },
   {

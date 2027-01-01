@@ -101,6 +101,11 @@ export function Footer() {
           <div>
             <h3 className="font-heading font-semibold text-lg mb-4">Service Areas</h3>
             <div className="space-y-3">
+              <ul className="grid grid-cols-2 gap-x-6 gap-y-2">
+                {[["Toronto", "/locations/home-inspection-toronto"], ["Mississauga", "/locations/home-inspection-mississauga"], ["Hamilton", "/locations/home-inspection-hamilton"], ["Kitchener", "/locations/home-inspection-kitchener"], ["Cambridge", "/locations/home-inspection-cambridge"], ["Waterloo", "/locations/home-inspection-waterloo"], ["Guelph", "/locations/home-inspection-guelph"], ["Brampton", "/locations/home-inspection-brampton"], ["Oakville", "/locations/home-inspection-oakville"], ["Burlington", "/locations/home-inspection-burlington"]].map(([name, href]) => (
+                  <li key={href}><Link to={href} className="text-primary-foreground/80 hover:text-primary-foreground text-sm transition-colors">{name}</Link></li>
+                ))}
+              </ul>
               <details className="group">
                 <summary className="flex items-center gap-1.5 cursor-pointer list-none text-primary-foreground/80 hover:text-primary-foreground text-sm font-medium select-none">
                   View all cities
