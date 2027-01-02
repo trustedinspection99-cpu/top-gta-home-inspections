@@ -78,7 +78,7 @@ export default function Contact() {
       if (response.ok) {
         gaEvent("generate_lead", { form: "contact page" });
         setIsSubmitted(true);
-        toast({ title: "Message sent!", description: "We'll get back to you within 24 hours." });
+        toast({ title: "Message sent!", description: "We'll get back to you." });
       } else {
         throw new Error("Form submission failed");
       }
@@ -285,7 +285,7 @@ export default function Contact() {
                       <CheckCircle className="h-8 w-8 text-green-600" />
                     </div>
                     <h3 className="font-heading text-2xl font-bold text-foreground mb-2">Message Sent!</h3>
-                    <p className="text-muted-foreground mb-6">We'll get back to you within 24 hours.</p>
+                    <p className="text-muted-foreground mb-6">We'll get back to you.</p>
                     <div className="flex flex-col sm:flex-row gap-3 justify-center">
                       <Button onClick={() => setIsSubmitted(false)} variant="outline">Send Another Message</Button>
                       <Button asChild>

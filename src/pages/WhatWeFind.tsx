@@ -331,7 +331,7 @@ export default function WhatWeFind() {
       <section className="py-12 bg-primary text-white">
         <div className="container mx-auto px-4 max-w-3xl text-center">
           <h2 className="text-2xl font-bold mb-3">Book an Inspection — Know What You're Buying</h2>
-          <p className="text-white/80 mb-6">Same-day and next-day availability across Ontario. P1/P2/P3 findings with full Observation, Implication, Recommendation narrative. Report delivered the same day.</p>
+          <p className="text-white/80 mb-6">Same-day and next-day availability across Ontario. P1/P2/P3 findings with full Observation, Implication, Recommendation narrative. Digital report with photos.</p>
           <div className="flex flex-wrap gap-4 justify-center">
             <Link to="/booking" className="bg-white text-primary font-semibold px-6 py-3 rounded-lg hover:bg-slate-100 transition-colors">Book Online</Link>
             <a href="tel:+16478019311" className="flex items-center gap-2 border-2 border-white text-white font-semibold px-6 py-3 rounded-lg hover:bg-white/10 transition-colors">

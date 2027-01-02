@@ -65,8 +65,8 @@ const howItWorks = [
   },
   {
     step: "4",
-    title: "Report Within Hours",
-    description: "Your full digital report with photos, videos, and repair priorities lands in your inbox the same day — typically within 2 hours of inspection completion.",
+    title: "Detailed Photo Report",
+    description: "Your full digital report with photos, videos, and repair priorities is emailed to you after the inspection.",
     icon: FileText,
   },
 ];
@@ -108,7 +108,7 @@ const faqs = [
     answer: "Same-day inspections are priced identically to our standard inspections: condos from $399, townhouses from $450, detached homes from $450 (up to $650+ for large properties). There is no rush surcharge. Thermal imaging, mold inspection and asbestos testing are available as add-ons."
   },
   {
-    question: "How do I get my same-day inspection report?",
+    question: "How do I get my digital inspection report?",
     answer: "Your digital report is delivered by email within 2 hours of the inspection completing — typically the same evening. The report includes photos of every deficiency, severity ratings, and a prioritized repair list you can use immediately in negotiations or seller disclosure."
   },
   {
@@ -162,7 +162,7 @@ export default function SameDayInspection() {
         "name": "Ontario"
       }
     },
-    "description": "Same-day home inspection services across Ontario. experienced inspectors available 7 days a week. Digital report delivered within hours. No rush surcharge.",
+    "description": "Same-day home inspection services across Ontario. experienced inspectors available 7 days a week. Digital report delivered. No rush surcharge.",
     "offers": {
       "@type": "Offer",
       "availability": "https://schema.org/InStock",
@@ -213,7 +213,7 @@ export default function SameDayInspection() {
       {/* Hero */}
       <HeroBookingSection
         title="Same-Day Home Inspection Ontario"
-        subtitle="Call before noon — inspector arrives today. 7 days a week, 7am–10pm, 106 Ontario cities. Same-day digital report. No rush surcharge."
+        subtitle="Call before noon — inspector arrives today. 7 days a week, 7am–10pm, 106 Ontario cities. Digital report. No rush surcharge."
         badgeText="Available Today"
       />
 

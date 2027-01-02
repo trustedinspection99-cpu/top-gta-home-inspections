@@ -6,7 +6,7 @@ import { Link } from "react-router-dom";
 import { CheckCircle, Phone, ChevronRight, Building2, Thermometer, FileText, AlertTriangle, Clock } from "lucide-react";
 
 const metaTitle = "Condo Home Inspection Ontario | ASADS Condo Specialists";
-const metaDescription = "Buying a condo in Ontario? ASADS condo inspections are $399. Thermal imaging add-on ($150), same-day report. We know what condo buyers need to check — and what most inspectors miss.";
+const metaDescription = "Buying a condo in Ontario? ASADS condo inspections are $399. Thermal imaging add-on ($150), digital report. We know what condo buyers need to check — and what most inspectors miss.";
 
 const condoFindings = [
   { finding: "Balcony door seal failure", detail: "Failed seals allow water infiltration and heat loss — common in high-rise condos 10+ years old." },
@@ -74,7 +74,7 @@ export default function ForCondoBuyers() {
             </div>
             <div className="flex items-center gap-2 bg-white/10 rounded px-3 py-2">
               <FileText className="w-4 h-4 text-green-300" />
-              <span>Same-day report</span>
+              <span>Digital report</span>
             </div>
           </div>
         </div>
@@ -95,7 +95,7 @@ export default function ForCondoBuyers() {
               </div>
             ))}
           </div>
-          <p className="text-sm text-slate-500 mt-4">Full narrative report and same-day delivery included; thermal imaging $150 add-on. No add-ons.</p>
+          <p className="text-sm text-slate-500 mt-4">Full narrative report and a digital report included; thermal imaging $150 add-on. No add-ons.</p>
         </div>
       </section>
 

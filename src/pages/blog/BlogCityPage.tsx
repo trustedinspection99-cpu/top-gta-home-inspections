@@ -110,7 +110,7 @@ function getCityIntro(category: string, city: string, blogTitle: string): string
   const defaultIntros = [
     `This guide is directly relevant to ${city} homeowners and buyers. ${city}'s housing market — like all Ontario real estate — requires informed decision-making backed by professional inspection. The information here applies to properties across ${city} and surrounding communities.`,
     `${city} buyers and homeowners face the same challenges as buyers across Ontario: aging housing stock, time pressure to make decisions, and limited visibility into what's happening inside walls and under surfaces. This guide helps ${city} residents navigate those challenges.`,
-    `Whether you're purchasing, selling, or maintaining a home in ${city}, the information in this guide is actionable and locally relevant. ASADS inspectors serve ${city} with same-day availability and certified reporting.`,
+    `Whether you're purchasing, selling, or maintaining a home in ${city}, the information in this guide is actionable and locally relevant. ASADS inspectors serve ${city} with certified reporting.`,
   ];
 
   const pool = intros[category] ?? defaultIntros;
@@ -438,7 +438,7 @@ export default function BlogCityPage() {
                       Book an Inspection in {city}
                     </h3>
                     <p className="text-xs text-muted-foreground mb-4">
-                      Same-day availability · Certified inspectors · Digital report same day
+                      Same-day availability · Certified inspectors · Digital report
                     </p>
                     <InlineBookingForm />
                     <p className="text-center text-xs text-muted-foreground mt-3">
@@ -546,7 +546,7 @@ export default function BlogCityPage() {
               Book a Home Inspection in {city} Today
             </h2>
             <p className="text-primary-foreground/80 text-lg mb-8">
-              Same-day availability · Certified inspectors · Digital report same day
+              Same-day availability · Certified inspectors · Digital report
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Button asChild size="lg" variant="secondary">

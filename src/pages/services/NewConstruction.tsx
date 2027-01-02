@@ -32,7 +32,7 @@ const featuredLocations = locationData.map(loc => ({ name: loc.city, slug: loc.s
 
 const title = "New Construction & Tarion Warranty Inspection";
 const metaTitle = "PDI Inspection Ontario | New Construction & Tarion | ASADS";
-const metaDescription = "Certified PDI & new construction inspection across Ontario. Pre-Delivery, 30-Day & 1-Year Tarion deadlines. Same-day report. From $449. (647) 801-9311.";
+const metaDescription = "Certified PDI & new construction inspection across Ontario. Pre-Delivery, 30-Day & 1-Year Tarion deadlines. Digital report. From $449. (647) 801-9311.";
 const price = "Contact for Quote";
 const duration = "3-5 Hours";
 

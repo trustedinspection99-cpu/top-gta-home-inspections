@@ -40,7 +40,7 @@ export default function ThermalImaging() {
           </div>
 
           <p>
-            Our thermal imaging inspections can be booked as a <strong>standalone service</strong> or added to your <strong>pre-purchase, pre-listing, or condo inspection</strong>. Same-day digital reports ensure immediate actionable insights.
+            Our thermal imaging inspections can be booked as a <strong>standalone service</strong> or added to your <strong>pre-purchase, pre-listing, or condo inspection</strong>. Digital reports ensure immediate actionable insights.
           </p>
 
           <div className="mt-8">
@@ -201,7 +201,7 @@ export default function ThermalImaging() {
         "Reduce energy bills by locating insulation gaps",
         "Verify radiant heating performance",
         "Non-invasive and fast inspections",
-        "Digital report delivered same-day",
+        "Digital report",
         "Supports pre-purchase, pre-listing, or condo inspections",
         "Certified thermographers for accurate results",
       ]}

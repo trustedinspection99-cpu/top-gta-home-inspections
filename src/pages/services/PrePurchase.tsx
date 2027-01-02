@@ -55,14 +55,14 @@
      description: "Detailed findings help you negotiate repairs or price adjustments with sellers."
    },
    {
-     title: "Same-Day Digital Reports",
-     description: "Receive your comprehensive inspection report within hours of completion."
+     title: "Digital Photo Reports",
+     description: "Receive your comprehensive inspection report."
    },
  ];
  
  const benefits = [
    "Licensed & Insured Inspectors",
-   "Same-Day Report Delivery",
+   "Digital Report Delivery",
    "Thermal Imaging Available",
    "Lifetime Technical Support",
    "Detailed Photo Documentation",
@@ -323,7 +323,7 @@
        "longitude": -80.3271
      },
      "url": serviceUrl,
-     "paymentAccepted": "Cash, E-Transfer, Direct Deposit",
+     "paymentAccepted": "Interac e-Transfer, Direct Deposit",
      "openingHours": "Mo-Su 07:00-22:00",
      "hasOfferCatalog": {
        "@type": "OfferCatalog",
@@ -434,7 +434,7 @@
              <HeroBookingSection
         badge="ASADS Home Inspection · InterNACHI Standards of Practice"
         title="Pre-Purchase Home Inspection Ontario"
-        subtitle="Know exactly what you're buying before you sign. Comprehensive pre-purchase home inspection — from $450, same-day digital reports."
+        subtitle="Know exactly what you're buying before you sign. Comprehensive pre-purchase home inspection — from $450, digital reports."
         priceCards={[
           { label: "Pre-Purchase Inspection", price: "From $450" },
           { label: "Same-Day", price: "Digital Report" },
@@ -540,8 +540,8 @@
                      </div>
                      <div className="flex flex-col items-center text-center p-4 bg-accent/10 rounded-xl border border-accent/20 shadow-sm">
                        <Clock className="text-accent mb-2" size={32} />
-                       <h4 className="font-bold text-foreground">Same-Day Report</h4>
-                       <p className="text-xs text-muted-foreground">Digital reports delivered within hours of inspection.</p>
+                       <h4 className="font-bold text-foreground">Digital Report</h4>
+                       <p className="text-xs text-muted-foreground">Digital reports delivered.</p>
                      </div>
                      <div className="flex flex-col items-center text-center p-4 bg-secondary/50 rounded-xl border border-secondary shadow-sm">
                        <PhoneCall className="text-primary mb-2" size={32} />
@@ -594,7 +594,7 @@
  
                    <h3 className="font-heading text-xl font-bold text-foreground mt-8 mb-4">Understanding Your Inspection Report</h3>
                    <p>
-                     We deliver comprehensive reports within 24 hours of completing your inspection. Reports organize findings by system and component, describing the condition of each element we examined. Deficiencies receive clear explanations of the problem, why it matters, and recommended corrective actions.
+                     We deliver comprehensive reports of completing your inspection. Reports organize findings by system and component, describing the condition of each element we examined. Deficiencies receive clear explanations of the problem, why it matters, and recommended corrective actions.
                    </p>
                    <p>
                      Priority levels help you understand which issues require immediate attention and which items can wait. Safety hazards always demand prompt correction to protect occupants. Major system defects affect property value and should influence your purchase negotiations. Minor maintenance items can usually be addressed after closing on your schedule.
@@ -693,7 +693,7 @@
                      </tbody>
                    </table>
                  </div>
-                 <p className="text-sm text-muted-foreground mt-3">Thermal imaging add-on ($150). Same-day digital report. Call <a href="tel:+16478019311" className="text-primary">(647) 801-9311</a> for a quote.</p>
+                 <p className="text-sm text-muted-foreground mt-3">Thermal imaging add-on ($150). Digital report. Call <a href="tel:+16478019311" className="text-primary">(647) 801-9311</a> for a quote.</p>
                </div>
 
                {/* What We Inspect */}

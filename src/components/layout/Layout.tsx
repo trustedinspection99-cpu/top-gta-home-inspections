@@ -42,7 +42,7 @@ const localBusinessSchema = {
   name: "ASADS Home Inspection",
   alternateName: "ASADS",
   description:
-    "Professional home inspection services in the Greater Toronto Area. Certified inspectors providing pre-purchase, pre-listing, condo, commercial, and specialty inspections with same-day reports.",
+    "Professional home inspection services in the Greater Toronto Area. Certified inspectors providing pre-purchase, pre-listing, condo, commercial, and specialty inspections with digital reports.",
   image: [
     `${SITE_URL}/images/toronto-home-inspection-hero.webp`,
     `${SITE_URL}/images/home-inspection-service.webp`

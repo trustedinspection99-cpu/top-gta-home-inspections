@@ -26,7 +26,7 @@ const metaTitle =
   "Condo Inspection Ontario | From $399 | Certified | ASADS";
 
 const metaDescription =
-  "Certified condo inspection across Ontario from $399. Kitec plumbing, fan coil, moisture & electrical — full in-suite assessment. Same-day report. (647) 801-9311.";
+  "Certified condo inspection across Ontario from $399. Kitec plumbing, fan coil, moisture & electrical — full in-suite assessment. Digital report. (647) 801-9311.";
 
 const duration = "1.5 – 2.5 Hours";
 
@@ -50,7 +50,7 @@ const benefits = [
   "Identify recalled Kitec plumbing early",
   "Reduce insurance and financing risk",
   "Protect against unit-to-unit liability",
-  "Same-day digital inspection reports",
+  "Digital inspection reports",
   "experienced inspector",
   "Ontario-wide condo inspection coverage",
   "Evening & weekend availability"
@@ -259,7 +259,7 @@ export default function CondoInspection() {
 
               <h3>After the Inspection</h3>
               <p>
-                You receive a <strong>same-day digital report</strong> outlining defects,
+                You receive a <strong>digital report</strong> outlining defects,
                 risk levels, and recommended actions. Findings are clearly categorized so
                 buyers can prioritize negotiations, future repairs, or insurance concerns
                 before closing.
@@ -376,7 +376,7 @@ export default function CondoInspection() {
                   </tbody>
                 </table>
               </div>
-              <p className="text-sm text-muted-foreground mt-3">Kitec plumbing audit included; thermal imaging $150 add-on. Same-day digital report. Call <a href="tel:+16478019311" className="text-primary">(647) 801-9311</a> for a quote.</p>
+              <p className="text-sm text-muted-foreground mt-3">Kitec plumbing audit included; thermal imaging $150 add-on. Digital report. Call <a href="tel:+16478019311" className="text-primary">(647) 801-9311</a> for a quote.</p>
             </div>
 
             <div>
@@ -438,7 +438,7 @@ export default function CondoInspection() {
             Protect Your Condo Investment
           </h2>
           <p className="text-xl opacity-90 mb-8">
-            Identify in-suite risks before closing day. Same-day digital reports
+            Identify in-suite risks before closing day. Digital reports
             with clear repair guidance.
           </p>
           <Button asChild size="lg" variant="secondary">

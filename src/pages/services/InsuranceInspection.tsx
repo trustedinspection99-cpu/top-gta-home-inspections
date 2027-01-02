@@ -5,7 +5,7 @@ import { Link } from "react-router-dom";
 import { CheckCircle, Phone, ChevronRight, Shield, AlertTriangle, FileText, Clock, Home } from "lucide-react";
 
 const metaTitle = "Insurance Home Inspection Ontario | Insurer Required";
-const metaDescription = "Ontario insurer requiring a home inspection before coverage? ASADS provides insurance-compliant home inspections for older homes. Same-day report. Call (647) 801-9311.";
+const metaDescription = "Ontario insurer requiring a home inspection before coverage? ASADS provides insurance-compliant home inspections for older homes. Digital report. Call (647) 801-9311.";
 
 const whatInsurersCare = [
   {
@@ -60,7 +60,7 @@ const scenarios = [
   {
     scenario: "Insurer requires inspection before issuing new policy",
     when: "When purchasing a home and insurer flags it as a high-risk property (older home, lapsed coverage, flagged by previous insurer)",
-    whatWeDeliver: "Full written inspection report documenting condition of electrical, plumbing, roof, heating, and structure. Same-day PDF delivery for insurer submission.",
+    whatWeDeliver: "Full written inspection report documenting condition of electrical, plumbing, roof, heating, and structure. PDF report with photos for insurer submission.",
   },
   {
     scenario: "Insurer requests inspection at renewal on older home",
@@ -70,7 +70,7 @@ const scenarios = [
   {
     scenario: "Mortgage lender requires inspection for financing",
     when: "Some lenders require inspections as a condition of mortgage approval, particularly for older homes or fixer-uppers.",
-    whatWeDeliver: "Full inspection report meeting standard lender requirements. Same-day delivery. Inspector available for follow-up questions.",
+    whatWeDeliver: "Full inspection report meeting standard lender requirements. Digital report delivery. Inspector available for follow-up questions.",
   },
   {
     scenario: "Switching insurers — new insurer requires inspection",
@@ -120,7 +120,7 @@ export default function InsuranceInspection() {
             <div>
               <h1 className="text-3xl md:text-4xl font-bold mb-3">Insurance-Required Home Inspection in Ontario</h1>
               <p className="text-lg text-slate-300 max-w-2xl">
-                Your insurer wants a home inspection before they'll issue or renew coverage. ASADS provides the inspection report your broker needs — same-day delivery, independent certified inspector, no affiliation with any insurer or brokerage.
+                Your insurer wants a home inspection before they'll issue or renew coverage. ASADS provides the inspection report your broker needs — digital report, independent certified inspector, no affiliation with any insurer or brokerage.
               </p>
             </div>
           </div>
@@ -132,7 +132,7 @@ export default function InsuranceInspection() {
               Book Online
             </Link>
           </div>
-          <p className="text-sm text-slate-400 mt-3">Same-day and next-day availability · Report delivered same day · Serving 106+ Ontario cities</p>
+          <p className="text-sm text-slate-400 mt-3">Same-day and next-day availability · Report · Serving 106+ Ontario cities</p>
         </div>
       </section>
 
@@ -210,7 +210,7 @@ export default function InsuranceInspection() {
           <div className="grid sm:grid-cols-2 gap-4">
             {[
               { icon: FileText, label: "Written narrative report", desc: "Full condition report in PDF format — not a checkbox form. Plain language, photographed findings, suitable for insurer and broker submission." },
-              { icon: Clock, label: "Same-day delivery", desc: "Report emailed within 4–6 hours of inspection completion. If your insurer has a deadline, we can accommodate urgent timelines." },
+              { icon: Clock, label: "Digital report delivery", desc: "Report emailed within 4–6 hours of inspection completion. If your insurer has a deadline, we can accommodate urgent timelines." },
               { icon: Shield, label: "Independent inspector", desc: "InterNACHI Certified Professional Inspector following the InterNACHI Standards of Practice. No affiliation with any insurer, broker, or remediation contractor. Our report reflects the actual condition." },
               { icon: CheckCircle, label: "All systems documented", desc: "Electrical, plumbing, roof, heating, structure, and exterior — the full scope insurers require. Includes thermal imaging for moisture and electrical." },
               { icon: Phone, label: "Inspector available for broker questions", desc: "If your broker needs clarification on any finding, our inspector is available by phone after report delivery." },
@@ -253,7 +253,7 @@ export default function InsuranceInspection() {
         <div className="container mx-auto px-4 max-w-3xl text-center">
           <Shield className="w-10 h-10 mx-auto mb-4 text-white/80" />
           <h2 className="text-2xl font-bold mb-3">Book Your Insurance Home Inspection in Ontario</h2>
-          <p className="text-white/80 mb-2">Same-day and next-day availability. Report delivered same day — ready for insurer or broker submission.</p>
+          <p className="text-white/80 mb-2">Same-day and next-day availability. Report — ready for insurer or broker submission.</p>
           <p className="text-white/60 text-sm mb-6">Serving Toronto, Mississauga, Hamilton, Kitchener, Barrie, and 100+ Ontario cities.</p>
           <div className="flex flex-wrap gap-4 justify-center">
             <Link to="/booking" className="bg-white text-primary font-semibold px-6 py-3 rounded-lg hover:bg-slate-100 transition-colors">Book Online</Link>

@@ -7,7 +7,9 @@
 
 type Details = { title: string; price: string[]; expect: string[] };
 
-const LAB_PAYMENT = 'Payment is due when your report is ready, by Interac e-Transfer.';
+// Owner 2027-01-02: invoice first, report released once payment is received; no same-day reports.
+const LAB_PAYMENT = 'When your results are in, we email you the invoice. Payment is by Interac e-Transfer, and your report is sent as soon as payment is received.';
+const REPORT_PAYMENT = 'After the inspection we email you the invoice. Payment is by Interac e-Transfer, and your photo report is sent as soon as payment is received.';
 
 const HOME = (label: string): Details => ({
   title: label,
@@ -16,7 +18,7 @@ const HOME = (label: string): Details => ({
     'The inspection usually takes 2 to 3 hours, depending on the size and age of the home.',
     'Please make sure we can reach the electrical panel, furnace, water heater, attic hatch and all rooms.',
     'You are welcome to attend, especially for the last 30 minutes, when we walk you through the findings.',
-    'Your photo report is usually emailed the same day.',
+    REPORT_PAYMENT,
   ],
 });
 
@@ -28,7 +30,7 @@ const TABLE: Record<string, Details> = {
     price: ['$399.'],
     expect: [
       'Please arrange access to the unit, and to the locker and parking spot if they are included.',
-      'Your photo report is usually emailed the same day.',
+      REPORT_PAYMENT,
     ],
   },
   'new-construction': {
@@ -40,7 +42,7 @@ const TABLE: Record<string, Details> = {
     expect: [
       'Please confirm the builder\'s PDI date and time with us as early as possible, since PDI slots are set by the builder.',
       'We check the home against Tarion standards and help you list deficiencies before you sign.',
-      'Your photo report is usually emailed the same day.',
+      REPORT_PAYMENT,
     ],
   },
   'forensic': {
@@ -48,7 +50,7 @@ const TABLE: Record<string, Details> = {
     price: ['$649.'],
     expect: [
       'Please tell us about the problem or the renovation work before the visit, and have any drawings, permits or contractor quotes ready.',
-      'Your photo report is usually emailed the same day.',
+      REPORT_PAYMENT,
     ],
   },
   'mold': {

@@ -32,7 +32,7 @@ const featuredLocations = locationData.map(loc => ({ name: loc.city, slug: loc.s
 
 const title = "Pre-Listing Home Inspection";
 const metaTitle = "Pre-Listing Home Inspection Ontario | From $450 | ASADS";
-const metaDescription = "Certified pre-listing inspection Ontario from $450. Find defects before buyers do — firm offers, faster closing & same-day digital report. (647) 801-9311.";
+const metaDescription = "Certified pre-listing inspection Ontario from $450. Find defects before buyers do — firm offers, faster closing & digital report. (647) 801-9311.";
 const price = "$450-$600+";
 const duration = "2-4 Hours";
 
@@ -292,7 +292,7 @@ export default function PreListing() {
                     </tbody>
                   </table>
                 </div>
-                <p className="text-sm text-muted-foreground mt-3">Thermal imaging add-on ($150). Same-day digital report. Call <a href="tel:+16478019311" className="text-primary">(647) 801-9311</a> for a custom quote.</p>
+                <p className="text-sm text-muted-foreground mt-3">Thermal imaging add-on ($150). Digital report. Call <a href="tel:+16478019311" className="text-primary">(647) 801-9311</a> for a custom quote.</p>
               </div>
 
               {/* FAQ Section */}

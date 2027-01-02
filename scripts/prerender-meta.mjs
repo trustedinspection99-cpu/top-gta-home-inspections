@@ -382,8 +382,8 @@ const locationPageFaqs = [
     a: "Yes. ASADS inspectors are InterNACHI-certified and serve {city} and all surrounding areas across the GTA and Ontario. Every inspection includes a written digital report with photos."
   },
   {
-    q: "Do you provide same-day inspection reports in {city}?",
-    a: "Yes — every home inspection in {city} includes a photo-rich digital PDF report delivered the same day as the inspection, readable on any device."
+    q: "Do you provide digital inspection reports in {city}?",
+    a: "Yes — every home inspection in {city} includes a photo-rich digital PDF report, readable on any device."
   },
 ];
 

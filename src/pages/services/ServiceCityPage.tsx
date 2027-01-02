@@ -30,7 +30,7 @@ function fill(template: string, city: string) {
 
 const BENEFITS = [
   "Inspections follow InterNACHI Standards of Practice",
-  "Same-day digital report delivery",
+  "Digital report delivery",
   "Full visual inspection of every major system",
   "Thermal imaging available as add-on",
   "Available 7 days a week",
@@ -173,7 +173,7 @@ export default function ServiceCityPage() {
             {metaDesc}
             <span className="block mt-3 text-blue-200 text-sm">
               <Clock className="inline h-4 w-4 mr-1" />{service.duration} &nbsp;·&nbsp;
-              <FileText className="inline h-4 w-4 mr-1" />Same-Day Report &nbsp;·&nbsp;
+              <FileText className="inline h-4 w-4 mr-1" />Digital Report &nbsp;·&nbsp;
               <Shield className="inline h-4 w-4 mr-1" />Certified Inspectors &nbsp;·&nbsp;
               Starting at <strong className="text-green-300">{service.price}</strong>
             </span>
@@ -482,7 +482,7 @@ export default function ServiceCityPage() {
               Book Your {service.shortName} in {city} Today
             </h2>
             <p className="text-xl text-primary-foreground/90 mb-8">
-              Same-day availability · {service.price} · Digital report delivered same day
+              Same-day availability · {service.price} · Digital report
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Button asChild size="lg" variant="secondary">

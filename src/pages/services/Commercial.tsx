@@ -322,7 +322,7 @@ export default function Commercial() {
       "longitude": -80.3271
     },
     "url": serviceUrl,
-    "paymentAccepted": "Cash, E-Transfer, Direct Deposit, Corporate Billing",
+    "paymentAccepted": "Interac e-Transfer, Direct Deposit",
     "openingHours": "Mo-Su 07:00-22:00",
     "hasOfferCatalog": {
       "@type": "OfferCatalog",

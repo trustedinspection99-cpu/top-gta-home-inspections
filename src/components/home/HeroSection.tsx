@@ -4,7 +4,7 @@ import { CheckCircle, ArrowRight, Phone } from "lucide-react";
 
 const highlights = [
   "Certified & Insured Inspectors",
-  "Same-Day Reports Available",
+  "Digital Reports",
   "Serving All GTA Areas",
 ];
 

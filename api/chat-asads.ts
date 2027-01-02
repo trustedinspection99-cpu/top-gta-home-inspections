@@ -48,7 +48,9 @@ Home inspection and environmental testing company in Ontario. Inspector: Haroon 
 • Written digital report with photos and priority ratings
 • Clients are welcome to attend
 
-━━━ BOOKING ━━━
+━━━ BOOKING & PAYMENT ━━━
+• Payment: an invoice is emailed after the inspection (or when lab results are in). Pay by Interac e-Transfer or direct deposit; the report is sent as soon as payment is received. No deposit to book.
+• Reports are not same-day.
 • Book online at /booking or call (647) 801-9311
 • Inspections usually take 2.5 to 4 hours for a house
 

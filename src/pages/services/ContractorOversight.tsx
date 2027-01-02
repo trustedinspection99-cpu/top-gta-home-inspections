@@ -75,7 +75,7 @@ const faqs = [
   {
     question: "What happens when deficiencies are found?",
     answer:
-      "Our report documents each deficiency with photos, the applicable OBC section or workmanship standard violated, and a recommended corrective action. You receive the report the same day. Armed with this documentation, you withhold payment for that stage until corrections are made and re-inspected. This process keeps contractors accountable in a way that homeowners acting alone rarely achieve — most deficiencies are corrected simply because the contractor knows there is a documented record. We can re-inspect corrected work on a follow-up visit.",
+      "Our report documents each deficiency with photos, the applicable OBC section or workmanship standard violated, and a recommended corrective action. You receive a written report. Armed with this documentation, you withhold payment for that stage until corrections are made and re-inspected. This process keeps contractors accountable in a way that homeowners acting alone rarely achieve — most deficiencies are corrected simply because the contractor knows there is a documented record. We can re-inspect corrected work on a follow-up visit.",
   },
   {
     question: "Is this different from a municipal building permit inspection?",

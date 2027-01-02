@@ -3,7 +3,7 @@ import { ServicePageTemplate } from "@/components/services/ServicePageTemplate";
 
 export default function PreDeliveryInspection() {
   const pageTitle = "PDI Inspection Ontario | Pre-Delivery Inspection | ASADS";
-  const metaDescription = "Independent PDI inspection Ontario. Catch builder deficiencies before your Tarion closing. Certified inspector, same-day report. Toronto, GTA & Ontario. From $349.";
+  const metaDescription = "Independent PDI inspection Ontario. Catch builder deficiencies before your Tarion closing. Certified inspector, digital report. Toronto, GTA & Ontario. From $349.";
 
   return (
     <ServicePageTemplate
@@ -170,7 +170,7 @@ export default function PreDeliveryInspection() {
                 },
                 {
                   city: "PDI Inspection — Waterloo Region (Kitchener, Cambridge & Waterloo)",
-                  body: "Waterloo Region's tech economy has driven significant new residential construction across Kitchener, Cambridge, and Waterloo. New construction in Kitchener's Doon South, Huron Park, and Laurentian Hills communities and in Cambridge's Westwood Village and Glenview areas presents the standard Ontario new-build deficiency pattern. Waterloo Region builders working to meet high demand in a competitive subcontractor market are particularly prone to grading deficiencies — Cambridge's Grand River floodplain context makes proper lot drainage from foundation walls critical. ASADS covers all PDI inspections across Kitchener, Cambridge, and Waterloo with same-day report delivery.",
+                  body: "Waterloo Region's tech economy has driven significant new residential construction across Kitchener, Cambridge, and Waterloo. New construction in Kitchener's Doon South, Huron Park, and Laurentian Hills communities and in Cambridge's Westwood Village and Glenview areas presents the standard Ontario new-build deficiency pattern. Waterloo Region builders working to meet high demand in a competitive subcontractor market are particularly prone to grading deficiencies — Cambridge's Grand River floodplain context makes proper lot drainage from foundation walls critical. ASADS covers all PDI inspections across Kitchener, Cambridge, and Waterloo with digital report.",
                 },
               ].map((item) => (
                 <div key={item.city} className="p-4 bg-blue-50 border border-blue-100 rounded-xl">
@@ -208,7 +208,7 @@ export default function PreDeliveryInspection() {
           description: "Every deficiency is photographed, measured, and documented in a format that supports Tarion warranty claim submissions at each milestone."
         },
         {
-          title: "Same-Day Report",
+          title: "Digital Report",
           description: "Photo-documented PDF report so you can submit your deficiency list to the builder before possession."
         },
         {
@@ -219,7 +219,7 @@ export default function PreDeliveryInspection() {
       benefits={[
         "Independent from builder",
         "Tarion-compliant reports",
-        "Same-day PDF delivery",
+        "PDF report with photos",
         "Full-house inspection",
         "Thermal imaging available",
         "1-year & 2-year milestone inspections",

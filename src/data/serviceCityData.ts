@@ -47,7 +47,7 @@ export const serviceDefinitions: ServiceDef[] = [
     processSteps: [
       { title: "Book Online", body: "Select your date and time. Confirmation sent instantly." },
       { title: "On-Site Inspection", body: "Certified inspector spends 2–3 hours assessing every accessible area of the home." },
-      { title: "Same-Day Digital Report", body: "Photo-rich PDF report delivered the same day, readable on any device." },
+      { title: "Digital Photo Report", body: "Photo-rich PDF report, readable on any device." },
       { title: "Inspector Debrief", body: "We walk you through findings and answer every question before we leave." },
     ],
     faqs: [
@@ -88,7 +88,7 @@ export const serviceDefinitions: ServiceDef[] = [
     processSteps: [
       { title: "Schedule Before Listing", body: "Book 2–4 weeks before your listing date to allow time for repairs if needed." },
       { title: "Full Property Assessment", body: "Inspector reviews every system and structure — same as a buyer's inspection." },
-      { title: "Same-Day Report", body: "Receive a complete, photo-documented PDF report the same day." },
+      { title: "Digital Report", body: "Receive a complete, photo-documented PDF report." },
       { title: "Repair or Disclose", body: "Fix issues proactively or disclose them — either approach protects you legally and financially." },
     ],
     faqs: [
@@ -131,13 +131,13 @@ export const serviceDefinitions: ServiceDef[] = [
       { title: "Book with Unit Details", body: "Provide floor, building age, and any known concerns when booking." },
       { title: "In-Suite Inspection", body: "Inspector covers every accessible area of the unit plus visible building elements." },
       { title: "Fan Coil Assessment", body: "The fan coil unit, drain pan, and condensate lines are checked — a common source of costly repairs." },
-      { title: "Same-Day Report", body: "Photo-rich PDF report, usually delivered the same day." },
+      { title: "Digital Report", body: "Photo-rich PDF report." },
     ],
     faqs: [
       { q: "Is a condo inspection worth it in {city}?", a: "Absolutely. The fan coil HVAC unit alone costs $4,000–$8,000 to replace, and it is your responsibility after closing — not the condo corporation's. Balcony membrane failures can exceed $20,000 and generate disputes with the unit below. Window seal failures in high-rise buildings are common and costly to remediate. In {city}'s fast-moving condo market, buyers often skip inspections, leaving these risks undetected. An ASADS condo inspection for $399 identifies these issues before your purchase is final, giving you negotiating leverage or the knowledge to walk away." },
       { q: "Do you review the status certificate?", a: "No. The status certificate is a legal and financial document, and reviewing it is the job of your real estate lawyer, not part of our inspection. What we do is inspect the unit and note any building items we can see, such as balcony, window or parking concerns, so you can raise them with your lawyer and the condo corporation. Items your lawyer will usually check include the reserve fund balance against the reserve fund study, any special assessments, and any pending litigation involving the {city} building." },
       { q: "How is a condo inspection different from a house inspection?", a: "A condo inspection in {city} focuses on systems and surfaces within the unit boundary plus observable building elements — not the common elements managed by the corporation. The HVAC assessment centres on the in-suite fan coil unit, its condensate drain, and ventilation rather than a central furnace and roof. We inspect the balcony membrane, in-suite electrical panel, plumbing fixtures, windows, and all interior surfaces. Building-wide systems like roofing, elevators, and parking structure are outside our direct scope but are addressed indirectly through the status certificate review and visible common-area observations." },
-      { q: "How long does a condo inspection take?", a: "Most condo inspections in {city} take 1.5–2.5 hours. A typical one-bedroom or one-bedroom-plus-den unit runs 1.5 hours. A two- or three-bedroom unit in an older {city} mid-rise where more building-related deficiencies are expected runs closer to 2–2.5 hours. The debrief and report walkthrough are included in that time. We deliver the photo-documented PDF report the same day so you have everything you need for your real estate lawyer and financing approval." },
+      { q: "How long does a condo inspection take?", a: "Most condo inspections in {city} take 1.5–2.5 hours. A typical one-bedroom or one-bedroom-plus-den unit runs 1.5 hours. A two- or three-bedroom unit in an older {city} mid-rise where more building-related deficiencies are expected runs closer to 2–2.5 hours. The debrief and report walkthrough are included in that time. We email the photo-documented PDF report so you have everything you need for your real estate lawyer and financing approval." },
     ],
     relatedServices: [
       { name: "Pre-Purchase Inspection", slug: "pre-purchase" },
@@ -559,7 +559,7 @@ export const serviceDefinitions: ServiceDef[] = [
       "Foundation visible defects and grading",
       "All Tarion statutory warranty items",
       "Comprehensive PDI deficiency list for builder",
-      "Same-day digital report with photos",
+      "Digital report with photos",
     ],
     whyItMatters:
       "Your PDI in {city} is your one official opportunity to walk through your new home with the builder before closing and document every deficiency on the record. Items not noted on the PDI form are harder to claim under Tarion warranty later. An independent certified inspector at your PDI in {city} catches deficiencies you would miss — typically 30–80 items in a new home — and ensures every finding is documented correctly on the builder's form before you take possession.",
@@ -573,7 +573,7 @@ export const serviceDefinitions: ServiceDef[] = [
       { q: "Do I need an inspector at my PDI in {city}?", a: "You are not legally required to bring an inspector, but it is one of the most valuable steps you can take in a new home purchase in {city}. The builder's PDI representative is employed by the builder — their role is to facilitate a smooth handover and process paperwork, not to advocate for your interests or help you find deficiencies. An independent ASADS inspector attends as your advocate: systematically documenting deficiencies in every room, ensuring each item is properly recorded on the builder's official PDI form before you sign, and capturing photographic evidence of every finding. First-time buyers without an inspector typically document 5–15 items; our inspectors typically document 30–80." },
       { q: "What is covered under Tarion warranty in {city}?", a: "Tarion administers Ontario's mandatory new home warranty for all new homes built by registered builders in {city}. The warranty provides: 1 year of coverage on workmanship and materials (items must be submitted on the PDI form or the 30-day and 1-year forms); 2 years on electrical, plumbing, and heating distribution systems, water penetration of the building envelope, and certain structural elements; and 7 years on major structural defects. Tarion also provides deposit protection up to $60,000. Warranty claims are only accepted if submitted in writing within the correct window — items discovered but not documented in time become the homeowner's responsibility, which is why independent inspection at every milestone is essential." },
       { q: "How many deficiencies are typical in a {city} new home PDI?", a: "ASADS inspectors typically document 30–80 deficiency items in a new construction home in {city} at PDI. The range depends on builder quality control, subcontractor management, and the complexity of the home. Common findings include: drywall nail pops, tape separation at wall-ceiling joints, window hardware that doesn't operate correctly, HRV duct balancing incomplete, exterior grading that pitches toward the foundation, caulking gaps at plumbing and electrical penetrations, garage-to-house fire separation issues, and minor HVAC commissioning deficiencies. Every item documented at PDI costs the builder to fix. Every item missed becomes your out-of-pocket expense after closing." },
-      { q: "How much does a PDI inspection cost in {city}?", a: "PDI inspection in {city} is $499 + HST for a new home of about 2,000 sq ft, with thermal imaging included. Condo unit PDIs are $399 + HST. Larger custom homes or those with complex mechanical systems may be quoted higher based on size and scope. The inspection includes our inspector attending your full PDI walkthrough with the builder, systematic deficiency documentation with photos, and a same-day written report with all findings. Considering that each documented deficiency item costs the builder to fix — not you — the PDI inspection fee typically saves ten to fifty times its cost in avoided post-closing repairs." },
+      { q: "How much does a PDI inspection cost in {city}?", a: "PDI inspection in {city} is $499 + HST for a new home of about 2,000 sq ft, with thermal imaging included. Condo unit PDIs are $399 + HST. Larger custom homes or those with complex mechanical systems may be quoted higher based on size and scope. The inspection includes our inspector attending your full PDI walkthrough with the builder, systematic deficiency documentation with photos, and a written report with all findings. Considering that each documented deficiency item costs the builder to fix — not you — the PDI inspection fee typically saves ten to fifty times its cost in avoided post-closing repairs." },
       { q: "Can I use ASADS for Tarion 30-day and 1-year inspections too?", a: "Yes — ASADS provides PDI, 30-day Tarion, and 1-year Tarion warranty inspections throughout {city}. Booking all three milestones with the same inspector provides valuable continuity: your inspector knows the specific deficiencies documented at PDI, can verify which items were repaired by the builder, identify new deficiencies that have emerged in the first year, and ensure your warranty claim submissions are complete and correctly timed. The 30-day form is your first post-possession submission window; the 1-year form is your final opportunity for workmanship and material claims before the 2-year envelope and mechanical window begins. Missing either deadline has real financial consequences." },
     ],
     relatedServices: [
@@ -619,8 +619,8 @@ export const serviceDefinitions: ServiceDef[] = [
         body: "Inspector visits at critical stages — pre-pour, rough-in, pre-drywall, final — verifying licences, permits, OBC compliance, and workmanship.",
       },
       {
-        title: "Same-Day Site Report",
-        body: "Written report delivered the same day with timestamped photos, pass/fail per trade, OBC-cited deficiencies, and corrective-action requirements.",
+        title: "Site Report",
+        body: "Written report with timestamped photos, pass/fail per trade, OBC-cited deficiencies, and corrective-action requirements.",
       },
       {
         title: "Legal Support if Needed",
@@ -683,12 +683,12 @@ export const serviceDefinitions: ServiceDef[] = [
     processSteps: [
       { title: "Book Online or Call", body: "Tell us your insurer's specific requirements. We confirm what the report needs to cover." },
       { title: "On-Site Assessment", body: "Certified inspector assesses all insurer-critical components: roof, electrical, plumbing, heating, structure." },
-      { title: "Same-Day Report", body: "Written PDF report with photos delivered same day — ready to send to your broker." },
+      { title: "Digital Report", body: "Written PDF report with photos — ready to send to your broker." },
       { title: "Follow-Up Support", body: "We answer broker questions and can provide supplemental documentation if your insurer requires clarification." },
     ],
     faqs: [
       { q: "What is an insurance home inspection?", a: "An insurance home inspection is a condition assessment requested by an insurance company before they will issue, renew, or maintain a home insurance policy. Insurers require these inspections for older homes (typically pre-1970), properties with known high-risk features (knob-and-tube wiring, aluminum wiring, polybutylene or KITEC plumbing, older oil furnaces), or when a home changes ownership. The inspector documents roof age and condition, electrical system type, plumbing materials, heating equipment age, and overall property condition. The resulting report gives your broker the documentation needed to bind coverage." },
-      { q: "How much does an insurance inspection cost in {city}?", a: "ASADS insurance home inspections in {city} start from $249, with pricing based on home size and scope. Most standard detached homes run $249–$349. The inspection takes 1–2 hours. The same-day report is included. This is significantly less expensive than a full pre-purchase inspection because the scope focuses specifically on the components insurers evaluate rather than every system in the home." },
+      { q: "How much does an insurance inspection cost in {city}?", a: "ASADS insurance home inspections in {city} start from $249, with pricing based on home size and scope. Most standard detached homes run $249–$349. The inspection takes 1–2 hours. The digital report is included. This is significantly less expensive than a full pre-purchase inspection because the scope focuses specifically on the components insurers evaluate rather than every system in the home." },
       { q: "My insurance company said I need a home inspection — what do I do?", a: "Call ASADS at (647) 801-9311 or book online. Tell us which insurance company is requesting the inspection and what specific concerns they flagged (e.g., knob-and-tube wiring, old roof, KITEC plumbing). We tailor the report to address those specific items. Our report is provided in writing with photographs and will include the inspector's certification details — everything your broker needs to submit to the insurer. We can typically schedule within 24–48 hours." },
       { q: "What triggers an insurance company to require a home inspection?", a: "Ontario insurers typically require an inspection when: the home is over 40–50 years old; the property has changed ownership and the insurer wants documented condition; the home has known high-risk features (knob-and-tube wiring, aluminum wiring, KITEC/polybutylene plumbing, oil heating, older roofs); the policy is up for renewal and the insurer has flagged concerns; or the home has had significant claims history. Insurers are increasingly declining renewal on older {city} homes without documented evidence of electrical, plumbing, and roofing condition." },
       { q: "Will the inspector tell my insurance company everything they find?", a: "The report goes to you — not directly to your insurer. You review the findings first and share the report with your broker. If deficiencies are found (e.g., active knob-and-tube wiring), your broker will advise how to present the findings. In some cases, addressing a specific deficiency (electrical panel upgrade, roof replacement) before submitting the report is the better path. We are happy to discuss findings with you before you share the report." },

@@ -130,7 +130,7 @@ export default function Locations() {
         subtitle={
           <>
             Find your city below and book a trusted home inspection near you. Certified inspectors,
-            same-day reports, and service you can count on across{" "}
+            digital reports, and service you can count on across{" "}
             <strong className="text-white">106 cities</strong> in Ontario.
           </>
         }
@@ -213,7 +213,7 @@ export default function Locations() {
             <div className="grid sm:grid-cols-3 gap-4 mt-8">
               {[
                 { icon: Award,    label: "InterNACHI CPI®",  sub: "Follows the InterNACHI Standards of Practice" },
-                { icon: FileText, label: "Same-Day Digital Reports",      sub: "Photos, severity ratings, maintenance notes — same day" },
+                { icon: FileText, label: "Digital Photo Reports",      sub: "Photos, severity ratings, maintenance notes — same day" },
                 { icon: Clock,    label: "7 Days a Week",                 sub: "Book online or call — confirmed instantly" },
               ].map(item => {
                 const Icon = item.icon;
@@ -333,7 +333,7 @@ export default function Locations() {
               <ul className="space-y-3 mb-8">
                 {[
                   "Same-day availability 7 days a week",
-                  "Same-day digital report after every inspection",
+                  "Digital report after every inspection",
                   "Inspections follow InterNACHI Standards of Practice",
                   "InterNACHI Certified Professional Inspector (CPI®)",
                 ].map(item => (

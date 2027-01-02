@@ -103,9 +103,8 @@ export default function Terms() {
             <section>
               <h2 className="font-heading text-2xl font-semibold mb-4">6. Payment Terms</h2>
               <p className="text-muted-foreground leading-relaxed">
-                Payment is due at the time of service unless otherwise arranged. We accept major credit 
-                cards, debit cards, and e-transfer. Inspection reports will be delivered upon receipt 
-                of payment. Prices are subject to change without notice, but quoted prices will be 
+                An invoice is emailed after the inspection, or when laboratory results are ready for testing services. Payment is by
+                Interac e-Transfer or direct deposit, and the inspection report is delivered once payment is received. Prices are subject to change without notice, but quoted prices will be 
                 honored for scheduled inspections.
               </p>
             </section>
@@ -120,7 +119,7 @@ export default function Terms() {
                 <li>Is confidential and should not be shared without authorization</li>
                 <li>Represents conditions observed at the time of inspection only</li>
                 <li>Is the intellectual property of ASADS Home Inspection</li>
-                <li>Will be delivered electronically, typically within 24 hours</li>
+                <li>Will be delivered electronically</li>
               </ul>
             </section>
 

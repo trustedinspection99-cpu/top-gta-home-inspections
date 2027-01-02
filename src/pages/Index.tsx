@@ -60,8 +60,8 @@ const homepageFaqs = [
     answer: "A pre-listing inspection is a home inspection ordered by the seller before listing the property. It lets you identify and fix issues before buyers find them, price your home accurately, and provide transparency that builds buyer confidence. In Ontario's market, a pre-listing inspection can reduce conditional offers and speed up closing.",
   },
   {
-    question: "Do you offer same-day home inspection reports?",
-    answer: "Yes — same-day home inspection reports are standard at ASADS. We deliver detailed digital reports the same day as the inspection in the vast majority of cases. Reports include photographs, categorized findings, and maintenance recommendations formatted for sharing directly with your realtor or lawyer. Same-day inspection bookings are available 7 days a week across the GTA and Southern Ontario.",
+    question: "When will I receive my inspection report?",
+    answer: "ASADS emails your written digital report with photos after the inspection. The invoice is sent first, and the report is released as soon as payment is received.",
   },
 ];
 
@@ -113,7 +113,7 @@ const localBusinessSchema = {
   "url": SITE_URL,
   "telephone": "+16478019311",
   "priceRange": "$400-$600",
-  "description": "Certified home inspector in Toronto, GTA & Ontario. Following InterNACHI Standards of Practice, with specialty services including mold, asbestos and air quality testing. Same-day digital reports.",
+  "description": "Certified home inspector in Toronto, GTA & Ontario. Following InterNACHI Standards of Practice, with specialty services including mold, asbestos and air quality testing. Digital reports.",
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "45 Duckworth Rd",
@@ -303,7 +303,7 @@ const Index = () => {
                       </div>
                     )}
                   </div>
-                  <p className="text-gray-500 text-xs text-center">Should any scheduling changes be required, we will contact you within 24 hours.</p>
+                  <p className="text-gray-500 text-xs text-center">Should any scheduling changes be required, we will contact you.</p>
                 </div>
               ) : (
                 <form onSubmit={handleQuoteSubmit} className="space-y-3">
@@ -596,7 +596,7 @@ const Index = () => {
                 {[
                   "200+ point visual evaluation",
                   "Moisture meters included; thermal imaging $150 add-on",
-                  "Digital report delivered within 24 hours",
+                  "Digital report with photos",
                   "Plain-language summary — no jargon",
                 ].map((item, i) => (
                   <li key={i} className="flex items-center gap-3 text-sm text-gray-200">
@@ -632,7 +632,7 @@ const Index = () => {
                 Whether you're buying a pre-war bungalow in East York, a new build in Vaughan, a century home in Cobourg, or a condo in downtown Mississauga, our certified inspectors have seen it all. We bring local knowledge to every inspection — understanding that a 1950s home in Scarborough has very different concerns than a 2015 townhouse in Brampton. That local expertise is what separates a great home inspector from a generic one.
               </p>
               <p>
-                As one of the <strong>best home inspection companies near me</strong> for GTA residents, ASADS offers same-day bookings 7 days a week, comprehensive digital reports delivered within 24 hours, and 14 specialty services under one roof. No matter which Ontario city you're in, you can reach us at <a href="tel:6478019311" className="text-blue-700 font-semibold hover:underline">(647) 801-9311</a> or <a href="/booking" className="text-blue-700 font-semibold hover:underline">book online instantly</a>.
+                As one of the <strong>best home inspection companies near me</strong> for GTA residents, ASADS offers same-day bookings 7 days a week, comprehensive digital reports, and 14 specialty services under one roof. No matter which Ontario city you're in, you can reach us at <a href="tel:6478019311" className="text-blue-700 font-semibold hover:underline">(647) 801-9311</a> or <a href="/booking" className="text-blue-700 font-semibold hover:underline">book online instantly</a>.
               </p>
               <p>
                 Looking for a <strong>home inspection company near me</strong>? ASADS inspections are done by an InterNACHI Certified Professional Inspector using professional-grade equipment including moisture meters on every inspection, with thermal imaging cameras available as a $150 add-on.
@@ -641,7 +641,7 @@ const Index = () => {
             <div className="mt-8 grid sm:grid-cols-3 gap-4">
               {[
                 { label: "Same-Day Booking", desc: "Available 7 days a week across Ontario" },
-                { label: "24-Hr Digital Report", desc: "Detailed photos, findings & recommendations" },
+                { label: "Digital Photo Report", desc: "Detailed photos, findings & recommendations" },
                 { label: "InterNACHI Standards of Practice", desc: "Certified Professional Inspector (CPI®)" },
               ].map((item, i) => (
                 <div key={i} className="bg-blue-50 rounded-xl p-5 border border-blue-100">
@@ -728,7 +728,7 @@ const Index = () => {
                 },
                 {
                   step: "03",
-                  title: "Digital Report Within 24 Hours",
+                  title: "Digital Photo Report",
                   desc: "Your detailed report is delivered by email after the inspection. Reports include categorized findings (major defects, safety issues, maintenance items), photographs of every concern, and plain-language explanations. Reports are formatted to share directly with your realtor, lawyer, or contractor."
                 },
                 {
@@ -939,7 +939,7 @@ const Index = () => {
             </div>
             <div className="flex items-center gap-2">
               <CheckCircle2 className="h-5 w-5 text-green-400" />
-              <span>Same-Day Digital Reports</span>
+              <span>Digital Photo Reports</span>
             </div>
           </div>
         </div>

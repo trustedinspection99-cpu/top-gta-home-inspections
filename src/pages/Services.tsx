@@ -40,7 +40,7 @@ const mainServices = [
     title: "Pre-Purchase Home Inspection",
     description: "The most important step before buying. We assess 400+ points — foundation to roof — so you know exactly what you're buying before you sign.",
     href: "/services/pre-purchase",
-    features: ["400+ point checklist", "Same-day digital report", "Thermal imaging option", "Negotiation-ready findings"],
+    features: ["400+ point checklist", "Digital report", "Thermal imaging option", "Negotiation-ready findings"],
     price: "From $450",
     popular: true,
   },
@@ -98,7 +98,7 @@ const specialtyServices = [
 const trustItems = [
   { icon: Award,      label: "InterNACHI CPI®", sub: "Certified Professional Inspector" },
   { icon: Shield,     label: "InterNACHI CPI®", sub: "Certified Professional Inspector" },
-  { icon: FileText,   label: "Same-Day Reports",  sub: "Digital with photos" },
+  { icon: FileText,   label: "Digital Reports",  sub: "Digital with photos" },
   { icon: Clock,      label: "7 Days a Week",     sub: "Flexible scheduling" },
   { icon: BadgeCheck, label: "106 Cities",        sub: "Across Ontario" },
   { icon: Zap,        label: "Confirmed Instantly", sub: "No back-and-forth" },
@@ -186,7 +186,7 @@ const faqSchema = {
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    { "@type": "Question", "name": "How long does a home inspection take in Ontario?", "acceptedAnswer": { "@type": "Answer", "text": "A standard pre-purchase home inspection takes 2–4 hours depending on the size and age of the property. Larger detached homes or properties with complex systems (in-ground pools, multiple HVAC units, crawl spaces) take longer. Condo inspections are typically 1.5–2 hours. You will receive your digital report within 24 hours of the inspection." } },
+    { "@type": "Question", "name": "How long does a home inspection take in Ontario?", "acceptedAnswer": { "@type": "Answer", "text": "A standard pre-purchase home inspection takes 2–4 hours depending on the size and age of the property. Larger detached homes or properties with complex systems (in-ground pools, multiple HVAC units, crawl spaces) take longer. Condo inspections are typically 1.5–2 hours. You will receive your digital report." } },
     { "@type": "Question", "name": "What is the difference between a home inspector and a building inspector?", "acceptedAnswer": { "@type": "Answer", "text": "A municipal building inspector checks that construction meets the Ontario Building Code at specific stages of construction — they are employed by the city, not the buyer. A certified home inspector is hired privately to assess the overall condition of a completed home. Home inspectors provide much broader assessments of workmanship quality, maintenance issues, and system performance that building inspectors do not cover." } },
     { "@type": "Question", "name": "Do I need a home inspection if the house is brand new?", "acceptedAnswer": { "@type": "Answer", "text": "Yes — new construction inspections are especially important. Municipal inspectors only verify minimum code compliance at rough-in stages. They do not check insulation R-values, HVAC balancing, grading drainage, or workmanship quality. Our new construction inspections are timed to Tarion warranty deadlines (PDI, 30-Day, and 1-Year forms) to ensure defects are documented before your coverage lapses." } },
     { "@type": "Question", "name": "Is a home inspection required to buy a house in Ontario?", "acceptedAnswer": { "@type": "Answer", "text": "A home inspection is not legally required in Ontario, but it is strongly recommended. In competitive markets, buyers sometimes waive the inspection condition to strengthen offers — however, this removes your ability to negotiate defects or walk away from a problematic property. An inspection condition in your Agreement of Purchase and Sale gives you the right to cancel if the report reveals serious issues." } },
@@ -226,7 +226,7 @@ export default function Services() {
         title="Home Inspection Services in Ontario"
         subtitle={
           <>
-            Every service you need — pre-purchase, condo, new construction, mold, asbestos, air quality and more — from <strong className="text-white">one certified team</strong>. Serving 106 cities across the GTA and Ontario with <strong className="text-white">same-day digital reports</strong>.
+            Every service you need — pre-purchase, condo, new construction, mold, asbestos, air quality and more — from <strong className="text-white">one certified team</strong>. Serving 106 cities across the GTA and Ontario with <strong className="text-white">digital reports</strong>.
           </>
         }
         priceCards={[
@@ -491,7 +491,7 @@ export default function Services() {
               {[
                 {
                   q: "How long does a home inspection take in Ontario?",
-                  a: "A standard pre-purchase home inspection takes 2–4 hours depending on the size and age of the property. Larger detached homes or properties with complex systems (in-ground pools, multiple HVAC units, crawl spaces) take longer. Condo inspections are typically 1.5–2 hours. You will receive your digital report within 24 hours of the inspection."
+                  a: "A standard pre-purchase home inspection takes 2–4 hours depending on the size and age of the property. Larger detached homes or properties with complex systems (in-ground pools, multiple HVAC units, crawl spaces) take longer. Condo inspections are typically 1.5–2 hours. You will receive your digital report."
                 },
                 {
                   q: "What is the difference between a home inspector and a building inspector?",
@@ -539,7 +539,7 @@ export default function Services() {
                 {[
                   "Same-day availability 7 days a week",
                   "Confirmed instantly — no waiting on callbacks",
-                  "Same-day digital report with every inspection",
+                  "Digital report with every inspection",
                   "InterNACHI Standards of Practice",
                 ].map(item => (
                   <li key={item} className="flex items-center gap-3 text-blue-100 text-sm">

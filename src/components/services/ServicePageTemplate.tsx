@@ -182,7 +182,7 @@ export function ServicePageTemplate({
             {heroSubtitle}
             <span className="block mt-3 text-blue-200 text-sm">
               <Clock className="inline h-4 w-4 mr-1" />{duration} &nbsp;·&nbsp;
-              <FileText className="inline h-4 w-4 mr-1" />Same-Day Report &nbsp;·&nbsp;
+              <FileText className="inline h-4 w-4 mr-1" />Digital Report &nbsp;·&nbsp;
               <Shield className="inline h-4 w-4 mr-1" />Certified Inspectors &nbsp;·&nbsp;
               Starting at <strong className="text-green-300">{price}</strong>
             </span>

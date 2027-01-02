@@ -114,7 +114,7 @@ export default function UrgentInspection() {
       {/* Report timing */}
       <section className="py-12 bg-slate-50">
         <div className="container mx-auto px-4 max-w-4xl">
-          <h2 className="text-2xl font-bold mb-4">Report Delivered the Same Day as the Inspection</h2>
+          <h2 className="text-2xl font-bold mb-4">Digital Report With Photos</h2>
           <p className="text-slate-500 mb-8">Your written report — with photos, thermal imaging, and findings categorized by severity — is emailed within 4–6 hours of the inspection completing. Always before a standard condition deadline.</p>
           <div className="bg-white border rounded-xl p-6">
             <div className="grid sm:grid-cols-3 gap-6 text-center">
@@ -143,7 +143,7 @@ export default function UrgentInspection() {
             {[
               {
                 scenario: "Condition period is expiring in 2–3 days",
-                detail: "The most common urgent situation. Call immediately — we confirm within 15 minutes and can often book for the following morning. Report arrives the same day as the inspection, leaving you time to review and decide.",
+                detail: "The most common urgent situation. Call immediately — we confirm within 15 minutes and can often book for the following morning. A detailed report with photos helps you review and decide.",
               },
               {
                 scenario: "Pre-offer inspection before an offer deadline",

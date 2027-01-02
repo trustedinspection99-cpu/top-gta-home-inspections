@@ -63,11 +63,11 @@ const faqCategories = [
       },
       {
         question: "What happens after the home inspection is complete?",
-        answer: "After the inspection, your inspector will do a verbal summary walkthrough with you on site. You will then receive a detailed written report, typically within 24 hours and often same-day, delivered digitally via email. The report includes photos, descriptions of all findings, and recommendations for follow-up or repairs.",
+        answer: "After the inspection, your inspector will do a verbal summary walkthrough with you on site. You will then receive a detailed written report, delivered digitally via email. The report includes photos, descriptions of all findings, and recommendations for follow-up or repairs.",
       },
       {
         question: "When will I receive my inspection report?",
-        answer: "ASADS delivers detailed digital inspection reports within 24 hours of the inspection, and in most cases the same day. Reports are sent by email in an easy-to-read format with photographs, categorized findings, and clear maintenance recommendations that you can share with your realtor or lawyer.",
+        answer: "ASADS delivers detailed digital inspection reports. Reports are sent by email in an easy-to-read format with photographs, categorized findings, and clear maintenance recommendations that you can share with your realtor or lawyer.",
       },
       {
         question: "Can I use my inspection report to negotiate the purchase price?",
@@ -132,7 +132,7 @@ const faqCategories = [
       },
       {
         question: "What payment methods do you accept?",
-        answer: "ASADS accepts all major credit cards, debit cards, Interac e-transfer, and cash. Payment is collected at the time of the inspection. For commercial inspections or multiple services, we can issue an invoice. We do not require upfront deposits for standard residential inspections.",
+        answer: "After the inspection (or when laboratory results are in for testing), ASADS emails you an invoice. Payment is by Interac e-Transfer or direct deposit, and your report is sent as soon as payment is received. No deposit is needed to book.",
       },
       {
         question: "Do you offer package deals or discounts for multiple services?",
@@ -331,7 +331,7 @@ const faqCategories = [
       },
       {
         question: "What is a pre-offer home inspection in Ontario?",
-        answer: "A pre-offer inspection (also called a pre-emptive inspection) is one you arrange before submitting your offer. This allows you to submit a firm offer without an inspection condition, which can be more competitive, while still having full knowledge of the property\'s condition. ASADS accommodates pre-offer inspections with quick scheduling and same-day reports.",
+        answer: "A pre-offer inspection (also called a pre-emptive inspection) is one you arrange before submitting your offer. This allows you to submit a firm offer without an inspection condition, which can be more competitive, while still having full knowledge of the property\'s condition. ASADS accommodates pre-offer inspections with quick scheduling and digital reports.",
       },
       {
         question: "How many homes should I have inspected before buying?",
@@ -440,7 +440,7 @@ const faqCategories = [
       },
       {
         question: "How does a home inspection affect the closing timeline in Ontario?",
-        answer: "A home inspection condition typically gives buyers 5 to 7 business days to complete the inspection and make a decision. If repairs are requested, additional time may be needed to obtain quotes and confirm the work. ASADS delivers reports within 24 hours, which helps keep your transaction on track.",
+        answer: "A home inspection condition typically gives buyers 5 to 7 business days to complete the inspection and make a decision. If repairs are requested, additional time may be needed to obtain quotes and confirm the work. ASADS delivers reports, which helps keep your transaction on track.",
       },
       {
         question: "What happens if the buyer finds issues and wants to renegotiate after inspection?",
@@ -1308,7 +1308,7 @@ export default function FAQ() {
               <ul className="space-y-3 mb-8">
                 {[
                   "Inspections follow InterNACHI Standards of Practice",
-                  "Same-day digital reports with photos",
+                  "Digital reports with photos",
                   "Available 7 days a week",
                   "InterNACHI Certified Professional Inspector (CPI®)",
                 ].map(item => (

@@ -443,7 +443,7 @@ export default function About() {
                 Hiring a certified home inspector in Ontario is one of the most important steps in any real estate transaction. Look for an inspector who holds a recognized certification such as <strong>InterNACHI</strong>, carries insurance, and follows a published Standard of Practice and Code of Ethics. Every ASADS inspection follows the <strong>InterNACHI Standards of Practice</strong>.
               </p>
               <p>
-                A qualified <strong>home inspector Ontario</strong> property buyers rely on should cover all major systems: <strong>roof</strong>, <strong>foundation</strong>, <strong>HVAC</strong>, <strong>electrical</strong>, <strong>plumbing</strong>, <strong>attic</strong>, <strong>basement</strong>, and <strong>exterior envelope</strong>. At ASADS, we follow a structured checklist so nothing is overlooked. Every inspection comes with a <strong>same-day digital report</strong> — photo-rich, easy to read, and actionable.
+                A qualified <strong>home inspector Ontario</strong> property buyers rely on should cover all major systems: <strong>roof</strong>, <strong>foundation</strong>, <strong>HVAC</strong>, <strong>electrical</strong>, <strong>plumbing</strong>, <strong>attic</strong>, <strong>basement</strong>, and <strong>exterior envelope</strong>. At ASADS, we follow a structured checklist so nothing is overlooked. Every inspection comes with a <strong>digital report</strong> — photo-rich, easy to read, and actionable.
               </p>
               <p>
                 Ontario's diverse housing stock — from <strong>Toronto</strong> Victorian rowhouses and <strong>Mississauga</strong> condos to <strong>Barrie</strong> new builds and <strong>Hamilton</strong> century homes — means your home inspector needs localized knowledge. Our inspectors have completed thousands of assessments across the province and understand the specific failure patterns in each region's housing stock.
@@ -452,7 +452,7 @@ export default function About() {
                 {[
                   { title: "Standards", body: "Every inspection follows the InterNACHI Standards of Practice." },
                   { title: "Structured Checklist", body: "Every major system and structure assessed — structural, MEP, envelope, and environmental." },
-                  { title: "Same-Day Reports", body: "Photo-rich digital reports delivered the same day as the inspection, every time." },
+                  { title: "Digital Reports", body: "Photo-rich digital reports." },
                   { title: "106 Cities Served", body: "From Toronto and the GTA to Kitchener, Hamilton, Barrie, and all of Southern Ontario." },
                 ].map(item => (
                   <div key={item.title} className="p-5 rounded-xl border border-border bg-muted/30">
@@ -493,7 +493,7 @@ export default function About() {
               <ul className="space-y-3 mb-8">
                 {[
                   "Inspections follow InterNACHI Standards of Practice",
-                  "Same-day digital reports with photos",
+                  "Digital reports with photos",
                   "Available 7 days a week",
                   "InterNACHI Certified Professional Inspector (CPI®)",
                 ].map(item => (

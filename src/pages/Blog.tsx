@@ -314,7 +314,7 @@ export default function Blog() {
               <ul className="space-y-3 mb-8">
                 {[
                   "Inspections follow InterNACHI Standards of Practice",
-                  "Same-day digital reports with photos",
+                  "Digital reports with photos",
                   "Available 7 days a week",
                   "InterNACHI Certified Professional Inspector (CPI®)",
                 ].map(item => (

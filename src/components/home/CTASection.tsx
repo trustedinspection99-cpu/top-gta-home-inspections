@@ -11,7 +11,7 @@ export function CTASection() {
             Ready to Schedule Your Inspection?
           </h2>
           <p className="text-lg text-primary-foreground/90 mb-8">
-            Book online in minutes or call us directly. We offer same-day reports and 
+            Book online in minutes or call us directly. We offer digital reports and 
             flexible scheduling to meet your closing deadlines.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">

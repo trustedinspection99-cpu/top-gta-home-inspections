@@ -440,7 +440,7 @@ export default function Booking() {
             {[
               { icon: Phone, title: "Your Date Is Booked", desc: "We keep the date you pick. We only call if we need to move it to the nearest available date" },
               { icon: Clock, title: "Flexible Scheduling", desc: "We schedule around your closing dates" },
-              { icon: FileText, title: "24-Hour Reports", desc: "Digital report within 24 hours" },
+              { icon: FileText, title: "Detailed Reports", desc: "Digital report with photos" },
               { icon: Shield, title: "Certified Inspectors", desc: "Inspections follow InterNACHI Standards of Practice" },
             ].map(item => (
               <div key={item.title} className="flex items-start gap-4 p-4 rounded-lg bg-muted/50">
