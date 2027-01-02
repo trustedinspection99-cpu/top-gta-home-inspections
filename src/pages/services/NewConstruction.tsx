@@ -144,7 +144,7 @@ export default function NewConstruction() {
     "@context": "https://schema.org",
     "@type": "Service",
     "serviceType": "PDI Inspection & New Construction Inspection",
-    "provider": { "@type": "LocalBusiness", "name": "ASADS Home Inspection" },
+    "provider": { "@id": "https://www.asads.ca/#localbusiness" },
     "description": metaDescription,
     "offers": { "@type": "Offer", "priceCurrency": "CAD", "priceRange": price },
     "areaServed": { "@type": "State", "name": "Ontario" }

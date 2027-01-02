@@ -137,11 +137,7 @@ export default function Booking() {
     "mainEntity": {
       "@type": "Service",
       "name": "Home Inspection Booking",
-      "provider": {
-        "@type": "LocalBusiness",
-        "name": "ASADS Home Inspection",
-        "telephone": "+16478019311"
-      },
+      "provider": { "@id": "https://www.asads.ca/#localbusiness" },
       "potentialAction": {
         "@type": "ReserveAction",
         "target": {

@@ -107,7 +107,7 @@ export default function ForFirstTimeBuyers() {
           "name": "First-Time Home Buyer Inspection Guide — Ontario",
           "description": metaDescription,
           "url": canonical,
-          "publisher": { "@type": "LocalBusiness", "name": "ASADS Home Inspection", "telephone": "+16478019311" },
+          "publisher": { "@id": "https://www.asads.ca/#localbusiness" },
           "mainEntity": {
             "@type": "FAQPage",
             "mainEntity": commonQuestions.map(({ q, a }) => ({

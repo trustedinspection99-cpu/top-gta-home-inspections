@@ -40,7 +40,7 @@ export default function ForCondoBuyers() {
           "@context": "https://schema.org",
           "@type": "Service",
           "name": "Condo Home Inspection Ontario",
-          "provider": { "@type": "LocalBusiness", "name": "ASADS Home Inspection", "telephone": "+16478019311" },
+          "provider": { "@id": "https://www.asads.ca/#localbusiness" },
           "description": metaDescription,
           "areaServed": "Ontario, Canada",
           "offers": { "@type": "Offer", "priceRange": "$399–$450" }

@@ -24,7 +24,7 @@ export default function ForInvestors() {
           "@context": "https://schema.org",
           "@type": "Service",
           "name": "Real Estate Investor Home Inspection Ontario",
-          "provider": { "@type": "LocalBusiness", "name": "ASADS Home Inspection", "telephone": "+16478019311" },
+          "provider": { "@id": "https://www.asads.ca/#localbusiness" },
           "description": metaDescription,
           "areaServed": "Ontario, Canada"
         })}</script>

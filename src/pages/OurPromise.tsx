@@ -26,11 +26,7 @@ export default function OurPromise() {
           "name": metaTitle,
           "description": metaDescription,
           "url": canonical,
-          "publisher": {
-            "@type": "LocalBusiness",
-            "name": "ASADS Home Inspection",
-            "telephone": "+16478019311"
-          }
+          "publisher": { "@id": "https://www.asads.ca/#localbusiness" }
         })}</script>
       </Helmet>
 

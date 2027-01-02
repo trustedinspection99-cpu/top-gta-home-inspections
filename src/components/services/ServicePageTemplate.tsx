@@ -101,13 +101,7 @@ export function ServicePageTemplate({
     "name": title,
     "description": metaDescription,
     "url": serviceUrl,
-    "provider": {
-      "@type": "LocalBusiness",
-      "@id": `${SITE_URL}/#localbusiness`,
-      "name": "ASADS Home Inspection",
-      "telephone": "+16478019311",
-      "email": "info@asads.ca"
-    },
+    "provider": { "@id": "https://www.asads.ca/#localbusiness" },
     "areaServed": {
       "@type": "GeoCircle",
       "geoMidpoint": {

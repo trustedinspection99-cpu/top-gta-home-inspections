@@ -30,7 +30,7 @@ export default function UrgentInspection() {
           "@context": "https://schema.org",
           "@type": "Service",
           "name": "Urgent Same-Day Home Inspection Ontario",
-          "provider": { "@type": "LocalBusiness", "name": "ASADS Home Inspection", "telephone": "+16478019311" },
+          "provider": { "@id": "https://www.asads.ca/#localbusiness" },
           "description": metaDescription,
           "areaServed": "Ontario, Canada",
           "availableChannel": {

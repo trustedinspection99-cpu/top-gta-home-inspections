@@ -155,11 +155,7 @@ export default function Pricing() {
     "@type": "Service",
     "@id": "https://www.asads.ca/pricing#service",
     "name": "Home Inspection Services",
-    "provider": {
-      "@type": "LocalBusiness",
-      "name": "ASADS Home Inspection",
-      "telephone": "+16478019311"
-    },
+    "provider": { "@id": "https://www.asads.ca/#localbusiness" },
     "areaServed": {
       "@type": "State",
       "name": "Ontario"

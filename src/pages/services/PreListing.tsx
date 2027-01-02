@@ -141,7 +141,7 @@ export default function PreListing() {
     "@context": "https://schema.org",
     "@type": "Service",
     "serviceType": "Pre-Listing Home Inspection",
-    "provider": { "@type": "LocalBusiness", "name": "ASADS Home Inspection" },
+    "provider": { "@id": "https://www.asads.ca/#localbusiness" },
     "description": "Comprehensive seller-side technical audits across Ontario to maximize resale value, provide SPIS data, and ensure smooth real estate transactions.",
     "offers": { "@type": "Offer", "priceCurrency": "CAD", "priceRange": price }
   };

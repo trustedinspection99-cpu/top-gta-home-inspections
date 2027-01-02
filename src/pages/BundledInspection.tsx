@@ -121,7 +121,7 @@ export default function BundledInspection() {
           "@context": "https://schema.org",
           "@type": "Service",
           "name": "Bundled Home Inspection with Specialty Testing Ontario",
-          "provider": { "@type": "LocalBusiness", "name": "ASADS Home Inspection", "telephone": "+16478019311" },
+          "provider": { "@id": "https://www.asads.ca/#localbusiness" },
           "description": metaDescription,
           "areaServed": "Ontario, Canada",
           "hasOfferCatalog": {

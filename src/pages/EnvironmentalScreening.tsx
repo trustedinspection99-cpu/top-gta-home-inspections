@@ -85,7 +85,7 @@ export default function EnvironmentalScreening() {
           "@context": "https://schema.org",
           "@type": "Service",
           "name": "Environmental Home Inspection Screening Ontario",
-          "provider": { "@type": "LocalBusiness", "name": "ASADS Home Inspection", "telephone": "+16478019311" },
+          "provider": { "@id": "https://www.asads.ca/#localbusiness" },
           "description": metaDescription,
           "areaServed": "Ontario, Canada",
           "hasOfferCatalog": {

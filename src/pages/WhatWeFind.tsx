@@ -128,7 +128,7 @@ export default function WhatWeFind() {
           "name": "What Home Inspectors Find in Ontario Homes",
           "description": metaDescription,
           "url": canonical,
-          "publisher": { "@type": "LocalBusiness", "name": "ASADS Home Inspection", "telephone": "+16478019311" }
+          "publisher": { "@id": "https://www.asads.ca/#localbusiness" }
         })}</script>
       </Helmet>
 

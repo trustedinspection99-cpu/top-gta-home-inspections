@@ -105,10 +105,7 @@ export default function CondoInspection() {
       "@context": "https://schema.org",
       "@type": "Service",
       "serviceType": "Condo & Townhome Inspection",
-      "provider": {
-        "@type": "LocalBusiness",
-        "name": "ASADS Home Inspection"
-      },
+      "provider": { "@id": "https://www.asads.ca/#localbusiness" },
       "areaServed": "Ontario, Canada",
       "description": metaDescription,
       "offers": {
