@@ -43,7 +43,7 @@ async function fillNativeForm(page, formHandle) {
     };
     const filled = [];
     for (const el of form.querySelectorAll('input, select, textarea')) {
-      if (el.type === 'hidden' || el.type === 'submit' || el.type === 'checkbox' || el.type === 'radio' || el.offsetParent === null) continue;
+      if (el.type === 'hidden' || el.type === 'submit' || el.type === 'checkbox' || el.type === 'radio' || el.offsetParent === null || (el.name || '').startsWith('_') || el.tabIndex === -1 || el.closest('[aria-hidden="true"]')) continue;
       const key = ((el.name || '') + ' ' + (el.placeholder || '') + ' ' + (el.id || '') + ' ' + (el.getAttribute('aria-label') || '')).toLowerCase();
       if (el.tagName === 'SELECT') {
         const opts = [...el.options].filter((o) => o.value);
@@ -161,6 +161,9 @@ try {
     ['/services/pre-purchase', 'pre-purchase hub', /new construction|pdi/i],
     ['/services/commercial', 'commercial', /commercial/i],
     ['/contact', 'contact page', /thermal/i],
+    ['/blog/do-popcorn-ceilings-have-asbestos', 'blog asbestos', /asbestos/i],
+    ['/blog/mould-vs-mold', 'blog mould', /mold|mould/i],
+    ['/services/condo/scarborough', 'condo Scarborough', /condo/i],
   ]) { SERVICE_RE = svc; LABEL = label; await testNativeForms(browser, path, label); }
 } finally { await browser.close(); }
 
