@@ -109,7 +109,7 @@ export const serviceDefinitions: ServiceDef[] = [
     shortName: "Condo Inspection",
     price: "From $399",
     duration: "1.5–2.5 Hours",
-    metaTitleTemplate: "Condo Inspection {city} | Infrared Same-Day Service",
+    metaTitleTemplate: "Condo Inspection {city} | From $399 | ASADS",
     metaDescTemplate:
       "Certified condo inspection in {city}. Fan coil units, balcony, windows, plumbing & electrical. Digital report. Call (647) 801-9311.",
     heroTitle: "Condo Inspection in {city}",
