@@ -32,6 +32,7 @@ export function InlineBookingForm({ defaultService = "", city }: InlineBookingFo
     service: matchService(defaultService, INSPECTION_TYPES.map((t) => t.value)),
     name: "",
     phone: "",
+    email: "",
     city: city || "",
     preferred_date: "",
   });
@@ -56,6 +57,7 @@ export function InlineBookingForm({ defaultService = "", city }: InlineBookingFo
           service: form.service,
           name: form.name,
           phone: form.phone,
+          email: form.email || "",
           city: form.city || "",
           preferred_date: form.preferred_date || "Flexible",
           came_from: getCameFrom("inline form"),
@@ -73,7 +75,7 @@ export function InlineBookingForm({ defaultService = "", city }: InlineBookingFo
       <div className="py-4 text-center">
         <CheckCircle className="h-10 w-10 text-green-500 mx-auto mb-2" />
         <p className="font-bold text-lg text-foreground mb-1">You're Booked!</p>
-        <p className="text-muted-foreground text-sm">{BOOKED_NOTE}</p>
+        <p className="text-muted-foreground text-sm">{form.email ? BOOKED_NOTE : BOOKED_NOTE.replace(" and you'll get a confirmation email", "")}</p>
       </div>
     );
   }
@@ -132,6 +134,22 @@ export function InlineBookingForm({ defaultService = "", city }: InlineBookingFo
             className="w-full rounded-md border border-input bg-background px-3 py-2 text-sm text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary"
           />
         </div>
+      </div>
+
+      <div>
+        <label htmlFor="ibf-email" className="block text-xs font-semibold text-foreground mb-1">
+          Email <span className="font-normal text-muted-foreground">(for your confirmation)</span>
+        </label>
+        <input
+          id="ibf-email"
+          type="email"
+          name="email"
+          value={form.email}
+          onChange={handleChange}
+          autoComplete="email"
+          placeholder="you@email.com"
+          className="w-full rounded-md border border-input bg-background px-3 py-2 text-sm text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary"
+        />
       </div>
 
       <div className="grid grid-cols-2 gap-2">
