@@ -79,7 +79,7 @@ async function testNativeForms(browser, path, label) {
     await forms[i].evaluate((f) => (f.requestSubmit ? f.requestSubmit() : f.submit()));
     await new Promise((r) => setTimeout(r, 2500));
     const text = await page.evaluate(() => document.body.innerText);
-    const msg = (text.match(/(within the next 7 days|Booking Request Received|Request received|Thank you[^\n]{0,80}|Something went wrong[^\n]{0,60}|Appointment Confirmed[^\n]{0,40}|Message sent[^\n]{0,40}|We[’']ll[^\n]{0,80})/i) || [])[0] || '';
+    const msg = (text.match(/(within the next 7 days|You're Booked|Booking Request Received|Request received|Thank you[^\n]{0,80}|Something went wrong[^\n]{0,60}|Appointment Confirmed[^\n]{0,40}|Message sent[^\n]{0,40}|We[’']ll[^\n]{0,80})/i) || [])[0] || '';
     rec.forms.push({ form: i + 1, filled, submitted: rec.sent.length > before, customerSaw: msg.slice(0, 90) });
   }
   results.push(rec);
@@ -139,7 +139,7 @@ async function testBookingWizard(browser) {
   step.push('submit:' + await clickText(page, 'button[type=submit]', /.+/));
   await new Promise((r) => setTimeout(r, 3000));
   const text = await page.evaluate(() => document.body.innerText);
-  const msg = (text.match(/(Booking Request Received|Request received|Something went wrong[^\n]{0,60}|Failed to submit[^\n]{0,60}|Appointment Confirmed)/i) || [])[0] || '';
+  const msg = (text.match(/(You're Booked|Booking Request Received|Request received|Something went wrong[^\n]{0,60}|Failed to submit[^\n]{0,60}|Appointment Confirmed)/i) || [])[0] || '';
   rec.forms.push({ form: 'wizard', filled: step, submitted: rec.sent.length > 0, customerSaw: msg });
   results.push(rec);
   await page.close();
