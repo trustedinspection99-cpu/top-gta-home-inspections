@@ -20,7 +20,6 @@ const organizationSchema = {
   },
   "image": "https://www.asads.ca/images/toronto-home-inspection-hero.webp",
   "description": "Home inspection and environmental testing across the GTA and Ontario by an InterNACHI Certified Professional Inspector, with written digital reports.",
-  "foundingDate": "2009",
   "foundingLocation": {
     "@type": "Place",
     "name": "Toronto, Ontario, Canada"

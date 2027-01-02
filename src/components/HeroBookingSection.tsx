@@ -43,7 +43,7 @@ interface HeroBookingSectionProps {
 }
 
 export function HeroBookingSection({
-  badge = "InterNACHI Certified Professional Inspector (CPI®) · Serving Ontario Since 2009",
+  badge = "InterNACHI Certified Professional Inspector (CPI®) · Serving 106 Ontario Cities",
   title,
   subtitle,
   showStars = true,

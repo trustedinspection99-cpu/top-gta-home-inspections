@@ -220,7 +220,7 @@ const Index = () => {
             <div>
               <div className="inline-flex items-center gap-2 bg-blue-700/30 backdrop-blur-sm px-4 py-2 rounded-full mb-5 border border-blue-600">
                 <Award className="h-4 w-4" />
-                <span className="text-sm font-medium">InterNACHI Standards of Practice • Serving Ontario Since 2009</span>
+                <span className="text-sm font-medium">InterNACHI Standards of Practice • Serving 106 Ontario Cities</span>
               </div>
               <h1 className="text-4xl md:text-6xl font-bold mb-5 tracking-tight leading-tight">
                 Home Inspection Ontario
@@ -671,7 +671,7 @@ const Index = () => {
                 A certified inspector follows a standardized methodology, carries professional liability insurance, and provides legally defensible reports. This matters enormously if deficiencies are discovered after closing — a certified inspection report is your documentation. An uncertified inspection from a non-credentialed individual offers you no such protection.
               </p>
               <p>
-                ASADS has served Ontario homebuyers and sellers since 2009. In that time, we have developed deep expertise in Ontario's most common housing issues: knob and tube wiring in pre-1960 homes, aluminum wiring in 1970s properties, Kitec plumbing failures, ice dam damage in older attics, UFFI insulation, and foundation cracking from Ontario's freeze-thaw cycles. We find what other inspectors miss — and we explain it in plain language so you can make an informed decision.
+                ASADS has deep expertise in Ontario's most common housing issues: knob and tube wiring in pre-1960 homes, aluminum wiring in 1970s properties, Kitec plumbing failures, ice dam damage in older attics, UFFI insulation, and foundation cracking from Ontario's freeze-thaw cycles. We find what other inspectors miss — and we explain it in plain language so you can make an informed decision.
               </p>
             </div>
             <div className="grid md:grid-cols-2 gap-6">
