@@ -432,7 +432,7 @@
        </Helmet>
  
              <HeroBookingSection
-        badge="ASADS Inspection Services · InterNACHI Standards of Practice"
+        badge="ASADS Home Inspection · InterNACHI Standards of Practice"
         title="Pre-Purchase Home Inspection Ontario"
         subtitle="Know exactly what you're buying before you sign. Comprehensive pre-purchase home inspection — from $450, same-day digital reports."
         priceCards={[

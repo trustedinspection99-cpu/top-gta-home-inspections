@@ -165,7 +165,7 @@ export default function ServiceCityPage() {
 
       {/* Hero with inline booking form */}
       <HeroBookingSection
-        badge={`ASADS Inspection Services · InterNACHI Standards of Practice · ${city}, Ontario`}
+        badge={`ASADS Home Inspection · InterNACHI Standards of Practice · ${city}, Ontario`}
         title={heroTitle}
         subtitle={
           <>

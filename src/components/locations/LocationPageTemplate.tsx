@@ -11,6 +11,7 @@ import { Card, CardContent } from "@/components/ui/card";
 import { SITE_URL, getCanonicalUrl } from "@/lib/seo";
 import { InlineBookingForm } from "@/components/InlineBookingForm";
 import { HeroBookingSection } from "@/components/HeroBookingSection";
+import { buildCityFacts } from "@/lib/cityFacts";
 import {
   MapPin,
   CheckCircle,
@@ -337,6 +338,27 @@ export function LocationPageTemplate({
           </div>
         </div>
       </section>
+
+      {/* Quick facts for search engines and AI assistants (owner approved 2027-01-01) */}
+      {(() => {
+        const cf = buildCityFacts(city, neighborhoods || []);
+        return (
+          <section className="py-12 bg-muted/30">
+            <div className="container max-w-4xl">
+              <h2 className="font-heading text-2xl font-bold text-foreground mb-4">{cf.heading}</h2>
+              <p className="text-foreground leading-relaxed mb-6">{cf.answer}</p>
+              <dl className="grid sm:grid-cols-[12rem_1fr] gap-x-6 gap-y-3 text-sm">
+                {cf.facts.map(([k, v]) => (
+                  <div key={k} className="contents">
+                    <dt className="font-semibold text-foreground">{k}</dt>
+                    <dd className="text-muted-foreground">{v}</dd>
+                  </div>
+                ))}
+              </dl>
+            </div>
+          </section>
+        );
+      })()}
 
       {/* Local Expertise Section */}
       {localExpertise && (

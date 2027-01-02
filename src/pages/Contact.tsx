@@ -164,7 +164,7 @@ export default function Contact() {
             Fast Scheduling · 7 Days a Week · 106 Cities in Ontario
           </div>
           <h1 className="text-4xl md:text-5xl font-extrabold mb-4 tracking-tight leading-tight">
-            Contact ASADS Home Inspectors in Ontario
+            Contact ASADS Home Inspection in Ontario
           </h1>
           <p className="text-lg text-blue-100 mb-8 leading-relaxed">
             Ready to book or have a question? Call us directly for the fastest response, or send a message below.

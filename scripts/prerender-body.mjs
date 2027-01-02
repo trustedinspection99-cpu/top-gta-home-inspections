@@ -29,6 +29,7 @@ writeFileSync(entry, [
   `export { locationData } from ${JSON.stringify(resolve(ROOT, 'src/data/locationData.ts'))};`,
   `export { locationAreaLinks } from ${JSON.stringify(resolve(ROOT, 'src/data/locationAreaLinks.ts'))};`,
   `export { buildLocalExpertise } from ${JSON.stringify(resolve(ROOT, 'src/lib/localExpertise.ts'))};`,
+  `export { buildCityFacts } from ${JSON.stringify(resolve(ROOT, 'src/lib/cityFacts.ts'))};`,
 ].join('\n'));
 await build({
   entryPoints: [entry],
@@ -42,7 +43,7 @@ await build({
 const data = await import(pathToFileURL(out).href);
 rmSync(tmp, { recursive: true, force: true });
 
-const { serviceBySlug, getCityExtra, locationData, locationAreaLinks, buildLocalExpertise } = data;
+const { serviceBySlug, getCityExtra, locationData, locationAreaLinks, buildLocalExpertise, buildCityFacts } = data;
 const locBySlug = Object.fromEntries(locationData.map((l) => [l.slug, l]));
 
 function esc(s) {
@@ -97,6 +98,8 @@ export function locationBody(fullSlug) {
   if (!d) return '';
   const city = d.city;
   let h = `<p>${esc(d.description || d.metaDescription)}</p>`;
+  const cf = buildCityFacts(city, d.neighborhoods || []);
+  h += H2(cf.heading) + `<p>${esc(cf.answer)}</p><dl>` + cf.facts.map(([k, v]) => `<dt><strong>${esc(k)}</strong></dt><dd>${esc(v)}</dd>`).join('') + '</dl>';
   const exp = d.localExpertise || buildLocalExpertise({ city, region: d.region, neighborhoods: d.neighborhoods });
   if (exp) h += H2(exp.title) + exp.paragraphs.map((p) => `<p>${esc(p)}</p>`).join('');
   const area = locationAreaLinks[d.slug];

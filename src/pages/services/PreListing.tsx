@@ -217,7 +217,7 @@ export default function PreListing() {
       </Helmet>
 
             <HeroBookingSection
-        badge="ASADS Inspection Services · Seller Inspection Specialists"
+        badge="ASADS Home Inspection · Seller Inspection Specialists"
         title="Pre-Listing Home Inspection Ontario — Sell Faster & For More"
         subtitle="Don't let a buyer's inspector control your price. Our pre-listing inspection identifies deal-breakers early, allowing sellers to control the narrative and secure higher offers."
         priceCards={[
