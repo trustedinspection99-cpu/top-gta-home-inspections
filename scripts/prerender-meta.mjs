@@ -513,7 +513,9 @@ for (const page of pages) {
 
   // Main service areas on every prerendered page (owner approved linking 2027-01-01)
   linksHtml += nav([['Main service areas', aLinks([["/locations/home-inspection-toronto", "Toronto"], ["/locations/home-inspection-mississauga", "Mississauga"], ["/locations/home-inspection-hamilton", "Hamilton"], ["/locations/home-inspection-kitchener", "Kitchener"], ["/locations/home-inspection-cambridge", "Cambridge"], ["/locations/home-inspection-waterloo", "Waterloo"], ["/locations/home-inspection-guelph", "Guelph"], ["/locations/home-inspection-brampton", "Brampton"], ["/locations/home-inspection-oakville", "Oakville"], ["/locations/home-inspection-burlington", "Burlington"]])]]);
-  const h1 = esc(page.title);
+  // Plain heading (no ' | ASADS' suffix) on the main city pages (owner approved 2027-01-01)
+  const INSPECTION_H1 = { '/locations/home-inspection-mississauga': 'Home Inspection in Mississauga', '/locations/home-inspection-hamilton': 'Home Inspection in Hamilton', '/locations/home-inspection-kitchener': 'Home Inspection in Kitchener', '/locations/home-inspection-cambridge': 'Home Inspection in Cambridge', '/locations/home-inspection-waterloo': 'Home Inspection in Waterloo', '/locations/home-inspection-guelph': 'Home Inspection in Guelph', '/locations/home-inspection-burlington': 'Home Inspection in Burlington' };
+  const h1 = esc(INSPECTION_H1[page.path] || page.title);
   let html = baseHtml;
 
   // Use function replacements throughout — prevents $ in dynamic content

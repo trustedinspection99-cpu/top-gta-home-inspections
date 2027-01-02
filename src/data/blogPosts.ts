@@ -1914,9 +1914,9 @@ export const blogPostsData: BlogPost[] = [
   {
     id: 34,
     slug: "home-inspection-mississauga-guide",
-    title: "Home Inspection Mississauga: What Every Buyer Needs to Know",
-    metaTitle: "Home Inspection Mississauga | Certified Home Inspector | ASADS",
-    metaDescription: "Looking for a certified home inspector in Mississauga? Learn about local housing issues—KITEC plumbing, condo defects, and more. Book ASADS today.",
+    title: "Buying in Mississauga: What Home Inspections Find",
+    metaTitle: "Buying in Mississauga: What Home Inspections Find | ASADS",
+    metaDescription: "What home inspections find in Mississauga homes, area by area: KITEC plumbing, condo defects, older bungalows and more. A guide for buyers.",
     excerpt: "Mississauga home buyers face unique inspection challenges from KITEC-era plumbing to aging Cooksville bungalows and Square One high-rises. Here's what to watch for.",
     category: "City Guides",
     author: "ASADS Team",
@@ -1925,6 +1925,7 @@ export const blogPostsData: BlogPost[] = [
     image: "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800&h=500&fit=crop",
     featured: false,
     content: `
+      <p class="mb-4"><strong>Booking an inspection?</strong> See <a href="/locations/home-inspection-mississauga" class="text-primary underline">home inspection in Mississauga</a> for prices, what is included and booking.</p>
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Home Inspection in Mississauga: Understanding the City's Diverse Housing Stock</h2>
       <p class="mb-4">Mississauga is Ontario's second-largest city, and its housing market reflects decades of suburban expansion layered on top of older village communities. If you are searching for a home inspection in Mississauga, you need a certified home inspector who understands the distinct challenges that come with each era and neighbourhood of this sprawling city. From 1950s bungalows in Cooksville to 2000s subdivision homes in Erin Mills and brand-new high-rises orbiting Square One, no two Mississauga inspections are quite the same.</p>
 
@@ -2099,9 +2100,9 @@ export const blogPostsData: BlogPost[] = [
   {
     id: 38,
     slug: "home-inspection-oakville-guide",
-    title: "Home Inspection Oakville: Premium Properties, Real Risks",
-    metaTitle: "Home Inspection Oakville | Certified Home Inspector | ASADS",
-    metaDescription: "Oakville home inspection by ASADS. From Glen Abbey to Kerr Village, our certified inspectors know Oakville's KITEC risk and ravine drainage issues.",
+    title: "Buying in Oakville: What Home Inspections Find",
+    metaTitle: "Buying in Oakville: What Home Inspections Find | ASADS",
+    metaDescription: "What home inspections find in Oakville, from Glen Abbey to Kerr Village: KITEC plumbing, heritage homes and ravine lot drainage. A guide for buyers.",
     excerpt: "Oakville's premium real estate market includes everything from lakefront heritage homes to Glen Abbey estates—each with specific inspection concerns buyers must understand.",
     category: "City Guides",
     author: "ASADS Team",
@@ -2110,6 +2111,7 @@ export const blogPostsData: BlogPost[] = [
     image: "https://images.unsplash.com/photo-1621905252507-b35492cc74b4?w=800&h=500&fit=crop",
     featured: false,
     content: `
+      <p class="mb-4"><strong>Booking an inspection?</strong> See <a href="/locations/home-inspection-oakville" class="text-primary underline">home inspection in Oakville</a> for prices, what is included and booking.</p>
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Home Inspection in Oakville: High Prices Don't Mean No Problems</h2>
       <p class="mb-4">Oakville consistently ranks among the most expensive real estate markets in Canada. Its combination of lakefront location, excellent schools, and mature tree-lined neighbourhoods commands prices that can easily exceed $2 million for a family home. That premium price does not guarantee a defect-free property. A thorough home inspection in Oakville is every bit as important here as it is in any other Ontario city—and in some cases, the stakes are higher precisely because more money is on the line.</p>
 
@@ -2143,9 +2145,9 @@ export const blogPostsData: BlogPost[] = [
   {
     id: 39,
     slug: "home-inspection-burlington-guide",
-    title: "Home Inspection Burlington: Lakefront Heritage to Modern Suburbs",
-    metaTitle: "Home Inspection Burlington | Certified Home Inspector | ASADS",
-    metaDescription: "Burlington home inspection by ASADS. From Aldershot heritage homes to Tyandaga estates, we know Burlington's KITEC risk, waterfront erosion, and more.",
+    title: "Buying in Burlington: What Home Inspections Find",
+    metaTitle: "Buying in Burlington: What Home Inspections Find | ASADS",
+    metaDescription: "What home inspections find in Burlington, from Aldershot to Tyandaga: mid-century homes, KITEC plumbing and waterfront erosion. A guide for buyers.",
     excerpt: "Burlington's mix of lakefront heritage, mid-century Aldershot homes, and Tyandaga luxury properties each require a different inspection approach. Here's what buyers should know.",
     category: "City Guides",
     author: "ASADS Team",
@@ -2154,6 +2156,7 @@ export const blogPostsData: BlogPost[] = [
     image: "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800&h=500&fit=crop",
     featured: false,
     content: `
+      <p class="mb-4"><strong>Booking an inspection?</strong> See <a href="/locations/home-inspection-burlington" class="text-primary underline">home inspection in Burlington</a> for prices, what is included and booking.</p>
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Home Inspection in Burlington: A City of Distinct Neighbourhoods</h2>
       <p class="mb-4">Burlington sits at the western end of Lake Ontario, blending lakefront heritage with mid-century suburbs and newer master-planned communities. It is consistently ranked among Ontario's most livable cities, which drives strong real estate demand and high transaction values. A home inspection in Burlington from a certified home inspector is essential in this market—the combination of older housing stock and high prices means that uncovering deficiencies before closing can save Burlington buyers substantial sums.</p>
 
@@ -2188,9 +2191,9 @@ export const blogPostsData: BlogPost[] = [
   {
     id: 40,
     slug: "home-inspection-hamilton-guide",
-    title: "Home Inspection Hamilton: Steel City Homes and Century-Old Risks",
-    metaTitle: "Home Inspection Hamilton | Certified Home Inspector | ASADS",
-    metaDescription: "Hamilton home inspection by ASADS. Lead paint, older plumbing, knob-and-tube wiring, and escarpment drainage—our certified inspectors know Hamilton's risks.",
+    title: "Buying in Hamilton: What Home Inspections Find",
+    metaTitle: "Buying in Hamilton: What Home Inspections Find | ASADS",
+    metaDescription: "What home inspections find in Hamilton's older homes: lead paint, old plumbing, knob-and-tube wiring and escarpment drainage. A guide for buyers.",
     excerpt: "Hamilton's revitalized neighbourhoods contain some of Ontario's oldest housing stock. Lead paint, knob-and-tube wiring, and heritage foundation issues are common. Know what to inspect.",
     category: "City Guides",
     author: "ASADS Team",
@@ -2199,6 +2202,7 @@ export const blogPostsData: BlogPost[] = [
     image: "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800&h=500&fit=crop",
     featured: false,
     content: `
+      <p class="mb-4"><strong>Booking an inspection?</strong> See <a href="/locations/home-inspection-hamilton" class="text-primary underline">home inspection in Hamilton</a> for prices, what is included and booking.</p>
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Home Inspection in Hamilton: Canada's Most Underrated Heritage City</h2>
       <p class="mb-4">Hamilton has undergone a remarkable transformation over the past decade, with its revitalized arts districts, restored heritage properties, and strong population growth attracting buyers from across the Greater Toronto Area. The city's housing stock is among the oldest in Ontario outside of Toronto itself, with large swaths of the lower city built before 1940. This heritage character is part of Hamilton's appeal—but it also means that a home inspection in Hamilton must account for building materials, systems, and construction practices that have not been used for 50 to 100 years.</p>
 
@@ -2281,9 +2285,9 @@ export const blogPostsData: BlogPost[] = [
   {
     id: 42,
     slug: "home-inspection-kitchener-guide",
-    title: "Home Inspection Kitchener: Bungalows, Tech Hubs, and Hidden Hazards",
-    metaTitle: "Home Inspection Kitchener | Certified Home Inspector | ASADS",
-    metaDescription: "Kitchener home inspection by ASADS. Asbestos in older bungalows, clay soil risks, and tech-era condo growth—our certified inspectors cover it all. Book today.",
+    title: "Buying in Kitchener: What Home Inspections Find",
+    metaTitle: "Buying in Kitchener: What Home Inspections Find | ASADS",
+    metaDescription: "What home inspections find in Kitchener: asbestos in post-war bungalows, clay soil and foundation movement, and newer condos. A guide for buyers.",
     excerpt: "Kitchener's German heritage and 1950s–70s bungalow stock hides asbestos and outdated systems. The tech sector is driving new condo growth with its own inspection concerns.",
     category: "City Guides",
     author: "ASADS Team",
@@ -2292,6 +2296,7 @@ export const blogPostsData: BlogPost[] = [
     image: "https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=800&h=500&fit=crop",
     featured: false,
     content: `
+      <p class="mb-4"><strong>Booking an inspection?</strong> See <a href="/locations/home-inspection-kitchener" class="text-primary underline">home inspection in Kitchener</a> for prices, what is included and booking.</p>
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Home Inspection in Kitchener: Understanding a City in Transition</h2>
       <p class="mb-4">Kitchener—historically known as Berlin until 1916—has deep German-Canadian roots and a rich manufacturing heritage that shaped its residential development for most of the 20th century. Today, the city is in a second transformation, driven by its emergence as a technology sector hub anchored by Communitech and the Waterloo Region tech ecosystem. This transition means Kitchener buyers face an unusually wide range of housing eras: post-war bungalows from the 1950s and 1960s, mid-century infill from the 1970s, and a growing stock of condo towers and townhomes built in the past decade. A home inspection in Kitchener requires expertise across all of these contexts.</p>
 
@@ -2325,9 +2330,9 @@ export const blogPostsData: BlogPost[] = [
   {
     id: 43,
     slug: "home-inspection-guelph-guide",
-    title: "Home Inspection Guelph: Heritage Limestone and University-City Challenges",
-    metaTitle: "Home Inspection Guelph | Certified Home Inspector | ASADS",
-    metaDescription: "Guelph home inspection by ASADS. Heritage limestone homes, century homes, clay soil & student rental stock — certified inspectors with local knowledge.",
+    title: "Buying in Guelph: What Home Inspections Find",
+    metaTitle: "Buying in Guelph: What Home Inspections Find | ASADS",
+    metaDescription: "What home inspections find in Guelph: heritage limestone and century homes in the Ward, clay soil and student rentals. A guide for buyers.",
     excerpt: "Guelph's limestone heritage buildings, century homes in the Ward neighbourhood, and rapid university-driven growth each present distinct inspection challenges for buyers.",
     category: "City Guides",
     author: "ASADS Team",
@@ -2336,6 +2341,7 @@ export const blogPostsData: BlogPost[] = [
     image: "https://images.unsplash.com/photo-1621905252507-b35492cc74b4?w=800&h=500&fit=crop",
     featured: false,
     content: `
+      <p class="mb-4"><strong>Booking an inspection?</strong> See <a href="/locations/home-inspection-guelph" class="text-primary underline">home inspection in Guelph</a> for prices, what is included and booking.</p>
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Home Inspection in Guelph: The Royal City's Unique Housing Landscape</h2>
       <p class="mb-4">Guelph stands apart from most Ontario cities. Founded in 1827 by John Galt, it has preserved a remarkable built heritage of limestone commercial buildings and residential properties that give the city centre a distinctly European character. At the same time, the University of Guelph drives a substantial student rental market and rapid residential growth on the city's periphery. A home inspection in Guelph must be grounded in the city's dual nature—historic core with century-old construction and expanding outer communities with contemporary suburban issues.</p>
 
@@ -3079,8 +3085,8 @@ export const blogPostsData: BlogPost[] = [
   {
     id: 58,
     slug: "home-inspection-waterloo-guide",
-    title: "Home Inspection in Waterloo, Ontario: What Buyers Need to Know",
-    metaTitle: "Home Inspection Waterloo Ontario | Buyer's Guide",
+    title: "Buying in Waterloo: What Home Inspections Find",
+    metaTitle: "Buying in Waterloo: What Home Inspections Find | ASADS",
     metaDescription: "Complete guide to home inspections in Waterloo, Ontario. Learn about KITEC plumbing, university district rentals, tech home upgrades, and what inspectors find most in Waterloo homes.",
     excerpt: "Waterloo's housing market serves tech executives, university investors, and first-time buyers — all with different inspection priorities. Here's what a certified Waterloo home inspector looks for.",
     category: "City Guides",
@@ -3090,6 +3096,7 @@ export const blogPostsData: BlogPost[] = [
     image: "https://images.unsplash.com/photo-1570129477492-45c003edd2be?w=800&h=500&fit=crop",
     featured: false,
     content: `
+      <p class="mb-4"><strong>Booking an inspection?</strong> See <a href="/locations/home-inspection-waterloo" class="text-primary underline">home inspection in Waterloo</a> for prices, what is included and booking.</p>
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Why Waterloo Home Inspections Are Different</h2>
       <p class="mb-4">Waterloo, Ontario is unlike most Ontario cities when it comes to real estate. It's simultaneously one of Canada's most active tech-economy housing markets and home to two major universities — the University of Waterloo and Wilfrid Laurier — that drive a massive student rental investment sector. These two markets require completely different inspection approaches, and understanding which one applies to your purchase is critical before you sign any offer.</p>
       <p class="mb-4">A pre-purchase home inspection in Waterloo isn't optional — it's essential. Here's what certified Waterloo home inspectors consistently find, neighbourhood by neighbourhood.</p>

@@ -150,7 +150,28 @@ const serviceWide: Record<string, (city: string) => CityExtra> = {
   }),
 };
 
+/**
+ * Main city pages (owner approved 2027-01-01): the pre-purchase, pre-listing and new construction pages
+ * for these cities always link to /locations/home-inspection-{city}, so Google treats it as the main page
+ * for "home inspection {city}". Toronto and Oakville keep the pre-purchase page as their main page.
+ */
+const MAIN_CITY_HUBS: Record<string, string> = {
+  mississauga: "Mississauga", hamilton: "Hamilton", kitchener: "Kitchener", cambridge: "Cambridge",
+  waterloo: "Waterloo", guelph: "Guelph", burlington: "Burlington", brampton: "Brampton",
+};
+const HUB_KINDS: Record<string, string> = { "pre-purchase": "pre-purchase inspections", "pre-listing": "pre-listing inspections", "new-construction": "new construction inspections" };
+
 export function getCityExtra(serviceSlug: string, citySlug: string, city: string): CityExtra | undefined {
+  const base = getBaseCityExtra(serviceSlug, citySlug, city);
+  const hubName = MAIN_CITY_HUBS[citySlug];
+  if (!hubName || !HUB_KINDS[serviceSlug]) return base;
+  const href = `/locations/home-inspection-${citySlug}`;
+  if (!base) return hubExtra(hubName, citySlug, HUB_KINDS[serviceSlug], href);
+  if (base.links.some((l) => l.href === href)) return base;
+  return { ...base, links: [{ label: `Home inspection in ${hubName}: prices and booking`, href }, ...base.links] };
+}
+
+function getBaseCityExtra(serviceSlug: string, citySlug: string, city: string): CityExtra | undefined {
   const key = `${serviceSlug}/${citySlug}`;
   if (serviceCityExtras[key]) return serviceCityExtras[key];
   if (SERVICE_WIDE_SKIP.has(key)) return undefined;

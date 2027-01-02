@@ -86,6 +86,9 @@ const featuredServices = [
   { name: "Lead Paint Testing", slug: "lead-paint-testing" },
 ];
 
+// City pages whose heading matches the search "home inspection {city}" (owner approved 2027-01-01)
+const INSPECTION_H1 = new Set(["home-inspection-mississauga", "home-inspection-hamilton", "home-inspection-kitchener", "home-inspection-cambridge", "home-inspection-waterloo", "home-inspection-guelph", "home-inspection-burlington"]);
+
 export function LocationPageTemplate({
   city,
   region,
@@ -286,7 +289,7 @@ export function LocationPageTemplate({
       {/* Hero with inline booking form */}
       <HeroBookingSection
         badge={`Top Rated Home Inspector in ${city} · InterNACHI Certified Professional Inspector (CPI®)`}
-        title={`${city} Home Inspector`}
+        title={INSPECTION_H1.has(slug) ? `Home Inspection in ${city}` : `${city} Home Inspector`}
         subtitle={
           <>
             {description}
