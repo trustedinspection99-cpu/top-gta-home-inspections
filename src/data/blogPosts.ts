@@ -4356,7 +4356,7 @@ export const blogPostsData: BlogPost[] = [
     author: "ASADS Home Inspection",
     date: "2026-04-13",
     readTime: "6 min read",
-    image: "/blog/knob-and-tube-wiring.jpg",
+    image: "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800&h=500&fit=crop",
     featured: false,
     content: `
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">What Is Knob and Tube Wiring?</h2>
@@ -4422,7 +4422,7 @@ export const blogPostsData: BlogPost[] = [
     author: "ASADS Home Inspection",
     date: "2026-04-13",
     readTime: "7 min read",
-    image: "/blog/home-inspection-checklist.jpg",
+    image: "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800&h=500&fit=crop",
     featured: false,
     content: `
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">What Is a Home Inspection?</h2>
@@ -4558,7 +4558,7 @@ export const blogPostsData: BlogPost[] = [
     author: "ASADS Home Inspection",
     date: "2026-04-13",
     readTime: "6 min read",
-    image: "/blog/mold-removal-ontario.jpg",
+    image: "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800&h=500&fit=crop",
     featured: false,
     content: `
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Mold Inspection vs Mold Removal: Understanding the Process</h2>
@@ -4631,7 +4631,7 @@ export const blogPostsData: BlogPost[] = [
     author: "ASADS Home Inspection",
     date: "2026-04-13",
     readTime: "5 min read",
-    image: "/blog/condensation-on-windows-winter.jpg",
+    image: "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800&h=500&fit=crop",
     featured: false,
     content: `
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Why Does Condensation Form on Windows in Winter?</h2>
@@ -4763,9 +4763,10 @@ export const blogPostsData: BlogPost[] = [
     author: "ASADS Home Inspection",
     date: "2026-04-13",
     readTime: "4 min read",
-    image: "/blog/how-long-home-inspection.jpg",
+    image: "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800&h=500&fit=crop",
     featured: false,
     content: `
+      <div class="bg-blue-50 border-l-4 border-blue-600 p-4 mb-6 rounded"><p class="mb-0"><strong>Quick answer:</strong> Most home inspections in Ontario take 2.5 to 4 hours for a detached house and 1.5 to 2.5 hours for a condo. Larger, older or vacant homes take longer, and adding mould, air quality or asbestos sampling adds time at the same visit. The written report follows the inspection.</p></div>
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Home Inspection Times by Property Type</h2>
       <p class="mb-4">The single biggest factor in inspection duration is property size. Here are typical times for an ASADS inspection in Ontario:</p>
       <ul class="list-disc pl-6 mb-4 space-y-2">
@@ -4825,7 +4826,7 @@ export const blogPostsData: BlogPost[] = [
     author: "ASADS Home Inspection",
     date: "2026-04-13",
     readTime: "5 min read",
-    image: "/blog/mold-testing-vs-inspection.jpg",
+    image: "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800&h=500&fit=crop",
     featured: false,
     content: `
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Mold Inspection vs Mold Testing: Key Definitions</h2>
@@ -4891,7 +4892,7 @@ export const blogPostsData: BlogPost[] = [
     author: "ASADS Home Inspection",
     date: "2026-04-13",
     readTime: "6 min read",
-    image: "/blog/commercial-property-inspection.jpg",
+    image: "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800&h=500&fit=crop",
     featured: false,
     content: `
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">What Is a Commercial Property Inspection?</h2>
@@ -4953,7 +4954,7 @@ export const blogPostsData: BlogPost[] = [
     date: "2026-04-13",
     readTime: "7 min read",
     category: "Mold & Air Quality",
-    image: "/blog-images/mould-vs-mold-ontario.jpg",
+    image: "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800&h=500&fit=crop",
     content: `
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Mould or Mold — Is There a Difference?</h2>
       <p class="mb-4">No. "Mould" is the Canadian and British English spelling; "mold" is the American spelling. Both words refer to the same thing: multicellular fungi that grow as filaments called hyphae, reproduce via spores, and thrive in moist, warm environments. In Ontario, you'll see both spellings used interchangeably by inspectors, insurance companies, and public health agencies — they mean exactly the same thing.</p>
@@ -5030,7 +5031,7 @@ export const blogPostsData: BlogPost[] = [
     date: "2026-04-13",
     readTime: "7 min read",
     category: "Roof & Exterior",
-    image: "/blog-images/ice-dams-roof-ontario.jpg",
+    image: "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800&h=500&fit=crop",
     content: `
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">What Is an Ice Dam?</h2>
       <p class="mb-4">An ice dam is a ridge of ice that forms at the edge of a roof — typically at the eaves or in valleys — and prevents melting snow from draining properly. Water backed up behind the ice dam can seep under shingles, into the roof deck, through the attic insulation, and eventually into the ceiling and walls of the living space. Ice dams are one of the most common causes of winter water damage in Ontario homes.</p>
@@ -5104,7 +5105,7 @@ export const blogPostsData: BlogPost[] = [
     date: "2026-04-13",
     readTime: "6 min read",
     category: "Plumbing",
-    image: "/blog-images/polybutylene-pipes-ontario.jpg",
+    image: "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800&h=500&fit=crop",
     content: `
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">What Is Polybutylene Pipe?</h2>
       <p class="mb-4">Polybutylene (trade names: Poly-B, PB, Quest pipe) is a grey plastic pipe material used extensively for residential water supply plumbing in Canada and the US from approximately 1975 to 1995. It was popular because it was cheap, flexible, and easy to install. An estimated 6 million homes in North America had polybutylene plumbing installed before it was phased out of production — and many of those homes are in Ontario.</p>
@@ -5167,7 +5168,7 @@ export const blogPostsData: BlogPost[] = [
     date: "2026-04-13",
     readTime: "6 min read",
     category: "Basement & Foundation",
-    image: "/blog-images/cold-room-cold-cellar-ontario.jpg",
+    image: "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800&h=500&fit=crop",
     content: `
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">What Is a Cold Room (Cold Cellar)?</h2>
       <p class="mb-4">A cold room — also called a cold cellar, root cellar, or fruit cellar — is an unheated, uninsulated room typically located in the basement of an Ontario home along the exterior foundation wall. It is deliberately kept cold by the exterior foundation walls and the natural ground temperature, providing a low-cost storage space for preserves, wine, root vegetables, and other items that benefit from cool, stable temperatures.</p>
@@ -7706,76 +7707,6 @@ export const blogPostsData: BlogPost[] = [
       <p class="mb-4">A standard home inspection is visual. It does not open walls, confirm building code compliance, or test for mould, asbestos or air quality unless those tests are booked. If the inspector sees signs of a possible problem, the report recommends further evaluation or testing.</p>
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Home inspection with ASADS</h2>
       <p class="mb-4">ASADS Home Inspection is run by Haroon Choudhry, an InterNACHI Certified Professional Inspector (CPI®). A house inspection is $450 + HST up to 2,000 sq ft, and condos are $399 + HST. Mould, air quality and asbestos testing can be added at the same visit. See <a href="/blog/what-does-home-inspection-include" class="text-primary underline">what a home inspection includes</a>, the <a href="/blog/home-inspection-checklist-ontario-2026" class="text-primary underline">Ontario home inspection checklist</a>, or <a href="/booking" class="text-primary underline">book an inspection</a>.</p>
-    `,
-  },
-  {
-    id: 126,
-    slug: "how-long-does-a-home-inspection-take",
-    title: "How Long Does a Home Inspection Take in Ontario?",
-    metaTitle: "How Long Does a Home Inspection Take? Ontario | ASADS",
-    metaDescription: "How long a home inspection takes in Ontario: about 1.5 to 2.5 hours for a condo and 2.5 to 4 hours for a house, plus extra time for mould or asbestos sampling.",
-    excerpt: "A condo inspection usually takes 1.5 to 2.5 hours and a house 2.5 to 4 hours. Size, age, condition and add-on testing all change the time.",
-    category: "Home Inspection",
-    author: "ASADS Home Inspection",
-    date: "2027-01-01",
-    readTime: "4 min read",
-    image: "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800&h=500&fit=crop",
-    featured: false,
-    content: `
-      <div class="bg-blue-50 border-l-4 border-blue-600 p-4 mb-6 rounded"><p class="mb-0"><strong>Quick answer:</strong> Most home inspections in Ontario take 2.5 to 4 hours for a detached house and 1.5 to 2.5 hours for a condo. Larger, older or vacant homes with many systems take longer, and adding mould, air quality or asbestos sampling adds time at the same visit. The written report follows the inspection.</p></div>
-      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Typical times</h2>
-      <ul class="list-disc pl-6 mb-4 space-y-2">
-        <li><strong>Condo apartment:</strong> about 1.5 to 2.5 hours</li>
-        <li><strong>Townhouse or semi:</strong> about 2 to 3 hours</li>
-        <li><strong>Detached house up to 2,000 sq ft:</strong> about 2.5 to 3.5 hours</li>
-        <li><strong>Larger or older houses:</strong> 3.5 to 4 hours or more</li>
-      </ul>
-      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">What makes an inspection longer</h2>
-      <ul class="list-disc pl-6 mb-4 space-y-2">
-        <li>Size and number of storeys, finished basements and attics</li>
-        <li>Age: older homes often have more systems and past renovations to look at</li>
-        <li>Extra items such as a second furnace, a detached garage, a pool area or a basement unit</li>
-        <li>Add-on testing: air samples for mould, or asbestos samples from suspect materials</li>
-        <li>Weather and access: a snow-covered roof or locked areas can limit what is seen</li>
-      </ul>
-      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Should you attend?</h2>
-      <p class="mb-4">Yes, if you can. Many buyers join for the last part of the inspection so the inspector can walk them through the main findings, show where the shut-offs are and answer questions. You do not need to follow the inspector for the whole visit.</p>
-      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">How long until you get the report?</h2>
-      <p class="mb-4">The report is written after the inspection and includes photos and priority ratings. If lab samples are taken, those results come separately, once the laboratory has analysed them.</p>
-      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Booking with ASADS</h2>
-      <p class="mb-4">ASADS Home Inspection inspects houses and condos across Ontario. A house inspection is $450 + HST up to 2,000 sq ft, and condos are $399 + HST. Read <a href="/blog/what-does-home-inspection-include" class="text-primary underline">what a home inspection includes</a>, see <a href="/pricing" class="text-primary underline">prices</a>, or <a href="/booking" class="text-primary underline">book online</a>.</p>
-    `,
-  },
-  {
-    id: 127,
-    slug: "do-i-need-a-home-inspection-ontario",
-    title: "Do I Need a Home Inspection When Buying a House in Ontario?",
-    metaTitle: "Do I Need a Home Inspection in Ontario? | ASADS",
-    metaDescription: "A home inspection is not required by law to buy a house in Ontario, but it is how most buyers find costly problems before they close. When it matters most.",
-    excerpt: "Ontario law does not require a home inspection, and lenders usually don't either. But skipping it means buying without knowing the condition of the roof, foundation, wiring and plumbing.",
-    category: "Home Inspection",
-    author: "ASADS Home Inspection",
-    date: "2027-01-01",
-    readTime: "5 min read",
-    image: "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800&h=500&fit=crop",
-    featured: false,
-    content: `
-      <div class="bg-blue-50 border-l-4 border-blue-600 p-4 mb-6 rounded"><p class="mb-0"><strong>Quick answer:</strong> No law requires a home inspection to buy a house in Ontario, and most mortgage lenders do not require one either. It is still strongly recommended: an inspection shows the condition of the roof, foundation, electrical, plumbing and heating before you are committed, so you can negotiate, budget or walk away.</p></div>
-      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Why most buyers still get one</h2>
-      <ul class="list-disc pl-6 mb-4 space-y-2">
-        <li>Problems such as water getting into the basement, an old roof or outdated wiring can cost thousands to fix</li>
-        <li>An inspection condition in your offer lets you renegotiate or cancel if something serious is found</li>
-        <li>You learn how the house works and what to maintain, and which systems are near the end of their life</li>
-        <li>Some insurers ask about the age and type of wiring, plumbing, roof and heating, which the report documents</li>
-      </ul>
-      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">When buyers waive the inspection condition</h2>
-      <p class="mb-4">In competitive markets buyers sometimes make offers without an inspection condition. If you plan to do that, a <strong>pre-offer inspection</strong> before you submit the offer still lets you see the condition of the home first. Some sellers also provide a <a href="/services/pre-listing" class="text-primary underline">pre-listing inspection</a> report, which you can read before you offer; it was commissioned by the seller, so many buyers still book their own.</p>
-      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">New homes and condos</h2>
-      <p class="mb-4">New builds have Tarion warranty coverage, but buyers still benefit from an independent look before the pre-delivery walk-through. See <a href="/services/pdi-inspection" class="text-primary underline">PDI inspections</a>. For resale condos, a <a href="/services/condo" class="text-primary underline">condo inspection</a> covers everything inside the unit; common elements are reviewed through the status certificate.</p>
-      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">What an inspection does not replace</h2>
-      <p class="mb-4">A home inspection is a visual, non-invasive review. It is not a code inspection, an appraisal or a guarantee. If the inspector sees signs of a possible problem, such as mould or suspected asbestos, the report recommends testing or evaluation by a specialist.</p>
-      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Home inspection with ASADS</h2>
-      <p class="mb-4">ASADS Home Inspection is run by Haroon Choudhry, an InterNACHI Certified Professional Inspector (CPI®). Houses are $450 + HST up to 2,000 sq ft and condos $399 + HST, with mould, air quality and asbestos testing available at the same visit. See <a href="/blog/how-to-choose-home-inspector-ontario" class="text-primary underline">how to choose a home inspector</a> or <a href="/booking" class="text-primary underline">book an inspection</a>.</p>
     `,
   },
   {

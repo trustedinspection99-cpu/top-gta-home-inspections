@@ -66,6 +66,8 @@ const blogArticles = {};
       blogArticles[m[1]] = {
         title: title[1].replace(/\\"/g, '"'),
         byline: [author && author[1], date && date[1]].filter(Boolean).join(' · '),
+        date: date && date[1],
+        image: (chunk.match(/image:\s*"([^"]+)"/) || [])[1],
         content: content[1],
       };
     }
@@ -263,6 +265,16 @@ function aLinks(items) {
 // ─── Read base HTML ───────────────────────────────────────────────────────────
 
 const baseHtml = readFileSync(resolve(DIST, 'index.html'), 'utf8');
+
+// Neutral shell for the hidden blog x city pages (vercel.json rewrites /blog/:slug/:city here), so their raw HTML
+// is no longer a copy of the homepage with a homepage canonical (Ahrefs audit 2027-01-01). React still renders the page.
+{
+  const shell = baseHtml
+    .replace(/<link rel="canonical"[^>]*>\s*/, '')
+    .replace(/<title>[^<]*<\/title>/, '<title>ASADS Home Inspection</title>')
+    .replace(/<meta name="robots" content="[^"]*"/, '<meta name="robots" content="noindex, follow"');
+  writeFileSync(resolve(DIST, 'app-shell.html'), shell, 'utf8');
+}
 
 // Inject a default meta description into the base index.html if missing
 if (!baseHtml.includes('<meta name="description"')) {
@@ -533,7 +545,15 @@ for (const page of pages) {
   }
   const article = parts[0] === 'blog' && parts.length === 2 && articleAllowlist.has(parts[1]) ? blogArticles[parts[1]] : null;
   if (article) {
-    html = html.replace(/<div id="root">[\s\S]*?<\/div>/, () => `<div id="root"><article style="max-width:48rem;margin:0 auto;padding:1rem"><h1 style="font-size:1.5rem;font-weight:700">${esc(article.title)}</h1><p>${esc(article.byline)}</p>${article.content}</article>${linksHtml}</div>`);
+    const blogLastmodMap = JSON.parse(readFileSync(resolve(ROOT, 'src/data/blogLastmod.json'), 'utf8'));
+    // Article schema in the raw HTML too (Ahrefs audit 2027-01-01: 2 posts showed no Article data when its renderer failed).
+    // Inside #root, so React replaces it with its own Helmet copy once JavaScript runs (no duplicate).
+    const articleLd = JSON.stringify({ '@context': 'https://schema.org', '@type': 'Article', headline: article.title, description: d,
+      image: article.image, datePublished: article.date, dateModified: blogLastmodMap[parts[1]] || article.date,
+      author: { '@type': 'Organization', name: 'ASADS Home Inspection', url: 'https://www.asads.ca/about' },
+      publisher: { '@type': 'Organization', name: 'ASADS Home Inspection', url: 'https://www.asads.ca' },
+      mainEntityOfPage: canonical }).replace(/</g, '\\u003c');
+    html = html.replace(/<div id="root">[\s\S]*?<\/div>/, () => `<div id="root"><script type="application/ld+json">${articleLd}</script><article style="max-width:48rem;margin:0 auto;padding:1rem"><h1 style="font-size:1.5rem;font-weight:700">${esc(article.title)}</h1><p>${esc(article.byline)}</p>${article.content}</article>${linksHtml}</div>`);
   } else {
     const tk = trustKind(parts);
     // Service x city and city pages: full body text from the same data the React page renders (owner approved 2026-12-26).

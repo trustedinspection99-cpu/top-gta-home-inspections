@@ -28,11 +28,25 @@
       "destination": "/api/$1"
     },
     {
+      "source": "/blog/:slug/:city",
+      "destination": "/app-shell.html"
+    },
+    {
       "source": "/(.*)",
       "destination": "/index.html"
     }
   ],
   "redirects": [
+    {
+      "source": "/blog/how-long-does-a-home-inspection-take",
+      "destination": "/blog/how-long-does-home-inspection-take",
+      "permanent": true
+    },
+    {
+      "source": "/blog/do-i-need-a-home-inspection-ontario",
+      "destination": "/blog/is-home-inspection-mandatory-ontario",
+      "permanent": true
+    },
     {
       "source": "/services/termite-inspection",
       "destination": "/services",
