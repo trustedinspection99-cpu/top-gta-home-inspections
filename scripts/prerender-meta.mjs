@@ -553,7 +553,12 @@ for (const page of pages) {
       author: { '@type': 'Organization', name: 'ASADS Home Inspection', url: 'https://www.asads.ca/about' },
       publisher: { '@type': 'Organization', name: 'ASADS Home Inspection', url: 'https://www.asads.ca' },
       mainEntityOfPage: canonical }).replace(/</g, '\\u003c');
-    html = html.replace(/<div id="root">[\s\S]*?<\/div>/, () => `<div id="root"><script type="application/ld+json">${articleLd}</script><article style="max-width:48rem;margin:0 auto;padding:1rem"><h1 style="font-size:1.5rem;font-weight:700">${esc(article.title)}</h1><p>${esc(article.byline)}</p>${article.content}</article>${linksHtml}</div>`);
+    // BreadcrumbList in the raw HTML too (GSC check 2027-01-02: blog posts had it only after JavaScript ran).
+    const crumbLd = JSON.stringify({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.asads.ca' },
+      { '@type': 'ListItem', position: 2, name: 'Blog', item: 'https://www.asads.ca/blog' },
+      { '@type': 'ListItem', position: 3, name: article.title, item: canonical } ] }).replace(/</g, '\\u003c');
+    html = html.replace(/<div id="root">[\s\S]*?<\/div>/, () => `<div id="root"><script type="application/ld+json">${articleLd}</script><script type="application/ld+json">${crumbLd}</script><article style="max-width:48rem;margin:0 auto;padding:1rem"><h1 style="font-size:1.5rem;font-weight:700">${esc(article.title)}</h1><p>${esc(article.byline)}</p>${article.content}</article>${linksHtml}</div>`);
   } else {
     const tk = trustKind(parts);
     // Service x city and city pages: full body text from the same data the React page renders (owner approved 2026-12-26).
