@@ -306,7 +306,7 @@ const faqCategories = [
       },
       {
         question: "Can I get a second inspection if I am not satisfied?",
-        answer: "Yes. You are always entitled to seek a second opinion from another licensed inspector. If you feel the initial inspection was incomplete or inaccurate, a second inspection can provide additional perspective. In some cases, a specialized engineer or tradesperson may be better suited to evaluate a specific concern identified in the original report.",
+        answer: "Yes. You are always entitled to seek a second opinion from another qualified inspector. If you feel the initial inspection was incomplete or inaccurate, a second inspection can provide additional perspective. In some cases, a specialized engineer or tradesperson may be better suited to evaluate a specific concern identified in the original report.",
       },
     ],
   },

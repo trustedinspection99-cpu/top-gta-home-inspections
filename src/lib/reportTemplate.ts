@@ -618,7 +618,7 @@ export function buildReportHtml(
       </div>
     </div>
     <div class="cover-cert">
-      <strong>Ontario Home Inspection Act, 2017</strong><br>
+      <strong>InterNACHI Certified Professional Inspector (CPI®)</strong><br>
       InterNACHI Standards of Practice<br>
       Insured by Intact Insurance<br>
       (647) 801-9311 · info@asads.ca
@@ -744,9 +744,8 @@ ${notInspectedHtml}
         <div class="sig-name">${getInspectorName(job.inspector)}</div>
         <div class="sig-creds">
           Home Inspector · ASADS Home Inspection<br>
+          InterNACHI Certified Professional Inspector (CPI®)<br>
           Follows InterNACHI Standards of Practice<br>
-          Licensed under the <strong>Ontario Home Inspection Act, 2017</strong><br>
-          InterNACHI Standards of Practice<br>
           Insured by Intact Insurance (E&amp;O &amp; General Liability)<br>
           Criminal Background Verified
         </div>

@@ -1523,7 +1523,7 @@ export const blogPostsData: BlogPost[] = [
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">What to Look for Beyond Price</h2>
       <p class="mb-4">The cheapest inspection is rarely the best value. Consider:</p>
       <ul class="list-disc pl-6 mb-4 space-y-2">
-        <li><strong>Credentials:</strong> look for membership in OAHI (Ontario Association of Home Inspectors) or equivalent. Ontario introduced mandatory licensing for home inspectors in 2023 — verify your inspector is HCRA-licensed.</li>
+        <li><strong>Credentials:</strong> Ontario does not license home inspectors (the Home Inspection Act, 2017 has not been brought into force), so look for a recognized credential such as InterNACHI certification or OAHI membership, and ask what training the inspector has.</li>
         <li><strong>Insurance:</strong> errors & omissions (E&O) insurance protects you if the inspector misses something significant. Ask for proof.</li>
         <li><strong>Report quality:</strong> ask to see a sample report. A good report includes detailed photos, clear deficiency descriptions, and prioritized recommendations — not a checklist of checkboxes.</li>
         <li><strong>Thermal imaging:</strong> inspectors who include thermal imaging find issues that visual-only inspectors miss. Ask if it's included or what the add-on cost is.</li>
@@ -1539,12 +1539,12 @@ export const blogPostsData: BlogPost[] = [
     id: 27,
     slug: "how-to-choose-home-inspector-ontario",
     title: "How to Choose a Home Inspector in Ontario: 11 Questions to Ask Before You Book",
-    metaTitle: "How to Choose a Home Inspector Ontario | HCRA | ASADS",
-    metaDescription: "Ontario home inspectors must now be HCRA licensed. Learn the 11 questions every buyer should ask before booking an inspection, and what red flags to watch for.",
-    excerpt: "Ontario introduced mandatory home inspector licensing in 2023. Here's how to verify your inspector is qualified, insured, and equipped to protect your investment.",
+    metaTitle: "How to Choose a Home Inspector in Ontario | ASADS",
+    metaDescription: "Ontario does not license home inspectors yet. The 11 questions to ask before booking an inspection: credentials, insurance, sample reports and red flags.",
+    excerpt: "Ontario has no licence for home inspectors, so the questions you ask matter. Here's how to check an inspector's credentials, insurance and reports before you book.",
     category: "Buying Tips",
     author: "ASADS Team",
-    date: "2025-01-15",
+    date: "2027-01-01",
     readTime: "7 min read",
     image: "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800&h=500&fit=crop",
     featured: false,
@@ -1553,14 +1553,14 @@ export const blogPostsData: BlogPost[] = [
         <p class="font-semibold mb-1">Looking for a Reliable Home Inspector in Ontario?</p>
         <p class="text-sm text-gray-700">ASADS Home Inspection follows InterNACHI Standards of Practice, carries full Errors & Omissions insurance, offers thermal imaging as a $150 add-on, and delivers same-day digital reports. Serving Toronto, Mississauga, Hamilton, Kitchener-Waterloo, Barrie, and 100+ Ontario cities. Call <a href="tel:+16478019311" class="text-primary font-medium">(647) 801-9311</a> or <a href="/booking" class="text-primary font-medium">book online at asads.ca</a>.</p>
       </div>
-      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Ontario's New Home Inspector Licensing Requirement</h2>
-      <p class="mb-4">As of August 1, 2023, Ontario requires all home inspectors to be licensed through the <strong>Home Construction Regulatory Authority (HCRA)</strong>. Before this change, anyone could call themselves a home inspector in Ontario with no training or credentials required. Licensing now requires education, a qualifying exam, and ongoing professional development.</p>
-      <p class="mb-4">This change protects buyers — but it also means you should verify your inspector's license status. The HCRA maintains a public registry of licensed home inspectors in Ontario at hcraontario.ca. Always check before booking.</p>
+      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Are Home Inspectors Licensed in Ontario?</h2>
+      <p class="mb-4">No. Ontario's Home Inspection Act, 2017 was passed but has not been brought into force, so Ontario has no provincial licence for home inspectors. The Ontario government's own buyer guidance says there are no mandatory requirements for home inspectors at this time. The Home Construction Regulatory Authority (HCRA) licenses new-home builders and vendors, not home inspectors.</p>
+      <p class="mb-4">Because there is no licence to check, it is up to you to check an inspector's credentials, insurance and experience before you book. The questions below cover what to ask.</p>
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">11 Questions to Ask Before Booking a Home Inspector</h2>
 
-      <h3 class="font-heading text-xl font-semibold mt-6 mb-3">1. Are you HCRA licensed in Ontario?</h3>
-      <p class="mb-4">This is non-negotiable. Ask for their license number and verify it on the HCRA registry. An unlicensed inspector is operating illegally and has no accountability to a regulatory body.</p>
+      <h3 class="font-heading text-xl font-semibold mt-6 mb-3">1. What certification do you hold?</h3>
+      <p class="mb-4">Ask which association certifies them, such as InterNACHI or OAHI, and check it on that association's public directory. Certification means the inspector has completed training and follows a written Standards of Practice and Code of Ethics.</p>
 
       <h3 class="font-heading text-xl font-semibold mt-6 mb-3">2. Do you carry Errors & Omissions (E&O) insurance?</h3>
       <p class="mb-4">E&O insurance protects you if the inspector misses a significant deficiency that results in financial loss. Ask for proof of coverage and check the coverage amount. Minimum $1 million E&O is standard for reputable inspectors.</p>
@@ -1594,14 +1594,14 @@ export const blogPostsData: BlogPost[] = [
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Red Flags to Avoid</h2>
       <ul class="list-disc pl-6 mb-4 space-y-2">
-        <li>Inspectors who cannot provide proof of HCRA licensing</li>
+        <li>Inspectors who claim to hold an Ontario home inspector licence, which does not exist yet</li>
         <li>No E&O insurance or unwillingness to provide proof</li>
         <li>Inspection times under 2 hours for a detached home</li>
         <li>Reports delivered immediately at the end of the inspection (suggests pre-filled or template reports, not property-specific documentation)</li>
         <li>Pressure from a real estate agent to use their "preferred" inspector without explanation</li>
         <li>Inspectors who do not welcome client attendance</li>
       </ul>
-      <p class="mb-4">ASADS home inspectors are HCRA licensed, fully insured, and include thermal imaging with every pre-purchase inspection. Same-day reports and bilingual service available across Toronto, Mississauga, Brampton, Markham, Oshawa, Vaughan, and the entire GTA. Book at (647) 801-9311.</p>
+      <p class="mb-4">ASADS Home Inspection is run by Haroon Choudhry, an InterNACHI Certified Professional Inspector (CPI®). House inspections are $450 + HST up to 2,000 sq ft, condos $399 + HST, and thermal imaging is a $150 add-on. Book at (647) 801-9311.</p>
       <p class="mb-4">ASADS inspections follow the InterNACHI Standards of Practice. <a href="/about" class="text-primary underline font-medium">Learn about ASADS</a> or <a href="/booking" class="text-primary underline font-medium">book your inspection today.</a></p>
     `,
   },
@@ -2661,7 +2661,7 @@ export const blogPostsData: BlogPost[] = [
       <p class="mb-4">While both types of inspections evaluate physical property conditions, there are fundamental differences:</p>
       <ul class="list-disc pl-6 mb-4 space-y-2">
         <li><strong>Scope:</strong> Commercial PCAs are broader, covering tenant improvements, common areas, parking structures, and mechanical systems that don't exist in residential properties</li>
-        <li><strong>Standards:</strong> Residential inspections follow Ontario's Home Inspection Act standards. Commercial PCAs follow ASTM E2018-15 and are often customized per lender or institutional buyer requirements</li>
+        <li><strong>Standards:</strong> Residential inspections follow the InterNACHI Standards of Practice. Commercial PCAs follow ASTM E2018-15 and are often customized per lender or institutional buyer requirements</li>
         <li><strong>Timeline:</strong> A residential inspection takes 2–4 hours. A commercial PCA for a 20,000 sq ft retail plaza typically takes a full day, with the report delivered within 5–7 business days</li>
         <li><strong>Team:</strong> Complex commercial properties may require specialist sub-consultants — structural engineers, environmental scientists, MEP engineers — coordinated by the lead inspector</li>
         <li><strong>Cost:</strong> Commercial inspection costs are quoted per engagement based on property size, type, and complexity. A retail strip mall PCA typically starts from $2,500–$5,000; large industrial or office properties may require $8,000–$15,000+ depending on scope</li>
@@ -3785,7 +3785,7 @@ export const blogPostsData: BlogPost[] = [
       <p class="mb-4">Pre-listing inspections are increasingly common in Ontario's competitive markets: sellers get ahead of potential buyer concerns by identifying issues before listing, allowing them to repair or disclose accordingly. This prevents deal collapses late in the transaction and typically recovers more than its cost by strengthening a listing's credibility.</p>
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Why Are Some Inspectors $200 Cheaper?</h2>
-      <p class="mb-4">Ontario does not require mandatory licensing for home inspectors (as of 2026 — the Home Inspection Act has been passed but regulations are still being phased in). This means pricing varies widely:</p>
+      <p class="mb-4">Ontario does not license home inspectors (the Home Inspection Act, 2017 was passed but has not been brought into force). This means pricing varies widely:</p>
       <ul class="list-disc pl-6 mb-4 space-y-2">
         <li>Inexperienced or part-time inspectors may price at $250–$350 to attract clients</li>
         <li>Lower prices often mean faster inspections (1–1.5 hours vs. 3 hours) with shorter, checkbox-style reports</li>
@@ -3816,7 +3816,7 @@ export const blogPostsData: BlogPost[] = [
       <p class="mb-4">Home inspections are not legally required in Ontario but are strongly recommended for all buyers. In competitive markets, some buyers waive inspections to win bidding wars — this carries significant risk. A pre-listing inspection from the seller can substitute in some cases, though buyers should use an inspector of their own choosing when possible.</p>
 
       <h3 class="font-heading text-xl font-semibold mt-6 mb-3">Are home inspectors licensed in Ontario?</h3>
-      <p class="mb-4">The Ontario Home Inspection Act has been passed and licensing is being phased in. As of 2026, mandatory licensing is not yet fully enforced. Look for inspectors with recognized certifications from OAHI (Ontario Association of Home Inspectors) or CAHPI, and confirm they carry Errors and Omissions (E&amp;O) insurance.</p>
+      <p class="mb-4">The Ontario Home Inspection Act, 2017 was passed but has not been brought into force, so there is no mandatory licensing. Look for inspectors with recognized certifications from OAHI (Ontario Association of Home Inspectors) or CAHPI, and confirm they carry Errors and Omissions (E&amp;O) insurance.</p>
 
       <h3 class="font-heading text-xl font-semibold mt-6 mb-3">Can I negotiate a home price after an inspection?</h3>
       <p class="mb-4">Yes. Home inspection findings are commonly used to negotiate purchase price reductions or seller credits in Ontario real estate transactions. Major deficiencies — HVAC issues, roof replacement, foundation cracks, electrical hazards — are typically negotiable. Minor maintenance items usually are not. Your inspector's written report with cost estimates is the basis for negotiation.</p>
@@ -4426,7 +4426,7 @@ export const blogPostsData: BlogPost[] = [
     featured: false,
     content: `
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">What Is a Home Inspection?</h2>
-      <p class="mb-4">A home inspection is a professional visual examination of a property's major systems and components, performed by a certified inspector. In Ontario, home inspectors are regulated under the Home Inspection Act, 2017, and must meet education, licensing, and insurance requirements before they can inspect a property for a client.</p>
+      <p class="mb-4">A home inspection is a professional visual examination of a property's major systems and components, performed by a certified inspector. Ontario's Home Inspection Act, 2017 has not been brought into force, so there is no provincial licence; most inspectors follow the Standards of Practice of an association such as InterNACHI or OAHI.</p>
       <p class="mb-4">A standard inspection covers every accessible system: from the roof to the foundation, and everything in between. The goal is to identify existing defects, safety concerns, and maintenance issues — and provide the buyer with a clear, written report before they complete the purchase.</p>
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Complete Home Inspection Checklist — What Gets Inspected</h2>

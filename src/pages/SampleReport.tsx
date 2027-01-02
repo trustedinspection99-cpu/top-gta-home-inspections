@@ -431,9 +431,8 @@ export default function SampleReport() {
               <div>
                 <p className="font-bold text-lg">ASADS Home Inspection Inspector</p>
                 <p className="text-sm text-slate-600 mt-1 leading-relaxed">
+                  InterNACHI Certified Professional Inspector (CPI®)<br />
                   Follows InterNACHI Standards of Practice<br />
-                  Licensed under the Ontario Home Inspection Act, 2017<br />
-                  InterNACHI Standards of Practice<br />
                   Insured by Intact Insurance (E&O &amp; General Liability)<br />
                   (647) 801-9311 · info@asads.ca · asads.ca
                 </p>

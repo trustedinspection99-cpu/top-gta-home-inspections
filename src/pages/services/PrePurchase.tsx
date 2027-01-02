@@ -809,7 +809,7 @@
                Pre-Purchase Home Inspection — Ontario Service Areas
              </h2>
              <p className="text-muted-foreground">
-               Licensed home inspectors for Toronto, GTA, and communities across Ontario
+               InterNACHI-certified home inspection for Toronto, the GTA and communities across Ontario
              </p>
            </div>
            <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-3">
