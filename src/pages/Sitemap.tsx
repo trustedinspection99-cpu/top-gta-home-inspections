@@ -170,7 +170,7 @@ const webPageSchema = {
   "@type": "WebPage",
   "@id": `${SITE_URL}/sitemap#webpage`,
   "name": "Sitemap | ASADS Home Inspection",
-  "description": "Complete sitemap for ASADS Home Inspection. Find all our services, locations, and pages.",
+  "description": "Sitemap of ASADS Home Inspection: every inspection and testing service, all 106 Ontario service areas, pricing, guides and booking, in one list.",
   "url": `${SITE_URL}/sitemap`,
   "isPartOf": { "@id": `${SITE_URL}/#website` }
 };
@@ -180,12 +180,12 @@ export default function Sitemap() {
     <Layout>
       <Helmet>
         <title>Sitemap | ASADS Home Inspection</title>
-        <meta name="description" content="Complete sitemap for ASADS Home Inspection. Find all our services, locations, and pages." />
+        <meta name="description" content="Sitemap of ASADS Home Inspection: every inspection and testing service, all 106 Ontario service areas, pricing, guides and booking, in one list." />
         <link rel="canonical" href={`${SITE_URL}/sitemap`} />
         
         {/* Open Graph */}
         <meta property="og:title" content="Sitemap | ASADS Home Inspection" />
-        <meta property="og:description" content="Complete sitemap for ASADS Home Inspection. Find all our services, locations, and pages." />
+        <meta property="og:description" content="Sitemap of ASADS Home Inspection: every inspection and testing service, all 106 Ontario service areas, pricing, guides and booking, in one list." />
         <meta property="og:url" content={`${SITE_URL}/sitemap`} />
         <meta property="og:type" content="website" />
         <meta property="og:locale" content="en_CA" />
@@ -198,7 +198,7 @@ export default function Sitemap() {
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:site" content="@AsadsInspection" />
         <meta name="twitter:title" content="Sitemap | ASADS Home Inspection" />
-        <meta name="twitter:description" content="Complete sitemap for ASADS Home Inspection. Find all our services, locations, and pages." />
+        <meta name="twitter:description" content="Sitemap of ASADS Home Inspection: every inspection and testing service, all 106 Ontario service areas, pricing, guides and booking, in one list." />
         <meta name="twitter:image" content={`${SITE_URL}/images/og-default.jpg`} />
         
         <script type="application/ld+json">{JSON.stringify(breadcrumbSchema)}</script>
