@@ -8,7 +8,8 @@ import puppeteer from 'puppeteer';
 const BASE = 'https://www.asads.ca';
 const NAME_FIRST = 'Test', NAME_LAST = 'O’Brien';
 const results = [];
-const REAL = process.env.REAL === '1';               // REAL=1: really submit (no interception)
+const REAL = process.env.REAL === '1';
+const ONLY = process.env.ONLY ? new RegExp(process.env.ONLY, 'i') : null; // e.g. ONLY='wizard|homepage' to test a few forms               // REAL=1: really submit (no interception)
 const REAL_EMAIL = 'haroon4951@hotmail.com';
 let SERVICE_RE = /listing/i, LABEL = '';
 
@@ -90,7 +91,7 @@ async function clickText(page, selector, re) {
   const handles = await page.$$(selector);
   for (const h of handles) {
     const t = await h.evaluate((e) => e.innerText || e.textContent || '');
-    if (re.test(t) && await h.evaluate((e) => e.offsetParent !== null)) { await h.click(); return true; }
+    if (re.test(t) && await h.evaluate((e) => e.offsetParent !== null)) { await h.evaluate((e) => e.scrollIntoView({ block: 'center' })); try { await h.click(); } catch { await h.evaluate((e) => e.click()); } return true; }
   }
   return false;
 }
@@ -147,7 +148,7 @@ async function testBookingWizard(browser) {
 
 const browser = await puppeteer.launch({ headless: true });
 try {
-  await testBookingWizard(browser);
+  if (!ONLY || ONLY.test('booking wizard')) await testBookingWizard(browser);
   for (const [path, label, svc] of [
     ['/', 'homepage', /condo/i],
     ['/services/pre-listing', 'pre-listing hero', /listing/i],
@@ -164,7 +165,7 @@ try {
     ['/blog/do-popcorn-ceilings-have-asbestos', 'blog asbestos', /asbestos/i],
     ['/blog/mould-vs-mold', 'blog mould', /mold|mould/i],
     ['/services/condo/scarborough', 'condo Scarborough', /condo/i],
-  ]) { SERVICE_RE = svc; LABEL = label; await testNativeForms(browser, path, label); }
+  ]) { if (ONLY && !ONLY.test(label)) continue; SERVICE_RE = svc; LABEL = label; await testNativeForms(browser, path, label); }
 } finally { await browser.close(); }
 
 for (const r of results) {
