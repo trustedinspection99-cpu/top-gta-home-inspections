@@ -19,10 +19,7 @@ export default function WellWaterTesting() {
       description={
         <div className="space-y-6">
           <p className="text-lg leading-relaxed text-slate-700">
-            Private well water is not regulated in Ontario, meaning homeowners are 100% 
-            responsible for their own water safety. According to Public Health Ontario, 
-            <strong> 1 in 4 private wells</strong> test positive for bacterial contamination 
-            that can lead to serious gastrointestinal illness.
+            Private well water in Ontario is the owner's responsibility: no one tests it for you. Bacteria such as E. coli and chemicals such as nitrates have no taste or smell, so a lab test is the only way to know the water is safe.
           </p>
 
           <div className="bg-amber-50 border-l-4 border-amber-500 p-5 rounded-r-xl">
@@ -157,15 +154,15 @@ export default function WellWaterTesting() {
       features={[
         {
           title: "MOH Accredited Labs",
-          description: "All samples are processed by Ontario Ministry of Health licensed laboratories following O.Reg. 170/03 standards."
+          description: "All samples are analyzed by an accredited laboratory."
         },
         {
-          title: "Same-Day Courier",
-          description: "We provide rapid transport for samples to ensure biological integrity, vital for time-sensitive real estate closings."
+          title: "Built for Closings",
+          description: "Results in time for your conditional period, with the report in your inbox."
         },
         {
           title: "Potability Certification",
-          description: "Receive a formal laboratory report formatted specifically for mortgage lenders and municipal health records."
+          description: "A written laboratory report you can give to your lender or lawyer."
         },
         {
           title: "Treatment Consultation",
@@ -209,7 +206,7 @@ export default function WellWaterTesting() {
         },
         {
           question: "Does Ontario require well water testing when buying rural property?",
-          answer: "While not legally mandated, most mortgage lenders and real estate lawyers require a satisfactory well water test as a condition of financing. CMHC and major banks require potability certification for insured mortgages on properties with private wells. We provide the full test kit, sampling, lab analysis, and the written certification your lawyer needs."
+          answer: "It is not required by law, but many lenders and real estate lawyers ask for a recent well water test before closing. ASADS collects the sample, has it analyzed by an accredited lab and gives you the written report."
         },
       ]}
       relatedServices={[

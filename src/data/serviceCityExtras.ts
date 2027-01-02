@@ -35,7 +35,7 @@ const airExtra = (city: string, citySlug: string): CityExtra => ({
   ],
   links: [
     { label: `Mold inspection in ${city}`, href: `/services/mold-inspection/${citySlug}` },
-    { label: "How to test air quality in your home", href: "/blog/how-to-test-air-quality-in-your-home" },
+    { label: "Indoor air quality testing", href: "/services/air-quality" },
     { label: "Home indoor air quality in Ontario", href: "/blog/home-indoor-air-quality-ontario" },
   ],
 });
@@ -74,7 +74,7 @@ const manualExtras: Record<string, CityExtra> = {
       { label: "Air quality testing in Mississauga", href: "/services/air-quality/mississauga" },
       { label: "Air quality testing in Hamilton", href: "/services/air-quality/hamilton" },
       { label: "Air quality testing in Cambridge", href: "/services/air-quality/cambridge" },
-      { label: "How to test air quality in your home", href: "/blog/how-to-test-air-quality-in-your-home" },
+      { label: "Indoor air quality testing", href: "/services/air-quality" },
     ],
   },
   "asbestos-testing/east-york": {

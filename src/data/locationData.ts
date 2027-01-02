@@ -204,7 +204,7 @@ export const locationData: LocationData[] = [
       },
       {
         title: "Mold Testing & Post-Flood Inspections Etobicoke Basements",
-        content: "Etobicoke's proximity to the Humber River, Mimico Creek, and Lake Ontario's waterfront corridors creates elevated basement moisture risk for properties in Long Branch, Mimico, and lower-lying Rexdale areas. Finished basements in flood-prone areas frequently conceal mold growth behind drywall installed over concrete block or poured foundations without adequate vapour barriers. Air cassette sampling combined with FLIR thermal imaging identifies moisture accumulation in concealed wall cavities before sampling is required. Post-flood mold assessment with AIHA-accredited lab analysis provides documented findings for insurance claims and remediation scoping. Buyers of Etobicoke basement suites or finished lower levels should include mold assessment as part of their pre-purchase due diligence."
+        content: "Etobicoke's proximity to the Humber River, Mimico Creek, and Lake Ontario's waterfront corridors creates elevated basement moisture risk for properties in Long Branch, Mimico, and lower-lying Rexdale areas. Finished basements in flood-prone areas frequently conceal mold growth behind drywall installed over concrete block or poured foundations without adequate vapour barriers. Air sampling combined with thermal imaging identifies moisture accumulation in concealed wall cavities before sampling is required. Post-flood mold assessment with AIHA-accredited lab analysis provides documented findings for insurance claims and remediation scoping. Buyers of Etobicoke basement suites or finished lower levels should include mold assessment as part of their pre-purchase due diligence."
       }
     ],
     localExpertise: {
@@ -289,7 +289,7 @@ export const locationData: LocationData[] = [
       },
       {
         title: "Mold Inspections Brampton: Legal & Illegal Secondary Suites",
-        content: "Brampton leads the GTA in secondary suite density — a significant proportion of the city's detached and semi-detached housing stock contains basement apartments, many constructed without permits in response to housing affordability pressures. These illegal suites frequently lack proper vapour barriers on concrete foundation walls, have inadequate bathroom exhaust ventilation, and were finished over original drainage tile and sump infrastructure without inspection. Air cassette mold sampling combined with FLIR thermal imaging identifies moisture accumulation, mold colonization behind finished surfaces, and inadequate fresh air exchange in these below-grade living spaces. Our mold inspection service is specifically calibrated for Brampton's secondary suite market, with AIHA-accredited lab results."
+        content: "Brampton leads the GTA in secondary suite density — a significant proportion of the city's detached and semi-detached housing stock contains basement apartments, many constructed without permits in response to housing affordability pressures. These illegal suites frequently lack proper vapour barriers on concrete foundation walls, have inadequate bathroom exhaust ventilation, and were finished over original drainage tile and sump infrastructure without inspection. Mold air sampling combined with thermal imaging identifies moisture accumulation, mold colonization behind finished surfaces, and inadequate fresh air exchange in these below-grade living spaces. Our mold inspection service is specifically calibrated for Brampton's secondary suite market, with AIHA-accredited lab results."
       },
       {
         title: "Pre-Listing Seller Inspections Brampton: Gore Meadows & Mount Pleasant",
@@ -3057,7 +3057,7 @@ export const locationData: LocationData[] = [
     localInsights: [
       {
         title: "Heritage Conservation District: 1800s Homes & Lead Paint",
-        content: "Niagara-on-the-Lake's Old Town is one of Canada's best-preserved 19th-century townscapes and a designated Heritage Conservation District with strict architectural controls. Homes within the conservation district were built predominantly between the 1820s and 1900s — an era when lead-based paint was universal on all painted surfaces, inside and out. Lead paint on interior trim, window frames, exterior siding, and porch elements is essentially universal in NOTL's oldest properties. Our inspectors identify and document lead paint locations and can refer you for XRF testing where comprehensive quantification is required."
+        content: "Niagara-on-the-Lake's Old Town is one of Canada's best-preserved 19th-century townscapes and a designated Heritage Conservation District with strict architectural controls. Homes within the conservation district were built predominantly between the 1820s and 1900s — an era when lead-based paint was universal on all painted surfaces, inside and out. Lead paint on interior trim, window frames, exterior siding, and porch elements is essentially universal in NOTL's oldest properties. Our inspectors identify and document lead paint locations."
       },
       {
         title: "Heritage Construction Reality: Foundations, Plumbing & Wiring",

@@ -1653,14 +1653,8 @@ export const blogPostsData: BlogPost[] = [
         <li>Before selling a pre-1980 home, to document lead paint status for disclosure</li>
       </ul>
 
-      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">How Lead Paint Is Tested: XRF vs. Lab Analysis</h2>
-
-      <h3 class="font-heading text-xl font-semibold mt-6 mb-3">XRF (X-Ray Fluorescence) Testing</h3>
-      <p class="mb-4">XRF is the gold standard for lead paint testing. A handheld XRF analyzer uses X-ray technology to measure the lead content in paint layers without damaging the surface. Results are immediate and can test through multiple paint layers — critical because lead paint is often buried under layers of subsequent repainting. XRF is non-destructive and can test dozens of surfaces in a single inspection.</p>
-
-      <h3 class="font-heading text-xl font-semibold mt-6 mb-3">Paint Chip (Laboratory) Analysis</h3>
-      <p class="mb-4">Small paint chip samples are collected from various surfaces and sent to an accredited laboratory for chemical analysis. This method is destructive (small areas of paint are removed) but provides quantitative results with low detection limits. It is appropriate for confirming XRF readings or for surfaces where XRF cannot be accurately deployed.</p>
-      <p class="mb-4">ASADS tests residential lead paint with on-site swab screening and paint chip samples analyzed by an accredited laboratory, across Toronto and the GTA. The written report lists each sampled surface, the lead level found, and recommendations for safe handling. We do not offer XRF scanning.</p>
+      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">How ASADS Tests for Lead Paint</h2>
+      <p class="mb-4">ASADS tests residential lead paint across Toronto and the GTA. Samples from the surfaces that matter for your plans are analyzed by an accredited laboratory, which measures the amount of lead. The written report lists each sampled surface, the lead level found, and recommendations for safe handling. Which surfaces to sample is confirmed with you when you book.</p>
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Seller Disclosure Obligations in Ontario</h2>
       <p class="mb-4">Ontario's Seller Property Information Statement (SPIS) — if completed — includes questions about known environmental hazards including lead paint. However, completion of the SPIS is voluntary in Ontario. Sellers are not required to complete it.</p>
@@ -3143,7 +3137,7 @@ export const blogPostsData: BlogPost[] = [
       <p class="mb-4">The residential streets around Uptown Waterloo — Willis Way, Dorset Street, and the heritage blocks north of King Street — contain housing from the 1900s through 1940s. These are among the most charming properties in the region, and they come with inspection priorities specific to their age:</p>
 
       <h3 class="font-heading text-xl font-semibold mt-6 mb-3">Lead Paint</h3>
-      <p class="mb-4">Lead-based paint is present on virtually every unpainted interior and exterior surface in Uptown Waterloo's unrestored heritage homes. Window sills, door frames, trim, and exterior siding all carry lead risk. For families with children under six or pregnant occupants, lead paint testing before renovation — or before moving in — is strongly recommended. Our lead paint testing uses paint chip samples analyzed by an accredited laboratory.</p>
+      <p class="mb-4">Lead-based paint is present on virtually every unpainted interior and exterior surface in Uptown Waterloo's unrestored heritage homes. Window sills, door frames, trim, and exterior siding all carry lead risk. For families with children under six or pregnant occupants, lead paint testing before renovation — or before moving in — is strongly recommended. Our lead paint testing uses samples analyzed by an accredited laboratory.</p>
 
       <h3 class="font-heading text-xl font-semibold mt-6 mb-3">Electrical Systems</h3>
       <p class="mb-4">The oldest Uptown Waterloo homes may retain active knob-and-tube wiring — the cloth-insulated wiring system from the early 20th century that is now largely uninsurable in Ontario without a documented professional inspection confirming its condition. Even homes that appear to have been updated may have cosmetic panel replacements with original knob-and-tube branch circuits still running through walls and attics. Our inspectors use thermal imaging to identify active knob-and-tube circuits that aren't visible to the eye.</p>
@@ -3317,7 +3311,7 @@ export const blogPostsData: BlogPost[] = [
       <ul class="list-disc pl-6 mb-4 space-y-2">
         <li><strong>Visual inspection:</strong> Systematic examination of basement, crawlspace, attic, bathrooms, kitchen, laundry area, and any areas with reported moisture history</li>
         <li><strong>Moisture mapping:</strong> Non-invasive moisture meter readings at walls, floors, ceilings, and around windows to identify elevated moisture without opening walls</li>
-        <li><strong>Air sampling (cassette method):</strong> Spore trap air samples collected indoors and compared to an outdoor baseline sample — the lab result tells you what species are present and at what concentration versus what is normal for Toronto's outdoor air</li>
+        <li><strong>Air sampling:</strong> Air samples collected indoors and compared with an outdoor sample — the lab result tells you what species are present and at what concentration versus what is normal for Toronto's outdoor air</li>
         <li><strong>Surface swab sampling:</strong> Targeted sampling of visible suspect areas — results identify species and confirm whether visible discoloration is mold or another substance</li>
         <li><strong>Thermal imaging:</strong> Infrared camera identifies hidden moisture behind finished walls and under flooring — common in Toronto's older semi-detached and rowhouse stock where interior drainage plane failures are frequent</li>
       </ul>
@@ -4836,7 +4830,7 @@ export const blogPostsData: BlogPost[] = [
       <p class="mb-4">These terms are used interchangeably in casual conversation but describe different — and often complementary — services:</p>
       <ul class="list-disc pl-6 mb-4 space-y-2">
         <li><strong>Mold inspection:</strong> A visual assessment of the property by a certified inspector. The inspector checks for visible mold growth, moisture sources, water staining, condensation patterns, and conditions that promote mold growth. This is observation-based — no samples are collected.</li>
-        <li><strong>Mold testing:</strong> Laboratory analysis of samples collected from the property. This can include air sampling (spore trap cassettes measuring airborne spore concentrations), surface swabs (tape lifts or bulk samples identifying mold species on surfaces), or ERMI/MSQPCR dust sampling. Testing requires a laboratory to produce quantitative results.</li>
+        <li><strong>Mold testing:</strong> Laboratory analysis of samples collected from the property. This can include air sampling (airborne spore levels), surface samples (the type of mould on a visible patch), or dust sampling. Testing requires a laboratory to produce quantitative results.</li>
       </ul>
       <p class="mb-4">In practice, a comprehensive mold assessment typically combines both: the inspector visually assesses the property and collects targeted samples from suspect areas, which are then sent to an accredited laboratory for analysis. The written report combines the visual findings with the lab data.</p>
 
@@ -4852,11 +4846,11 @@ export const blogPostsData: BlogPost[] = [
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Types of Mold Testing</h2>
       <h3 class="font-heading text-xl font-semibold mt-6 mb-3">Air Sampling (Most Common)</h3>
-      <p class="mb-4">A calibrated pump draws a measured volume of air through a spore trap cassette, which captures airborne particles including mold spores. The cassette is analyzed by a laboratory under a microscope, producing spore counts per cubic metre and identifying spore types. An outdoor control sample is always collected alongside indoor samples to establish a baseline.</p>
+      <p class="mb-4">Air samples are taken inside the home and outdoors for comparison, and an accredited laboratory reports the spore levels and types. An outdoor control sample is always collected alongside indoor samples to establish a baseline.</p>
       <p class="mb-4">Air sampling detects mold that has become airborne — which happens when mold is actively growing or disturbed. It can miss dormant or encapsulated mold that isn't releasing spores.</p>
 
-      <h3 class="font-heading text-xl font-semibold mt-6 mb-3">Surface Sampling (Swabs and Tape Lifts)</h3>
-      <p class="mb-4">Physical samples are collected from visible growth areas or suspect surfaces using a sterile swab or adhesive tape. Lab analysis identifies the genus/species of mold present. Surface sampling confirms whether a visible discolouration is mold (vs. dirt, mineral deposits, or other staining) and identifies the specific mold type.</p>
+      <h3 class="font-heading text-xl font-semibold mt-6 mb-3">Surface Sampling</h3>
+      <p class="mb-4">Samples are taken from visible growth or suspect surfaces. Lab analysis identifies the genus/species of mold present. Surface sampling confirms whether a visible discolouration is mold (vs. dirt, mineral deposits, or other staining) and identifies the specific mold type.</p>
 
       <h3 class="font-heading text-xl font-semibold mt-6 mb-3">ERMI / Dust Testing</h3>
       <p class="mb-4">ERMI (Environmental Relative Moldiness Index) uses PCR DNA analysis of a settled dust sample to detect a wide range of mold species, including those that may not be actively sporulating. More sensitive than traditional air sampling and useful for investigating historical mold events. Generally used for complex cases or legal matters.</p>
@@ -5007,14 +5001,14 @@ export const blogPostsData: BlogPost[] = [
       <ul class="list-disc pl-6 mb-4 space-y-2">
         <li><strong>Infrared thermal imaging:</strong> Detects moisture behind walls, ceilings, and floors without destructive access — identifies hidden moisture sources that visual inspection misses entirely.</li>
         <li><strong>Moisture mapping:</strong> Penetrating and non-penetrating moisture meters measure elevated moisture content in building materials throughout the home.</li>
-        <li><strong>Air sampling:</strong> Spore trap cassettes capture airborne spore concentrations inside the home and outdoors for comparison. Results are analysed by an accredited laboratory.</li>
+        <li><strong>Air sampling:</strong> Air samples are taken inside the home and outdoors for comparison. Results are analysed by an accredited laboratory.</li>
         <li><strong>Surface sampling:</strong> Tape-lift or bulk samples from visible mold colonies identify species and confirm the type of remediation required.</li>
         <li><strong>Source identification:</strong> Every mold problem has a moisture source. Our inspectors identify the root cause — roof leak, plumbing failure, condensation, or grading — so remediation addresses the cause, not just the symptom.</li>
       </ul>
       <p class="mb-4">After the inspection, you receive a detailed written report identifying all mold locations, affected materials, moisture sources, and remediation recommendations — including whether the affected areas require professional remediation or whether the issue can be managed by a homeowner.</p>
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Mold Inspection vs Air Quality Test: What's the Difference?</h2>
-      <p class="mb-4">An air quality test (spore trap sampling) measures the concentration of airborne mold spores in your home. It answers the question: "How much mold is in the air right now?" It does not identify the location, extent, or cause of mold growth. A full mold inspection combines physical investigation, moisture testing, thermal imaging, and air or surface sampling to answer the complete question: "Do I have mold, where is it, what caused it, and what needs to happen?"</p>
+      <p class="mb-4">An air quality test measures the concentration of airborne mold spores in your home. It answers the question: "How much mold is in the air right now?" It does not identify the location, extent, or cause of mold growth. A full mold inspection combines physical investigation, moisture testing, thermal imaging, and air or surface sampling to answer the complete question: "Do I have mold, where is it, what caused it, and what needs to happen?"</p>
       <p class="mb-4">If you're a buyer purchasing a home with suspected moisture history, or if you have symptoms (persistent cough, headaches, eye irritation) that worsen at home, a full mold inspection is the appropriate service — not just an air quality test.</p>
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Mold Inspection Cost in Ontario</h2>
@@ -7221,7 +7215,7 @@ export const blogPostsData: BlogPost[] = [
         <li>you are buying a home on a well</li>
       </ul>
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">What the Free Bacteria Test Does Not Check</h2>
-      <p class="mb-4">Ontario offers free bacteria testing of private well water through Public Health Ontario's laboratory, with sample bottles available from public health units and drop-off locations. That test checks <strong>only total coliforms and E. coli</strong>.</p>
+      <p class="mb-4">A basic bacteria test checks <strong>only total coliforms and E. coli</strong>.</p>
       <p class="mb-4">It does not test for chemicals. Depending on the area and the well, those can include nitrates (near farmland or septic systems), arsenic, uranium, fluoride, lead (from older plumbing), sodium and hardness. Chemical testing is done by an accredited private laboratory and usually needs to be done less often than bacteria testing, for example when you buy the home and every few years after that.</p>
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Buying a Home With a Well</h2>
       <p class="mb-4">For buyers, a single clear bacteria result is a snapshot. Ask the seller for past results, check when the well was built and last serviced, and consider both a bacteria test and a chemical panel before your conditions expire. A home inspection also looks at the wellhead, the pressure tank and any treatment equipment.</p>
@@ -7265,7 +7259,7 @@ export const blogPostsData: BlogPost[] = [
         <li>After remediation, to confirm spore levels are back to normal (clearance testing)</li>
       </ul>
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">What Professional Testing Involves</h2>
-      <p class="mb-4">A mold inspection starts with a visual check and moisture readings, often with a thermal camera, to find wet areas without opening walls. Where sampling is needed, a calibrated pump draws a measured volume of air through a sampling cassette indoors and outdoors, and surface samples may be taken from suspect spots. An accredited laboratory analyses the samples, and the report explains the results and where the problem is likely to be. Read more on <a href="/blog/mold-testing-vs-mold-inspection" class="text-primary underline font-medium">mold testing vs mold inspection</a>.</p>
+      <p class="mb-4">A mold inspection starts with a visual check and moisture readings, often with a thermal camera, to find wet areas without opening walls. Where sampling is needed, air samples are taken indoors and outdoors, and surface samples may be taken from suspect spots. An accredited laboratory analyses the samples, and the report explains the results and where the problem is likely to be. Read more on <a href="/blog/mold-testing-vs-mold-inspection" class="text-primary underline font-medium">mold testing vs mold inspection</a>.</p>
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Kit vs Professional: Quick Comparison</h2>
       <ul class="list-disc pl-6 mb-4 space-y-2">
         <li><strong>Kit:</strong> shows that spores exist; no air volume, no outdoor baseline, no location. Fine for curiosity, not for decisions.</li>
@@ -7436,7 +7430,7 @@ export const blogPostsData: BlogPost[] = [
       <ul class="list-disc pl-6 mb-4 space-y-2">
         <li><strong>Well head:</strong> the cap, casing and the ground around it, so surface water cannot run into the well.</li>
         <li><strong>Pump, pressure tank and treatment:</strong> softeners, UV systems and filters, and whether they appear maintained.</li>
-        <li><strong>Water quality:</strong> test for bacteria (total coliforms and E. coli) at minimum. Public Health Ontario tests private well water for bacteria at no charge; a full test from an accredited lab also covers nitrates, metals and other chemistry. See <a href="/blog/coliform-in-well-water-ontario" class="text-primary underline font-medium">coliform in well water</a> and our <a href="/services/well-water-testing" class="text-primary underline font-medium">well water testing</a> service.</li>
+        <li><strong>Water quality:</strong> test for bacteria (total coliforms and E. coli) at minimum. A full test from an accredited lab also covers nitrates, metals and other chemistry, not only bacteria. See <a href="/blog/coliform-in-well-water-ontario" class="text-primary underline font-medium">coliform in well water</a> and our <a href="/services/well-water-testing" class="text-primary underline font-medium">well water testing</a> service.</li>
         <li><strong>Quantity:</strong> ask the seller for the well record and any flow test, especially for older or shallow wells.</li>
       </ul>
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">The Septic System</h2>
@@ -7590,7 +7584,7 @@ export const blogPostsData: BlogPost[] = [
       <div class="overflow-x-auto mb-6">
         <table class="w-full border-collapse text-sm">
           <thead><tr class="bg-gray-100"><th class="border border-gray-300 px-4 py-2 text-left">Service</th><th class="border border-gray-300 px-4 py-2 text-left">Price</th><th class="border border-gray-300 px-4 py-2 text-left">What it includes</th></tr></thead>
-          <tbody><tr><td class="border border-gray-300 px-4 py-2">Mold inspection</td><td class="border border-gray-300 px-4 py-2">$450</td><td class="border border-gray-300 px-4 py-2">Visual inspection, thermal camera, moisture mapping and a written report on where the moisture and mold are coming from</td></tr><tr><td class="border border-gray-300 px-4 py-2">Air sampling (added to the inspection)</td><td class="border border-gray-300 px-4 py-2">$350 + $150 per sample</td><td class="border border-gray-300 px-4 py-2">Indoor spore sample analyzed by an AIHA-accredited lab; at least one outdoor sample is used for comparison</td></tr><tr><td class="border border-gray-300 px-4 py-2">Surface swab or tape lift</td><td class="border border-gray-300 px-4 py-2">$150 each</td><td class="border border-gray-300 px-4 py-2">Identifies the mold on a visible patch</td></tr><tr><td class="border border-gray-300 px-4 py-2">Air quality testing on its own</td><td class="border border-gray-300 px-4 py-2">$350 visit + $150 per sample</td><td class="border border-gray-300 px-4 py-2">At least one indoor and one outdoor sample, from $650</td></tr><tr><td class="border border-gray-300 px-4 py-2">Post-remediation clearance testing</td><td class="border border-gray-300 px-4 py-2">Quoted by scope</td><td class="border border-gray-300 px-4 py-2">Confirms the area is clean after mold removal</td></tr></tbody>
+          <tbody><tr><td class="border border-gray-300 px-4 py-2">Mold inspection</td><td class="border border-gray-300 px-4 py-2">$450</td><td class="border border-gray-300 px-4 py-2">Visual inspection, thermal camera, moisture mapping and a written report on where the moisture and mold are coming from</td></tr><tr><td class="border border-gray-300 px-4 py-2">Air sampling (added to the inspection)</td><td class="border border-gray-300 px-4 py-2">$350 + $150 per sample</td><td class="border border-gray-300 px-4 py-2">Indoor spore sample analyzed by an AIHA-accredited lab; at least one outdoor sample is used for comparison</td></tr><tr><td class="border border-gray-300 px-4 py-2">Surface sample</td><td class="border border-gray-300 px-4 py-2">$150 each</td><td class="border border-gray-300 px-4 py-2">Identifies the mold on a visible patch</td></tr><tr><td class="border border-gray-300 px-4 py-2">Air quality testing on its own</td><td class="border border-gray-300 px-4 py-2">$350 visit + $150 per sample</td><td class="border border-gray-300 px-4 py-2">At least one indoor and one outdoor sample, from $650</td></tr><tr><td class="border border-gray-300 px-4 py-2">Post-remediation clearance testing</td><td class="border border-gray-300 px-4 py-2">Quoted by scope</td><td class="border border-gray-300 px-4 py-2">Confirms the area is clean after mold removal</td></tr></tbody>
         </table>
       </div>
       <p class="mb-4">All prices are before 13% HST. Samples are analyzed by EMSL Canada Inc., accredited by AIHA-LAP under its Environmental Microbiology program (EMLAP #196142, ISO/IEC 17025).</p>

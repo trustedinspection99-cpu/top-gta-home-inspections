@@ -95,8 +95,8 @@ export default function AirQuality() {
             <ol className="space-y-4">
               {[
                 { step: "1", title: "Pre-Test Assessment", body: "We review the home's HVAC system, ventilation design, occupancy history, and any recent renovation or water damage events to focus sampling on the most relevant contaminants." },
-                { step: "2", title: "Calibrated Air Sampling", body: "Professional Photoacoustic Spectroscopy instruments and accredited air cassette samplers are deployed in multiple rooms simultaneously to capture a statistically representative cross-section of the indoor air." },
-                { step: "3", title: "Accredited Lab Analysis", body: "All air cassette samples are sealed, labelled, and transported to a CFIA/AIHA-accredited laboratory within 24 hours of collection to maintain sample integrity." },
+                { step: "2", title: "Air Sampling", body: "Air samples are taken in the rooms of concern and outdoors for comparison. How many samples your home needs is confirmed with you on site." },
+                { step: "3", title: "Accredited Lab Analysis", body: "All samples are sealed, labelled and analyzed by an accredited laboratory." },
                 { step: "4", title: "Written Health Report", body: "You receive a full written report comparing every measured parameter to Health Canada Residential Indoor Air Quality Guidelines and ASHRAE standards, with specific remediation recommendations for any exceedances." },
               ].map((item) => (
                 <li key={item.step} className="flex items-start gap-4 bg-slate-50 rounded-xl p-4 border border-slate-200">

@@ -31,7 +31,7 @@ export default function LeadPaintTesting() {
           </div>
 
           <p className="text-lg leading-relaxed text-slate-700">
-            At ASADS, we test lead paint with <strong>paint chip samples analyzed by an accredited laboratory</strong>. Each sample is a small chip taken through all the paint layers, so lead in older coatings buried under newer paint is included in the result. On-site swab screening helps decide which surfaces to sample.
+            At ASADS, we test lead paint with <strong>paint chip samples analyzed by an accredited laboratory</strong>. Older coatings buried under newer paint are included in the result. Which surfaces to sample is confirmed with you when you book.
           </p>
 
           <p>
@@ -64,7 +64,7 @@ export default function LeadPaintTesting() {
             <ol className="space-y-4">
               {[
                 { step: "1", title: "Visual Survey of Suspect Materials", body: "Our assessor walks the entire property and identifies all painted surfaces, components, and materials with a likely lead-paint history based on age, condition, and location." },
-                { step: "2", title: "On-Site Screening and Paint Chip Sampling", body: "Swab screening on site helps identify which surfaces to sample. Small paint chips are then taken through all the paint layers from the surfaces that matter most for your plans, and each sampled spot is sealed afterwards." },
+                { step: "2", title: "On-Site Screening and Paint Chip Sampling", body: "Swab screening on site helps identify which surfaces to sample. Samples are then taken from the surfaces that matter most for your plans, and each sampled spot is sealed afterwards." },
                 { step: "3", title: "Samples Sent to an Accredited Lab", body: "Paint chip samples are sealed, labelled by location and sent to an accredited laboratory under a documented chain of custody. Each sample is $110 + HST." },
                 { step: "4", title: "Written Report with Lab Results and Remediation Recommendations", body: "You receive a written report with the lab result for each sampled surface, where lead was found, and recommendations for safe handling during renovation." },
               ].map((item) => (
@@ -187,7 +187,7 @@ export default function LeadPaintTesting() {
         },
         {
           question: "How does ASADS test for lead paint?",
-          answer: "We use on-site swab screening to help choose surfaces, then take small paint chip samples through all the paint layers and send them to an accredited laboratory. We do not offer XRF scanning. If you need many surfaces surveyed room by room, an XRF survey from an environmental consulting firm may suit you better, and we're happy to say so."
+          answer: "We screen surfaces on site, take small samples from the ones that matter for your plans and send them to an accredited laboratory."
         },
         {
           question: "Can lead paint be left in place?",
