@@ -19,7 +19,7 @@ const organizationSchema = {
     "height": 512
   },
   "image": "https://www.asads.ca/images/toronto-home-inspection-hero.webp",
-  "description": "Professional home inspection services in the Greater Toronto Area since 2009. Certified inspectors providing comprehensive property assessments with same-day reports.",
+  "description": "Home inspection and environmental testing across the GTA and Ontario by an InterNACHI Certified Professional Inspector, with written digital reports.",
   "foundingDate": "2009",
   "foundingLocation": {
     "@type": "Place",
@@ -98,7 +98,7 @@ const aboutPageSchema = {
   "@context": "https://schema.org",
   "@type": "AboutPage",
   "name": "About ASADS Home Inspection",
-  "description": "Learn about ASADS Home Inspection - trusted Ontario home inspectors since 2009 with rigorous standards and commitment to home safety.",
+  "description": "Learn about ASADS Home Inspection: an InterNACHI Certified Professional Inspector serving the GTA and Ontario, with no repair or removal work.",
   "url": "https://www.asads.ca/about",
   "mainEntity": {
     "@type": "Organization",
@@ -165,24 +165,8 @@ const team = [
     experience: "InterNACHI CPI®",
     certs: ["InterNACHI CPI®", "Thermography"],
     verifyUrl: "https://www.nachi.org/certified-inspectors/haroon-choudhry-211835",
-    bio: "Haroon founded ASADS with a mission to provide GTA homeowners with unmatched expertise. Having completed over 2,000 inspections, he leverages his background in structural restoration and general contracting to identify issues others miss.",
+    bio: "Haroon founded ASADS with a mission to provide GTA homeowners with unmatched expertise. He leverages his background in structural restoration and general contracting to identify issues others miss.",
     founder: true,
-  },
-  {
-    name: "Kapil Sharma",
-    role: "Senior Inspector",
-    experience: "10+ Years Experience",
-    certs: ["Thermal Imaging", "Mold Certified"],
-    bio: "Kapil specializes in thermal imaging and advanced moisture detection, with a mold certification that brings extra rigour to every moisture and air quality assessment. His meticulous approach has helped countless clients avoid costly structural repairs.",
-    founder: false,
-  },
-  {
-    name: "Rashid Hussain",
-    role: "Commercial Inspector",
-    experience: "12+ Years Experience",
-    certs: ["P.Eng", "Civil Engineer"],
-    bio: "Rashid leads our commercial division and brings a rare depth of structural knowledge as a licensed Professional Engineer (P.Eng) with a civil engineering background. He specializes in multi-unit residential and commercial facility assessments, applying engineering-level analysis to every inspection.",
-    founder: false,
   },
 ];
 
@@ -225,7 +209,7 @@ export default function About() {
             Certified Home Inspector in Ontario
           </h1>
           <p className="text-lg text-blue-100 mb-8 leading-relaxed max-w-2xl mx-auto">
-            We're a small, experienced team that takes home inspection seriously. Every inspection is led by a certified inspector who gives you straight answers — not vague observations — so you can make your decision with confidence.
+            ASADS is a small, owner-run company that takes home inspection seriously. Every inspection is done by an InterNACHI Certified Professional Inspector who gives you straight answers — not vague observations — so you can make your decision with confidence.
           </p>
           <div className="flex flex-wrap justify-center gap-6 text-sm mb-8">
             {[
@@ -271,7 +255,7 @@ export default function About() {
                   We specialize in high-detail <strong>residential and commercial inspections</strong>, following the InterNACHI Standards of Practice. Haroon's construction background means he understands how buildings are built — and how they fail — giving every inspection a depth that goes beyond a standard visual assessment.
                 </p>
                 <p>
-                  With a proven track record of over <strong>2,000 comprehensive property assessments</strong>, Haroon delivers technical clarity and actionable insights through professional, photographic reporting.
+                  Haroon delivers technical clarity and actionable insights through professional, photographic reporting.
                 </p>
               </div>
               <div className="flex flex-wrap gap-3 mt-8">

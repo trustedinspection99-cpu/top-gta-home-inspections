@@ -624,7 +624,7 @@ const Index = () => {
             </h2>
             <div className="prose prose-lg max-w-none text-gray-600 space-y-4">
               <p>
-                When you search for a <strong>home inspector near me</strong> in Ontario, you need more than just the closest available inspector — you need a certified professional who knows your local housing stock, understands Ontario building codes, and delivers a report you can actually act on. ASADS Home Inspection is one of Ontario's top-rated home inspection companies, serving over 100 cities and towns across the GTA and beyond.
+                When you search for a <strong>home inspector near me</strong> in Ontario, you need more than just the closest available inspector — you need a certified professional who knows your local housing stock, understands Ontario building codes, and delivers a report you can actually act on. ASADS Home Inspection serves over 100 cities and towns across the GTA and beyond.
               </p>
               <p>
                 Whether you're buying a pre-war bungalow in East York, a new build in Vaughan, a century home in Cobourg, or a condo in downtown Mississauga, our certified inspectors have seen it all. We bring local knowledge to every inspection — understanding that a 1950s home in Scarborough has very different concerns than a 2015 townhouse in Brampton. That local expertise is what separates a great home inspector from a generic one.
@@ -633,7 +633,7 @@ const Index = () => {
                 As one of the <strong>best home inspection companies near me</strong> for GTA residents, ASADS offers same-day bookings 7 days a week, comprehensive digital reports delivered within 24 hours, and 14 specialty services under one roof. No matter which Ontario city you're in, you can reach us at <a href="tel:6478019311" className="text-blue-700 font-semibold hover:underline">(647) 801-9311</a> or <a href="/booking" className="text-blue-700 font-semibold hover:underline">book online instantly</a>.
               </p>
               <p>
-                Looking for a <strong>home inspection company near me</strong>? ASADS inspections are done by an InterNACHI Certified Professional Inspector using professional-grade equipment including moisture meters and gas detectors on every inspection, with thermal imaging cameras available as a $150 add-on.
+                Looking for a <strong>home inspection company near me</strong>? ASADS inspections are done by an InterNACHI Certified Professional Inspector using professional-grade equipment including moisture meters on every inspection, with thermal imaging cameras available as a $150 add-on.
               </p>
             </div>
             <div className="mt-8 grid sm:grid-cols-3 gap-4">
