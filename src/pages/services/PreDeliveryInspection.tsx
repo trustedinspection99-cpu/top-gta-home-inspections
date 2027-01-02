@@ -95,8 +95,8 @@ export default function PreDeliveryInspection() {
             <p className="text-slate-700">
               New to the process? Read{" "}
               <a href="/blog/what-is-a-pdi-inspection-ontario" className="text-primary underline">what a PDI inspection is</a>{" "}
-              and use our{" "}
-              <a href="/blog/new-build-home-inspection-checklist-ontario" className="text-primary underline">new build inspection checklist</a>.
+              and see{" "}
+              <a href="/blog/new-build-home-inspection-checklist-ontario" className="text-primary underline">what an independent inspector covers in a new build</a>.
             </p>
           </div>
 
@@ -105,9 +105,9 @@ export default function PreDeliveryInspection() {
             <ol className="space-y-4">
               {[
                 { step: "1", title: "Book Before Your Builder Appointment", body: "Schedule us for the morning of your PDI — or arrive early. We attend as your independent inspector and work alongside the builder's rep during the walk-through." },
-                { step: "2", title: "Systematic 300-Point Inspection", body: "Our inspector works through every room, every system, and every exterior component using a structured checklist calibrated to Ontario Building Code and Tarion warranty standards." },
+                { step: "2", title: "Full-House Inspection", body: "Our inspector works through every room, every system and the exterior, looking for builder deficiencies and incomplete work that should be listed before you sign." },
                 { step: "3", title: "On-The-Spot PDI Form Documentation", body: "Every deficiency is photographed and documented in real-time. We prepare a complete deficiency list to be attached to your PDI form before you sign." },
-                { step: "4", title: "Same-Day Tarion-Ready Report", body: "You receive a full written report with photographs by end of day — formatted to support Tarion warranty claim submissions at every milestone." },
+                { step: "4", title: "Tarion-Ready Report", body: "You receive a written report with photographs that supports your Tarion warranty forms at every milestone." },
               ].map((item) => (
                 <li key={item.step} className="flex items-start gap-4 bg-slate-50 rounded-xl p-4 border border-slate-200">
                   <span className="flex-shrink-0 w-8 h-8 bg-blue-600 text-white rounded-full flex items-center justify-center font-bold text-sm">{item.step}</span>
@@ -220,7 +220,7 @@ export default function PreDeliveryInspection() {
         "Independent from builder",
         "Tarion-compliant reports",
         "Same-day PDF delivery",
-        "300-point checklist",
+        "Full-house inspection",
         "Thermal imaging available",
         "1-year & 2-year milestone inspections",
         "Deficiency negotiation support",

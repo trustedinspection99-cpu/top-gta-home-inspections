@@ -5672,7 +5672,7 @@ export const blogPostsData: BlogPost[] = [
       <p class="mb-4">This approach is increasingly common and accepted by sellers and agents because it makes your offer unconditional without eliminating your due diligence.</p>
 
       <h3 class="font-heading text-xl font-semibold mt-6 mb-3">2. Shortened Inspection Condition</h3>
-      <p class="mb-4">Instead of a standard 5-day inspection condition, offer 24–48 hours. This is less threatening to sellers while still giving you a professional assessment. ASADS provides same-day report delivery to support this compressed timeline.</p>
+      <p class="mb-4">Instead of a standard 5-day inspection condition, offer 24–48 hours. This is less threatening to sellers while still giving you a professional assessment.</p>
 
       <h3 class="font-heading text-xl font-semibold mt-6 mb-3">3. Offer a Higher Price to Compensate for the Condition</h3>
       <p class="mb-4">In a close multiple-offer situation, increasing your bid by $5,000–$10,000 above a competing clean offer may win the property while preserving your inspection condition. Weigh this against the potential risk you're managing.</p>
@@ -5680,13 +5680,12 @@ export const blogPostsData: BlogPost[] = [
       <h3 class="font-heading text-xl font-semibold mt-6 mb-3">4. Accept the Risk — but Know What You're Accepting</h3>
       <p class="mb-4">If you choose to waive, at minimum:</p>
       <ul class="list-disc pl-6 mb-4 space-y-2">
-        <li>Do a thorough visual assessment yourself during your showing — bring a flashlight</li>
         <li>Pull any available information about the property's permit history at the local municipality</li>
         <li>Budget a reserve of $20,000–$30,000 for unexpected repairs within the first 2 years</li>
         <li>Book a <a href="/services/pre-purchase" class="text-primary underline font-medium">post-possession inspection</a> immediately after closing to understand your new home's condition</li>
       </ul>
 
-      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Book a Same-Day Inspection Before Your Offer</h2>
+      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Book an Inspection Before Your Offer</h2>
       <p class="mb-4">ASADS specializes in rapid-turnaround inspections for buyers in competitive situations. We can often accommodate 24-hour bookings across the GTA and deliver the full digital report the same day.</p>
       <p class="mb-4">Call <strong>(647) 801-9311</strong> or <a href="/booking" class="text-primary underline font-medium">book online now</a>.</p>
     `,
@@ -5948,73 +5947,19 @@ export const blogPostsData: BlogPost[] = [
       </ul>
       <p class="mb-4">Tarion does not cover: normal wear and tear, cosmetic items beyond the warranty period, damage from owner misuse, or issues arising from owner-installed components. Tarion also requires timely reporting — Year 1 warranty items must be submitted within the first year, typically in the first 30 days after possession and again near the 1-year anniversary.</p>
 
-      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">New Build Home Inspection Checklist</h2>
-      <p class="mb-4">Use this checklist during your PDI. Check every item and photograph all deficiencies with a timestamp.</p>
-
-      <h3 class="font-heading text-xl font-semibold mt-6 mb-3">Exterior</h3>
+      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">New Build Home Inspection Checklist: What an Independent Inspector Covers</h2>
+      <p class="mb-4">A PDI walk-through with the builder's representative usually takes about an hour and focuses on finishes. An independent inspector covers the whole house and knows where new builds most often have problems. These are the areas covered and the deficiencies we find most often in new Ontario homes:</p>
       <ul class="list-disc pl-6 mb-4 space-y-2">
-        <li>Grading — soil slopes away from foundation at least 6 inches over 10 feet</li>
-        <li>Driveway and walkway — cracks, settlement, proper drainage</li>
-        <li>Siding — gaps, damage, missing pieces, improper overlap</li>
-        <li>Brick/stone — cracked mortar, spalling, missing weep holes above grade</li>
-        <li>Windows and doors — all open, close, lock, and seal properly</li>
-        <li>Caulking — complete and continuous around all windows, doors, and penetrations</li>
-        <li>Soffit, fascia, and eavestroughs — properly installed, no gaps</li>
-        <li>Roof — visible shingle condition, flashing at all penetrations</li>
-        <li>Garage door — opens, closes, auto-reverses safety feature working</li>
+        <li><strong>Exterior and grading:</strong> drainage toward the house, incomplete caulking and flashing, damaged siding or brick, driveway and step settlement</li>
+        <li><strong>Roof and attic:</strong> missing or shifted insulation, bathroom fans not vented outside, roofing and flashing details</li>
+        <li><strong>Basement and structure:</strong> foundation cracks, signs of water, framing and beam details visible in unfinished areas</li>
+        <li><strong>Heating, cooling and ventilation:</strong> equipment set-up, venting, airflow to rooms, HRV or ERV installation</li>
+        <li><strong>Plumbing:</strong> leaks, drainage, fixture installation and water heater set-up</li>
+        <li><strong>Electrical:</strong> panel labelling, outlets and GFCI protection, fixtures and exterior lighting</li>
+        <li><strong>Interior:</strong> doors, windows, floors, stairs and railings, cabinets, counters and trim</li>
+        <li><strong>Hidden moisture and insulation gaps:</strong> found with thermal imaging, which a visual walk-through cannot see</li>
       </ul>
-
-      <h3 class="font-heading text-xl font-semibold mt-6 mb-3">Basement and Foundation</h3>
-      <ul class="list-disc pl-6 mb-4 space-y-2">
-        <li>Foundation walls — no significant cracks, no water staining</li>
-        <li>Floor — no cracks wider than 3mm, no unevenness</li>
-        <li>Sump pit and pump — present if required, pump operational</li>
-        <li>Rough-ins — cleanout, floor drain, utility connections per plan</li>
-        <li>Insulation — present on all exterior walls per specification</li>
-        <li>Vapour barrier — intact and continuous</li>
-      </ul>
-
-      <h3 class="font-heading text-xl font-semibold mt-6 mb-3">Electrical</h3>
-      <ul class="list-disc pl-6 mb-4 space-y-2">
-        <li>Panel — amperage per agreement (typically 200A for new builds), all breakers labeled</li>
-        <li>All outlets — test with outlet tester for correct wiring and polarity</li>
-        <li>GFCI protection — all kitchen, bathroom, garage, and exterior outlets</li>
-        <li>AFCI protection — bedroom circuits (required by Ontario Electrical Safety Code)</li>
-        <li>Light fixtures — all installed per plan, all work</li>
-        <li>Smoke detectors — in every sleeping room and on every floor</li>
-        <li>CO detector — within 5 metres of sleeping areas (Ontario law)</li>
-      </ul>
-
-      <h3 class="font-heading text-xl font-semibold mt-6 mb-3">Plumbing</h3>
-      <ul class="list-disc pl-6 mb-4 space-y-2">
-        <li>Water pressure — acceptable at all fixtures</li>
-        <li>All faucets and toilets — functioning, no leaks</li>
-        <li>Water heater — proper size, T&P valve accessible, no leaks</li>
-        <li>Tubs and showers — drain properly, no backup</li>
-        <li>Caulking — complete around all tubs, showers, and sink-to-counter joints</li>
-        <li>Under-sink plumbing — no leaks, properly supported</li>
-      </ul>
-
-      <h3 class="font-heading text-xl font-semibold mt-6 mb-3">HVAC</h3>
-      <ul class="list-disc pl-6 mb-4 space-y-2">
-        <li>Furnace — brand and efficiency rating matches contract specification</li>
-        <li>HRV (Heat Recovery Ventilator) — installed and operational (required in Ontario new construction)</li>
-        <li>Air conditioning — installed if included, operational</li>
-        <li>Ductwork — all registers present and properly installed, none blocked</li>
-        <li>Thermostat — operational, programmable as spec'd</li>
-      </ul>
-
-      <h3 class="font-heading text-xl font-semibold mt-6 mb-3">Interior Finishes</h3>
-      <ul class="list-disc pl-6 mb-4 space-y-2">
-        <li>Drywall — no cracks, nail pops, or tape joints visible</li>
-        <li>Paint — complete, correct colour per selections, no missed areas</li>
-        <li>Flooring — no squeaks, gaps, or damaged boards; transitions installed</li>
-        <li>Tile — no cracked tiles, grout complete and consistent</li>
-        <li>Cabinetry — all doors and drawers operate smoothly, no damage</li>
-        <li>Countertops — no chips, cracks, or gaps at backsplash</li>
-        <li>Stair handrails — properly secured, compliant height</li>
-        <li>Trim and baseboards — complete, caulked, no gaps at joints</li>
-      </ul>
+      <p class="mb-4">Every deficiency is photographed and listed in a written report you can attach to your PDI form and Tarion warranty forms. Many of these items are hard to judge without training, tools and knowing what the builder is required to complete, which is why an independent PDI inspection is worth booking before you sign.</p>
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Book an Independent PDI Inspection with ASADS</h2>
       <p class="mb-4">ASADS provides <a href="/services/new-construction" class="text-primary underline font-medium">new construction home inspections</a> across Ontario — including attendance at your PDI walkthrough. We provide a detailed written report with photographs that supports your Tarion warranty submissions and gives you leverage with your builder.</p>
@@ -7381,18 +7326,8 @@ export const blogPostsData: BlogPost[] = [
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Why the PDI Form Matters</h2>
       <p class="mb-4">The PDI form is evidence. If a scratch, chip or crack is not on the form, it can be hard to show later that it was there before you moved in rather than caused during the move. Cosmetic damage in particular needs to be recorded at the PDI.</p>
 
-      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">What to Check at Your PDI</h2>
-      <ul class="list-disc pl-6 mb-4 space-y-2">
-        <li><strong>Finishes:</strong> scratches or chips on floors, counters, cabinets, tubs and fixtures; drywall dents and paint.</li>
-        <li><strong>Doors and windows:</strong> they open, close and lock properly; seals and glass are undamaged.</li>
-        <li><strong>Plumbing:</strong> run every tap and shower, flush every toilet, look for leaks under sinks.</li>
-        <li><strong>Electrical:</strong> outlets, switches and lights work; GFCI outlets in wet areas.</li>
-        <li><strong>Heating and cooling:</strong> the furnace or heat pump, thermostat and air conditioning run.</li>
-        <li><strong>Exterior:</strong> grading slopes away from the house; siding, brick, caulking, driveway and steps.</li>
-        <li><strong>Upgrades:</strong> everything in your purchase agreement and upgrade list is actually installed.</li>
-      </ul>
-      <p class="mb-4">For a full room-by-room list, see the <a href="/blog/new-build-home-inspection-checklist-ontario" class="text-primary underline font-medium">new build home inspection checklist</a>.</p>
-
+      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">What an Inspector Checks at Your PDI</h2>
+      <p class="mb-4">An independent inspector covers the exterior and grading, the attic and insulation, the basement and structure, heating, cooling and ventilation, plumbing, electrical and all interior finishes, and uses thermal imaging to find hidden moisture and insulation gaps. Each deficiency is photographed and listed so it can be added to your PDI form before you sign.</p>
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">What Comes After the PDI: Tarion Warranty Forms</h2>
       <p class="mb-4">The PDI is the start of your warranty, not the end. Tarion's statutory warranty has three parts:</p>
       <ul class="list-disc pl-6 mb-4 space-y-2">
