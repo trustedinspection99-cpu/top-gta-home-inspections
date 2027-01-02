@@ -64,10 +64,12 @@ export default function Contact() {
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
           type: 'contact',
+          _subject: `New website message: ${formData.get('firstName')} ${formData.get('lastName')}${selectedService ? ' (' + selectedService + ')' : ''}`,
           name: `${formData.get('firstName')} ${formData.get('lastName')}`,
           email: formData.get('email'),
           phone: formData.get('phone'),
           service: selectedService,
+          address: formData.get('propertyAddress') || '',
           message: formData.get('message'),
           _gotcha: formData.get('_gotcha') || '',
         }),
