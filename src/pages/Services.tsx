@@ -333,7 +333,7 @@ export default function Services() {
               </p>
               <ul className="space-y-1.5 mb-6">
                 {[
-                  "400-point home inspection",
+                  "Full home inspection",
                   "AIHA-certified mold air sampling",
                   "Single coordinated report",
                 ].map(f => (
