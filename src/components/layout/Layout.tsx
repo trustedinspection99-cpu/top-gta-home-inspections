@@ -20,10 +20,8 @@ const websiteSchema = {
   alternateName: "ASADS",
   url: SITE_URL,
   description: "Professional home inspection services in the Greater Toronto Area",
-  publisher: {
-    "@type": "Organization",
-    "@id": `${SITE_URL}/#localbusiness`
-  },
+  // Reference only (Ahrefs 2027-01-02 flagged a bare "Organization" node with no name/logo as incomplete).
+  publisher: { "@id": `${SITE_URL}/#localbusiness` },
   potentialAction: {
     "@type": "SearchAction",
     target: {
@@ -53,7 +51,7 @@ const localBusinessSchema = {
   email: "info@asads.ca",
   priceRange: "$350-$650",
   currenciesAccepted: "CAD",
-  paymentAccepted: "Cash, E-Transfer, Direct Deposit",
+  paymentAccepted: "Interac e-Transfer, Direct Deposit",
   address: {
     "@type": "PostalAddress",
     streetAddress: "45 Duckworth Rd",

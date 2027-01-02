@@ -6,7 +6,7 @@ import { Link } from "react-router-dom";
 import { Shield, CheckCircle, XCircle, Phone, ChevronRight, AlertTriangle } from "lucide-react";
 
 const metaTitle = "ASADS Independence Promise | Conflict-Free Home Inspection Ontario";
-const metaDescription = "ASADS Home Inspection is 100% conflict-free. We do not remediate, do not accept realtor referral fees, and have no financial interest in what we find. Our only job is to tell you the truth.";
+const metaDescription = "ASADS inspects and tests only: no repair or removal work, no realtor referral fees and no financial interest in what we find. Independent reports you can trust.";
 
 export default function OurPromise() {
   const location = useLocation();

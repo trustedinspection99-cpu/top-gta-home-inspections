@@ -9,7 +9,7 @@ import {
 } from "lucide-react";
 
 const metaTitle = "Sample Home Inspection Report | ASADS Ontario";
-const metaDescription = "See a real ASADS home inspection report — P1 safety hazards, P2 deficiencies, P3 maintenance items. Observation, implication, recommendation format. PDF report with photos.";
+const metaDescription = "See a sample ASADS home inspection report: P1 safety hazards, P2 deficiencies and P3 maintenance items, with photos and clear recommendations.";
 
 // Matches the actual ASADS report template priority system
 const PRIORITIES = {

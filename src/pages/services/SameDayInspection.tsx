@@ -19,7 +19,7 @@ import {
 import { Link } from "react-router-dom";
 
 const metaTitle = "Same-Day Home Inspection Ontario | Book Today";
-const metaDescription = "Need a home inspection today in Ontario? ASADS offers same-day home inspections across the GTA — certified inspectors, thermal imaging, digital report in hours. Call (647) 801-9311.";
+const metaDescription = "Need a home inspection soon in Ontario? ASADS schedules quickly across the GTA, with a written digital report and optional thermal imaging. (647) 801-9311.";
 
 const cities = [
   { name: "Toronto", slug: "home-inspection-toronto" },

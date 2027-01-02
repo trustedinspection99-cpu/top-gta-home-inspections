@@ -9,7 +9,7 @@ import {
 } from "lucide-react";
 
 const metaTitle = "First-Time Home Buyer Inspection Ontario | ASADS";
-const metaDescription = "First home in Ontario? ASADS walks first-time buyers through every step of the inspection — what we check, what findings mean, and what questions to ask. Book same-day in the GTA.";
+const metaDescription = "First home in Ontario? ASADS walks first-time buyers through the inspection: what we check, what the findings mean and which questions to ask. Book online.";
 
 const steps = [
   {

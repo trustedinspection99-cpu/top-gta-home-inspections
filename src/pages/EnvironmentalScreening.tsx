@@ -9,7 +9,7 @@ import {
 } from "lucide-react";
 
 const metaTitle = "Environmental Home Inspection Ontario | Mold Asbestos Air";
-const metaDescription = "ASADS screens for mold, asbestos, lead and air quality during home inspections across Ontario. We test during the inspection and refer to accredited labs — no conflict of interest.";
+const metaDescription = "Mould, asbestos, lead and air quality testing with your Ontario home inspection. Samples analysed by an accredited lab. Independent: we do no removal work.";
 
 const screeningItems = [
   {

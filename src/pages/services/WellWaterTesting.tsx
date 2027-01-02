@@ -4,7 +4,7 @@ import { ServicePageTemplate } from "@/components/services/ServicePageTemplate";
 
 export default function WellWaterTesting() {
   const pageTitle = "Private Well Water Testing Ontario | E.coli & Arsenic | ASADS";
-  const metaDescription = "MOH-certified well water test for E.coli, bacteria, nitrates & arsenic. Private wells, cottages & rural Ontario. Sterile kit, accredited lab results. $299 + $220 per sample.";
+  const metaDescription = "Well water testing in Ontario for E. coli, bacteria, nitrates and arsenic. Private wells, cottages and rural homes. Accredited lab results. $299 + lab fee.";
 
   return (
     <ServicePageTemplate

@@ -6,7 +6,7 @@ import { Link } from "react-router-dom";
 import { CheckCircle, Phone, ChevronRight, Zap, Clock, Calendar, AlertTriangle, MapPin, FileText } from "lucide-react";
 
 const metaTitle = "Urgent Home Inspection Ontario | Same-Day & Next-Day Booking";
-const metaDescription = "Need a home inspection fast in Ontario? ASADS offers same-day and next-day inspection appointments across the GTA. Condition expiring soon? Call (647) 801-9311 now.";
+const metaDescription = "Need a home inspection fast in Ontario? ASADS offers quick appointments across the GTA. Condition expiring soon? Call (647) 801-9311.";
 
 const cities = [
   "Toronto", "Mississauga", "Brampton", "Vaughan", "Markham", "Richmond Hill",

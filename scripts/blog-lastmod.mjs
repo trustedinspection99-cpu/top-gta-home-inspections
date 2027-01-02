@@ -14,5 +14,11 @@ const out = {};
 for (const m of xml.matchAll(/<loc>https:\/\/www\.asads\.ca\/blog\/([a-z0-9-]+)<\/loc><lastmod>(\d{4}-\d{2}-\d{2})<\/lastmod>/g)) {
   out[m[1]] = m[2];
 }
+// Also use the real last-changed dates in scripts/sitemap-lastmod.json (written by blog-changed-dates.mjs), because the
+// committed public/sitemap.xml can be older than the content (2027-01-02).
+try {
+  const lm = JSON.parse(readFileSync(resolve(ROOT, 'scripts/sitemap-lastmod.json'), 'utf8')).pages || {};
+  for (const [k, v] of Object.entries(lm)) { const m = k.match(/^\/blog\/([a-z0-9-]+)$/); if (m && out[m[1]] && v > out[m[1]]) out[m[1]] = v; }
+} catch {}
 writeFileSync(resolve(ROOT, 'src/data/blogLastmod.json'), JSON.stringify(out, null, 1) + '\n');
 console.log(`blog-lastmod: ${Object.keys(out).length} posts`);

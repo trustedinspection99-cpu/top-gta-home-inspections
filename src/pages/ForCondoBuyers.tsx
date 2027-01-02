@@ -6,7 +6,7 @@ import { Link } from "react-router-dom";
 import { CheckCircle, Phone, ChevronRight, Building2, Thermometer, FileText, AlertTriangle, Clock } from "lucide-react";
 
 const metaTitle = "Condo Home Inspection Ontario | ASADS Condo Specialists";
-const metaDescription = "Buying a condo in Ontario? ASADS condo inspections are $399. Thermal imaging add-on ($150), digital report. We know what condo buyers need to check — and what most inspectors miss.";
+const metaDescription = "Buying a condo in Ontario? ASADS condo inspections are $399, with a $150 thermal imaging add-on and a digital report covering what condo buyers need to check.";
 
 const condoFindings = [
   { finding: "Balcony door seal failure", detail: "Failed seals allow water infiltration and heat loss — common in high-rise condos 10+ years old." },

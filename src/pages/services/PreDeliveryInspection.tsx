@@ -3,7 +3,7 @@ import { ServicePageTemplate } from "@/components/services/ServicePageTemplate";
 
 export default function PreDeliveryInspection() {
   const pageTitle = "PDI Inspection Ontario | Pre-Delivery Inspection | ASADS";
-  const metaDescription = "Independent PDI inspection Ontario. Catch builder deficiencies before your Tarion closing. Certified inspector, digital report. Toronto, GTA & Ontario. From $349.";
+  const metaDescription = "Independent PDI inspection in Ontario. Catch builder deficiencies before your Tarion closing, with a digital report. Toronto, GTA and Ontario. From $450.";
 
   return (
     <ServicePageTemplate

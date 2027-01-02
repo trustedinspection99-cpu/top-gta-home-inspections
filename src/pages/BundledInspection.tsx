@@ -9,7 +9,7 @@ import {
 } from "lucide-react";
 
 const metaTitle = "Bundled Home Inspection Ontario | Mold Asbestos Air Same Day";
-const metaDescription = "Book your home inspection plus mold, asbestos, lead or air quality testing in one visit. ASADS bundles specialty tests with every inspection across Ontario. Same-day results.";
+const metaDescription = "Book your home inspection with mould, asbestos, lead or air quality testing in one visit. ASADS combines specialty tests with inspections across Ontario.";
 
 const addOns = [
   {

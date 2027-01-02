@@ -6,7 +6,7 @@ import { Link } from "react-router-dom";
 import { CheckCircle, Phone, ChevronRight, TrendingUp, Building2, Thermometer, FileText, DollarSign, Layers } from "lucide-react";
 
 const metaTitle = "Home Inspection for Investors Ontario | Multi-Unit & Portfolio";
-const metaDescription = "Real estate investors in Ontario trust ASADS for multi-unit, duplex, triplex, and portfolio inspections. Volume pricing, investor-focused reports, digital report. Call (647) 801-9311.";
+const metaDescription = "Home inspections for Ontario real estate investors: duplexes, triplexes, multi-unit and rental properties, with clear written reports. Call (647) 801-9311.";
 
 export default function ForInvestors() {
   const location = useLocation();

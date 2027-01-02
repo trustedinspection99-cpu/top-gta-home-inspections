@@ -5,7 +5,7 @@ import { Link } from "react-router-dom";
 import { CheckCircle, Phone, ChevronRight, Shield, AlertTriangle, FileText, Clock, Home } from "lucide-react";
 
 const metaTitle = "Insurance Home Inspection Ontario | Insurer Required";
-const metaDescription = "Ontario insurer requiring a home inspection before coverage? ASADS provides insurance-compliant home inspections for older homes. Digital report. Call (647) 801-9311.";
+const metaDescription = "Insurer asking for a home inspection before coverage? ASADS provides insurance inspections for older Ontario homes, with a digital report. (647) 801-9311.";
 
 const whatInsurersCare = [
   {

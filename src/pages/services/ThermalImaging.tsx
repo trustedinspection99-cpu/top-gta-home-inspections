@@ -3,7 +3,7 @@ import { ServicePageTemplate } from "@/components/services/ServicePageTemplate";
 
 export default function ThermalImaging() {
   const pageTitle = "Thermal Imaging Home Inspection Ontario | $150 | ASADS";
-  const schemaDescription = "Thermal imaging & infrared roof inspection across Ontario. FLIR® certified thermographers detect hidden moisture, roof leaks & electrical faults. Brampton, Markham, Toronto, GTA.";
+  const schemaDescription = "Thermal imaging home inspection in Ontario: an infrared scan for hidden moisture, missing insulation and hot electrical connections. $150 add-on or $350 alone.";
 
   return (
     <ServicePageTemplate

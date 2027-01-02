@@ -97,7 +97,7 @@ lines.push('');
 // Blog posts
 // Blog posts hidden from Google (src/data/noindexBlogSlugs.json) stay out of the sitemap.
 const noindexBlogSlugs = new Set(JSON.parse(readFileSync(resolve(ROOT, 'src/data/noindexBlogSlugs.json'), 'utf8')));
-blogSlugs.forEach((s, i) => { if (!noindexBlogSlugs.has(s)) lines.push(url(`/blog/${s}`, '0.7', 'monthly', blogDates[i] || TODAY)); });
+blogSlugs.forEach((s, i) => { if (!noindexBlogSlugs.has(s)) { const d = [blogDates[i], LASTMOD.pages[`/blog/${s}`]].filter(Boolean).sort().pop(); lines.push(url(`/blog/${s}`, '0.7', 'monthly', d || TODAY)); } });
 lines.push('');
 
 // Service × City cross-pages (clean city slug: /services/mold-inspection/brampton)

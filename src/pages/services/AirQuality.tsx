@@ -5,7 +5,7 @@ import { ServicePageTemplate } from "@/components/services/ServicePageTemplate";
 
 export default function AirQuality() {
   const pageTitle = "Home Air Quality Testing Ontario | From $650 | ASADS";
-  const schemaDescription = "Air quality testing Ontario from $650 ($350 visit + $150 per sample). Lab analysis for VOCs, mold spores & allergens. AIHA accredited. Toronto, GTA & Ontario. Same-day sampling.";
+  const schemaDescription = "Home and indoor air quality testing in Ontario: $350 visit + $150 per sample, from $650. Mould spores, VOCs and allergens, analysed by an accredited lab.";
 
   return (
     <ServicePageTemplate
