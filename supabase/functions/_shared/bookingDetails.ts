@@ -174,7 +174,7 @@ export function bookingScopeText(service: string): string {
   return [
     `SCOPE: ${d.title}`,
     'PRICE (plus HST):', ...d.price.map((x) => '• ' + x),
-    'CLIENT WAS TOLD:', ...d.expect.map((x) => '• ' + x),
+    'ON-SITE NOTES (explain in person, not in the email):', ...d.expect.map((x) => '• ' + x),
     `BRING: ${BRING[key] ?? 'standard kit'}`,
   ].join('\n');
 }
@@ -197,20 +197,18 @@ export function prettyDate(date: string | null | undefined): string {
 }
 
 export function bookingDetailsHtml(service: string, preferredDate?: string | null): string {
-  const key = serviceKey(service);
-  const d = key ? TABLE[key] : null;
+  // Owner 2027-01-02: short and welcoming. The client's chosen date is reserved subject to availability and we call
+  // only if it needs to change. Prices, sampling details and preparation notes are explained and signed in person,
+  // not in this email (clients were cancelling after reading the old version).
   const hasDate = !!preferredDate && !/^(flexible|any|asap)?$/i.test(String(preferredDate).trim());
-  const body = hasDate
-    ? `<p style="margin:0 0 6px;font-weight:700;color:#166534">Your booking is confirmed for ${esc(prettyDate(preferredDate))}</p>
-<p style="margin:0;color:#14532d">We have your request and we will be there on the day you asked for. If we cannot make that date, we will call you to arrange the nearest available date. <b>If you do not hear from us, your appointment is confirmed.</b></p>`
-    : `<p style="margin:0 0 6px;font-weight:700;color:#166534">We have your booking request</p>
-<p style="margin:0;color:#14532d">You did not choose a date, so we will call you to set one.</p>`;
-  const notice = `<div style="background:#f0fdf4;border:1px solid #86efac;border-radius:8px;padding:14px 16px;margin:16px 0">
-${body}
-<p style="margin:8px 0 0;color:#14532d">Appointments start at 10:00 AM or later. To cancel or reschedule, please call us at <a href="tel:+16478019311">(647) 801-9311</a>.</p>
-</div>`;
-  if (!d) return notice;
-  return notice +
-    `<p style="margin:16px 0 4px;font-weight:700">${esc(d.title)}: price</p>` + list([...d.price, 'All prices are plus 13% HST.']) +
-    `<p style="margin:8px 0 4px;font-weight:700">What to expect</p>` + list(d.expect);
+  const when = hasDate
+    ? `<p style="margin:0 0 6px;font-weight:700;color:#1e3a8a">Your preferred date: ${esc(prettyDate(preferredDate))}</p>
+<p style="margin:0;color:#1e3a8a">We have reserved this date for you, subject to availability. If we need to adjust the date or time, we will call you to find one that suits you.</p>`
+    : `<p style="margin:0 0 6px;font-weight:700;color:#1e3a8a">We will be in touch to choose a date</p>
+<p style="margin:0;color:#1e3a8a">You did not pick a date, so we will call you to find a time that suits you.</p>`;
+  return `<div style="background:#eff6ff;border:1px solid #bfdbfe;border-radius:8px;padding:14px 16px;margin:16px 0">
+${when}
+</div>
+<p style="margin:16px 0 8px">At the start of the visit we will walk you through the service and the paperwork, and answer any questions you have. Your inspector is an InterNACHI Certified Professional Inspector (CPI&reg;).</p>
+<p style="margin:0 0 8px">Need to change something? Just call or text us at <a href="tel:+16478019311">(647) 801-9311</a>.</p>`;
 }

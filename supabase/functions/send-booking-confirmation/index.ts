@@ -44,11 +44,11 @@ serve(async (req) => {
 <body>
   <div class="wrap">
     <div class="header">
-      <h1>${hasDate ? 'Your Booking Is Confirmed' : 'Booking Request Received'}</h1>
+      <h1>Thank You for Your Booking</h1>
       <p>ASADS Home Inspection · (647) 801-9311</p>
     </div>
     <div class="body">
-      <p style="color:#374151;font-size:15px;margin:0 0 20px">Hi ${client_name}, thank you for booking with ASADS Home Inspection. Here are your booking details:</p>
+      <p style="color:#374151;font-size:15px;margin:0 0 20px">Hi ${client_name}, thank you for choosing ASADS Home Inspection. We have received your booking and look forward to helping you. Here are the details:</p>
       <div class="row"><span class="label">Property</span><span class="value">${address}, ${city}</span></div>
       <div class="row"><span class="label">Service</span><span class="value">${inspection_type}</span></div>
       <div class="row"><span class="label">Preferred date/time</span><span class="value">${preferred_date}</span></div>
@@ -88,7 +88,7 @@ serve(async (req) => {
         body: JSON.stringify({
           from: "ASADS Home Inspection <bookings@asads.ca>",
           to: [client_email],
-          subject: hasDate ? `Your booking is confirmed — ${address}, ${prettyDate(preferred_date)}` : `We received your booking request — ${address}, ${city}`,
+          subject: `Thank you for booking with ASADS Home Inspection — ${inspection_type}`,
           html: clientHtml,
         }),
       });

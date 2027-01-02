@@ -79,7 +79,7 @@ export async function addBookingToCalendar(r: Req): Promise<void> {
     const lines = [
       flexible
         ? 'NEW BOOKING, no date chosen: call the client to set a date.'
-        : 'NEW BOOKING: the client was told it is CONFIRMED for this date. Call them ONLY if you cannot make it, to arrange the nearest available date.',
+        : 'NEW BOOKING: the client was told this date is reserved, subject to availability. Call them only if the date or time needs to change.',
       '',
       `Client: ${r.name ?? ''}`,
       `Phone: ${r.phone ?? ''}`,

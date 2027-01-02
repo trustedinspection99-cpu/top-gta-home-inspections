@@ -101,7 +101,7 @@ export default function Booking() {
       if (response.ok) {
         logBookingSubmit("booking page");
         toast({
-          title: "You're Booked!",
+          title: "Thank you, we have your booking!",
           description: BOOKED_NOTE,
         });
         setStep(4);
@@ -386,7 +386,7 @@ export default function Booking() {
                   <div className="w-20 h-20 bg-accent/20 rounded-full flex items-center justify-center mx-auto mb-4">
                     <CheckCircle className="h-10 w-10 text-accent" />
                   </div>
-                  <h2 className="font-heading text-2xl font-bold mb-2">You're Booked!</h2>
+                  <h2 className="font-heading text-2xl font-bold mb-2">Thank You, We Have Your Booking!</h2>
                   <p className="text-muted-foreground">Thank you, {formData.firstName}! Here's a summary of your booking:</p>
                 </div>
 
@@ -418,7 +418,7 @@ export default function Booking() {
                 <div className="grid sm:grid-cols-2 gap-4 max-w-md mx-auto mb-8">
                   <div className="bg-primary/10 rounded-lg p-4 text-center">
                     <Phone className="h-5 w-5 text-primary mx-auto mb-2" />
-                    <p className="text-sm font-medium text-primary">You're Booked</p>
+                    <p className="text-sm font-medium text-primary">Your Date</p>
                     <p className="text-xs text-muted-foreground mt-1">{BOOKED_NOTE}</p>
                   </div>
                   <div className="bg-primary/10 rounded-lg p-4 text-center">

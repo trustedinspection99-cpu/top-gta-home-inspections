@@ -207,25 +207,22 @@ ${job?.id ? '<li>Job ID: ' + job.id + '</li>' : ''}
         body: JSON.stringify({
           from: 'bookings@asads.ca',
           to: email,
-          subject: (preferred_date && !/^(flexible|any|asap)$/i.test(String(preferred_date).trim()))
-            ? 'Your booking is confirmed — ' + service + ', ' + prettyDate(preferred_date)
-            : 'We received your booking request — ' + service,
+          subject: 'Thank you for booking with ASADS Home Inspection — ' + service,
           html: `<div style="font-family:Arial,sans-serif;max-width:600px;margin:0 auto">
 <div style="background:#1d4ed8;padding:24px 32px;border-radius:12px 12px 0 0">
 <p style="color:#fff;font-size:20px;font-weight:900;margin:0">ASADS Home Inspection</p>
 </div>
 <div style="background:#fff;padding:32px;border:1px solid #e2e8f0;border-top:0;border-radius:0 0 12px 12px">
 <p>Hi ${firstName},</p>
-<p>Thank you for booking with ASADS Home Inspection. Here are your booking details:</p>
+<p>Thank you for choosing ASADS Home Inspection. We have received your booking and look forward to helping you. Here are the details you sent us:</p>
 <ul>
 <li><strong>Service:</strong> ${service}</li>
-<li><strong>Preferred date:</strong> ${preferred_date || 'Flexible'}</li>
+<li><strong>Preferred date:</strong> ${preferred_date ? prettyDate(preferred_date) : 'Flexible'}</li>
 <li><strong>Preferred time:</strong> ${preferred_time || 'Any time'}</li>
 ${address ? '<li><strong>Address:</strong> ' + address + '</li>' : ''}
 </ul>
 ${bookingDetailsHtml(service, preferred_date)}
-<p>For urgent bookings or questions, call <a href="tel:+16478019311">(647) 801-9311</a>.</p>
-<p>— Haroon Choudhry<br>ASADS Home Inspection</p>
+<p>Kind regards,<br>Haroon Choudhry<br>InterNACHI Certified Professional Inspector (CPI&reg;)<br>ASADS Home Inspection · <a href="tel:+16478019311">(647) 801-9311</a> · asads.ca</p>
 </div></div>`,
         }),
       }).catch(() => {}));

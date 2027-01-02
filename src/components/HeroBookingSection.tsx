@@ -196,7 +196,7 @@ export function HeroBookingSection({
             {status === "sent" ? (
               <div className="py-6 text-center">
                 <CheckCircle2 className="h-12 w-12 text-green-500 mx-auto mb-3" />
-                <p className="font-bold text-xl text-gray-900 mb-2">You're Booked!</p>
+                <p className="font-bold text-xl text-gray-900 mb-2">Thank You, We Have Your Booking!</p>
                 <p className="text-gray-500 text-sm">{BOOKED_NOTE}</p>
               </div>
             ) : (

@@ -274,7 +274,7 @@ const Index = () => {
                 <div className="py-4">
                   <div className="flex items-center gap-2 mb-4">
                     <CheckCircle2 className="h-6 w-6 text-green-500 shrink-0" />
-                    <p className="font-bold text-lg text-gray-900">You're Booked</p>
+                    <p className="font-bold text-lg text-gray-900">Thank You, We Have Your Booking</p>
                   </div>
                   <p className="text-sm text-gray-600 mb-3">{BOOKED_NOTE}</p>
                   <div className="bg-gray-50 rounded-xl border border-gray-200 divide-y divide-gray-200 text-sm mb-4">
