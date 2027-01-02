@@ -108,11 +108,15 @@ const faqSchema = {
 const localBusinessSchema = {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
+  // Same @id as the site-wide LocalBusiness in Layout.tsx so search engines merge them (Ahrefs 2027-01-02).
+  "@id": `${SITE_URL}/#localbusiness`,
   "name": "ASADS Home Inspection",
   "image": `${SITE_URL}/images/og-default.jpg`,
+  "logo": `${SITE_URL}/logo.png`,
   "url": SITE_URL,
   "telephone": "+16478019311",
-  "priceRange": "$400-$600",
+  "email": "info@asads.ca",
+  "priceRange": "$350-$650",
   "description": "Certified home inspector in Toronto, GTA & Ontario. Following InterNACHI Standards of Practice, with specialty services including mold, asbestos and air quality testing. Digital reports.",
   "address": {
     "@type": "PostalAddress",
