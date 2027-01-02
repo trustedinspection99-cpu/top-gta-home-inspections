@@ -103,7 +103,7 @@ lines.push('');
 // Service × City cross-pages (clean city slug: /services/mold-inspection/brampton)
 serviceSlugs.forEach(svc => {
   citySlugs.forEach(city => {
-    lines.push(url(`/services/${svc}/${city}`, '0.6', 'monthly', LASTMOD.groups.serviceCity || TODAY));
+    lines.push(url(`/services/${svc}/${city}`, '0.6', 'monthly', LASTMOD.pages[`/services/${svc}/${city}`] || LASTMOD.groups.serviceCity || TODAY));
   });
   lines.push('');
 });
