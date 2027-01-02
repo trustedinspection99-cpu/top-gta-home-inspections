@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { formError, gaEvent } from "@/lib/leadSource";
+import { formError, gaEvent, getCameFrom } from "@/lib/leadSource";
 import { Helmet } from "react-helmet-async";
 import { Layout } from "@/components/layout/Layout";
 import { TrustBadges } from "@/components/home/TrustBadges";
@@ -154,11 +154,13 @@ const Index = () => {
           name: formData.name,
           email: formData.email,
           phone: formData.phone,
-          service: formData.service || 'Not specified',
+          // Option text carries the price ("Condo Inspection — From $399"); send only the service name (2027-01-02)
+          service: (formData.service || 'Not specified').split(' — ')[0].trim(),
           city: formData.city,
           unit: formData.unit,
           preferred_date: formData.preferred_date || 'Flexible',
           preferred_time: formData.time_slot,
+          came_from: getCameFrom('homepage quote form'),
         }),
       });
       if (res.ok) gaEvent('generate_lead', { form: 'homepage quote form' }); else formError('homepage quote form', res.status);
