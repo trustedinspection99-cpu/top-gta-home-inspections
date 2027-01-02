@@ -4,15 +4,15 @@ import { BuyerQuestions } from "@/components/services/BuyerQuestions";
 import { ServicePageTemplate } from "@/components/services/ServicePageTemplate";
 
 export default function AirQuality() {
-  const pageTitle = "Air Quality Testing Ontario | VOC, Mold & Allergens | ASADS";
+  const pageTitle = "Home Air Quality Testing Ontario | From $650 | ASADS";
   const schemaDescription = "Air quality testing Ontario from $650 ($350 visit + $150 per sample). Lab analysis for VOCs, mold spores & allergens. AIHA accredited. Toronto, GTA & Ontario. Same-day sampling.";
 
   return (
     <ServicePageTemplate
-      title="Air Quality Testing"
+      title="Home & Indoor Air Quality Testing"
       metaTitle={pageTitle}
       metaDescription={schemaDescription}
-      heroTitle="Certified Air Quality Testing & Indoor Air Quality Assessment"
+      heroTitle="Home & Indoor Air Quality Testing"
       heroSubtitle="Comprehensive indoor air quality testing for VOCs, allergens, particulates, mold spores, and airborne contaminants. Professional air quality testing across Toronto, Hamilton, Brampton, and the GTA."
       icon={Wind}
       price="From $650"

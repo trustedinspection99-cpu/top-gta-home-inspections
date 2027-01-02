@@ -2592,5 +2592,46 @@
         "href": "/locations/home-inspection-toronto"
       }
     ]
+  },
+  "mold-inspection/toronto": {
+    "heading": "Mould Inspection and Mould Testing in Toronto",
+    "paragraphs": [
+      "Toronto homes develop mould in predictable places. Century homes in the Annex, Leslieville, Riverdale and the Junction often have damp stone or brick basements and older windows that gather condensation. Post-war bungalows in North York, Scarborough and Etobicoke commonly show mould in finished basements after a leak or flood, and in bathrooms without a working exhaust fan. Condos and newer towers see it around windows and behind furniture on cold exterior walls.",
+      "A Toronto mould inspection starts with a visual check and moisture readings, with thermal imaging to find damp areas behind walls and under floors without opening them. If testing is needed, air samples are taken inside the home and outside for comparison and analysed by an accredited laboratory, so you can see whether indoor spore levels are higher than normal.",
+      "Mould inspection is $450, including thermal imaging, moisture mapping and a written report. Air sampling can be added for $350 plus $150 per sample. ASADS inspects and tests only and does not do mould removal, so the results and recommendations are independent.",
+      "Buying in Toronto? If the listing mentions a past leak, fresh paint in the basement or a musty smell, a mould inspection before your condition deadline tells you what you are dealing with."
+    ],
+    "questions": [
+      [
+        "Can you test for mould without opening walls?",
+        "Yes. Moisture readings and thermal imaging show where walls or floors are damp, and air samples compared with an outdoor sample show whether mould is affecting the air inside. Walls are not opened during the inspection."
+      ],
+      [
+        "Do you inspect Toronto condos for mould?",
+        "Yes. We inspect inside your unit, including windows, exterior walls, bathrooms and around the heating and cooling unit. Areas outside your unit are the condominium corporation's responsibility."
+      ],
+      [
+        "How much does mould testing cost in Toronto?",
+        "A mould inspection is $450. Air sampling adds $350 plus $150 per sample, plus HST. The number of samples depends on the home and is confirmed with you when you book."
+      ]
+    ],
+    "links": [
+      {
+        "label": "Air quality testing in Toronto",
+        "href": "/services/air-quality/toronto"
+      },
+      {
+        "label": "Mould inspection in Ontario",
+        "href": "/services/mold-inspection"
+      },
+      {
+        "label": "Mould vs mold",
+        "href": "/blog/mould-vs-mold"
+      },
+      {
+        "label": "Home inspection in Toronto",
+        "href": "/locations/home-inspection-toronto"
+      }
+    ]
   }
 }

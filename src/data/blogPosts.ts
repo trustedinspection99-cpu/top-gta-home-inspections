@@ -1012,8 +1012,8 @@ export const blogPostsData: BlogPost[] = [
     id: 19,
     slug: "aluminum-wiring-toronto-homes",
     title: "Aluminum Wiring in Toronto Homes: What Every Buyer Needs to Know",
-    metaTitle: "Aluminum Wiring Toronto Homes | Insurance & Fire Risk",
-    metaDescription: "Aluminum wiring in your Toronto or Ontario home? Insurers may cancel your policy. Learn the fire risks, remediation cost, and what your inspector checks.",
+    metaTitle: "Aluminum Wiring in Houses: Ontario Risks & Insurance | ASADS",
+    metaDescription: "Aluminum wiring in Ontario houses built 1965-1978: why it matters, what insurers ask, the fire risk at connections, and how an inspection finds it.",
     excerpt: "Aluminum wiring was installed in thousands of GTA homes during the 1960s and 70s. Here's what buyers need to know about insurance, fire risk, and remediation options.",
     category: "Electrical Safety",
     author: "ASADS Team",
@@ -1022,6 +1022,7 @@ export const blogPostsData: BlogPost[] = [
     image: "https://images.unsplash.com/photo-1621905252507-b35492cc74b4?w=800&h=500&fit=crop",
     featured: false,
     content: `
+      <div class="bg-blue-50 border-l-4 border-blue-600 p-4 mb-6 rounded"><p class="mb-0"><strong>Quick answer:</strong> Aluminum branch wiring was used in many Ontario houses built from about 1965 to 1978. The wire itself is not the problem; the risk is at connections, where aluminum can loosen and overheat if devices are not rated for it. Insurers often ask whether it is present and whether it has been remediated by a licensed electrician. A home inspection checks the panel and a sample of outlets and switches and tells you what was found.</p></div>
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Why Aluminum Wiring Is a Red Flag in GTA Real Estate</h2>
       <p class="mb-4">Between approximately 1965 and 1978, aluminum wiring was used as a less expensive alternative to copper in residential construction across Canada. During that period, thousands of Toronto, Etobicoke, North York, Scarborough, and Mississauga homes were wired entirely — or partially — with aluminum. Today, it is one of the most commonly flagged issues in pre-purchase home inspections in the GTA.</p>
       <p class="mb-4">If you are buying a home built during this era, or already own one, understanding aluminum wiring is essential — not just for safety, but for insurability.</p>
@@ -1035,7 +1036,7 @@ export const blogPostsData: BlogPost[] = [
         <li><strong>Fire risk:</strong> According to the Canadian Standards Association (CSA), homes with aluminum wiring have a significantly higher fire risk if connections are not properly maintained and upgraded.</li>
       </ul>
 
-      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">How to Identify Aluminum Wiring in a Toronto Home</h2>
+      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">How Inspectors Identify Aluminum Wiring in a Toronto Home</h2>
       <p class="mb-4">Your home inspector will check several indicators during a pre-purchase inspection:</p>
       <ul class="list-disc pl-6 mb-4 space-y-2">
         <li>The electrical panel: aluminum branch circuit wiring appears silver in colour, not the orange/red of copper. The wire sheathing may be labelled "AL" or "Aluminum."</li>
@@ -1043,7 +1044,7 @@ export const blogPostsData: BlogPost[] = [
         <li>Build date: homes built 1965–1978 have the highest probability. Some were re-wired later; some retain original aluminum throughout.</li>
         <li>Permit history: a City of Toronto building permit pull can reveal if electrical upgrades were completed under permit.</li>
       </ul>
-      <p class="mb-4">Our inspectors use thermal imaging as part of every pre-purchase inspection. Heat signatures at outlet and switch locations are a reliable indicator of high-resistance aluminum connections that have not been properly remediated.</p>
+      <p class="mb-4">Thermal imaging, available as a $150 add-on, can show heat at outlet and switch locations, which helps point to connections that need attention. Any repair or remediation should be done by a licensed electrician.</p>
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">The Insurance Problem</h2>
       <p class="mb-4">This is where aluminum wiring becomes a practical problem for GTA homebuyers. Many Ontario insurance providers will not issue a new homeowner policy, or will significantly surcharge an existing policy, on a home with unmodified aluminum wiring. Insurers that do provide coverage typically require one of the following before binding:</p>
@@ -7675,6 +7676,40 @@ export const blogPostsData: BlogPost[] = [
       <p class="mb-4">Ask your broker exactly what the insurer wants documented. If a known issue is likely to come up, such as active knob-and-tube wiring, it may be better to have a licensed trade assess or correct it first. An independent inspection report goes to you first, so you can see the findings before deciding what to share with your broker.</p>
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Insurance inspections with ASADS</h2>
       <p class="mb-4">ASADS Home Inspection provides <a href="/services/insurance-inspection" class="text-primary underline">insurance home inspections</a> that document the roof, electrical, plumbing, heating and visible water issues insurers ask about. The insurer decides on coverage; the report records what was visible on the day. Read more: <a href="/blog/insurance-home-inspection-ontario" class="text-primary underline">insurance home inspections in Ontario</a>, or call (647) 801-9311.</p>
+    `,
+  },
+  {
+    id: 129,
+    slug: "asbestos-ceiling-tiles-ontario",
+    title: "Asbestos Ceiling Tiles: How to Know If Your Ceiling Tiles Contain Asbestos",
+    metaTitle: "Asbestos Ceiling Tiles in Ontario Homes | ASADS",
+    metaDescription: "Do your ceiling tiles contain asbestos? Which Ontario homes have them, what they look like, the risk when disturbed and how lab testing confirms it.",
+    excerpt: "Ceiling tiles installed before about 1990 can contain asbestos. Here is which homes have them, why you cannot tell by looking, and how testing gives you a clear answer before renovation.",
+    category: "Asbestos",
+    author: "ASADS Home Inspection",
+    date: "2027-01-02",
+    readTime: "5 min read",
+    image: "https://images.unsplash.com/photo-1493809842364-78817add7ffb?w=800&h=500&fit=crop",
+    featured: false,
+    content: `
+      <div class="bg-blue-50 border-l-4 border-blue-600 p-4 mb-6 rounded"><p class="mb-0"><strong>Quick answer:</strong> Ceiling tiles installed in Canadian homes and buildings before about 1990 can contain asbestos, especially 12 x 12 inch glued-on tiles and some suspended (drop) ceiling tiles from the 1950s to the 1980s. You cannot tell by looking; only laboratory analysis of a sample confirms it. Intact tiles left alone are low risk. The risk comes when they are cut, drilled, broken or removed.</p></div>
+      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Which Ontario Homes Have Asbestos Ceiling Tiles?</h2>
+      <p class="mb-4">Asbestos was added to many building products in Canada for fire resistance and durability until it was phased out through the 1980s; the federal ban took effect in 2018. Ceiling tiles were one of them. They are most common in:</p>
+      <ul class="list-disc pl-6 mb-4 space-y-2">
+        <li>Finished basements and recreation rooms from the 1950s to the 1980s</li>
+        <li>Kitchens and hallways with 12 x 12 inch tiles glued or stapled to the ceiling</li>
+        <li>Suspended (drop) ceilings in basements, offices, churches and older commercial units</li>
+        <li>Homes where older tiles were painted over or covered by a newer ceiling</li>
+      </ul>
+      <p class="mb-4">The adhesive used to glue older tiles in place can also contain asbestos, so it is often tested together with the tile.</p>
+      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Can You Tell by Looking?</h2>
+      <p class="mb-4">No. Older ceiling tiles often have a pinhole, fissured or textured pattern, but so do many modern mineral-fibre and fibreglass tiles that contain no asbestos. Age, pattern and labels can raise suspicion, but only laboratory analysis of a sample gives a reliable answer. That is why contractors and insurers ask for test results rather than a visual opinion.</p>
+      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">When Are Asbestos Ceiling Tiles a Risk?</h2>
+      <p class="mb-4">Tiles in good condition that are left in place release little or nothing. The risk rises when tiles are damaged by water, sag or crumble, or when work disturbs them: removing a drop ceiling, cutting in pot lights, running new wiring or ductwork, or demolishing a basement. Breathing asbestos fibres is linked to serious lung diseases that can appear decades later.</p>
+      <p class="mb-4">In Ontario, contractors must identify asbestos before they disturb suspect materials, so testing before a renovation avoids delays and surprises. If asbestos is found, removal or repair should be done by a qualified abatement contractor. ASADS tests and reports only and does not do removal work, so the results are independent.</p>
+      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Testing Ceiling Tiles with ASADS</h2>
+      <p class="mb-4">An InterNACHI Certified Professional Inspector visits, identifies the suspect ceiling materials and takes samples safely, and an accredited laboratory analyses them. You receive a written report listing each material, where it was sampled and whether asbestos was detected. The visit is $350 plus $110 per sample, plus HST. Which materials to sample is confirmed with you when you book.</p>
+      <p class="mb-4">Related: <a href="/blog/do-popcorn-ceilings-have-asbestos" class="text-primary underline">do popcorn ceilings have asbestos?</a>, <a href="/blog/when-was-asbestos-used-in-homes-canada" class="text-primary underline">when asbestos was used in Canadian homes</a>, and <a href="/services/asbestos-testing" class="text-primary underline">asbestos testing in Ontario</a>. To book, call (647) 801-9311 or use the form on this page.</p>
     `,
   },
 ];

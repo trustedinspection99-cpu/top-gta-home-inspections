@@ -2,16 +2,16 @@ import { Thermometer, Zap, Droplets, Home, ShieldCheck, Search } from "lucide-re
 import { ServicePageTemplate } from "@/components/services/ServicePageTemplate";
 
 export default function ThermalImaging() {
-  const pageTitle = "Thermal Imaging & Infrared Roof Inspection Ontario | ASADS";
+  const pageTitle = "Thermal Imaging Home Inspection Ontario | $150 | ASADS";
   const schemaDescription = "Thermal imaging & infrared roof inspection across Ontario. FLIR® certified thermographers detect hidden moisture, roof leaks & electrical faults. Brampton, Markham, Toronto, GTA.";
 
   return (
     <ServicePageTemplate
-      title="Thermal Imaging & Thermographic Inspection"
+      title="Thermal Imaging Home Inspection"
       metaTitle={pageTitle}
       metaDescription={schemaDescription}
-      heroTitle="Thermal Imaging, Infrared Roof Inspection & Thermographic Scan"
-      heroSubtitle="See what standard inspections miss. FLIR®-certified thermographers perform thermal imaging, infrared roof inspection, infrared roof scans, and thermographic scanning across Brampton, Markham, Vaughan, Toronto, Burlington, Oakville, and all of Ontario — detecting hidden moisture, roof leaks, and electrical hazards without opening walls."
+      heroTitle="Thermal Imaging Home Inspection & Infrared Scan"
+      heroSubtitle="See what standard inspections miss. An InterNACHI Certified Professional Inspector performs thermal imaging, infrared roof inspection, infrared roof scans, and thermographic scanning across Brampton, Markham, Vaughan, Toronto, Burlington, Oakville, and all of Ontario — detecting hidden moisture, roof leaks, and electrical hazards without opening walls."
       icon={Search}
       price="Add-on or Standalone"
       duration="1-2 Hours"

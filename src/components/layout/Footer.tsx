@@ -18,6 +18,17 @@ const services = [
   { title: "Air Quality Testing", href: "/services/air-quality" },
 ];
 
+const popularGuides = [
+  { title: "When was asbestos used in homes?", href: "/blog/when-was-asbestos-used-in-homes-canada" },
+  { title: "Do popcorn ceilings have asbestos?", href: "/blog/do-popcorn-ceilings-have-asbestos" },
+  { title: "Asbestos ceiling tiles", href: "/blog/asbestos-ceiling-tiles-ontario" },
+  { title: "Poly-B pipes in Ontario", href: "/blog/polybutylene-pipes-ontario" },
+  { title: "Aluminum wiring in houses", href: "/blog/aluminum-wiring-toronto-homes" },
+  { title: "Mould vs mold", href: "/blog/mould-vs-mold" },
+  { title: "Cold rooms and cold cellars", href: "/blog/cold-room-cold-cellar-ontario" },
+  { title: "Home inspection cost in Ontario", href: "/blog/home-inspection-cost-ontario-2026" },
+];
+
 const quickLinks = [
   { title: "About Us", href: "/about" },
   { title: "All Services", href: "/services" },
@@ -76,6 +87,17 @@ export function Footer() {
                 <li key={link.href}>
                   <Link to={link.href} className="text-primary-foreground/80 hover:text-primary-foreground text-sm transition-colors">
                     {link.title}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+            {/* Popular guides (owner 2027-01-02: the most-read posts had only 6-7 internal links) */}
+            <h3 className="font-heading font-semibold text-lg mt-6 mb-4">Popular Guides</h3>
+            <ul className="space-y-2">
+              {popularGuides.map((g) => (
+                <li key={g.href}>
+                  <Link to={g.href} className="text-primary-foreground/80 hover:text-primary-foreground text-sm transition-colors">
+                    {g.title}
                   </Link>
                 </li>
               ))}

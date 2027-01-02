@@ -23,7 +23,7 @@ const moldExtra = (city: string, citySlug: string): CityExtra => ({
   links: [
     { label: `Air quality testing in ${city}`, href: `/services/air-quality/${citySlug}` },
     { label: "Mold testing vs mold inspection", href: "/blog/mold-testing-vs-mold-inspection" },
-    { label: "Mold test kits vs professional testing", href: "/blog/mold-test-kit-vs-professional-mold-testing" },
+    { label: "Mould vs mold: what the difference means", href: "/blog/mould-vs-mold" },
   ],
 });
 
@@ -163,7 +163,55 @@ const MAIN_CITY_HUBS: Record<string, string> = Object.fromEntries(
 );
 const HUB_KINDS: Record<string, string> = { "pre-purchase": "pre-purchase inspections", "pre-listing": "pre-listing inspections", "new-construction": "new construction inspections" };
 
+/** Topic guides on every city page of a service (owner approved 2027-01-02, Ahrefs internal-link check). */
+const SERVICE_GUIDES: Record<string, { label: string; href: string }[]> = {
+  "asbestos-testing": [
+    { label: "When was asbestos used in homes?", href: "/blog/when-was-asbestos-used-in-homes-canada" },
+    { label: "Do popcorn ceilings have asbestos?", href: "/blog/do-popcorn-ceilings-have-asbestos" },
+    { label: "Asbestos ceiling tiles", href: "/blog/asbestos-ceiling-tiles-ontario" },
+  ],
+  "mold-inspection": [
+    { label: "Mould vs mold", href: "/blog/mould-vs-mold" },
+    { label: "Mold testing vs mold inspection", href: "/blog/mold-testing-vs-mold-inspection" },
+    { label: "Mould in cold rooms and cold cellars", href: "/blog/cold-room-cold-cellar-ontario" },
+  ],
+  "air-quality": [
+    { label: "Home indoor air quality in Ontario", href: "/blog/home-indoor-air-quality-ontario" },
+    { label: "Mold testing vs mold inspection", href: "/blog/mold-testing-vs-mold-inspection" },
+  ],
+  "pre-purchase": [
+    { label: "Poly-B pipes in Ontario homes", href: "/blog/polybutylene-pipes-ontario" },
+    { label: "Aluminum wiring in houses", href: "/blog/aluminum-wiring-toronto-homes" },
+    { label: "Home inspection cost in Ontario", href: "/blog/home-inspection-cost-ontario-2026" },
+  ],
+  "pre-listing": [
+    { label: "Poly-B pipes in Ontario homes", href: "/blog/polybutylene-pipes-ontario" },
+    { label: "Aluminum wiring in houses", href: "/blog/aluminum-wiring-toronto-homes" },
+  ],
+  "insurance-inspection": [
+    { label: "Aluminum wiring in houses", href: "/blog/aluminum-wiring-toronto-homes" },
+    { label: "Knob and tube wiring in Ontario", href: "/blog/knob-and-tube-wiring-ontario" },
+    { label: "Poly-B pipes in Ontario homes", href: "/blog/polybutylene-pipes-ontario" },
+  ],
+  "thermal-imaging": [{ label: "What a home inspection includes", href: "/blog/what-does-home-inspection-include" }],
+  "condo": [{ label: "Condo inspection guide", href: "/blog/condo-inspection-toronto-guide" }],
+};
+const GUIDE_HEADINGS: Record<string, string> = {
+  "asbestos-testing": "Asbestos Guides", "mold-inspection": "Mould Guides", "air-quality": "Air Quality Guides",
+  "pre-purchase": "Buyer Guides", "pre-listing": "Seller Guides", "insurance-inspection": "Insurance Guides",
+  "thermal-imaging": "Guides", "condo": "Condo Guides",
+};
+
 export function getCityExtra(serviceSlug: string, citySlug: string, city: string): CityExtra | undefined {
+  const withHub = getCityExtraWithHub(serviceSlug, citySlug, city);
+  const guides = SERVICE_GUIDES[serviceSlug];
+  if (!guides) return withHub;
+  if (!withHub) return { heading: `${GUIDE_HEADINGS[serviceSlug]} for ${city} Homeowners`, paragraphs: [], links: guides };
+  const have = new Set(withHub.links.map((l) => l.href));
+  return { ...withHub, links: [...withHub.links, ...guides.filter((g) => !have.has(g.href))] };
+}
+
+function getCityExtraWithHub(serviceSlug: string, citySlug: string, city: string): CityExtra | undefined {
   const base = getBaseCityExtra(serviceSlug, citySlug, city);
   const hubName = MAIN_CITY_HUBS[citySlug];
   if (!hubName || !HUB_KINDS[serviceSlug]) return base;

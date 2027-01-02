@@ -18,10 +18,10 @@
     "/services/commercial": "2026-04-07",
     "/services/mold-inspection": "2026-04-17",
     "/services/asbestos-testing": "2027-01-02",
-    "/services/thermal-imaging": "2026-03-18",
+    "/services/thermal-imaging": "2027-01-02",
     "/services/lead-paint-testing": "2026-03-28",
     "/services/well-water-testing": "2026-03-28",
-    "/services/air-quality": "2026-03-25",
+    "/services/air-quality": "2027-01-02",
     "/services/same-day-home-inspection": "2026-03-28",
     "/services/designated-substance-survey": "2026-03-28",
     "/services/insurance-inspection": "2026-10-31",
@@ -139,7 +139,8 @@
     "/services/insurance-inspection/mississauga": "2027-01-02",
     "/services/commercial/cambridge": "2027-01-02",
     "/services/mold-inspection/mississauga": "2027-01-02",
-    "/services/asbestos-testing/toronto": "2027-01-02"
+    "/services/asbestos-testing/toronto": "2027-01-02",
+    "/services/mold-inspection/toronto": "2027-01-02"
   },
   "groups": {
     "locations": "2026-11-01",
