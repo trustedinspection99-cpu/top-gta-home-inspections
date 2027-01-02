@@ -1,4 +1,5 @@
 import { useParams, Link } from "react-router-dom";
+import blogLastmod from "@/data/blogLastmod.json";
 import { Helmet } from "react-helmet-async";
 import { Layout } from "@/components/layout/Layout";
 import { Button } from "@/components/ui/button";
@@ -60,7 +61,7 @@ export default function BlogPost() {
       "height": 500
     },
     "datePublished": post.date,
-    "dateModified": post.date,
+    "dateModified": (blogLastmod as Record<string, string>)[post.slug] || post.date,
     "author": {
       "@type": "Person",
       "name": post.author,
