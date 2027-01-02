@@ -33,6 +33,34 @@ const websiteSchema = {
   inLanguage: "en-CA"
 };
 
+// Explicit Organization node (Ahrefs 2027-01-02 "Organization schema missing or incomplete" on the homepage).
+const organizationSchema = {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": `${SITE_URL}/#organization`,
+  name: "ASADS Home Inspection",
+  alternateName: "ASADS",
+  url: SITE_URL,
+  logo: { "@type": "ImageObject", url: `${SITE_URL}/logo.png` },
+  email: "info@asads.ca",
+  telephone: "+16478019311",
+  contactPoint: {
+    "@type": "ContactPoint",
+    telephone: "+16478019311",
+    email: "info@asads.ca",
+    contactType: "customer service",
+    areaServed: "CA-ON",
+    availableLanguage: ["English"]
+  },
+  sameAs: [
+    "https://www.facebook.com/share/1ZhWQk97YY/",
+    "https://www.instagram.com/asads_home_inspection",
+    "https://youtube.com/@asadshomeinspection",
+    "https://x.com/AsadsInspection",
+    "https://tiktok.com/@asads_home_inspection"
+  ]
+};
+
 const localBusinessSchema = {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
@@ -144,6 +172,9 @@ export function Layout({ children }: LayoutProps) {
         </script>
         <script type="application/ld+json">
           {JSON.stringify(localBusinessSchema)}
+        </script>
+        <script type="application/ld+json">
+          {JSON.stringify(organizationSchema)}
         </script>
       </Helmet>
 
