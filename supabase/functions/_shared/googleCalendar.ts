@@ -78,8 +78,8 @@ export async function addBookingToCalendar(r: Req): Promise<void> {
     const { start, flexible } = startLocal(r.preferred_date, r.preferred_time);
     const lines = [
       flexible
-        ? 'NEW BOOKING, no date chosen: call the client to set a date.'
-        : 'NEW BOOKING: the client was told this date is reserved, subject to availability. Call them only if the date or time needs to change.',
+        ? 'NEW BOOKING, no date chosen: email the client to arrange a day (8 AM - 5 PM).'
+        : 'NEW BOOKING: the client was told this day is reserved, arrival between 8 AM and 5 PM. If you cannot attend that day, EMAIL the client to arrange another day.',
       '',
       `Client: ${r.name ?? ''}`,
       `Phone: ${r.phone ?? ''}`,

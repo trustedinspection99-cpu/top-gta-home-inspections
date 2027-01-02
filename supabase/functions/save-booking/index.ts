@@ -213,12 +213,11 @@ ${job?.id ? '<li>Job ID: ' + job.id + '</li>' : ''}
 <p style="color:#fff;font-size:20px;font-weight:900;margin:0">ASADS Home Inspection</p>
 </div>
 <div style="background:#fff;padding:32px;border:1px solid #e2e8f0;border-top:0;border-radius:0 0 12px 12px">
-<p>Hi ${firstName},</p>
-<p>Thank you for choosing ASADS Home Inspection. We have received your booking and look forward to helping you. Here are the details you sent us:</p>
+<p>Dear ${firstName},</p>
+<p>Thank you for choosing ASADS Home Inspection. We have received your booking and look forward to assisting you. Please find your booking details below:</p>
 <ul>
 <li><strong>Service:</strong> ${service}</li>
 <li><strong>Preferred date:</strong> ${preferred_date ? prettyDate(preferred_date) : 'Flexible'}</li>
-<li><strong>Preferred time:</strong> ${preferred_time || 'Any time'}</li>
 ${address ? '<li><strong>Address:</strong> ' + address + '</li>' : ''}
 </ul>
 ${bookingDetailsHtml(service, preferred_date)}

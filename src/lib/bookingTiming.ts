@@ -16,4 +16,4 @@ export const SOON_NOTE = 'Your preferred date is within the next 7 days. Please 
 
 // Owner rule 2026-12-17: bookings are confirmed for the requested date; we only call if we cannot make it.
 // Owner 2027-01-02: welcoming, date subject to availability, we call only if it needs to change.
-export const BOOKED_NOTE = "Thank you for choosing ASADS. We have reserved the date you chose, subject to availability, and you'll get a confirmation email shortly. If we need to adjust the date or time, we'll call you.";
+export const BOOKED_NOTE = "Thank you for choosing ASADS. Your appointment has been reserved for the day you selected, with arrival between 8:00 AM and 5:00 PM, and a confirmation email is on its way. If we are unable to attend on that day, we will contact you by email.";

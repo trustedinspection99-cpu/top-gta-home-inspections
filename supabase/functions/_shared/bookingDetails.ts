@@ -197,18 +197,18 @@ export function prettyDate(date: string | null | undefined): string {
 }
 
 export function bookingDetailsHtml(service: string, preferredDate?: string | null): string {
-  // Owner 2027-01-02: short and welcoming. The client's chosen date is reserved subject to availability and we call
-  // only if it needs to change. Prices, sampling details and preparation notes are explained and signed in person,
-  // not in this email (clients were cancelling after reading the old version).
+  // Owner 2027-01-02: professional and welcoming. The chosen day is reserved with an 8 AM - 5 PM arrival window; if we
+  // cannot attend that day we email the client. Prices, sampling details and preparation notes are explained and
+  // signed in person, not in this email (clients were cancelling after reading the old version).
   const hasDate = !!preferredDate && !/^(flexible|any|asap)?$/i.test(String(preferredDate).trim());
   const when = hasDate
-    ? `<p style="margin:0 0 6px;font-weight:700;color:#1e3a8a">Your preferred date: ${esc(prettyDate(preferredDate))}</p>
-<p style="margin:0;color:#1e3a8a">We have reserved this date for you, subject to availability. If we need to adjust the date or time, we will call you to find one that suits you.</p>`
-    : `<p style="margin:0 0 6px;font-weight:700;color:#1e3a8a">We will be in touch to choose a date</p>
-<p style="margin:0;color:#1e3a8a">You did not pick a date, so we will call you to find a time that suits you.</p>`;
+    ? `<p style="margin:0 0 6px;font-weight:700;color:#1e3a8a">Reserved for ${esc(prettyDate(preferredDate))}, between 8:00 AM and 5:00 PM</p>
+<p style="margin:0;color:#1e3a8a">Your appointment has been reserved for the day you selected. Your inspector will arrive within this window. In the unlikely event that we are unable to attend on this day, we will contact you by email to arrange a suitable alternative.</p>`
+    : `<p style="margin:0 0 6px;font-weight:700;color:#1e3a8a">Scheduling your appointment</p>
+<p style="margin:0;color:#1e3a8a">As no date was selected, we will contact you by email to arrange a day that suits you. Appointments take place between 8:00 AM and 5:00 PM.</p>`;
   return `<div style="background:#eff6ff;border:1px solid #bfdbfe;border-radius:8px;padding:14px 16px;margin:16px 0">
 ${when}
 </div>
-<p style="margin:16px 0 8px">At the start of the visit we will walk you through the service and the paperwork, and answer any questions you have. Your inspector is an InterNACHI Certified Professional Inspector (CPI&reg;).</p>
-<p style="margin:0 0 8px">Need to change something? Just call or text us at <a href="tel:+16478019311">(647) 801-9311</a>.</p>`;
+<p style="margin:16px 0 8px">At the start of your appointment, your inspector will review the scope of the service and the service agreement with you and answer any questions you may have. All inspections are carried out by an InterNACHI Certified Professional Inspector (CPI&reg;).</p>
+<p style="margin:0 0 8px">Should you need to make any changes, please reply to this email or contact us at <a href="tel:+16478019311">(647) 801-9311</a>.</p>`;
 }

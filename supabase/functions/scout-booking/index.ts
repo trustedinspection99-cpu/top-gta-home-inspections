@@ -68,7 +68,7 @@ client_phone: [phone]
 client_email: [email]
 total_price: [subtotal + HST = total]
 END_BOOKING
-- Then thank them warmly and tell them we have reserved the date they chose, subject to availability, and that they will get a confirmation email. If we need to adjust the date or time, we will call them. If they gave no date, say we will call to find a time that suits them. Do not repeat prices or preparation rules at this point; the inspector explains everything in person. To change anything, they can call or text (647) 801-9311.
+- Then thank them professionally and tell them the day they chose has been reserved, with an arrival window between 8:00 AM and 5:00 PM, and that they will receive a confirmation email. If we are unable to attend on that day, we will contact them by email to arrange an alternative. If they gave no date, say we will email them to arrange a day. Do not repeat prices or preparation rules at this point; the inspector reviews everything in person. For any changes, they can reply to the email or call (647) 801-9311.
 - If they correct a detail afterwards (for example their email), output the BOOKING_READY block again with the correction and say the earlier request has been updated.`;
 
 // Extract booking details from the conversation

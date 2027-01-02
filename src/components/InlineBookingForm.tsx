@@ -75,7 +75,7 @@ export function InlineBookingForm({ defaultService = "", city }: InlineBookingFo
       <div className="py-4 text-center">
         <CheckCircle className="h-10 w-10 text-green-500 mx-auto mb-2" />
         <p className="font-bold text-lg text-foreground mb-1">Thank You, We Have Your Booking!</p>
-        <p className="text-muted-foreground text-sm">{form.email ? BOOKED_NOTE : BOOKED_NOTE.replace(", and you'll get a confirmation email shortly", "")}</p>
+        <p className="text-muted-foreground text-sm">{form.email ? BOOKED_NOTE : BOOKED_NOTE.replace(", and a confirmation email is on its way", "").replace("contact you by email", "contact you")}</p>
       </div>
     );
   }
