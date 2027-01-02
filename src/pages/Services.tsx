@@ -92,7 +92,7 @@ const specialtyServices = [
   { icon: Package,       title: "PDI Inspection",         description: "Independent pre-delivery inspection before Tarion closing. We catch builder deficiencies before you take possession.",                href: "/services/pdi-inspection",      price: "From $349", duration: "2–3 hrs" },
   { icon: Zap,           title: "Same-Day Inspection",    description: "Need an inspection today? Call before noon — inspector arrives same day. No rush surcharge. 106 Ontario cities, 7 days a week.",            href: "/services/same-day-home-inspection", price: "From $450", duration: "Same day" },
   { icon: ShieldCheck,   title: "Forensic Renovation Inspection", description: "Protect your renovation from contractor fraud. Licence verification, OBC compliance at every stage, and forensic-grade reports admissible in court.", href: "/services/contractor-oversight",     price: "From $249/Visit", duration: "Per visit" },
-  { icon: Shield,        title: "Insurance Home Inspection", description: "Insurer requiring a report before issuing or renewing coverage? ASADS provides insurance-compliant inspections for older Ontario homes. Same-day report.", href: "/services/insurance-inspection", price: "From $450", duration: "2–3 hrs" },
+  { icon: Shield,        title: "Insurance Home Inspection", description: "Insurer requiring a report before issuing or renewing coverage? ASADS provides insurance-compliant inspections for older Ontario homes. Digital report.", href: "/services/insurance-inspection", price: "From $450", duration: "2–3 hrs" },
 ];
 
 const trustItems = [
@@ -107,7 +107,7 @@ const trustItems = [
 const processSteps = [
   { step: "01", title: "Book Online", desc: "Select your service, pick a date, add your address. Takes 2 minutes." },
   { step: "02", title: "Inspection Day", desc: "Certified inspector on-site for 2–4 hrs. You're welcome to attend." },
-  { step: "03", title: "Same-Day Report", desc: "Detailed digital report with photos and severity ratings emailed same day." },
+  { step: "03", title: "Digital Report", desc: "Detailed digital report with photos and severity ratings." },
   { step: "04", title: "We Explain Everything", desc: "Questions after reading? Call us — we're available to walk you through it." },
 ];
 
@@ -202,10 +202,10 @@ export default function Services() {
     <Layout>
       <Helmet>
         <title>Home Inspection Services Ontario | 14 Certified Services | ASADS</title>
-        <meta name="description" content="14 certified home inspection services for Ontario buyers, sellers & investors. Pre-purchase from $450, condo from $399, air quality, mold, asbestos & more. Same-day reports. Book online." />
+        <meta name="description" content="Home inspection and testing services in Ontario: pre-purchase from $450, condo $399, commercial, mould, asbestos, air quality and more. Book online." />
         <link rel="canonical" href="https://www.asads.ca/services" />
         <meta property="og:title" content="Home Inspection Services Ontario | ASADS" />
-        <meta property="og:description" content="14 certified home inspection services in Ontario. Pre-purchase, condo, commercial, air quality, mold, asbestos & more. Same-day digital reports." />
+        <meta property="og:description" content="14 certified home inspection services in Ontario. Pre-purchase, condo, commercial, air quality, mold, asbestos & more. Digital report." />
         <meta property="og:url" content="https://www.asads.ca/services" />
         <meta property="og:type" content="website" />
         <meta property="og:image" content="https://www.asads.ca/images/og-default.jpg" />
@@ -213,7 +213,7 @@ export default function Services() {
         <meta property="og:image:height" content="630" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Home Inspection Services Ontario | ASADS" />
-        <meta name="twitter:description" content="14 certified home inspection services in Ontario. Pre-purchase from $450. Same-day reports. Book online." />
+        <meta name="twitter:description" content="14 certified home inspection services in Ontario. Pre-purchase from $450. Digital report. Book online." />
         <meta name="twitter:image" content="https://www.asads.ca/images/og-default.jpg" />
         <script type="application/ld+json">{JSON.stringify(servicesSchema)}</script>
         <script type="application/ld+json">{JSON.stringify(breadcrumbSchema)}</script>

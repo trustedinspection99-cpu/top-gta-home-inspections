@@ -80,10 +80,10 @@ export default function Locations() {
     <Layout>
       <Helmet>
         <title>Home Inspection Service Areas Ontario | 106 Cities | ASADS</title>
-        <meta name="description" content="ASADS certified home inspectors serve 106 cities across the GTA and Ontario — Toronto, Mississauga, Brampton, Hamilton, Barrie, Kitchener & more. Same-day reports. Book online." />
+        <meta name="description" content="ASADS home inspectors serve 106 cities across the GTA and Ontario: Toronto, Mississauga, Brampton, Hamilton, Barrie, Kitchener and more. Book online." />
         <link rel="canonical" href="https://www.asads.ca/locations" />
         <meta property="og:title" content="Home Inspection Service Areas | 106 Cities in Ontario | ASADS" />
-        <meta property="og:description" content="ASADS certified home inspectors serve 106 cities across the GTA and Ontario. Same-day digital reports. Book online or call (647) 801-9311." />
+        <meta property="og:description" content="ASADS certified home inspectors serve 106 cities across the GTA and Ontario. Digital report. Book online or call (647) 801-9311." />
         <meta property="og:url" content="https://www.asads.ca/locations" />
         <meta property="og:type" content="website" />
         <meta property="og:locale" content="en_CA" />
@@ -94,7 +94,7 @@ export default function Locations() {
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:site" content="@AsadsInspection" />
         <meta name="twitter:title" content="Home Inspection Service Areas | 106 Cities | ASADS" />
-        <meta name="twitter:description" content="ASADS certified home inspectors serve 106 cities across Ontario. Same-day reports. Book online." />
+        <meta name="twitter:description" content="ASADS certified home inspectors serve 106 cities across Ontario. Digital report. Book online." />
         <meta name="twitter:image" content="https://www.asads.ca/images/og-default.jpg" />
         <script type="application/ld+json">{JSON.stringify({
           "@context": "https://schema.org",

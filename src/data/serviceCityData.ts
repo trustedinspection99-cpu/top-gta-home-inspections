@@ -28,7 +28,7 @@ export const serviceDefinitions: ServiceDef[] = [
     duration: "2–3 Hours",
     metaTitleTemplate: "Pre-Purchase Home Inspection {city} | Certified | ASADS",
     metaDescTemplate:
-      "Certified pre-purchase home inspection in {city} from $450. 400-point checklist, thermal imaging option, same-day digital report. Book online today.",
+      "Pre-purchase home inspection in {city} from $450 by an InterNACHI CPI. Thermal imaging option and a digital report with photos. Book online.",
     heroTitle: "Pre-Purchase Home Inspection in {city}",
     whatWeCheck: [
       "Roof condition, shingles & flashings",
@@ -69,7 +69,7 @@ export const serviceDefinitions: ServiceDef[] = [
     duration: "2–3 Hours",
     metaTitleTemplate: "Pre-Listing Home Inspection {city} | Seller Inspection",
     metaDescTemplate:
-      "Pre-listing home inspection in {city} for sellers. Identify issues before buyers do. Same-day report, certified ASADS inspectors. Call (647) 801-9311.",
+      "Pre-listing home inspection in {city} for sellers. Find issues before buyers do, with a digital report. Call (647) 801-9311.",
     heroTitle: "Pre-Listing Home Inspection in {city}",
     whatWeCheck: [
       "All major structural components",
@@ -111,7 +111,7 @@ export const serviceDefinitions: ServiceDef[] = [
     duration: "1.5–2.5 Hours",
     metaTitleTemplate: "Condo Inspection {city} | Infrared Same-Day Service",
     metaDescTemplate:
-      "Certified condo inspection in {city}. Fan coil units, balcony, windows, plumbing & electrical. Same-day digital report. Call (647) 801-9311.",
+      "Certified condo inspection in {city}. Fan coil units, balcony, windows, plumbing & electrical. Digital report. Call (647) 801-9311.",
     heroTitle: "Condo Inspection in {city}",
     whatWeCheck: [
       "Fan coil HVAC unit & condensate drain",
@@ -154,7 +154,7 @@ export const serviceDefinitions: ServiceDef[] = [
     duration: "2–4 Hours",
     metaTitleTemplate: "New Construction Inspection {city} | Tarion Warranty | ASADS",
     metaDescTemplate:
-      "New home inspection in {city} before Tarion warranty deadlines. Detect builder deficiencies. Same-day report. ASADS certified inspectors. Call (647) 801-9311.",
+      "New home inspection in {city} before Tarion warranty deadlines. Find builder deficiencies, with a digital report. Call (647) 801-9311.",
     heroTitle: "New Construction Inspection in {city}",
     whatWeCheck: [
       "Foundation pour & waterproofing",
@@ -196,7 +196,7 @@ export const serviceDefinitions: ServiceDef[] = [
     duration: "3–6 Hours",
     metaTitleTemplate: "Commercial Inspection {city} | Certified Inspector | ASADS",
     metaDescTemplate:
-      "Commercial inspection in {city} for retail, office, industrial & multi-unit buildings. Certified inspector, CapEx report, same-day availability. Call (647) 801-9311.",
+      "Commercial building inspection in {city} for retail, office, industrial and multi-unit buildings, with a capital planning report.",
     heroTitle: "Commercial Inspection in {city}",
     whatWeCheck: [
       "Roof system & drainage",
@@ -243,7 +243,7 @@ export const serviceDefinitions: ServiceDef[] = [
     duration: "Add-On or 1–2 Hours Standalone",
     metaTitleTemplate: "Thermographic & Thermal Imaging {city} | Infrared | ASADS",
     metaDescTemplate:
-      "Certified thermographic inspection in {city}. FLIR infrared finds hidden moisture, insulation gaps & electrical faults. From $199. Same-day. (647) 801-9311.",
+      "Thermal imaging inspection in {city}: infrared finds hidden moisture, insulation gaps and electrical hot spots. $150 add-on, $350 on its own.",
     heroTitle: "Thermographic & Thermal Imaging Inspection in {city}",
     whatWeCheck: [
       "Hidden moisture behind walls & ceilings",
@@ -285,7 +285,7 @@ export const serviceDefinitions: ServiceDef[] = [
     duration: "2–3 Hours + Lab Analysis",
     metaTitleTemplate: "Mold Inspection {city} | AIHA Lab Testing | ASADS",
     metaDescTemplate:
-      "Mold inspection in {city} from $450. EMSL Canada accredited lab. Air sampling, black mold ID, AIHA-accredited lab results. Independent inspector — we don't do remediation.",
+      "Mold inspection in {city} from $450. Air sampling with EMSL Canada lab results. Independent inspector: we test and report, no remediation.",
     heroTitle: "Mold Inspection & Testing in {city}",
     whatWeCheck: [
       "Airborne spore count — indoor vs. outdoor baseline",
@@ -328,7 +328,7 @@ export const serviceDefinitions: ServiceDef[] = [
     duration: "1–2 Hours + Lab Analysis",
     metaTitleTemplate: "Asbestos Testing {city} | O.Reg 278/05 | ASADS",
     metaDescTemplate:
-      "Asbestos testing in {city}: $350 visit + $110/sample, EMSL Canada lab. Bulk sampling, accredited lab, O.Reg 278/05 report. Pre-1990 homes & commercial. Call (647) 801-9311.",
+      "Asbestos testing in {city}: $350 visit + $110 per sample, analysed by EMSL Canada. For pre-1990 homes and commercial buildings.",
     heroTitle: "Asbestos Testing in {city}",
     whatWeCheck: [
       "Textured ceiling materials (stipple/popcorn)",
@@ -373,7 +373,7 @@ export const serviceDefinitions: ServiceDef[] = [
     duration: "Sampling + 5–10 Day Lab Turnaround",
     metaTitleTemplate: "Well Water Testing {city} | E.coli & Bacteria | ASADS",
     metaDescTemplate:
-      "MOH-certified well water testing in {city} from $199. E.coli, bacteria, nitrates & arsenic. Sterile kit, accredited lab results. Call (647) 801-9311.",
+      "Well water testing in {city} for E. coli, bacteria, nitrates and more, with accredited lab results. Call (647) 801-9311.",
     heroTitle: "Well Water Testing in {city}",
     whatWeCheck: [
       "E. coli & coliform bacteria",
@@ -458,7 +458,7 @@ export const serviceDefinitions: ServiceDef[] = [
     duration: "2–3 Hours",
     metaTitleTemplate: "Air Quality Testing {city} | VOCs & Allergens | ASADS",
     metaDescTemplate:
-      "Indoor air quality testing in {city}. VOCs, particulates, CO2 & allergens. AIHA-accredited lab. Residential & commercial from $650. Call (647) 801-9311.",
+      "Indoor air quality testing in {city}: mould spores, VOCs, particulates and CO2, with accredited lab results. From $650. Call (647) 801-9311.",
     heroTitle: "Air Quality Testing in {city}",
     whatWeCheck: [
       "Volatile Organic Compounds (VOCs)",
@@ -499,7 +499,7 @@ export const serviceDefinitions: ServiceDef[] = [
     duration: "2–4 Hours + Lab Analysis",
     metaTitleTemplate: "Designated Substance Survey {city} | O.Reg 278/05 | ASADS",
     metaDescTemplate:
-      "Certified Designated Substance Survey in {city}. O.Reg 278/05 compliant. Asbestos, lead, mercury & all 11 substances. Required before renovation or demolition. From $399.",
+      "Designated substance survey in {city} before renovation or demolition: asbestos, lead, mercury and more. Call (647) 801-9311.",
     heroTitle: "Designated Substance Survey in {city}",
     whatWeCheck: [
       "Asbestos-containing materials (ACM)",
@@ -545,7 +545,7 @@ export const serviceDefinitions: ServiceDef[] = [
     duration: "2–3 Hours",
     metaTitleTemplate: "PDI Inspection {city} | Pre-Delivery Inspection | ASADS",
     metaDescTemplate:
-      "Independent PDI inspection in {city}. Catch builder deficiencies before your Tarion closing. Certified inspector, same-day report. From $349.",
+      "Independent PDI inspection in {city}. Catch builder deficiencies before your Tarion closing. Certified inspector, digital report. From $349.",
     heroTitle: "PDI Inspection in {city}",
     whatWeCheck: [
       "All interior doors, windows & hardware operation",
@@ -590,7 +590,7 @@ export const serviceDefinitions: ServiceDef[] = [
     duration: "1–2 Hours Per Visit",
     metaTitleTemplate: "Forensic Renovation Inspection {city} | ASADS",
     metaDescTemplate:
-      "Forensic renovation inspection in {city}. Verify contractor licences, OBC compliance & build court-ready evidence. Per-visit from $249. (647) 801-9311.",
+      "Renovation and contractor oversight inspections in {city}: independent site visits with photo reports on the work done. Call (647) 801-9311.",
     heroTitle:
       "Forensic Renovation Inspection {city} — Verify Licences, Build Court-Ready Evidence, Stop Contractor Fraud",
     whatWeCheck: [
@@ -664,7 +664,7 @@ export const serviceDefinitions: ServiceDef[] = [
     duration: "1–2 Hours",
     metaTitleTemplate: "Insurance Home Inspection {city} | Certified | ASADS",
     metaDescTemplate:
-      "Insurance home inspection in {city} from $249. Certified inspector provides condition report for insurance renewals, new policies & hard-to-insure homes. Same-day report.",
+      "Insurance home inspection in {city}: a report on roof, wiring, plumbing and heating for insurer renewals and new policies. (647) 801-9311.",
     heroTitle: "Insurance Home Inspection in {city}",
     whatWeCheck: [
       "Roof condition, age & remaining life estimate",

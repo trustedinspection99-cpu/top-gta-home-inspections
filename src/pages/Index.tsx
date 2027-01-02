@@ -174,10 +174,10 @@ const Index = () => {
       <Helmet>
         <link rel="canonical" href="https://www.asads.ca/" />
         <title>Home Inspector Ontario | Home Inspection | ASADS</title>
-        <meta name="description" content="Certified home inspection across Ontario from $450. Inspections follow InterNACHI Standards of Practice, same-day digital reports, 106 cities. Mold, asbestos & air quality. Book online 24/7." />
+        <meta name="description" content="Home inspection across Ontario from $450 by an InterNACHI Certified Professional Inspector. Digital report with photos. Mould, asbestos and air quality testing." />
         {/* Open Graph */}
         <meta property="og:title" content="Home Inspection Ontario | Certified Inspector | ASADS" />
-        <meta property="og:description" content="Certified home inspection across Ontario from $450. InterNACHI Standards of Practice, same-day reports, 106 cities. Mold, asbestos & air quality. Book online 24/7." />
+        <meta property="og:description" content="Home inspection across Ontario from $450 by an InterNACHI Certified Professional Inspector. Digital report with photos. Mould, asbestos and air quality testing." />
         <meta property="og:url" content={SITE_URL} />
         <meta property="og:type" content="website" />
         <meta property="og:locale" content="en_CA" />
@@ -191,7 +191,7 @@ const Index = () => {
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:site" content="@AsadsInspection" />
         <meta name="twitter:title" content="Home Inspection Ontario | Certified Inspector | ASADS" />
-        <meta name="twitter:description" content="Certified home inspection across Ontario from $450. InterNACHI Standards of Practice, same-day reports, 106 cities. Mold, asbestos & air quality. Book 24/7." />
+        <meta name="twitter:description" content="Certified home inspection across Ontario from $450. InterNACHI Standards of Practice, digital report, 106 cities. Mold, asbestos & air quality. Book 24/7." />
         <meta name="twitter:image" content={`${SITE_URL}/images/og-default.jpg`} />
         
         {/* Additional Meta Tags */}
@@ -704,7 +704,7 @@ const Index = () => {
                 { title: "15+ Years in Ontario", desc: "Over a decade of inspecting Ontario homes means we know exactly what to look for in every property type and era." },
                 { title: "200+ Point Inspection", desc: "Comprehensive evaluation of every major system and component including structure, electrical, plumbing, HVAC, and envelope." },
                 { title: "Thermal Imaging Add-On", desc: "We include infrared scanning on every inspection at no extra charge — revealing hidden moisture, insulation gaps, and electrical hot spots." },
-                { title: "Same-Day Reports", desc: "Receive your full digital report with photos, findings, and recommendations within 24 hours — often the same day." },
+                { title: "Detailed Digital Reports", desc: "Receive your full digital report with photos, findings, and recommendations after the inspection." },
               ].map((item, i) => (
                 <div key={i} className="flex gap-4">
                   <div className="bg-green-100 text-green-700 p-2 rounded-lg h-fit">
@@ -740,7 +740,7 @@ const Index = () => {
                 {
                   step: "01",
                   title: "Book Online or By Phone",
-                  desc: "Schedule your inspection instantly online at asads.ca/booking or call (647) 801-9311. We offer same-day and next-day appointments 7 days a week across Ontario. Tell us the property address, type, and approximate square footage — that's all we need to get you booked."
+                  desc: "Schedule your inspection instantly online at asads.ca/booking or call (647) 801-9311. We schedule around your offer and closing dates across Ontario. Tell us the property address, type, and approximate square footage — that's all we need to get you booked."
                 },
                 {
                   step: "02",
@@ -750,7 +750,7 @@ const Index = () => {
                 {
                   step: "03",
                   title: "Digital Report Within 24 Hours",
-                  desc: "Your detailed report is delivered by email — typically the same day or within 24 hours of inspection completion. Reports include categorized findings (major defects, safety issues, maintenance items), photographs of every concern, and plain-language explanations. Reports are formatted to share directly with your realtor, lawyer, or contractor."
+                  desc: "Your detailed report is delivered by email after the inspection. Reports include categorized findings (major defects, safety issues, maintenance items), photographs of every concern, and plain-language explanations. Reports are formatted to share directly with your realtor, lawyer, or contractor."
                 },
                 {
                   step: "04",

@@ -209,7 +209,7 @@ export default function PreDeliveryInspection() {
         },
         {
           title: "Same-Day Report",
-          description: "Photo-documented PDF report delivered the same day as your PDI so you can submit your deficiency list to the builder before possession."
+          description: "Photo-documented PDF report so you can submit your deficiency list to the builder before possession."
         },
         {
           title: "Milestone Inspections Available",

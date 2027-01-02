@@ -170,10 +170,10 @@ export default function Booking() {
     <Layout>
       <Helmet>
         <title>Book a Home Inspection Toronto &amp; Ontario | ASADS</title>
-        <meta name="description" content="Book a certified home inspection in Toronto — same-day available. Pre-purchase, condo, mold, radon & more. InterNACHI Standards of Practice. Call (647) 801-9311." />
+        <meta name="description" content="Book a home inspection in Ontario online or call (647) 801-9311. Pre-purchase, condo, mould, asbestos and air quality testing by an InterNACHI CPI." />
         <link rel="canonical" href="https://www.asads.ca/booking" />
         <meta property="og:title" content="Book a Home Inspection Online in Ontario | ASADS" />
-        <meta property="og:description" content="Book your certified Ontario home inspection in minutes. Same-day appointments available. Pre-purchase, condo, radon, mold & more. Call (647) 801-9311." />
+        <meta property="og:description" content="Book your Ontario home inspection in minutes. Pre-purchase, condo, mould, asbestos and air quality testing. Call (647) 801-9311." />
         <meta property="og:url" content="https://www.asads.ca/booking" />
         <meta property="og:type" content="website" />
         <meta property="og:image" content="https://www.asads.ca/images/og-default.jpg" />
@@ -181,7 +181,7 @@ export default function Booking() {
         <meta property="og:image:height" content="630" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Book a Home Inspection Online in Ontario | ASADS" />
-        <meta name="twitter:description" content="Fast scheduling for certified home inspections across Ontario. Same-day available. Call (647) 801-9311 or book online." />
+        <meta name="twitter:description" content="Fast scheduling for certified home inspections across Ontario. Flexible scheduling. Call (647) 801-9311 or book online." />
         <meta name="twitter:image" content="https://www.asads.ca/images/og-default.jpg" />
         <script type="application/ld+json">{JSON.stringify(bookingSchema)}</script>
         <script type="application/ld+json">{JSON.stringify(breadcrumbSchema)}</script>
@@ -439,7 +439,7 @@ export default function Booking() {
           <div className="grid md:grid-cols-4 gap-6 mt-12">
             {[
               { icon: Phone, title: "Your Date Is Booked", desc: "We keep the date you pick. We only call if we need to move it to the nearest available date" },
-              { icon: Clock, title: "Same-Day Booking", desc: "Appointments often available same day" },
+              { icon: Clock, title: "Flexible Scheduling", desc: "We schedule around your closing dates" },
               { icon: FileText, title: "24-Hour Reports", desc: "Digital report within 24 hours" },
               { icon: Shield, title: "Certified Inspectors", desc: "Inspections follow InterNACHI Standards of Practice" },
             ].map(item => (

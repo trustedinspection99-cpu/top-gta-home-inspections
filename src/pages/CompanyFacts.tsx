@@ -13,7 +13,7 @@ export default function CompanyFacts() {
     <Layout>
       <Helmet>
         <title>ASADS Home Inspection: Company Facts, Credentials & Prices</title>
-        <meta name="description" content="ASADS Home Inspection facts: inspector credentials, EMSL Canada accredited lab, service area across Ontario and current prices for inspections and asbestos, mold and air testing." />
+        <meta name="description" content="ASADS Home Inspection facts: inspector credentials, accredited lab, Ontario service area and current prices for inspections and lab testing." />
         <link rel="canonical" href="https://www.asads.ca/company-facts" />
       </Helmet>
       <section className="py-16 md:py-24">

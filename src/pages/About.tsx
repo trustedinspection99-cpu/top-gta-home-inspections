@@ -191,19 +191,19 @@ export default function About() {
     <Layout>
       <Helmet>
         <title>Home Inspector Ontario | ASADS Home Inspection</title>
-        <meta name="description" content="Certified home inspector in Ontario — ASADS. InterNACHI Standards of Practice, 2,000+ inspections across 106 cities. Same-day digital reports. Call (647) 801-9311." />
+        <meta name="description" content="Certified home inspector in Ontario — ASADS. InterNACHI Standards of Practice, 2,000+ inspections across 106 cities. Digital report. Call (647) 801-9311." />
         <link rel="canonical" href="https://www.asads.ca/about" />
         <meta property="og:site_name" content="ASADS Home Inspection" />
         <meta property="og:type" content="website" />
         <meta property="og:title" content="Home Inspector Ontario | ASADS Home Inspection" />
-        <meta property="og:description" content="Certified home inspector in Ontario — ASADS. InterNACHI Standards of Practice, 2,000+ inspections across 106 cities. Same-day digital reports." />
+        <meta property="og:description" content="Certified home inspector in Ontario — ASADS. InterNACHI Standards of Practice, 2,000+ inspections across 106 cities. Digital report." />
         <meta property="og:url" content="https://www.asads.ca/about" />
         <meta property="og:image" content="https://www.asads.ca/images/og-default.jpg" />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="630" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Home Inspector Ontario | InterNACHI Standards | ASADS" />
-        <meta name="twitter:description" content="Certified home inspector in Ontario — ASADS. InterNACHI Standards of Practice, 2,000+ inspections across 106 cities. Same-day digital reports." />
+        <meta name="twitter:description" content="Certified home inspector in Ontario — ASADS. InterNACHI Standards of Practice, 2,000+ inspections across 106 cities. Digital report." />
         <meta name="twitter:image" content="https://www.asads.ca/images/og-default.jpg" />
         <script type="application/ld+json">{JSON.stringify(organizationSchema)}</script>
         <script type="application/ld+json">{JSON.stringify(breadcrumbSchema)}</script>
