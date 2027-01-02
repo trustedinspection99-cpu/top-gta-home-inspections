@@ -17,6 +17,8 @@ import {
   Linkedin
 } from "lucide-react";
 import { blogPostsData } from "@/data/blogPosts";
+import { InlineBookingForm } from "@/components/InlineBookingForm";
+import { blogBookingTopic, splitBlogContent } from "@/lib/blogBookingTopic";
 // Posts kept on the site but hidden from Google (owner, 2026-11-21: the asbestos how-to guide
 // took "asbestos testing" searches from the asbestos booking pages).
 import noindexBlogSlugs from "@/data/noindexBlogSlugs.json";
@@ -211,12 +213,28 @@ export default function BlogPost() {
           <div className="grid lg:grid-cols-4 gap-12 max-w-6xl mx-auto">
             {/* Main Content */}
             <div className="lg:col-span-3">
-              <article className="prose prose-lg max-w-none">
-                <div 
-                  className="text-foreground"
-                  dangerouslySetInnerHTML={{ __html: post.content }} 
-                />
-              </article>
+              {(() => {
+                const topic = blogBookingTopic(post.slug, post.title);
+                const [first, rest] = splitBlogContent(post.content);
+                return (
+                  <>
+                    <article className="prose prose-lg max-w-none">
+                      <div className="text-foreground" dangerouslySetInnerHTML={{ __html: first }} />
+                    </article>
+                    {/* Booking form matched to the post topic (owner 2027-01-02) */}
+                    <aside className="my-10 rounded-xl border border-primary/20 bg-primary/5 p-6" aria-label="Book an inspection">
+                      <p className="font-heading text-xl font-bold text-foreground mb-1">{topic.heading}</p>
+                      <p className="text-sm text-muted-foreground mb-4">{topic.price} · Or call <a href="tel:+16478019311" className="text-primary underline font-medium">(647) 801-9311</a></p>
+                      <InlineBookingForm defaultService={topic.service} />
+                    </aside>
+                    {rest && (
+                      <article className="prose prose-lg max-w-none">
+                        <div className="text-foreground" dangerouslySetInnerHTML={{ __html: rest }} />
+                      </article>
+                    )}
+                  </>
+                );
+              })()}
 
               {/* Share Section */}
               <div className="mt-12 pt-8 border-t border-border">
@@ -303,7 +321,7 @@ export default function BlogPost() {
                       Need a Home Inspection?
                     </h3>
                     <p className="text-muted-foreground text-sm mb-4">
-                      Our certified inspectors are ready to help you make informed property decisions.
+                      Inspections by an InterNACHI Certified Professional Inspector, with a written report you can act on.
                     </p>
                     <Button asChild className="w-full mb-3">
                       <Link to="/booking">Book Inspection</Link>
