@@ -112,7 +112,7 @@ const haroonSchema = {
   "@id": "https://www.asads.ca/#haroon-choudhry",
   "name": "Haroon Choudhry",
   "jobTitle": "Lead Home Inspector & Founder",
-  "description": "Founder of ASADS Home Inspection. 15+ years experience as a home inspector in Ontario. Follows InterNACHI Standards of Practice. Former principal contractor at Aro Construction Inc.",
+  "description": "Founder of ASADS Home Inspection. InterNACHI Certified Professional Inspector (CPI®). Follows InterNACHI Standards of Practice. Former principal contractor at Aro Construction Inc.",
   "worksFor": {
     "@type": "Organization",
     "@id": "https://www.asads.ca/#organization"
@@ -162,7 +162,7 @@ const team = [
   {
     name: "Haroon Choudhry",
     role: "Lead Inspector & Founder",
-    experience: "15+ Years Experience",
+    experience: "InterNACHI CPI®",
     certs: ["InterNACHI CPI®", "Thermography"],
     verifyUrl: "https://www.nachi.org/certified-inspectors/haroon-choudhry-211835",
     bio: "Haroon founded ASADS with a mission to provide GTA homeowners with unmatched expertise. Having completed over 2,000 inspections, he leverages his background in structural restoration and general contracting to identify issues others miss.",
@@ -191,19 +191,19 @@ export default function About() {
     <Layout>
       <Helmet>
         <title>Home Inspector Ontario | ASADS Home Inspection</title>
-        <meta name="description" content="Certified home inspector in Ontario — ASADS. InterNACHI Standards of Practice, 2,000+ inspections across 106 cities. Digital report. Call (647) 801-9311." />
+        <meta name="description" content="Certified home inspector in Ontario — ASADS. InterNACHI Certified Professional Inspector serving 106 Ontario cities. Digital report. Call (647) 801-9311." />
         <link rel="canonical" href="https://www.asads.ca/about" />
         <meta property="og:site_name" content="ASADS Home Inspection" />
         <meta property="og:type" content="website" />
         <meta property="og:title" content="Home Inspector Ontario | ASADS Home Inspection" />
-        <meta property="og:description" content="Certified home inspector in Ontario — ASADS. InterNACHI Standards of Practice, 2,000+ inspections across 106 cities. Digital report." />
+        <meta property="og:description" content="Certified home inspector in Ontario — ASADS. InterNACHI Certified Professional Inspector serving 106 Ontario cities. Digital report." />
         <meta property="og:url" content="https://www.asads.ca/about" />
         <meta property="og:image" content="https://www.asads.ca/images/og-default.jpg" />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="630" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Home Inspector Ontario | InterNACHI Standards | ASADS" />
-        <meta name="twitter:description" content="Certified home inspector in Ontario — ASADS. InterNACHI Standards of Practice, 2,000+ inspections across 106 cities. Digital report." />
+        <meta name="twitter:description" content="Certified home inspector in Ontario — ASADS. InterNACHI Certified Professional Inspector serving 106 Ontario cities. Digital report." />
         <meta name="twitter:image" content="https://www.asads.ca/images/og-default.jpg" />
         <script type="application/ld+json">{JSON.stringify(organizationSchema)}</script>
         <script type="application/ld+json">{JSON.stringify(breadcrumbSchema)}</script>
@@ -219,7 +219,7 @@ export default function About() {
         </div>
         <div className="container mx-auto px-4 max-w-3xl text-center relative z-10">
           <div className="inline-flex items-center gap-2 bg-blue-700/40 backdrop-blur-sm px-4 py-2 rounded-full mb-5 border border-blue-600/50 text-sm font-medium">
-            InterNACHI Standards of Practice · Founded 2009 · 2,000+ Inspections
+            InterNACHI Certified Professional Inspector (CPI®) · 106 Ontario Cities
           </div>
           <h1 className="text-4xl md:text-5xl font-extrabold mb-5 tracking-tight leading-tight">
             Certified Home Inspector in Ontario
@@ -229,10 +229,9 @@ export default function About() {
           </p>
           <div className="flex flex-wrap justify-center gap-6 text-sm mb-8">
             {[
-              { value: "15+", label: "Years Experience" },
-              { value: "2,000+", label: "Inspections" },
+              { value: "CPI®", label: "InterNACHI Certified" },
               { value: "106", label: "Cities Served" },
-              { value: "4.9★", label: "Avg. Rating" },
+              { value: "EMSL", label: "Accredited Lab" },
             ].map(stat => (
               <div key={stat.label} className="text-center">
                 <div className="text-2xl font-extrabold text-white">{stat.value}</div>
@@ -296,8 +295,8 @@ export default function About() {
                   {[
                     "Follows InterNACHI Standards of Practice",
                     "Former Principal Contractor — Aro Construction Inc.",
-                    "Thermal imaging and moisture mapping on every inspection",
-                    "15+ years in structural restoration & contracting",
+                    "Moisture readings on every inspection, thermal imaging available",
+                    "Background in structural restoration & contracting",
                   ].map(cred => (
                     <li key={cred} className="flex items-start gap-2.5 text-sm text-muted-foreground">
                       <CheckCircle className="h-4 w-4 text-primary flex-shrink-0 mt-0.5" />
@@ -324,7 +323,7 @@ export default function About() {
           </div>
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
             {[
-              { icon: ShieldCheck, title: "Structural & MEP Expertise", desc: "Leveraging 15+ years of general contracting experience to identify critical structural, electrical, and plumbing issues." },
+              { icon: ShieldCheck, title: "Structural & MEP Expertise", desc: "A general contracting background helps identify critical structural, electrical, and plumbing issues." },
               { icon: Search,      title: "InterNACHI Standards", desc: "Every inspection follows InterNACHI Standards of Practice — the two most recognized inspection frameworks in Ontario." },
               { icon: FileText,    title: "Photographic Reporting",     desc: "Delivering high-quality, technical reports with actionable insights to empower your investment decisions." },
               { icon: UserCheck,   title: "Founder-Led Inspections",      desc: "As the inspector who owns the company, our loyalty is to your safety. We move beyond surface-level observations to protect your asset." },
@@ -468,7 +467,7 @@ export default function About() {
               </p>
               <div className="grid sm:grid-cols-2 gap-4 my-6 not-prose">
                 {[
-                  { title: "Standards & Insurance", body: "Fully insured, and every inspection follows the InterNACHI Standards of Practice." },
+                  { title: "Standards", body: "Every inspection follows the InterNACHI Standards of Practice." },
                   { title: "400-Point Checklist", body: "Every major system and structure assessed — structural, MEP, envelope, and environmental." },
                   { title: "Same-Day Reports", body: "Photo-rich digital reports delivered the same day as the inspection, every time." },
                   { title: "106 Cities Served", body: "From Toronto and the GTA to Kitchener, Hamilton, Barrie, and all of Southern Ontario." },
@@ -483,7 +482,7 @@ export default function About() {
                 ))}
               </div>
               <p>
-                When searching for a <strong>home inspector in Ontario</strong>, look for clear reporting standards, liability insurance (Intact + $2M general liability), and availability for same-day or next-day bookings. ASADS checks every box — and our <strong>4.9-star average</strong> across hundreds of verified reviews reflects the standard we hold ourselves to.
+                When searching for a <strong>home inspector in Ontario</strong>, look for a recognized credential, clear reporting standards, independence from repair contractors and proof of insurance. ASADS inspections are done by an InterNACHI Certified Professional Inspector (CPI®) who does no repair or removal work.
               </p>
             </div>
             <div className="flex flex-wrap gap-4 mt-8">
@@ -513,7 +512,7 @@ export default function About() {
                   "Inspections follow InterNACHI Standards of Practice",
                   "Same-day digital reports with photos",
                   "Available 7 days a week",
-                  "Fully insured — Intact · $2M liability",
+                  "InterNACHI Certified Professional Inspector (CPI®)",
                 ].map(item => (
                   <li key={item} className="flex items-center gap-3 text-blue-100 text-sm">
                     <CheckCircle className="h-5 w-5 text-green-400 flex-shrink-0" />

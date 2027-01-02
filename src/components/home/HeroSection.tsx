@@ -83,8 +83,8 @@ export function HeroSection() {
                   <CheckCircle className="h-6 w-6 text-secondary" />
                 </div>
                 <div>
-                  <p className="font-semibold text-foreground">98% Satisfaction</p>
-                  <p className="text-sm text-muted-foreground">Client Reviews</p>
+                  <p className="font-semibold text-foreground">InterNACHI CPI®</p>
+                  <p className="text-sm text-muted-foreground">Certified Professional Inspector</p>
                 </div>
               </div>
             </div>

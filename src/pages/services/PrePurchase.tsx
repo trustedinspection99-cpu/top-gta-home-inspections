@@ -67,7 +67,7 @@
    "Lifetime Technical Support",
    "Detailed Photo Documentation",
    "Unbiased Third-Party Evaluation",
-   "Intact Insurance Coverage",
+   "InterNACHI Certified Professional Inspector (CPI®)",
    "Flexible Scheduling",
  ];
  

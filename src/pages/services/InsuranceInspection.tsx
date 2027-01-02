@@ -211,7 +211,7 @@ export default function InsuranceInspection() {
             {[
               { icon: FileText, label: "Written narrative report", desc: "Full condition report in PDF format — not a checkbox form. Plain language, photographed findings, suitable for insurer and broker submission." },
               { icon: Clock, label: "Same-day delivery", desc: "Report emailed within 4–6 hours of inspection completion. If your insurer has a deadline, we can accommodate urgent timelines." },
-              { icon: Shield, label: "Independent inspector", desc: "E&O insured, follows InterNACHI Standards of Practice. No affiliation with any insurer, broker, or remediation contractor. Our report reflects the actual condition." },
+              { icon: Shield, label: "Independent inspector", desc: "InterNACHI Certified Professional Inspector following the InterNACHI Standards of Practice. No affiliation with any insurer, broker, or remediation contractor. Our report reflects the actual condition." },
               { icon: CheckCircle, label: "All systems documented", desc: "Electrical, plumbing, roof, heating, structure, and exterior — the full scope insurers require. Includes thermal imaging for moisture and electrical." },
               { icon: Phone, label: "Inspector available for broker questions", desc: "If your broker needs clarification on any finding, our inspector is available by phone after report delivery." },
             ].map((item, i) => {

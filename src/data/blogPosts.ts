@@ -93,7 +93,7 @@ export const blogPostsData: BlogPost[] = [
     featured: false,
     content: `
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Understanding Toronto's Housing Stock</h2>
-      <p class="mb-4">Toronto's diverse housing stock, ranging from Victorian-era homes to modern condos, presents unique inspection challenges. After thousands of inspections across the GTA, we've identified the most common issues that buyers should be aware of.</p>
+      <p class="mb-4">Toronto's diverse housing stock, ranging from Victorian-era homes to modern condos, presents unique inspection challenges. These are the most common issues that buyers should be aware of.</p>
       
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">1. Foundation Problems</h2>
       <p class="mb-4">Many older Toronto homes have stone or block foundations that may show signs of deterioration. Common issues include horizontal cracks from soil pressure, vertical cracks from settling, and water infiltration. While some cracking is normal, significant foundation issues can be costly to repair.</p>
@@ -1517,7 +1517,7 @@ export const blogPostsData: BlogPost[] = [
       </ul>
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">What's Included in an ASADS Inspection</h2>
-      <p class="mb-4">ASADS pre-purchase inspections include thermal imaging as standard — not as an add-on. This means every inspection uses a FLIR® infrared camera to check for hidden moisture, insulation voids, and electrical hotspots at no additional cost. Our inspector is an InterNACHI Certified Professional Inspector (CPI®) and carries E&O insurance. Same-day digital reports with photographs are standard. Need an inspection today? See our <a href="/services/same-day-home-inspection" class="text-primary underline font-medium">same-day home inspection</a> service.</p>
+      <p class="mb-4">ASADS pre-purchase inspections include thermal imaging as standard — not as an add-on. This means every inspection uses a FLIR® infrared camera to check for hidden moisture, insulation voids, and electrical hotspots at no additional cost. Our inspector is an InterNACHI Certified Professional Inspector (CPI®). Same-day digital reports with photographs are standard. Need an inspection today? See our <a href="/services/same-day-home-inspection" class="text-primary underline font-medium">same-day home inspection</a> service.</p>
       <p class="mb-4">Starting from $450 for a standard detached home in Toronto and the GTA. Call (647) 801-9311 or book online.</p>
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">What to Look for Beyond Price</h2>
@@ -1551,7 +1551,7 @@ export const blogPostsData: BlogPost[] = [
     content: `
       <div class="bg-primary/10 border-l-4 border-primary p-4 mb-6 rounded-r-lg">
         <p class="font-semibold mb-1">Looking for a Reliable Home Inspector in Ontario?</p>
-        <p class="text-sm text-gray-700">ASADS Home Inspection follows InterNACHI Standards of Practice, carries full Errors & Omissions insurance, offers thermal imaging as a $150 add-on, and delivers same-day digital reports. Serving Toronto, Mississauga, Hamilton, Kitchener-Waterloo, Barrie, and 100+ Ontario cities. Call <a href="tel:+16478019311" class="text-primary font-medium">(647) 801-9311</a> or <a href="/booking" class="text-primary font-medium">book online at asads.ca</a>.</p>
+        <p class="text-sm text-gray-700">ASADS Home Inspection follows InterNACHI Standards of Practice, offers thermal imaging as a $150 add-on, and delivers same-day digital reports. Serving Toronto, Mississauga, Hamilton, Kitchener-Waterloo, Barrie, and 100+ Ontario cities. Call <a href="tel:+16478019311" class="text-primary font-medium">(647) 801-9311</a> or <a href="/booking" class="text-primary font-medium">book online at asads.ca</a>.</p>
       </div>
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Are Home Inspectors Licensed in Ontario?</h2>
       <p class="mb-4">No. Ontario's Home Inspection Act, 2017 was passed but has not been brought into force, so Ontario has no provincial licence for home inspectors. The Ontario government's own buyer guidance says there are no mandatory requirements for home inspectors at this time. The Home Construction Regulatory Authority (HCRA) licenses new-home builders and vendors, not home inspectors.</p>
@@ -1784,7 +1784,7 @@ export const blogPostsData: BlogPost[] = [
         <li>If ACMs are found in deteriorating condition, negotiate remediation as a condition of closing or obtain a price concession</li>
         <li>Obtain a written asbestos inventory report for your insurer's files — this documentation is your protection</li>
       </ul>
-      <p class="mb-4">ASADS provides asbestos inspections by Haroon Choudhry, a certified home inspector, with lab reports accepted by all major Ontario insurance providers. Book at (647) 801-9311 or online. Service across Toronto, Mississauga, Brampton, Markham, Oshawa, and all GTA cities.</p>
+      <p class="mb-4">ASADS provides asbestos inspections by Haroon Choudhry, an InterNACHI Certified Professional Inspector, with samples analysed by an accredited laboratory. Book at (647) 801-9311 or online. Service across Toronto, Mississauga, Brampton, Markham, Oshawa, and all GTA cities.</p>
       <p class="mb-4">Get the documentation your insurer requires. Book a certified <a href="/services/asbestos-testing" class="text-primary underline font-medium">asbestos inspection and survey</a> — O.Reg 278/05 compliant reports accepted by Ontario insurers. <a href="/booking" class="text-primary underline font-medium">Schedule today.</a></p>
     `,
   },
@@ -3158,7 +3158,6 @@ export const blogPostsData: BlogPost[] = [
         <li>Large or older home (2,500+ sq ft, pre-1980): From $479</li>
         <li>KITEC plumbing investigation add-on: Included in standard inspection</li>
         <li>Thermal imaging: From $199 add-on (recommended for Westmount and Beechwood era homes)</li>
-        <li>Radon testing: From $149 (long-term 90-day test recommended)</li>
       </ul>
       <p class="mb-4">All ASADS inspections include same-day digital report delivery. We are available 7 days a week across Waterloo and the Kitchener-Waterloo region.</p>
 
@@ -3772,7 +3771,6 @@ export const blogPostsData: BlogPost[] = [
           <tbody>
             <tr><td class="border border-gray-300 px-4 py-2">Mold Inspection (Air Sampling)</td><td class="border border-gray-300 px-4 py-2">$450 + $350 + $150/air sample</td><td class="border border-gray-300 px-4 py-2">Musty smell, water history, finished basement</td></tr>
             <tr class="bg-gray-50"><td class="border border-gray-300 px-4 py-2">Asbestos Testing</td><td class="border border-gray-300 px-4 py-2">$350 + $110/sample</td><td class="border border-gray-300 px-4 py-2">Pre-1985 homes, renovation plans</td></tr>
-            <tr><td class="border border-gray-300 px-4 py-2">Radon Testing (90-day)</td><td class="border border-gray-300 px-4 py-2">From $199</td><td class="border border-gray-300 px-4 py-2">All Ontario homes — radon is the #2 cause of lung cancer</td></tr>
             <tr class="bg-gray-50"><td class="border border-gray-300 px-4 py-2">Thermal Imaging</td><td class="border border-gray-300 px-4 py-2">From $149 add-on</td><td class="border border-gray-300 px-4 py-2">Detect hidden moisture, insulation gaps, electrical hot spots</td></tr>
             <tr class="bg-gray-50"><td class="border border-gray-300 px-4 py-2">Lead Paint Testing</td><td class="border border-gray-300 px-4 py-2">From $249</td><td class="border border-gray-300 px-4 py-2">Pre-1978 homes, renovation plans with children</td></tr>
             <tr><td class="border border-gray-300 px-4 py-2">Well Water Testing</td><td class="border border-gray-300 px-4 py-2">From $199</td><td class="border border-gray-300 px-4 py-2">Rural properties with private wells</td></tr>
@@ -5355,7 +5353,7 @@ export const blogPostsData: BlogPost[] = [
         <li>A written inspection agreement and sample report before booking</li>
         <li>Thermal imaging capability for detecting moisture and insulation deficiencies invisible to the naked eye</li>
       </ul>
-      <p class="mb-4">ASADS inspections follow InterNACHI Standards of Practice; our inspectors carry full E&O insurance, and provide same-day digital reports with Thermal imaging available as a $150 add-on. <a href="/booking" class="text-primary underline font-medium">Book online</a> or call <strong>(647) 801-9311</strong>.</p>
+      <p class="mb-4">ASADS inspections follow InterNACHI Standards of Practice, with a written digital report and thermal imaging available as a $150 add-on. <a href="/booking" class="text-primary underline font-medium">Book online</a> or call <strong>(647) 801-9311</strong>.</p>
     `,
   },
   {
@@ -5447,7 +5445,7 @@ export const blogPostsData: BlogPost[] = [
     content: `
       <div class="bg-primary/10 border-l-4 border-primary p-4 mb-6 rounded-r-lg">
         <p class="font-semibold mb-1">ASADS Home Inspection — Answers Yes to All 20 Questions</p>
-        <p class="text-sm text-gray-700">InterNACHI Standards of Practice ✓ Full E&O insurance ✓ Thermal imaging available ✓ Same-day digital report ✓ Client attendance always welcome ✓ Post-inspection questions answered Serving 100+ Ontario cities. Call <a href="tel:+16478019311" class="text-primary font-medium">(647) 801-9311</a> or <a href="/booking" class="text-primary font-medium">book online at asads.ca</a>.</p>
+        <p class="text-sm text-gray-700">InterNACHI Standards of Practice ✓ Thermal imaging available ✓ Digital report with photos ✓ Client attendance always welcome ✓ Post-inspection questions answered Serving 100+ Ontario cities. Call <a href="tel:+16478019311" class="text-primary font-medium">(647) 801-9311</a> or <a href="/booking" class="text-primary font-medium">book online at asads.ca</a>.</p>
       </div>
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Why Asking the Right Questions Matters</h2>
       <p class="mb-4">A home inspection is only as useful as your ability to understand and act on the findings. The best home inspectors in Ontario welcome questions — it's how buyers move from "I have a report" to "I understand this house." Here are 20 questions organized by when to ask them.</p>
@@ -5519,7 +5517,7 @@ export const blogPostsData: BlogPost[] = [
       <p class="mb-4">A professional inspector should be reachable after delivery to clarify findings. ASADS inspectors are available by phone and email after every inspection to answer follow-up questions from both buyers and their agents.</p>
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Book Your Inspection with ASADS</h2>
-      <p class="mb-4">ASADS inspections follow InterNACHI Standards of Practice; our inspectors carry full E&O insurance, offer thermal imaging as a $150 add-on, and deliver same-day digital reports. We welcome questions throughout the process and provide follow-up support after every inspection.</p>
+      <p class="mb-4">ASADS inspections follow InterNACHI Standards of Practice, offer thermal imaging as a $150 add-on and include a written digital report. We welcome questions throughout the process and provide follow-up support after every inspection.</p>
       <p class="mb-4">Call <strong>(647) 801-9311</strong> or <a href="/booking" class="text-primary underline font-medium">book online</a>. Serving the GTA and all of Ontario.</p>
     `,
   },
@@ -5850,7 +5848,7 @@ export const blogPostsData: BlogPost[] = [
     content: `
       <div class="bg-primary/10 border-l-4 border-primary p-4 mb-6 rounded-r-lg">
         <p class="font-semibold mb-1">Insurance Home Inspection Ontario — ASADS Home Inspection</p>
-        <p class="text-sm text-gray-700">ASADS Home Inspection provides certified property condition assessments accepted by major Ontario home insurers including Intact, Aviva, Economical, and Wawanesa. inspection reports following InterNACHI Standards of Practice with thermal imaging and same-day digital delivery. We can review your insurer's specific requirements and ensure our report addresses them directly. Serving Toronto, Hamilton, Kitchener-Waterloo, and 100+ Ontario cities. Call <a href="tel:+16478019311" class="text-primary font-medium">(647) 801-9311</a> or <a href="/services/insurance-inspection" class="text-primary font-medium">learn about our insurance inspection service</a>.</p>
+        <p class="text-sm text-gray-700">ASADS Home Inspection provides property condition reports for Ontario home insurance renewals and new policies. inspection reports following InterNACHI Standards of Practice with thermal imaging and same-day digital delivery. We can review your insurer's specific requirements and ensure our report addresses them directly. Serving Toronto, Hamilton, Kitchener-Waterloo, and 100+ Ontario cities. Call <a href="tel:+16478019311" class="text-primary font-medium">(647) 801-9311</a> or <a href="/services/insurance-inspection" class="text-primary font-medium">learn about our insurance inspection service</a>.</p>
       </div>
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">What Is an Insurance Home Inspection?</h2>
       <p class="mb-4">An insurance home inspection is a property assessment conducted to satisfy a requirement from your home insurer or mortgage lender before coverage is issued, renewed, or maintained. Unlike a standard buyer's home inspection (which is comprehensive and conducted on behalf of the buyer), an insurance inspection focuses specifically on the risk factors that insurance companies care about: conditions that increase the likelihood of an insurable claim.</p>
@@ -7083,7 +7081,7 @@ export const blogPostsData: BlogPost[] = [
       <p class="mb-4">Always attend the inspection. The walkthrough with the inspector at the end is more valuable than the written report alone. Ask: "What are the two or three things that actually concern you?"</p>
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Book a Home Inspection in Ontario</h2>
-      <p class="mb-4">ASADS Home Inspection follows InterNACHI Standards of Practice, carries full E&O insurance, and offers thermal imaging as a $150 add-on. We serve the GTA and surrounding Ontario with same-day reports and next-day availability.</p>
+      <p class="mb-4">ASADS Home Inspection follows InterNACHI Standards of Practice and offers thermal imaging as a $150 add-on. We serve the GTA and surrounding Ontario.</p>
       <p class="mb-4">Call <strong>(647) 801-9311</strong> or <a href="/booking" class="text-primary underline font-medium">book your inspection online</a>. For a full list of service areas, see our <a href="/locations" class="text-primary underline font-medium">Ontario locations page</a>.</p>
     `,
   },

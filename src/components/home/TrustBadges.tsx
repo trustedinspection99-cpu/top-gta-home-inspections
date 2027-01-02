@@ -19,8 +19,8 @@ const badges = [
   },
   { 
     icon: Users, 
-    label: "2,000+ Inspections", 
-    sublabel: "Satisfied Clients" 
+    label: "Accredited Lab", 
+    sublabel: "EMSL Canada analysis" 
   },
 ];
 

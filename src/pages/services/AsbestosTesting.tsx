@@ -49,7 +49,7 @@ export default function AsbestosTesting() {
             <div className="p-5 bg-slate-50 rounded-xl border border-slate-200 shadow-sm text-center">
               <HardHat className="mx-auto text-primary mb-2" size={32} />
               <h4 className="font-bold text-slate-900">WSIB & O.Reg 278/05 Compliant</h4>
-              <p className="text-xs text-slate-600">Fully insured and certified inspectors using safe wet-sampling and HEPA equipment to prevent fiber release.</p>
+              <p className="text-xs text-slate-600">An InterNACHI Certified Professional Inspector using wet sampling and HEPA equipment to limit fibre release.</p>
             </div>
           </div>
 

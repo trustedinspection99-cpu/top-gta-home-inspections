@@ -6,7 +6,7 @@ import { Link } from "react-router-dom";
 import { AlertCircle, AlertTriangle, ChevronRight, TrendingUp, Home, Zap, Droplets, Thermometer, Wind } from "lucide-react";
 
 const metaTitle = "What Home Inspectors Find in Ontario | ASADS Findings Data";
-const metaDescription = "What do home inspectors actually find in Ontario? ASADS data from thousands of inspections: common deficiencies by home era, property type, and region. Real findings, real numbers.";
+const metaDescription = "What do home inspectors actually find in Ontario? Common deficiencies ASADS inspectors find in Ontario homes, by home era, property type and system.";
 
 const eraFindings = [
   {
@@ -145,7 +145,7 @@ export default function WhatWeFind() {
             <div>
               <h1 className="text-3xl md:text-4xl font-bold mb-3">What Home Inspectors Actually Find in Ontario Homes</h1>
               <p className="text-lg text-slate-300 max-w-2xl">
-                After thousands of inspections across Ontario, patterns are clear. What you find depends almost entirely on when the home was built. Here's what ASADS inspectors consistently identify — organized by era, property type, and system.
+                Across Ontario inspections, the patterns are clear. What you find depends almost entirely on when the home was built. Here's what ASADS inspectors consistently identify — organized by era, property type, and system.
               </p>
             </div>
           </div>

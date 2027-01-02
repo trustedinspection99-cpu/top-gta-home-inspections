@@ -297,7 +297,7 @@ export function LocationPageTemplate({
             <span className="block mt-3 text-blue-200 text-sm">
               <Clock className="inline h-4 w-4 mr-1" />2–4 Hour Inspections &nbsp;·&nbsp;
               <FileText className="inline h-4 w-4 mr-1" />Digital Report with Photos &nbsp;·&nbsp;
-              <Shield className="inline h-4 w-4 mr-1" />$2M Liability Insured
+              <Shield className="inline h-4 w-4 mr-1" />InterNACHI CPI®
             </span>
           </>
         }
@@ -325,7 +325,7 @@ export function LocationPageTemplate({
             </div>
             <div className="flex items-center gap-2 font-semibold">
               <Shield className="w-5 h-5 text-primary" />
-              $2M Liability Insured
+              Accredited Lab Testing
             </div>
             <div className="flex items-center gap-2 font-semibold">
               <Star className="w-5 h-5 text-primary" />
@@ -639,7 +639,7 @@ export function LocationPageTemplate({
               </div>
               <div className="bg-background p-6 rounded-xl border border-border/50">
                 <h3 className="font-bold text-lg mb-2">Are ASADS home inspectors certified in {city}?</h3>
-                <p className="text-muted-foreground">Yes. ASADS inspectors carry $2M liability insurance and follow the InterNACHI Standards of Practice. We are experienced with the specific housing stock and construction eras found in {city} and throughout {region}.</p>
+                <p className="text-muted-foreground">Yes. Inspections are done by Haroon Choudhry, an InterNACHI Certified Professional Inspector (CPI®), following the InterNACHI Standards of Practice. We are experienced with the specific housing stock and construction eras found in {city} and throughout {region}.</p>
               </div>
               <div className="bg-background p-6 rounded-xl border border-border/50">
                 <h3 className="font-bold text-lg mb-2">How soon can I get a home inspection in {city}?</h3>

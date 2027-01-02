@@ -536,7 +536,7 @@ export default function Pricing() {
                   "Severity ratings on every finding",
                   "Written report after every inspection",
                   "Inspections follow InterNACHI Standards of Practice",
-                  "Fully insured — Intact · $2M liability",
+                  "InterNACHI Certified Professional Inspector (CPI®)",
                 ].map(item => (
                   <li key={item} className="flex items-center gap-3 text-blue-100 text-sm">
                     <Check className="h-4 w-4 text-green-400 flex-shrink-0" />

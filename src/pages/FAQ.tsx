@@ -59,7 +59,7 @@ const faqCategories = [
       },
       {
         question: "Do home inspectors in Ontario carry insurance?",
-        answer: "Yes, licensed Ontario home inspectors are required to carry insurance and general liability coverage. At ASADS, we carry Intact insurance and all inspectors are also covered by WSIB, protecting both our team and our clients. Always confirm insurance coverage before booking any inspector.",
+        answer: "Ontario does not license home inspectors, so there is no legal insurance requirement. Ask any inspector what insurance they carry before you book, and ask ASADS if you would like our details.",
       },
       {
         question: "What happens after the home inspection is complete?",
@@ -75,7 +75,7 @@ const faqCategories = [
       },
       {
         question: "What if the inspector misses something?",
-        answer: "Home inspectors inspect only visible and accessible areas at the time of the inspection. They are not required to move furniture, cut into walls, or predict future failures. If a defect was concealed or inaccessible, the inspector is generally not liable. This is why E&O insurance and a thorough, experienced inspector matter - ASADS stands behind every report.",
+        answer: "Home inspectors inspect only visible and accessible areas at the time of the inspection. They are not required to move furniture, cut into walls, or predict future failures. If a defect was concealed or inaccessible, the inspector is generally not liable. This is why a thorough, experienced inspector matters.",
       },
       {
         question: "How do I prepare my home for an inspection?",
@@ -298,7 +298,7 @@ const faqCategories = [
       },
       {
         question: "What if I disagree with something in my inspection report?",
-        answer: "Contact your inspector directly to discuss any concerns. Inspectors are often willing to clarify their findings or revisit an ambiguous observation. If you believe a significant error was made, the inspector\'s E&O insurance provides recourse. Keep all communication in writing for your records.",
+        answer: "Contact your inspector directly to discuss any concerns. Inspectors are often willing to clarify their findings or revisit an ambiguous observation. Keep all communication in writing for your records.",
       },
       {
         question: "Does the inspection report include maintenance tips?",
@@ -1310,7 +1310,7 @@ export default function FAQ() {
                   "Inspections follow InterNACHI Standards of Practice",
                   "Same-day digital reports with photos",
                   "Available 7 days a week",
-                  "Fully insured — Intact · $2M liability",
+                  "InterNACHI Certified Professional Inspector (CPI®)",
                 ].map(item => (
                   <li key={item} className="flex items-center gap-3 text-blue-100 text-sm">
                     <CheckCircle className="h-5 w-5 text-green-400 flex-shrink-0" />

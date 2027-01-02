@@ -87,12 +87,6 @@ export default function OurPromise() {
                 ourPosition: "ASADS has no financial relationship with any real estate brokerage, agent, or mortgage professional. Our revenue comes entirely from inspection fees paid by clients.",
                 weDoThis: false,
               },
-              {
-                conflict: "Inspector doesn't carry Errors & Omissions insurance",
-                risk: "Without E&O insurance, there's no recourse if an inspector misses something significant. It also signals that the inspector isn't confident enough in their work to be insured against mistakes.",
-                ourPosition: "ASADS carries full Errors & Omissions insurance. Every inspection is backed by professional liability coverage. If we miss something we should have found, you have recourse.",
-                weDoThis: false,
-              },
             ].map((item, i) => (
               <div key={i} className="border rounded-xl overflow-hidden">
                 <div className="bg-slate-50 px-5 py-4 flex items-start gap-3">
@@ -124,14 +118,6 @@ export default function OurPromise() {
               {
                 credential: "InterNACHI Standards of Practice",
                 detail: "Every inspection follows the InterNACHI Standards of Practice and Code of Ethics, the most widely used inspection standard in North America.",
-              },
-              {
-                credential: "Errors & Omissions Insurance",
-                detail: "Professional liability insurance covering claims arising from missed deficiencies. Protects clients if an inspector fails to identify a material defect.",
-              },
-              {
-                credential: "General Liability Insurance",
-                detail: "Covers accidental damage to the property during the inspection. Protects both the inspector and the client against claims from inspection-related incidents.",
               },
               {
                 credential: "Ontario Consumer Protection Act Compliance",
@@ -185,7 +171,6 @@ export default function OurPromise() {
               "Perform remediation or repairs on properties we inspect",
               "Recommend specific contractors who pay us for referrals",
               "Adjust a report after delivery based on pressure from any party",
-              "Inspect without E&O and general liability insurance in force",
               "Use checkbox-only reports with no written narrative",
               "Conduct an inspection that takes less than 2.5 hours on a standard property",
             ].map((item, i) => (

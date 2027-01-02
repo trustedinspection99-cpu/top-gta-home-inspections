@@ -1,7 +1,7 @@
 const stats = [
-  { value: "2,000+", label: "Inspections Completed" },
-  { value: "10+", label: "Years Experience" },
-  { value: "98%", label: "Client Satisfaction" },
+  { value: "106", label: "Ontario Cities Served" },
+  { value: "CPI®", label: "InterNACHI Certified" },
+  { value: "EMSL", label: "Accredited Lab" },
   { value: "24hr", label: "Report Delivery" },
 ];
 

@@ -225,17 +225,7 @@ const Index = () => {
               <h1 className="text-4xl md:text-6xl font-bold mb-5 tracking-tight leading-tight">
                 Home Inspection Ontario
               </h1>
-
-              {/* Stars — prominent, early */}
-              <div className="flex items-center gap-3 mb-5">
-                <div className="flex items-center gap-0.5">
-                  {[1,2,3,4,5].map(i => (
-                    <Star key={i} className="h-5 w-5 fill-yellow-400 text-yellow-400" />
-                  ))}
-                </div>
-                <span className="font-bold text-white text-lg">4.9</span>
-                <span className="text-blue-200 text-sm">· Rated by clients on Google · InterNACHI Standards of Practice</span>
-              </div>
+              <p className="text-blue-200 text-sm mb-5">InterNACHI Certified Professional Inspector (CPI®) · InterNACHI Standards of Practice</p>
 
               <p className="text-lg mb-7 opacity-95 leading-relaxed">
                 Book a trusted home inspection in Ontario. Certified inspectors, clear digital reports,
@@ -451,25 +441,12 @@ const Index = () => {
       <section className="py-5 bg-slate-900 border-b border-slate-800">
         <div className="container mx-auto px-4">
           <div className="flex flex-wrap justify-center md:justify-between items-center gap-6">
-            {/* Rating block */}
-            <div className="flex items-center gap-3">
-              <div className="flex items-center gap-0.5">
-                {[1,2,3,4,5].map(i => (
-                  <Star key={i} className="h-4 w-4 fill-yellow-400 text-yellow-400" />
-                ))}
-              </div>
-              <div>
-                <span className="font-extrabold text-white text-sm">4.9/5</span>
-                <span className="text-slate-400 text-xs ml-1">· client reviews</span>
-              </div>
-            </div>
             {/* Stats */}
             {[
-              { value: "2,000+", label: "Inspections Completed" },
-              { value: "15+", label: "Years in Ontario" },
               { value: "106", label: "Cities Served" },
-              { value: "InterNACHI", label: "Standards of Practice" },
-              { value: "Intact Insured", label: "Fully Covered" },
+              { value: "CPI®", label: "InterNACHI Certified" },
+              { value: "EMSL", label: "Accredited Lab" },
+              { value: "$450", label: "House Inspections From" },
             ].map((item, i) => (
               <div key={i} className="text-center">
                 <div className="text-sm font-extrabold text-white">{item.value}</div>
@@ -656,14 +633,14 @@ const Index = () => {
                 As one of the <strong>best home inspection companies near me</strong> for GTA residents, ASADS offers same-day bookings 7 days a week, comprehensive digital reports delivered within 24 hours, and 14 specialty services under one roof. No matter which Ontario city you're in, you can reach us at <a href="tel:6478019311" className="text-blue-700 font-semibold hover:underline">(647) 801-9311</a> or <a href="/booking" className="text-blue-700 font-semibold hover:underline">book online instantly</a>.
               </p>
               <p>
-                Looking for a <strong>top home inspection company near me</strong> with verified reviews? ASADS has completed over 2,000 inspections across Ontario with strong client reviews. Our experienced inspectors carry full Intact insurance and use professional-grade equipment including moisture meters and gas detectors on every inspection, with thermal imaging cameras available as a $150 add-on.
+                Looking for a <strong>home inspection company near me</strong>? ASADS inspections are done by an InterNACHI Certified Professional Inspector using professional-grade equipment including moisture meters and gas detectors on every inspection, with thermal imaging cameras available as a $150 add-on.
               </p>
             </div>
             <div className="mt-8 grid sm:grid-cols-3 gap-4">
               {[
                 { label: "Same-Day Booking", desc: "Available 7 days a week across Ontario" },
                 { label: "24-Hr Digital Report", desc: "Detailed photos, findings & recommendations" },
-                { label: "InterNACHI Standards of Practice", desc: "Fully insured — Intact Insurance" },
+                { label: "InterNACHI Standards of Practice", desc: "Certified Professional Inspector (CPI®)" },
               ].map((item, i) => (
                 <div key={i} className="bg-blue-50 rounded-xl p-5 border border-blue-100">
                   <div className="font-bold text-gray-900 mb-1">{item.label}</div>
@@ -700,8 +677,8 @@ const Index = () => {
             <div className="grid md:grid-cols-2 gap-6">
               {[
                 { title: "InterNACHI Standards of Practice", desc: "InterNACHI Certified Professional Inspector (CPI®). Every inspection follows the InterNACHI Standards of Practice." },
-                { title: "Intact Insurance Coverage", desc: "Full Intact and liability coverage protects you if something is missed or misidentified during the inspection." },
-                { title: "15+ Years in Ontario", desc: "Over a decade of inspecting Ontario homes means we know exactly what to look for in every property type and era." },
+                { title: "Independent Inspector", desc: "We inspect and test only. No repair or removal work, so the findings in your report are unbiased." },
+                { title: "Ontario Housing Knowledge", desc: "We know what to look for in each Ontario property type and building era, from century homes to new builds." },
                 { title: "200+ Point Inspection", desc: "Comprehensive evaluation of every major system and component including structure, electrical, plumbing, HVAC, and envelope." },
                 { title: "Thermal Imaging Add-On", desc: "We include infrared scanning on every inspection at no extra charge — revealing hidden moisture, insulation gaps, and electrical hot spots." },
                 { title: "Detailed Digital Reports", desc: "Receive your full digital report with photos, findings, and recommendations after the inspection." },
@@ -792,7 +769,7 @@ const Index = () => {
                 We also serve York Region communities including <a href="/locations/home-inspection-aurora" className="text-blue-700 hover:underline font-medium">Aurora</a>, <a href="/locations/home-inspection-newmarket" className="text-blue-700 hover:underline font-medium">Newmarket</a>, <a href="/locations/home-inspection-king-city" className="text-blue-700 hover:underline font-medium">King City</a>, <a href="/locations/home-inspection-stouffville" className="text-blue-700 hover:underline font-medium">Stouffville</a>, <a href="/locations/home-inspection-thornhill" className="text-blue-700 hover:underline font-medium">Thornhill</a>, <a href="/locations/home-inspection-kleinburg" className="text-blue-700 hover:underline font-medium">Kleinburg</a>, <a href="/locations/home-inspection-maple" className="text-blue-700 hover:underline font-medium">Maple</a>, and <a href="/locations/home-inspection-woodbridge" className="text-blue-700 hover:underline font-medium">Woodbridge</a>. Our coverage extends north to <a href="/locations/home-inspection-barrie" className="text-blue-700 hover:underline font-medium">Barrie</a>, <a href="/locations/home-inspection-orillia" className="text-blue-700 hover:underline font-medium">Orillia</a>, and <a href="/locations/home-inspection-peterborough" className="text-blue-700 hover:underline font-medium">Peterborough</a>, west to <a href="/locations/home-inspection-guelph" className="text-blue-700 hover:underline font-medium">Guelph</a>, <a href="/locations/home-inspection-kitchener" className="text-blue-700 hover:underline font-medium">Kitchener</a>, <a href="/locations/home-inspection-cambridge" className="text-blue-700 hover:underline font-medium">Cambridge</a>, and <a href="/locations/home-inspection-hamilton" className="text-blue-700 hover:underline font-medium">Hamilton</a>, and east to <a href="/locations/home-inspection-cobourg" className="text-blue-700 hover:underline font-medium">Cobourg</a> and beyond.
               </p>
               <p>
-                Every city presents its own unique housing challenges. Older Peel Region homes often have aluminum wiring and aging HVAC systems. Durham Region properties frequently show foundation movement from clay soil. York Region new builds can have envelope and insulation deficiencies from rushed construction. No matter where your property is in Ontario, our inspectors bring city-specific knowledge backed by 15+ years of inspecting Ontario homes.
+                Every city presents its own unique housing challenges. Older Peel Region homes often have aluminum wiring and aging HVAC systems. Durham Region properties frequently show foundation movement from clay soil. York Region new builds can have envelope and insulation deficiencies from rushed construction. No matter where your property is in Ontario, our inspectors bring city-specific knowledge of Ontario homes.
               </p>
               <p>
                 Don't see your city listed? We serve over 100 Ontario communities. Call <a href="tel:6478019311" className="text-blue-700 font-semibold hover:underline">(647) 801-9311</a> to confirm coverage in your area or <a href="/locations" className="text-blue-700 font-semibold hover:underline">browse our full service area list</a>.

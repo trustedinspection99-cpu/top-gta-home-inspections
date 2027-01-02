@@ -28,7 +28,7 @@ interface HeroBookingSectionProps {
   title: string;
   /** Paragraph / subtitle below the heading */
   subtitle: React.ReactNode;
-  /** Show 4.9★ social proof row (default true) */
+  /** Show the credential line under the badge (default true) */
   showStars?: boolean;
   /** Price callout chips below the subtitle */
   priceCards?: { label: string; price: string; href?: string }[];
@@ -129,18 +129,9 @@ export function HeroBookingSection({
             <h1 className="text-4xl md:text-5xl font-extrabold mb-4 tracking-tight leading-tight">
               {title}
             </h1>
-
-            {/* Stars */}
+            {/* Credential line (star rating removed 2027-01-02: unverified) */}
             {showStars && (
-              <div className="flex items-center gap-3 mb-5">
-                <div className="flex items-center gap-0.5">
-                  {[1, 2, 3, 4, 5].map((i) => (
-                    <Star key={i} className="h-5 w-5 fill-yellow-400 text-yellow-400" />
-                  ))}
-                </div>
-                <span className="font-bold text-white text-lg">4.9</span>
-                <span className="text-blue-200 text-sm">· Rated by clients on Google · InterNACHI Certified Professional Inspector (CPI®)</span>
-              </div>
+              <p className="text-blue-200 text-sm mb-5">InterNACHI Certified Professional Inspector (CPI®)</p>
             )}
 
             {/* Subtitle */}

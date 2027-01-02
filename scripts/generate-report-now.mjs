@@ -650,9 +650,9 @@ function buildReportHtml(data, job, coverPhotoUrl) {
   <div class="cover-header">
     <div class="cover-logo">
       <div class="cover-logo-icon">🔍</div>
-      <div><div class="cover-logo-text">ASADS Home Inspection</div><div class="cover-logo-sub">Licensed · OAHI/CAHPI Standards · Intact Insurance</div></div>
+      <div><div class="cover-logo-text">ASADS Home Inspection</div><div class="cover-logo-sub">InterNACHI Certified Professional Inspector (CPI®)</div></div>
     </div>
-    <div class="cover-cert"><strong>InterNACHI Certified Professional Inspector (CPI®)</strong><br>InterNACHI Standards of Practice<br>Insured by Intact Insurance<br>(647) 801-9311 · info@asads.ca</div>
+    <div class="cover-cert"><strong>InterNACHI Certified Professional Inspector (CPI®)</strong><br>InterNACHI Standards of Practice<br>(647) 801-9311 · info@asads.ca</div>
   </div>
   <div class="cover-body">
     <div class="cover-photo-wrap" id="cover-photo-wrap">
@@ -722,7 +722,7 @@ ${notInspectedHtml}
       <div class="sig-avatar">${getInitials(job.inspector)}</div>
       <div style="flex:1;">
         <div class="sig-name">${getInspectorName(job.inspector)}</div>
-        <div class="sig-creds">Home Inspector · ASADS Home Inspection<br>InterNACHI Certified Professional Inspector (CPI®)<br>Follows InterNACHI Standards of Practice<br>Insured by Intact Insurance (E&amp;O &amp; General Liability)<br>Criminal Background Verified</div>
+        <div class="sig-creds">Home Inspector · ASADS Home Inspection<br>InterNACHI Certified Professional Inspector (CPI®)<br>Follows InterNACHI Standards of Practice</div>
         <div style="margin-top:10px;font-size:12px;color:var(--gray);">Phone: (647) 801-9311 &nbsp;|&nbsp; Email: info@asads.ca &nbsp;|&nbsp; Web: asads.ca</div>
       </div>
     </div>
@@ -739,7 +739,7 @@ ${notInspectedHtml}
   <div style="text-align:center;padding:20px 0 8px;font-size:11px;color:var(--gray);border-top:1px solid var(--border);margin-top:24px;line-height:1.9;">
     <strong style="color:var(--blue);font-size:13px;">ASADS Home Inspection</strong><br>
     (647) 801-9311 &nbsp;·&nbsp; info@asads.ca &nbsp;·&nbsp; asads.ca<br>
-    InterNACHI Certified Professional Inspector (CPI®) · Insured by Intact Insurance<br>
+    InterNACHI Certified Professional Inspector (CPI®)<br>
     Report Reference: <strong>${getReportRef(job.inspectionDate, job.city)}</strong> &nbsp;·&nbsp; © ${new Date().getFullYear()} ASADS Home Inspection. All rights reserved.
   </div>
 </div>

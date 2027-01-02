@@ -379,7 +379,7 @@ const locationPageFaqs = [
   },
   {
     q: "Are ASADS home inspectors certified in {city}?",
-    a: "Yes. ASADS inspectors are InterNACHI-certified and serve {city} and all surrounding areas across the GTA and Ontario. We carry full E&O insurance and deliver same-day digital reports."
+    a: "Yes. ASADS inspectors are InterNACHI-certified and serve {city} and all surrounding areas across the GTA and Ontario. Every inspection includes a written digital report with photos."
   },
   {
     q: "Do you provide same-day inspection reports in {city}?",

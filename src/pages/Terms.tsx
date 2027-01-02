@@ -167,9 +167,9 @@ export default function Terms() {
             <section>
               <h2 className="font-heading text-2xl font-semibold mb-4">11. Insurance and Qualifications</h2>
               <p className="text-muted-foreground leading-relaxed">
-                ASADS Home Inspection maintains Intact insurance and General
-                Liability insurance. Our inspectors are certified professionals who maintain current 
-                training and certifications in the home inspection industry.
+                Inspections are performed by an InterNACHI Certified Professional Inspector (CPI®)
+                who maintains current training and certification. Insurance details are available
+                on request.
               </p>
             </section>
 

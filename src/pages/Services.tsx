@@ -97,10 +97,10 @@ const specialtyServices = [
 
 const trustItems = [
   { icon: Award,      label: "InterNACHI CPI®", sub: "Certified Professional Inspector" },
-  { icon: Shield,     label: "Intact · $2M Liability", sub: "Fully insured" },
+  { icon: Shield,     label: "InterNACHI CPI®", sub: "Certified Professional Inspector" },
   { icon: FileText,   label: "Same-Day Reports",  sub: "Digital with photos" },
   { icon: Clock,      label: "7 Days a Week",     sub: "Flexible scheduling" },
-  { icon: BadgeCheck, label: "15+ Years",         sub: "Serving Ontario" },
+  { icon: BadgeCheck, label: "106 Cities",        sub: "Across Ontario" },
   { icon: Zap,        label: "Confirmed Instantly", sub: "No back-and-forth" },
 ];
 
@@ -242,21 +242,12 @@ export default function Services() {
       <section className="py-5 bg-slate-900 border-b border-slate-800">
         <div className="container mx-auto px-4">
           <div className="flex flex-wrap justify-center md:justify-between items-center gap-6">
-            <div className="flex items-center gap-3">
-              <div className="flex items-center gap-0.5">
-                {[1,2,3,4,5].map(i => <Star key={i} className="h-4 w-4 fill-yellow-400 text-yellow-400" />)}
-              </div>
-              <div>
-                <span className="font-extrabold text-white text-sm">4.9/5</span>
-                <span className="text-slate-400 text-xs ml-1">· client reviews</span>
-              </div>
-            </div>
             {[
               { value: "14",    label: "Inspection Services" },
               { value: "106",   label: "Cities Served" },
-              { value: "2,000+",label: "Inspections Done" },
+              { value: "EMSL",  label: "Accredited Lab" },
               { value: "InterNACHI", label: "Standards of Practice" },
-              { value: "Intact",  label: "Insured" },
+              { value: "CPI®",  label: "InterNACHI Certified" },
             ].map((item, i) => (
               <div key={i} className="text-center">
                 <div className="text-sm font-extrabold text-white">{item.value}</div>
@@ -549,7 +540,7 @@ export default function Services() {
                   "Same-day availability 7 days a week",
                   "Confirmed instantly — no waiting on callbacks",
                   "Same-day digital report with every inspection",
-                  "Fully insured · InterNACHI Standards of Practice",
+                  "InterNACHI Standards of Practice",
                 ].map(item => (
                   <li key={item} className="flex items-center gap-3 text-blue-100 text-sm">
                     <CheckCircle className="h-5 w-5 text-green-400 flex-shrink-0" />
