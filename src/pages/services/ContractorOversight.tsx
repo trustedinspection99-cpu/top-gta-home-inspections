@@ -24,9 +24,9 @@ const features = [
       "We confirm every trade on your project holds a valid, active Ontario licence — ECRA for electricians, TSSA for gas/HVAC, and any applicable trades licence — before their work is signed off. An unlicensed trade voids your insurance and leaves you personally liable.",
   },
   {
-    title: "Pre-Drywall Code Compliance",
+    title: "Pre-Drywall Review",
     description:
-      "Once drywall goes up, deficiencies become expensive surprises. We inspect at critical open-wall stages — pre-pour, rough-in, pre-drywall — so code violations and workmanship deficiencies are caught and corrected while they cost hundreds to fix, not tens of thousands.",
+      "Once drywall goes up, deficiencies become expensive surprises. We inspect at critical open-wall stages — pre-pour, rough-in, pre-drywall — so visible deficiencies and workmanship problems are caught and corrected while they cost hundreds to fix, not tens of thousands.",
   },
   {
     title: "Forensic-Grade Site Reports",
@@ -99,24 +99,24 @@ const description = (
     </div>
 
     <p>
-      ASADS Forensic Renovation Inspection places a certified, independent inspector on your side throughout your renovation project. We attend your site at critical stages — before concrete is poured, when rough-ins are exposed, before drywall closes everything in — producing forensic-grade documentation that verifies every trade is licensed and insured, all work meets the Ontario Building Code, and your contractor is delivering exactly what you paid for.
+      ASADS Forensic Renovation Inspection places a certified, independent inspector on your side throughout your renovation project. We attend your site at critical stages — before concrete is poured, when rough-ins are exposed, before drywall closes everything in — producing photo-documented reports of the work completed, visible deficiencies, and whether the work matches what your contract and plans call for.
     </p>
 
     <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
       <div className="bg-blue-50 rounded-lg p-4 text-center">
         <HardHat className="mx-auto mb-2 text-blue-600" size={28} />
-        <p className="font-semibold text-blue-800 text-sm">Licence Verified</p>
-        <p className="text-blue-700 text-xs mt-1">ECRA, TSSA & Ontario trades confirmed active every visit</p>
+        <p className="font-semibold text-blue-800 text-sm">Every Stage Documented</p>
+        <p className="text-blue-700 text-xs mt-1">Photos and notes at each site visit</p>
       </div>
       <div className="bg-green-50 rounded-lg p-4 text-center">
         <ClipboardCheck className="mx-auto mb-2 text-green-600" size={28} />
-        <p className="font-semibold text-green-800 text-sm">Code Compliant</p>
-        <p className="text-green-700 text-xs mt-1">OBC compliance at every open-wall milestone stage</p>
+        <p className="font-semibold text-green-800 text-sm">Open-Wall Inspections</p>
+        <p className="text-green-700 text-xs mt-1">Before concrete, at rough-in and before drywall</p>
       </div>
       <div className="bg-purple-50 rounded-lg p-4 text-center">
         <Scale className="mx-auto mb-2 text-purple-600" size={28} />
-        <p className="font-semibold text-purple-800 text-sm">Legally Protected</p>
-        <p className="text-purple-700 text-xs mt-1">Court-admissible reports & inspector testimony available</p>
+        <p className="font-semibold text-purple-800 text-sm">Dispute Support</p>
+        <p className="text-purple-700 text-xs mt-1">Written reports, and inspector testimony available if needed</p>
       </div>
     </div>
 

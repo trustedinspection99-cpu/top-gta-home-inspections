@@ -26,7 +26,7 @@
 
  const title = "Pre-Purchase Home Inspection";
  const metaTitle = "Pre-Purchase Home Inspection Ontario | From $450 | ASADS";
- const metaDescription = "Certified pre-purchase home inspection Ontario from $450. 400-point checklist, thermal imaging, same-day digital report. GTA & Ontario — book today.";
+ const metaDescription = "Certified pre-purchase home inspection Ontario from $450. Thermal imaging add-on and a digital report with photos. GTA & Ontario — book today.";
  const price = "$450-$750";
  const duration = "2-4 Hours";
 
@@ -107,7 +107,7 @@
    },
    {
      question: "What is not included in a standard pre-purchase inspection?",
-     answer: "Standard inspections do not include invasive testing, environmental assessments, or specialized evaluations. We cannot test for radon, asbestos, mold, or lead paint without specific testing services. Pool and spa inspections, septic system evaluations, and wood-burning appliance inspections require separate appointments with qualified specialists."
+     answer: "A standard inspection is visual and does not include lab testing or invasive work such as opening walls. Mould, asbestos, air quality, lead paint and well water testing can be added to the same visit. Pool and spa, septic system and wood-burning appliance inspections are separate services from other specialists."
    },
    {
      question: "When should I schedule my pre-purchase inspection?",
@@ -185,7 +185,7 @@
          "name": "Ontario"
        }
      },
-     "description": "Comprehensive pre-purchase home inspection services providing detailed assessments of property condition including structural components, foundation, roofing, plumbing, electrical systems, HVAC equipment, and interior finishes. Licensed inspectors deliver same-day reports with high-resolution photos.",
+     "description": "Comprehensive pre-purchase home inspection services providing detailed assessments of property condition including structural components, foundation, roofing, plumbing, electrical systems, HVAC equipment, and interior finishes. Every inspection includes a written digital report with photos.",
      "offers": {
        "@type": "Offer",
        "availability": "https://schema.org/InStock",

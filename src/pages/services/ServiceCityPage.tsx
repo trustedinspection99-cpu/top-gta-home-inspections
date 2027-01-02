@@ -31,7 +31,7 @@ function fill(template: string, city: string) {
 const BENEFITS = [
   "Inspections follow InterNACHI Standards of Practice",
   "Same-day digital report delivery",
-  "400-point inspection checklist",
+  "Full visual inspection of every major system",
   "Thermal imaging available as add-on",
   "Available 7 days a week",
   "No hidden fees — flat-rate pricing",

@@ -23,11 +23,11 @@ const faqCategories = [
       },
       {
         question: "Is a home inspection required by law in Ontario?",
-        answer: "Home inspections are not legally mandatory in Ontario for resale properties, but they are strongly recommended. Since 2023, Ontario\'s Trust in Real Estate Services Act (TRESA) entitles buyers to a reasonable opportunity to conduct a home inspection before making an offer. Skipping an inspection on a property can expose you to costly surprises after closing.",
+        answer: "Home inspections are not legally required in Ontario for resale homes, but they are strongly recommended. An inspection condition in your offer, or an inspection before you make the offer, lets you find costly problems before you are committed to the purchase.",
       },
       {
         question: "How long does a home inspection take?",
-        answer: "A typical home inspection takes 2.5 to 4 hours depending on the size, age, and condition of the property. A small condo may take 90 minutes while a large older home in Toronto\'s Annex or East York neighbourhood could take 4 or more hours. Additional specialized tests like radon or mold add time.",
+        answer: "A typical home inspection takes 2.5 to 4 hours depending on the size, age, and condition of the property. A small condo may take 90 minutes while a large older home in Toronto\'s Annex or East York neighbourhood could take 4 or more hours. Added tests such as mould, asbestos or air quality add time.",
       },
       {
         question: "Should I attend the home inspection?",
@@ -47,7 +47,7 @@ const faqCategories = [
       },
       {
         question: "What qualifications should a home inspector have in Ontario?",
-        answer: "Ontario does not yet license home inspectors (the Home Inspection Act, 2017 has not been brought into force), so look for inspectors who carry errors-and-omissions insurance and follow a recognized Standard of Practice such as OAHI/CAHPI or InterNACHI. Top inspectors also hold designations like RHI (Registered Home Inspector) from OAHI or Certified Inspector (CI) from InterNACHI, which require ongoing education and adherence to a code of ethics.",
+        answer: "Ontario does not license home inspectors (the Home Inspection Act, 2017 has not been brought into force), so look for a recognized credential, a written Standard of Practice, a sample report you can review, and independence from repair work. ASADS inspections are done by an InterNACHI Certified Professional Inspector (CPI®) who follows the InterNACHI Standards of Practice and does no repair or removal work.",
       },
       {
         question: "What is the difference between a home inspection and an appraisal?",
@@ -144,7 +144,7 @@ const faqCategories = [
       },
       {
         question: "Do you charge extra for older homes?",
-        answer: "Older homes in Toronto - particularly those built before 1960 in neighbourhoods like The Junction, Leslieville, or Roncesvalles - often take longer to inspect due to their complexity, multiple systems layers, and age-related issues. We may charge a modest premium for homes over 80-100 years old. Call for a quote based on your specific property.",
+        answer: "Older homes in Toronto, particularly those built before 1960 in neighbourhoods like The Junction, Leslieville, or Roncesvalles, often take longer to inspect because of their age and the number of systems that have been changed over the years. House inspections are priced by size: $450 up to 2,000 sq ft, plus $50 per extra 500 sq ft. Call for a quote for your property.",
       },
       {
         question: "Is the home inspection fee refundable if I walk away from the deal?",
@@ -387,7 +387,7 @@ const faqCategories = [
       },
       {
         question: "What should I ask a home inspector before hiring them?",
-        answer: "Ask: Do you carry E&O insurance and WSIB? How many inspections have you done? What certifications do you hold (OAHI, InterNACHI)? What is included in the report? How long will the inspection take? When will I receive the report? Can I attend? ASADS inspectors are happy to answer all of these.",
+        answer: "Ask: What credential do you hold? What is included in the report, and can I see a sample? How long will the inspection take? When will I receive the report? Can I attend? Do you do repair work, or only inspections? ASADS is happy to answer all of these before you book.",
       },
       {
         question: "Can a home inspector recommend specific contractors for repairs?",
@@ -953,7 +953,7 @@ const faqCategories = [
       },
       {
         question: "Is asbestos testing required before renovations in Ontario?",
-        answer: "Yes. Ontario Regulation 278/05 under the Occupational Health and Safety Act requires that any designated substance survey (including asbestos) be conducted before demolition or renovation of any building built before 1980. Homeowners doing DIY renovations are strongly advised to test for asbestos before any disturbance of suspect materials.",
+        answer: "For work done by contractors, yes in practice: under Ontario's asbestos regulation (O. Reg. 278/05), materials that may contain asbestos must be identified before workers disturb them. For homes built before about 1990, testing before renovation is strongly advised either way. ASADS tests the suspect materials and gives you a written report your contractor can use.",
       },
       {
         question: "Does my Ontario home have asbestos?",

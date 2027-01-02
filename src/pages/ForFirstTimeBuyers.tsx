@@ -85,7 +85,7 @@ const commonQuestions = [
   },
   {
     q: "How long does a home inspection take?",
-    a: "For a standard detached house, 2.5–4 hours. Larger homes or those with add-on tests (radon, mold, asbestos) take longer. Condo inspections typically run 1.5–2.5 hours.",
+    a: "For a standard detached house, 2.5 to 4 hours. Larger homes, or inspections with added tests (mould, asbestos, air quality), take longer. Condo inspections usually take 1.5 to 2.5 hours.",
   },
 ];
 

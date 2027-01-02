@@ -42,16 +42,16 @@ const duration = "Expedited Reporting Available";
 
 const whatWeInspect = [
   "Structural Framing, Foundations & Slab Integrity – assess for cracks, settlement, or deterioration",
-  "Building Envelope, Curtain Walls & Glazing – evaluate water infiltration, thermal performance, and code compliance",
+  "Building Envelope, Curtain Walls & Glazing – evaluate water infiltration, thermal performance and visible deficiencies",
   "Flat & Low-Slope Roofing Systems – non-destructive testing to identify leaks, membrane wear, and drainage issues",
   "Central HVAC Plants (Chillers, Boilers, Cooling Towers) – operational performance, maintenance history, and efficiency",
   "Electrical Switchgear & Distribution – thermal imaging for hotspots, load testing, and compliance review",
-  "Life Safety Systems – fire alarms, sprinklers, emergency egress, and code compliance checks",
+  "Life Safety Systems – fire alarms, sprinklers and emergency exits, visual condition and maintenance records",
   "AODA / ADA Accessibility – barrier-free compliance, entryways, and common area accessibility",
   "Pavement, Parking Structures & Stormwater Management – surface evaluation, drainage, and structural assessment",
   "Industrial Loading Docks, Dock Levelers & Overhead Doors – functional testing, safety, and wear assessment",
   "Plumbing Systems – domestic water supply, commercial backflow, and sanitary drainage inspections",
-  "Vertical Transportation – elevators and escalators, logbook review, and code compliance verification",
+  "Vertical Transportation – elevators and escalators, visual condition and logbook review",
   "Phase 1 Environmental Site Assessment – soil, groundwater, and hazardous material review per MECP standards"
 ];
 
@@ -470,7 +470,7 @@ export default function Commercial() {
 
                   <h3 className="font-heading text-xl font-bold text-foreground mt-8 mb-4">Structural Integrity & Building Envelope</h3>
                   <p>
-                    Foundations, slabs, framing, curtain walls, glazing, and roofing are inspected for structural performance, code compliance, and water/thermal protection. We assess load-bearing capacity, identify structural deficiencies, and evaluate envelope performance through detailed visual examination and diagnostic testing.
+                    Foundations, slabs, framing, curtain walls, glazing, and roofing are inspected for visible structural issues, condition, and water/thermal protection. We assess load-bearing capacity, identify structural deficiencies, and evaluate envelope performance through detailed visual examination and diagnostic testing.
                   </p>
                   <p>
                     Modern commercial structures often incorporate complex curtain wall systems and specialized roofing assemblies. Our inspectors have specific training in evaluating these systems for proper installation, weathertightness, thermal performance, and compliance with current building codes and manufacturer specifications.
@@ -481,7 +481,7 @@ export default function Commercial() {
                     HVAC, boilers, chillers, electrical panels, plumbing risers, and industrial systems are evaluated. Thermal imaging highlights hidden issues before they escalate into costly failures. We assess system capacity, operational efficiency, maintenance history, and remaining useful life to forecast replacement timelines.
                   </p>
                   <p>
-                    Commercial MEP systems represent significant capital investments with complex operational requirements. Our evaluations consider energy efficiency, operational costs, code compliance, and system redundancy. We identify opportunities for operational improvements that can reduce expenses and extend equipment lifecycles.
+                    Commercial MEP systems represent significant capital investments with complex operational requirements. Our evaluations consider energy efficiency, operating costs, condition, and system redundancy. We identify opportunities for operational improvements that can reduce expenses and extend equipment lifecycles.
                   </p>
 
                   <h3 className="font-heading text-xl font-bold text-foreground mt-8 mb-4">Life Safety & Accessibility Compliance</h3>

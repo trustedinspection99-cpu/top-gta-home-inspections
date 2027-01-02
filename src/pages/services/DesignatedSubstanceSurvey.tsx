@@ -234,7 +234,7 @@ export default function DesignatedSubstanceSurvey() {
       faqs={[
         {
           question: "What is a Designated Substance Survey in Ontario?",
-          answer: "A Designated Substance Survey (DSS) is a legally required assessment that identifies the presence of regulated hazardous materials in a building before renovation, demolition, or major repair work. Under Ontario's Occupational Health and Safety Act, property owners must provide a DSS to contractors before any work that could disturb building materials — or risk a Ministry of Labour STOP WORK order."
+          answer: "A Designated Substance Survey (DSS) identifies regulated hazardous materials, such as asbestos, lead, mercury and silica, in a building before renovation, demolition or major repair work. Under Ontario's Occupational Health and Safety Act, the owner must identify the designated substances present and give that list to contractors before a project starts. ASADS prepares the survey and written report your contractors need."
         },
         {
           question: "What are Ontario's 11 designated substances?",
