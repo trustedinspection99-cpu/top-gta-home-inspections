@@ -135,7 +135,7 @@ export default function DesignatedSubstanceSurvey() {
                 {
                   step: "2",
                   title: "On-Site Inspection & Sampling",
-                  body: "Our certified inspector conducts a systematic visual survey of all accessible areas, identifies suspect materials, and collects bulk samples using O.Reg 278/05-compliant wet-sampling protocols with full PPE and HEPA containment.",
+                  body: "Our certified inspector conducts a systematic visual survey of all accessible areas, identifies suspect materials, and collects samples of each suspect material with full PPE and HEPA containment.",
                 },
                 {
                   step: "3",
@@ -254,7 +254,7 @@ export default function DesignatedSubstanceSurvey() {
         },
         {
           question: "What happens if designated substances are found?",
-          answer: "If designated substances are found, the DSS report will classify each finding by type, location, condition, and hazard level. We provide a remediation scope of work that licensed abatement contractors use to quote removal costs. Depending on the substance and quantity, Type 1, Type 2, or Type 3 abatement procedures under O.Reg 278/05 will apply."
+          answer: "If designated substances are found, the DSS report will classify each finding by type, location, condition, and hazard level. We provide a remediation scope of work that licensed abatement contractors use to quote removal costs. Your report states what each material needs so the abatement contractor can quote the work."
         },
         {
           question: "How much does a Designated Substance Survey cost in Ontario?",

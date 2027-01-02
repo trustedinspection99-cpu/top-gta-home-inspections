@@ -49,12 +49,12 @@ export default function AsbestosTesting() {
             <div className="p-5 bg-slate-50 rounded-xl border border-slate-200 shadow-sm text-center">
               <HardHat className="mx-auto text-primary mb-2" size={32} />
               <h4 className="font-bold text-slate-900">Safe Sampling</h4>
-              <p className="text-xs text-slate-600">An InterNACHI Certified Professional Inspector using wet sampling and HEPA equipment to limit fibre release.</p>
+              <p className="text-xs text-slate-600">An InterNACHI Certified Professional Inspector who samples safely and seals each sample spot.</p>
             </div>
           </div>
 
           <p>
-            Our inspectors identify suspect materials and use <strong>wet-sampling</strong> techniques to limit fibre release. From <strong>Zonolite vermiculite</strong> in attics to <strong>vinyl floor tiles</strong>, we provide comprehensive documentation for pre-purchase buyers, renovations, or commercial compliance. We serve Toronto, Mississauga, Brampton, Markham, Oshawa, North York and the rest of the GTA and southern Ontario.
+            Our inspectors identify suspect materials and take samples safely. From <strong>Zonolite vermiculite</strong> in attics to <strong>vinyl floor tiles</strong>, we provide comprehensive documentation for pre-purchase buyers, renovations, or commercial compliance. We serve Toronto, Mississauga, Brampton, Markham, Oshawa, North York and the rest of the GTA and southern Ontario.
           </p>
 
           <div>
@@ -180,7 +180,7 @@ export default function AsbestosTesting() {
                     { type: "Each sample (accredited lab)", samples: "Per material tested", turnaround: "48–72 hrs", price: "+$110" },
                     { type: "Example: 1 material tested", samples: "1 bulk sample", turnaround: "48–72 hrs", price: "$460" },
                     { type: "Example: 3 materials tested", samples: "3 bulk samples", turnaround: "48–72 hrs", price: "$680" },
-                    { type: "Pre-Demolition Type 2/3 Survey", samples: "6+ samples", turnaround: "72 hrs+", price: "Call for quote" },
+                    { type: "Pre-Demolition Survey", samples: "6+ samples", turnaround: "72 hrs+", price: "Call for quote" },
                   ].map((row) => (
                     <tr key={row.type} className="bg-white hover:bg-orange-50 transition-colors">
                       <td className="p-3 font-medium text-slate-900">{row.type}</td>
@@ -207,7 +207,7 @@ export default function AsbestosTesting() {
                 {
                   step: "2",
                   title: "Safe Sample Collection",
-                  body: "We wet the material and collect small samples using proper PPE. The area is HEPA-vacuumed and sealed after sampling.",
+                  body: "We collect small samples of each suspect material and seal the spot after sampling.",
                 },
                 {
                   step: "3",
@@ -254,8 +254,8 @@ export default function AsbestosTesting() {
           description: "Asbestos inventory reports for renovation and demolition work, and documentation for buyers."
         },
         {
-          title: "Safe Wet-Sampling",
-          description: "HEPA-filtered equipment and specialized wetting agents prevent any fiber release during collection."
+          title: "Safe Sampling",
+          description: "Each sample spot is sealed after collection to keep your home clean and safe."
         },
         {
           title: "Priority Lab Results",
@@ -277,10 +277,6 @@ export default function AsbestosTesting() {
       ]}
       faqs={[
         // Added 2026-12-07 (owner approved step 2): direct answers to Google's "People also ask" questions
-        {
-          question: "What is the 3-5-7 rule for asbestos sampling?",
-          answer: "It is the minimum number of samples for each type of material, based on how much of it there is. Ontario Regulation 278/05 requires at least 3 samples of a material that covers less than 90 square metres (about 970 sq ft), 5 samples for 90 to 450 square metres, and 7 samples for more than 450 square metres. The same 3-5-7 pattern is used in the U.S. EPA's AHERA rule. If any one sample contains asbestos, the whole material is treated as asbestos-containing."
-        },
         {
           question: "Would a house built in 1976 have asbestos in Canada?",
           answer: "Quite possibly. Asbestos was common in Canadian homes built before about 1990, and a 1976 house falls right in that period. Common places are vermiculite attic insulation, popcorn or stipple ceilings, drywall joint compound, plaster, vinyl floor tiles and their glue, and pipe or duct wrap. You cannot tell by looking; only a lab test of a sample confirms it. Materials that are intact and left alone are generally low risk."
@@ -311,7 +307,7 @@ export default function AsbestosTesting() {
         },
         {
           question: "Can I sample asbestos myself?",
-          answer: "No. Disturbing asbestos without containment can contaminate your home. Certified inspectors use wet-sampling and HEPA protocols to keep the environment safe."
+          answer: "No. Disturbing asbestos without containment can contaminate your home. A trained inspector samples in a way that keeps your home safe."
         },
         {
           question: "How dangerous is asbestos in good condition?",
@@ -323,7 +319,7 @@ export default function AsbestosTesting() {
         },
         {
           question: "Can I do asbestos abatement myself?",
-          answer: "In Ontario, Type 1 asbestos work (minor, low-risk operations like removing undamaged floor tiles) can be done by trained workers without a licensed contractor. However, Type 2 and Type 3 work — which includes disturbing friable asbestos like pipe insulation or spray-applied ceiling texture — must be done by a licensed asbestos abatement contractor following O.Reg 278/05 procedures including air monitoring and disposal."
+          answer: "Removing or repairing asbestos materials should be done by a qualified asbestos abatement contractor. After testing, your ASADS report states which materials contain asbestos and what each one needs, so your contractor can quote the right work."
         },
         {
           question: "How do I use an asbestos report in a real estate transaction?",
@@ -331,7 +327,7 @@ export default function AsbestosTesting() {
         },
         {
           question: "How much does asbestos testing cost in Ontario?",
-          answer: "Asbestos testing with ASADS is $350 for the site visit, inspection and sampling, plus $110 for each sample analyzed by an accredited lab (plus HST). Each different material, such as popcorn ceiling, floor tile or drywall compound, is one sample, so testing one material is $460 and three materials is $680. Pre-demolition Type 2/3 surveys for larger or commercial properties are quoted individually.",
+          answer: "Asbestos testing with ASADS is $350 for the site visit, inspection and sampling, plus $110 for each sample analyzed by an accredited lab (plus HST). Each different material, such as popcorn ceiling, floor tile or drywall compound, is one sample, so testing one material is $460 and three materials is $680. Pre-demolition surveys for larger or commercial properties are quoted individually.",
           answer: "With ASADS, an asbestos inspection is $350 for the site visit plus $110 per sample analyzed by an accredited lab. Most homes need 1 to 3 samples, so a typical residential test is $460 to $680. Older homes with many suspect materials, or a full pre-renovation survey, need more samples. All prices include the written report. HST is additional.",
           answer: "The on-site inspection takes 1–2 hours. Accredited laboratory analysis takes 48–72 hours as standard, or 24 hours with the rush turnaround add-on. The complete written O.Reg 278/05 report is delivered once lab results are received — making the total turnaround 2–4 business days for standard testing, or 1–2 days with rush service. Same-day scheduling is available across the GTA."
         },

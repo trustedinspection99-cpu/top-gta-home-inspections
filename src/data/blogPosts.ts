@@ -1431,7 +1431,7 @@ export const blogPostsData: BlogPost[] = [
       <p class="mb-4">In residential and light commercial pre-purchase contexts, asbestos and lead are by far the most common findings. The DSS documents their locations, extent, condition (friable vs. non-friable for asbestos), and the recommended handling method for each area of work.</p>
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">When Is a DSS Legally Required in Ontario?</h2>
-      <p class="mb-4">Under Ontario's Occupational Health and Safety Act and <a href="/blog/ontario-reg-278-05-asbestos-explained" class="text-primary underline font-medium">O. Reg 278/05</a>, the designated substances at a project, including asbestos, must be identified before work begins, for example before:</p>
+      <p class="mb-4">Under Ontario's Occupational Health and Safety Act and O. Reg. 278/05, the designated substances at a project, including asbestos, must be identified before work begins, for example before:</p>
       <ul class="list-disc pl-6 mb-4 space-y-2">
         <li>Any demolition of a building or structure constructed before 1990</li>
         <li>Any renovation, alteration, or repair that will disturb materials that may contain asbestos in a pre-1990 building</li>
@@ -1454,7 +1454,7 @@ export const blogPostsData: BlogPost[] = [
         <li>Identification and location of all suspect materials, with photos</li>
         <li>Sampling results from an accredited laboratory for each material type</li>
         <li>Assessment of material condition (intact, damaged, deteriorated)</li>
-        <li>Recommendations for each area: leave in place, encapsulate, or remove under Type 1/2/3 asbestos work procedures</li>
+        <li>Recommendations for each area: leave in place, encapsulate, or remove by a qualified abatement contractor</li>
         <li>O.Reg 278/05 compliance summary for contractor distribution</li>
       </ul>
 
@@ -4183,7 +4183,7 @@ export const blogPostsData: BlogPost[] = [
       <p class="mb-4">Not necessarily in every material, but the probability is high enough that pre-1990 homes should be assumed to contain asbestos until confirmed otherwise — particularly if any renovation work is planned. The specific materials present depend on the construction methods, builder, and renovation history of the individual home.</p>
 
       <h3 class="font-heading text-xl font-semibold mt-6 mb-3">Can I test for asbestos myself?</h3>
-      <p class="mb-4">DIY asbestos test kits are available, but they require you to collect a sample of the suspected material yourself — which disturbs the material and can release fibres. Professional asbestos inspectors are trained to collect samples safely using wet methods and protective equipment, minimizing fibre release. For most homeowners, professional sampling is the safer and more reliable option.</p>
+      <p class="mb-4">DIY asbestos test kits are available, but they require you to collect a sample of the suspected material yourself — which disturbs the material and can release fibres. Professional asbestos inspectors are trained to collect samples safely. For most homeowners, professional sampling is the safer and more reliable option.</p>
 
       <h3 class="font-heading text-xl font-semibold mt-6 mb-3">Does my home insurance cover asbestos removal?</h3>
       <p class="mb-4">Standard home insurance policies do not cover the cost of asbestos testing or abatement as a maintenance or pre-existing condition issue. Coverage may be available if asbestos is discovered as a result of a covered loss — for example, if a pipe bursts and the resulting repair reveals asbestos insulation on adjacent pipes. Check your specific policy and speak with your broker about environmental endorsements if your home is older.</p>
@@ -4212,7 +4212,7 @@ export const blogPostsData: BlogPost[] = [
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">How Do You Know If Your Popcorn Ceiling Contains Asbestos?</h2>
       <p class="mb-4"><strong>You cannot tell by looking at it.</strong> Asbestos fibres are microscopic — invisible to the naked eye — and asbestos-containing popcorn ceilings look identical to non-asbestos versions. The texture, colour, and feel provide no reliable indication of asbestos content.</p>
-      <p class="mb-4">The only way to confirm whether a popcorn ceiling contains asbestos is to have a small sample collected and analyzed at an accredited laboratory. A qualified asbestos inspector will collect a sample — using wet methods to suppress fibre release — and submit it to a lab for polarized light microscopy (PLM) analysis, which can identify asbestos fibres and their type. Results are typically available in 3–5 business days.</p>
+      <p class="mb-4">The only way to confirm whether a popcorn ceiling contains asbestos is to have a small sample collected and analyzed at an accredited laboratory. A qualified asbestos inspector will collect a sample safely and submit it to a lab for polarized light microscopy (PLM) analysis, which can identify asbestos fibres and their type. Results are typically available in 3–5 business days.</p>
 
       <h3 class="font-heading text-xl font-semibold mt-6 mb-3">When Was Your Home Built?</h3>
       <p class="mb-4">As a rough guide for Ontario homeowners:</p>
@@ -4307,14 +4307,8 @@ export const blogPostsData: BlogPost[] = [
       <h3 class="font-heading text-xl font-semibold mt-6 mb-3">Risk Profile</h3>
       <p class="mb-4">Friable materials actively release fibres with minimal disturbance — a brush of a hand, vibration from machinery, or air movement can dislodge fibres from deteriorated pipe insulation or damaged spray coatings. Non-friable materials require mechanical action (cutting, drilling, grinding, breaking) to release fibres. The practical risk difference is significant: an intact vinyl floor tile poses minimal daily exposure risk; deteriorated pipe wrap does not.</p>
 
-      <h3 class="font-heading text-xl font-semibold mt-6 mb-3">Ontario Regulatory Requirements</h3>
-      <p class="mb-4">Ontario's <em>Occupational Health and Safety Act</em>, specifically <strong>O. Reg. 278/05 (Designated Substance — Asbestos on Construction Projects and in Buildings and Repair Operations)</strong>, classifies asbestos work into three types based on the risk level of the operation:</p>
-      <ul class="list-disc pl-6 mb-4 space-y-2">
-        <li><strong>Type 1 (lowest risk):</strong> Minor work with non-friable ACMs — for example, removing a small area of vinyl floor tiles intact without breaking them. Specific controls are required but a licensed abatement contractor is not mandated for all Type 1 work.</li>
-        <li><strong>Type 2 (moderate risk):</strong> Work with non-friable ACMs that involves breaking, cutting, or drilling — for example, cutting asbestos cement pipe or drilling through asbestos-containing drywall compound. Licensed abatement procedures are required.</li>
-        <li><strong>Type 3 (highest risk):</strong> Any work with friable ACMs — removal of pipe insulation, spray-applied coatings, or vermiculite — regardless of quantity. Full containment, licensed contractors, and specific decontamination procedures are mandatory.</li>
-      </ul>
-      <p class="mb-4">For homeowners and renovators: any work involving friable ACMs must be done by a licensed asbestos abatement contractor in Ontario. Attempting Type 3 work without proper licensing, containment, and respiratory protection is illegal under Ontario law and creates serious liability exposure.</p>
+      <h3 class="font-heading text-xl font-semibold mt-6 mb-3">Who Should Handle Asbestos Materials</h3>
+      <p class="mb-4">Repairing, removing or disturbing asbestos-containing materials should be left to a qualified asbestos abatement contractor. After testing, your ASADS report states which materials contain asbestos and what each one needs, so you and your contractor know what applies to your home.</p>
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Can Non-Friable Become Friable?</h2>
       <p class="mb-4">Yes — and this is an important point. Non-friable materials can become friable when:</p>
@@ -4322,7 +4316,7 @@ export const blogPostsData: BlogPost[] = [
         <li><strong>Mechanically broken:</strong> Drilling, cutting, grinding, or breaking non-friable materials converts them to a friable state at the point of disturbance — releasing fibres into the air.</li>
         <li><strong>Weathered or aged:</strong> Asbestos cement siding and roofing that has been subjected to freeze-thaw cycles, UV exposure, and physical impact over decades can become increasingly friable.</li>
         <li><strong>Water-damaged:</strong> Water intrusion can soften asbestos-containing drywall compound and other binders, increasing friability.</li>
-        <li><strong>Improperly removed:</strong> Attempting to remove non-friable materials incorrectly — breaking floor tiles instead of lifting them intact — converts a manageable Type 1 situation into a higher-risk scenario.</li>
+        <li><strong>Improperly removed:</strong> Attempting to remove non-friable materials incorrectly — breaking floor tiles instead of lifting them intact — can turn a low-risk material into a higher-risk one.</li>
       </ul>
       <p class="mb-4">This is why the condition assessment component of an asbestos inspection matters as much as identification. A certified inspector doesn't just identify which materials contain asbestos — they assess the current condition and friability of each material to determine the actual risk and appropriate management strategy.</p>
 
@@ -4331,7 +4325,7 @@ export const blogPostsData: BlogPost[] = [
       <ol class="list-decimal pl-6 mb-4 space-y-2">
         <li>Conduct a systematic visual inspection of all suspect materials throughout the property</li>
         <li>Assess the condition and friability of each suspect material</li>
-        <li>Collect samples of suspect materials using wet methods (to suppress fibre release) and appropriate PPE</li>
+        <li>Collect samples of suspect materials safely</li>
         <li>Submit samples to an accredited laboratory for polarized light microscopy (PLM) analysis</li>
         <li>Provide a written report identifying all ACMs, their location, condition, friability classification, and recommended management strategy</li>
       </ol>
@@ -4343,7 +4337,7 @@ export const blogPostsData: BlogPost[] = [
       <p class="mb-4">Not necessarily. Non-friable ACMs in good condition can often be managed in place or encapsulated rather than removed. The decision depends on the material's condition, future renovation plans, and the specific requirements of your situation (sale, insurance, renovation). A qualified asbestos inspector can provide specific guidance based on the materials in your home.</p>
 
       <h3 class="font-heading text-xl font-semibold mt-6 mb-3">Can I remove non-friable asbestos myself in Ontario?</h3>
-      <p class="mb-4">Ontario's O. Reg. 278/05 allows homeowners to do limited Type 1 asbestos work on their own primary residence without a licensed contractor — for example, carefully removing intact vinyl floor tiles in a small area. However, any operation that breaks, grinds, or cuts asbestos-containing materials is Type 2 or higher and requires licensed contractors. Given the serious long-term health consequences of asbestos exposure, even legally permissible DIY asbestos work should be approached with extreme caution and proper PPE — at minimum an N100 respirator, disposable coveralls, and proper waste disposal.</p>
+      <p class="mb-4">We do not recommend it. Breaking, cutting or sanding a material that contains asbestos releases fibres, and the health effects appear decades later. Have the material tested first, then have a qualified abatement contractor handle any removal. Your test report explains what applies to each material.</p>
 
       <h3 class="font-heading text-xl font-semibold mt-6 mb-3">How do I know if my floor tiles contain asbestos?</h3>
       <p class="mb-4">The only reliable method is laboratory testing. However, the age and size of the tiles are strong indicators: <strong>9×9 inch floor tiles installed before 1985</strong> in Canada have an extremely high probability of containing asbestos. 12×12 tiles from the same era also frequently contain asbestos. Never sand, grind, or dry-scrape suspect floor tiles — if you need to remove them, attempt to lift them intact and have a sample tested first.</p>
@@ -6769,7 +6763,7 @@ export const blogPostsData: BlogPost[] = [
       <p class="mb-4">Sellers in Ontario are required to disclose known material latent defects. If vermiculite is identified and the seller is aware, non-disclosure can create legal liability. In practice, many sellers genuinely don't know it's there — it sits undisturbed in attics for decades.</p>
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Should You Get the Insulation Tested?</h2>
-      <p class="mb-4">Yes — before closing, if vermiculite is identified. Vermiculite needs a more sensitive lab method than other materials (PLM with milled preparation and a 400-point count), because the standard test often cannot rule asbestos out. Ontario Regulation 278/05 sets a minimum of 3 samples per material for areas under 90 square metres. At ASADS that is a $350 visit plus $475 per sample, with 24-hour lab results, so 3 samples come to $1,775 before HST. This fits within most conditional inspection periods.</p>
+      <p class="mb-4">Yes — before closing, if vermiculite is identified. Vermiculite needs a more sensitive lab method than other materials (PLM with milled preparation and a 400-point count), because the standard test often cannot rule asbestos out. At ASADS that is a $350 visit plus $475 per vermiculite sample, with 24-hour lab results. We confirm the number of samples with you before any are taken. This fits within most conditional inspection periods.</p>
       <p class="mb-4">Note: collecting the sample itself requires care. Health Canada recommends having a qualified professional take the sample rather than disturbing the material yourself. A home inspector can document and photograph the material; a designated substance surveyor or asbestos testing firm takes the formal sample.</p>
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Remediation Costs in Ontario</h2>
@@ -7560,13 +7554,11 @@ export const blogPostsData: BlogPost[] = [
       </div>
       <p class="mb-4">If a sample has more than one layer, for example a floor tile and the black adhesive under it, the lab can analyze each layer separately. Each layer analyzed is billed as a sample, and we tell you before sampling when that applies.</p>
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">How Many Samples Do You Need?</h2>
-      <p class="mb-4">One positive sample is enough to confirm that a material contains asbestos. Proving a material does <em>not</em> contain asbestos takes more. Before renovation or demolition work by a contractor, <a href="/blog/ontario-reg-278-05-asbestos-explained" class="text-primary underline">Ontario Regulation 278/05</a> sets minimum samples for each type of material:</p>
-      <ul class="list-disc pl-6 mb-4 space-y-2"><li>Area under 90 square metres: at least 3 samples</li><li>90 to 450 square metres: at least 5 samples</li><li>Over 450 square metres: at least 7 samples</li></ul>
-      <p class="mb-4">If you only want to know whether a material contains asbestos before deciding what to do, fewer samples may be enough. We tell you which applies to your job before any samples are taken, so the price is known up front.</p>
+      <p class="mb-4">One positive sample is enough to confirm that a material contains asbestos. Proving a material does <em>not</em> contain asbestos takes more. Before renovation or demolition work, more samples are usually needed. The number of samples depends on the materials and how much of each there is; we confirm it with you before any samples are taken. The price is known up front.</p>
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">What Changes the Price</h2>
       <ul class="list-disc pl-6 mb-4 space-y-2"><li><strong>Number of materials.</strong> Each different material (ceiling texture, flooring, plaster, pipe wrap) needs its own sample.</li><li><strong>Whether you need to rule asbestos out.</strong> Contractor work under Reg 278/05 needs 3, 5 or 7 samples per material instead of one.</li><li><strong>Layers.</strong> Layered materials may be analyzed layer by layer.</li><li><strong>Rush results.</strong> 24-hour results are $220 per sample instead of $110.</li></ul>
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">DIY Test Kits vs Professional Testing</h2>
-      <p class="mb-4">Lab-only kits cost less per sample, but you take the sample yourself, which means cutting into a material that may contain asbestos, and the result is only as good as the sample. A professional visit identifies which materials are suspect, samples them with wet methods so fibres are not released, seals each sample, and gives you a lab report your contractor can use. For anything beyond a single quick check, or any work a contractor will do, professional sampling is the safer choice.</p>
+      <p class="mb-4">Lab-only kits cost less per sample, but you take the sample yourself, which means cutting into a material that may contain asbestos, and the result is only as good as the sample. A professional visit identifies which materials are suspect, samples them safely, seals each sample, and gives you a lab report your contractor can use. For anything beyond a single quick check, or any work a contractor will do, professional sampling is the safer choice.</p>
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">When Do You Need Asbestos Testing?</h2>
       <ul class="list-disc pl-6 mb-4 space-y-2"><li>Before renovating or demolishing anything in a home built before about 1990</li><li>Before removing popcorn or textured ceilings, old floor tiles, plaster or pipe insulation</li><li>If your attic has vermiculite insulation (grey-brown pebble-like granules); Health Canada advises not to disturb it</li><li>When buying an older home you plan to update. Samples can be taken during a <a href="/services/pre-purchase" class="text-primary underline">pre-purchase home inspection</a></li></ul>
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Common Questions</h2>
