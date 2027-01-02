@@ -19,6 +19,9 @@ export default function AsbestosTesting() {
       duration="1-2 Hours + Lab Time"
       description={
         <div className="space-y-6">
+          <div className="bg-blue-50 border-l-4 border-blue-600 p-4 rounded">
+            <p className="mb-0"><strong>Quick answer:</strong> Asbestos testing in Ontario with ASADS is $350 for the visit plus $110 per sample, plus HST. Samples are analysed by EMSL Canada, an accredited laboratory, and you receive a written report listing each material and whether asbestos was detected. Homes and buildings built before about 1990 are the most likely to contain it.</p>
+          </div>
           <TestedBy kind="asbestos" />
           <BuyerQuestions kinds={["asbestos"]} />
           <div className="bg-red-50 border-l-4 border-red-500 p-5 rounded-r-xl">

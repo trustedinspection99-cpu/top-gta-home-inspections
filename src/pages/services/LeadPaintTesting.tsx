@@ -17,6 +17,9 @@ export default function LeadPaintTesting() {
       duration="1-3 Hours"
       description={
         <div className="space-y-6">
+          <div className="bg-blue-50 border-l-4 border-blue-600 p-4 rounded">
+            <p className="mb-0"><strong>Quick answer:</strong> Lead paint testing with ASADS is $350 for the visit plus $150 per sample, plus HST. Homes painted before 1978 are the most likely to have lead paint. Samples are analysed by an accredited laboratory, and the written report lists each surface tested and its lead level.</p>
+          </div>
           <div className="bg-red-50 border-l-4 border-red-600 p-5 rounded-r-xl">
             <h4 className="text-red-900 font-bold flex items-center gap-2">
               <ShieldAlert className="text-red-600" size={20} />

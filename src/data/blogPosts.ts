@@ -2713,6 +2713,7 @@ export const blogPostsData: BlogPost[] = [
     image: "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800&h=500&fit=crop",
     featured: false,
     content: `
+      <div class="bg-blue-50 border-l-4 border-blue-600 p-4 mb-6 rounded"><p class="mb-0"><strong>Quick answer:</strong> A home inspection in Toronto usually costs about $400 to $650 for a house and $350 to $500 for a condo. At ASADS, houses up to 2,000 sq ft are $450 (+$50 per extra 500 sq ft) and condos are $399, plus HST.</p></div>
       <p class="mb-4">A home inspection in Toronto with ASADS costs <strong>$399 to $600+</strong>, depending on the type and size of the home. The price is the same in every Toronto neighbourhood, with no downtown surcharge, and includes a thermal (infrared) scan and a written report with photos.</p>
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Toronto Home Inspection Prices by Home Type</h2>
@@ -3187,6 +3188,7 @@ export const blogPostsData: BlogPost[] = [
     image: "https://images.unsplash.com/photo-1486325212027-8081e485255e?w=800&h=500&fit=crop",
     featured: false,
     content: `
+      <div class="bg-blue-50 border-l-4 border-blue-600 p-4 mb-6 rounded"><p class="mb-0"><strong>Quick answer:</strong> A Toronto condo inspection covers your unit: windows and doors, plumbing, electrical, heating and cooling, appliances, finishes and signs of leaks or condensation. Common elements are the condominium corporation's responsibility. It usually takes 1.5 to 2.5 hours. ASADS condo inspections are $399 plus HST.</p></div>
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Should You Get a Condo Inspection in Toronto?</h2>
       <p class="mb-4">In Toronto's competitive condo market, it's tempting to waive your inspection condition to strengthen an offer. But skipping a condo inspection is one of the highest-risk decisions a Toronto buyer can make — and here's why: the defects that matter most in a Toronto condo are completely invisible without a trained inspector.</p>
       <p class="mb-4">Fan coil unit failures. Balcony membrane delamination. Window seal failures letting in moisture. Inadequate reserve funds sitting behind a slick status certificate. None of these show up on a showing. All of them can cost you $5,000 to $50,000 after closing.</p>
@@ -3302,6 +3304,7 @@ export const blogPostsData: BlogPost[] = [
     image: "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=800&h=500&fit=crop",
     featured: false,
     content: `
+      <div class="bg-blue-50 border-l-4 border-blue-600 p-4 mb-6 rounded"><p class="mb-0"><strong>Quick answer:</strong> A mould inspection in Toronto looks for visible mould and hidden moisture using moisture readings and thermal imaging, and can include air samples compared with outdoor air and analysed by an accredited laboratory. ASADS mould inspections are $450; air sampling is $350 plus $150 per sample, plus HST. ASADS does no removal work, so results are independent.</p></div>
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Why Most "Mold Inspection" Companies in Toronto Have a Conflict of Interest</h2>
       <p class="mb-4">Search "mold inspection Toronto" and you'll find page after page of mold removal companies. They offer "free inspections" or low-cost assessments — because their revenue comes from remediation, not testing. When the company that tests your home also sells you the fix, you have a conflict of interest built into the process.</p>
       <p class="mb-4">ASADS Home Inspection is a certified home inspection firm. We do mold air quality testing, surface sampling, and moisture investigation — and that is where our work ends. We do not do mold remediation. We never will. Our business model is to give you an accurate, unbiased assessment of what is in your home's air and on its surfaces, so you can make informed decisions about next steps.</p>
@@ -3597,6 +3600,7 @@ export const blogPostsData: BlogPost[] = [
     image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&h=500&fit=crop",
     featured: false,
     content: `
+      <div class="bg-blue-50 border-l-4 border-blue-600 p-4 mb-6 rounded"><p class="mb-0"><strong>Quick answer:</strong> Mould and mold are the same thing. "Mould" is the Canadian and British spelling and "mold" is the American spelling. Both mean fungi that grow on damp materials, such as drywall, wood and insulation, when moisture is not controlled.</p></div>
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Mould vs Mold: Same Thing, Different Spelling</h2>
       <p class="mb-4">If you've ever searched online for information about fungal growth in your home, you've probably seen both spellings: <strong>mould</strong> and <strong>mold</strong>. In Canada and the UK, the standard spelling is <strong>mould</strong>. In the United States, the standard spelling is <strong>mold</strong>. Both words refer to exactly the same thing — a type of fungus that grows in multicellular filaments called hyphae, thriving in damp, poorly ventilated conditions.</p>
       <p class="mb-4">There is no scientific or practical difference between mould and mold. If you're a homeowner in Ontario searching for either term, you're looking for the same answer: what is this growth in my home, is it dangerous, and what do I do about it?</p>
@@ -4201,6 +4205,7 @@ export const blogPostsData: BlogPost[] = [
     image: "https://images.unsplash.com/photo-1493809842364-78817add7ffb?w=800&h=500&fit=crop",
     featured: false,
     content: `
+      <div class="bg-blue-50 border-l-4 border-blue-600 p-4 mb-6 rounded"><p class="mb-0"><strong>Quick answer:</strong> Popcorn (textured) ceilings installed in Canada before about 1990 can contain asbestos, and only a laboratory test of a sample can confirm it. An intact ceiling left alone is low risk. Testing is strongly advised before sanding, scraping, drilling or removing it.</p></div>
       <p class="mb-4">Popcorn ceilings — also called acoustic ceilings, cottage cheese ceilings, or textured ceilings — were one of the most common interior finishes in Canadian homes from the 1950s through the early 1980s. They were popular because they were cheap to apply, required no painting or finishing, and helped absorb sound. They were also, in many cases, made with asbestos.</p>
       <p class="mb-4">If your home was built or last renovated before approximately 1980, and it has original textured ceilings, they should be treated as potentially asbestos-containing until tested by a certified inspector.</p>
 
@@ -4275,6 +4280,7 @@ export const blogPostsData: BlogPost[] = [
     image: "https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=800&h=500&fit=crop",
     featured: false,
     content: `
+      <div class="bg-blue-50 border-l-4 border-blue-600 p-4 mb-6 rounded"><p class="mb-0"><strong>Quick answer:</strong> Friable asbestos crumbles easily under hand pressure and releases fibres (for example some pipe insulation and vermiculite). Non-friable asbestos is bound into a hard material (for example vinyl floor tiles or cement board) and is lower risk unless it is cut, broken or sanded. Only laboratory testing confirms whether a material contains asbestos.</p></div>
       <p class="mb-4">When asbestos professionals and Ontario regulations refer to asbestos-containing materials (ACMs), they distinguish between two broad categories: <strong>friable</strong> and <strong>non-friable</strong>. This distinction matters because it directly determines the risk level of the material, the regulatory requirements for handling it, and whether professional abatement is required.</p>
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">What Is Friable Asbestos?</h2>
@@ -4896,6 +4902,7 @@ export const blogPostsData: BlogPost[] = [
     image: "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800&h=500&fit=crop",
     featured: false,
     content: `
+      <div class="bg-blue-50 border-l-4 border-blue-600 p-4 mb-6 rounded"><p class="mb-0"><strong>Quick answer:</strong> A commercial property inspection (property condition assessment) reviews a building's roof, structure, envelope, mechanical, electrical, plumbing and life-safety systems, and sets out what needs attention now and over the coming years. ASADS commercial inspections start from $749 and are quoted per building.</p></div>
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">What Is a Commercial Property Inspection?</h2>
       <p class="mb-4">A commercial property inspection is a professional assessment of a commercial building's physical condition — covering structural components, building envelope, mechanical systems, electrical, plumbing, and life safety systems. It is typically performed before the purchase, lease, or renewal of a commercial property.</p>
       <p class="mb-4">Commercial inspections in Ontario follow ASTM E2018 standards (Property Condition Assessment guidelines) for larger transactions, or a simplified scope similar to a detailed residential inspection for smaller properties like retail units, small office buildings, and multi-unit residential.</p>
@@ -5228,6 +5235,7 @@ export const blogPostsData: BlogPost[] = [
     image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&h=500&fit=crop",
     featured: false,
     content: `
+      <div class="bg-blue-50 border-l-4 border-blue-600 p-4 mb-6 rounded"><p class="mb-0"><strong>Quick answer:</strong> Yes. Eastern subterranean termites are established in parts of Toronto and some other southern Ontario communities, though infestations are local and patchy. Signs include mud tubes on foundations and damaged or hollow-sounding wood. A home inspection reports visible signs; a licensed pest control company confirms and treats an infestation.</p></div>
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Do Termites Exist in Ontario?</h2>
       <p class="mb-4">Yes — and they're far more common than most Ontario homeowners realize. The <strong>Eastern Subterranean Termite (<em>Reticulitermes flavipes</em>)</strong> is the primary termite species in Ontario, particularly active in southern Ontario cities including Toronto, Hamilton, Niagara, Windsor, and the Kitchener-Waterloo region. Unlike tropical termites, Ontario's subterranean species live underground and access structures through soil contact — making them extremely difficult to detect without a professional inspection.</p>
       <p class="mb-4">Termites in Canada cause an estimated $600 million in property damage annually. A mature colony of 200,000–2,000,000 workers can consume a linear foot of 2×4 pine in as little as six months — entirely from the inside. By the time visible damage appears, structural systems are often already compromised.</p>
@@ -5312,6 +5320,7 @@ export const blogPostsData: BlogPost[] = [
     image: "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&h=500&fit=crop",
     featured: false,
     content: `
+      <div class="bg-blue-50 border-l-4 border-blue-600 p-4 mb-6 rounded"><p class="mb-0"><strong>Quick answer:</strong> No. A home inspection is not legally required to buy a resale home in Ontario, and Ontario does not license home inspectors. It is strongly recommended, either as a condition in your offer or done before you make the offer.</p></div>
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Is a Home Inspection Legally Required in Ontario?</h2>
       <p class="mb-4">No. As of 2027, <strong>home inspections are not legally mandatory</strong> when buying a property in Ontario. There is no provincial law, regulation, or municipal bylaw that requires a buyer to obtain a home inspection before completing a real estate purchase.</p>
       <p class="mb-4">Ontario's <em>Home Inspection Act, 2017</em> received Royal Assent — but has never been proclaimed into force. The Act would have introduced licensing requirements for home inspectors and standard reporting requirements, but implementation was repeatedly delayed and remains pending. As a result, the home inspection industry in Ontario is currently self-regulated through voluntary associations like InterNACHI Canada and OAHI (Ontario Association of Home Inspectors).</p>
@@ -6252,6 +6261,7 @@ export const blogPostsData: BlogPost[] = [
     image: "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800&h=500&fit=crop",
     featured: false,
     content: `
+      <div class="bg-blue-50 border-l-4 border-blue-600 p-4 mb-6 rounded"><p class="mb-0"><strong>Quick answer:</strong> An Ontario home inspection covers the structure and foundation, roof, exterior, electrical, plumbing, heating and cooling, insulation and ventilation, and the interior, and notes Ontario-specific items such as knob-and-tube or aluminum wiring, Kitec or Poly-B plumbing and signs of water entry. You receive a written report with photos and priorities.</p></div>
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">What Does a Home Inspection Cover in Ontario?</h2>
       <p class="mb-4">A professional home inspection in Ontario is a comprehensive, non-invasive visual examination of a property's major systems and structural components. Inspectors assess condition, identify deficiencies, and provide maintenance recommendations — they do not test every outlet, run every tap simultaneously, or open walls. The inspection is visual and based on what's accessible on the day of inspection.</p>
       <p class="mb-4">Ontario home inspections commonly follow InterNACHI Standards of Practice and should cover the following nine major categories:</p>
@@ -7322,6 +7332,7 @@ export const blogPostsData: BlogPost[] = [
     image: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&h=500&fit=crop",
     featured: false,
     content: `
+      <div class="bg-blue-50 border-l-4 border-blue-600 p-4 mb-6 rounded"><p class="mb-0"><strong>Quick answer:</strong> A PDI (pre-delivery inspection) is the walk-through of a new Ontario home with the builder before you take possession. Deficiencies found are recorded on the Tarion PDI form, which matters for warranty claims later. An independent inspector can attend with you to find and record them.</p></div>
       <p class="mb-4">A <strong>PDI (pre-delivery inspection)</strong> is the walk-through you do with your builder before you take possession of a newly built home or condo in Ontario. It is a required step under the Tarion new home warranty. Anything wrong or unfinished is written on the PDI form, which becomes the record of the home's condition on the day you take it over.</p>
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">What Happens at a PDI</h2>
