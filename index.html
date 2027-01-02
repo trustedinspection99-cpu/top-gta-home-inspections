@@ -71,21 +71,10 @@
     <div id="root"><h1>Home Inspection Ontario | ASADS Certified Home Inspectors</h1></div>
 
     <script>
-      window.onerror = function(msg, src, line, col, err) {
-        document.getElementById('root').innerHTML =
-          '<div style="padding:40px;font-family:monospace;color:red">' +
-          '<h2>JS Error (send to support):</h2><pre>' +
-          (msg || '') + '\n' + (src || '') + ':' + line +
-          '\n\n' + ((err && err.stack) || '') +
-          '</pre></div>';
-      };
-      window.addEventListener('unhandledrejection', function(e) {
-        document.getElementById('root').innerHTML =
-          '<div style="padding:40px;font-family:monospace;color:red">' +
-          '<h2>Unhandled Promise (send to support):</h2><pre>' +
-          (e.reason || '') + '\n' + ((e.reason && e.reason.stack) || '') +
-          '</pre></div>';
-      });
+      // 2027-01-02: errors are logged only. The old handler replaced the whole page with a red "JS Error" box on ANY
+      // error, including third-party scripts and failed background requests, which Google saw as an empty page (Soft 404).
+      window.onerror = function(msg, src, line) { try { console.error('[asads] error', msg, src, line); } catch (e) {} };
+      window.addEventListener('unhandledrejection', function(e) { try { console.error('[asads] unhandled', e && e.reason); } catch (x) {} });
     </script>
 
     <script type="module" src="/src/main.tsx"></script>
