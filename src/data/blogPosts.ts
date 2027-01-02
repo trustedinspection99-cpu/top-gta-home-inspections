@@ -1474,8 +1474,8 @@ export const blogPostsData: BlogPost[] = [
     slug: "home-inspection-cost-ontario",
     title: "How Much Does a Home Inspection Cost in Ontario? (2027 Complete Guide)",
     metaTitle: "Ontario Home Inspection Cost 2027 | Pricing Guide | ASADS",
-    metaDescription: "Home inspections in Ontario cost $400–$800+ depending on property size, age, and services included. Learn what affects pricing and what to look for.",
-    excerpt: "Home inspections in Ontario range from $400 to $800+ depending on property type and what's included. Here's a complete breakdown of inspection pricing across the GTA.",
+    metaDescription: "A home inspection in Ontario costs about $400 to $800 depending on size, age and type. ASADS prices: houses $450 up to 2,000 sq ft, condos $399.",
+    excerpt: "A home inspection in Ontario usually costs $400 to $800 depending on the property. Here is what drives the price, typical market ranges and ASADS prices for 2027.",
     category: "Buying Tips",
     author: "ASADS Team",
     date: "2025-03-01",
@@ -1483,8 +1483,9 @@ export const blogPostsData: BlogPost[] = [
     image: "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800&h=500&fit=crop",
     featured: false,
     content: `
+      <div class="bg-blue-50 border-l-4 border-blue-600 p-4 mb-6 rounded"><p class="mb-0"><strong>Quick answer:</strong> A standard home inspection in Ontario costs about <strong>$400 to $650</strong> for a detached or semi-detached house and <strong>$350 to $500</strong> for a condo in 2027. Large, older or commercial properties cost more. At ASADS, houses up to 2,000 sq ft are <strong>$450</strong> (+$50 per extra 500 sq ft) and condos are <strong>$399</strong>, plus HST.</p></div>
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">What Does a Home Inspection Cost in Ontario?</h2>
-      <p class="mb-4">In 2027, the typical cost of a standard residential home inspection in Ontario ranges from <strong>$400 to $650</strong> for a detached or semi-detached home. The most important factor is not finding the cheapest inspection — it's finding an inspector qualified to protect your largest investment. Here's what drives pricing and what you should expect for your money.</p>
+      <p class="mb-4">In 2027, the typical cost of a standard residential home inspection in Ontario ranges from <strong>$400 to $650</strong> for a detached or semi-detached home. The most important factor is not finding the cheapest inspection, it is finding an inspector qualified to protect your largest investment. Here is what drives pricing and what you should expect for your money.</p>
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Factors That Affect Home Inspection Cost</h2>
 
@@ -1508,17 +1509,27 @@ export const blogPostsData: BlogPost[] = [
       <h3 class="font-heading text-xl font-semibold mt-6 mb-3">4. Add-On Services</h3>
       <p class="mb-4">The base inspection covers the structure, systems, and components of the home. Additional specialized services add cost but often provide significant value:</p>
       <ul class="list-disc pl-6 mb-4 space-y-2">
-        <li><strong>Radon testing:</strong> $150–$250 for a 48-hour electronic monitor (required by many buyers of pre-2000 homes)</li>
-        <li><strong>Mold inspection and air sampling:</strong> $300–$450 including lab analysis</li>
+        <li><strong>Mould inspection and air sampling:</strong> typically $450 to $1,000+ depending on how many air samples are needed (ASADS: $450 mould inspection, air sampling $350 + $150 per sample)</li>
         <li><strong>Asbestos sampling:</strong> $350 visit + $110 per sample ($460–$680 for 1–3 samples)</li>
-        <li><strong>Sewer scope inspection:</strong> $299–$400 for CCTV camera inspection</li>
-        <li><strong>Thermal imaging:</strong> often included by better inspectors; standalone $150–$300</li>
-        <li><strong>Well water testing:</strong> $250–$450 depending on number of parameters tested</li>
+        <li><strong>Sewer scope inspection:</strong> often $300 to $400 from companies that offer it (ASADS does not offer sewer scopes)</li>
+        <li><strong>Thermal imaging:</strong> some inspectors include it, others charge extra; standalone scans are often $150 to $350 (ASADS: $150 add-on with an inspection)</li>
+        <li><strong>Well water testing:</strong> $250 to $450 depending on what is tested (ASADS: $299 + lab fee)</li>
       </ul>
 
-      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">What's Included in an ASADS Inspection</h2>
-      <p class="mb-4">ASADS pre-purchase inspections include thermal imaging as standard — not as an add-on. This means every inspection uses a FLIR® infrared camera to check for hidden moisture, insulation voids, and electrical hotspots at no additional cost. Our inspector is an InterNACHI Certified Professional Inspector (CPI®). Same-day digital reports with photographs are standard. Need an inspection today? See our <a href="/services/same-day-home-inspection" class="text-primary underline font-medium">same-day home inspection</a> service.</p>
-      <p class="mb-4">Starting from $450 for a standard detached home in Toronto and the GTA. Call (647) 801-9311 or book online.</p>
+      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">ASADS Home Inspection Prices (2027)</h2>
+      <table class="w-full text-sm border-collapse mb-4">
+        <thead><tr><th class="border border-gray-300 px-4 py-2 text-left">Service</th><th class="border border-gray-300 px-4 py-2 text-left">Price (plus HST)</th></tr></thead>
+        <tbody>
+          <tr><td class="border border-gray-300 px-4 py-2">House inspection, up to 2,000 sq ft</td><td class="border border-gray-300 px-4 py-2">$450, +$50 per extra 500 sq ft</td></tr>
+          <tr><td class="border border-gray-300 px-4 py-2">Condo inspection</td><td class="border border-gray-300 px-4 py-2">$399</td></tr>
+          <tr><td class="border border-gray-300 px-4 py-2">New construction / PDI</td><td class="border border-gray-300 px-4 py-2">$450</td></tr>
+          <tr><td class="border border-gray-300 px-4 py-2">Thermal imaging add-on</td><td class="border border-gray-300 px-4 py-2">$150</td></tr>
+          <tr><td class="border border-gray-300 px-4 py-2">Asbestos testing</td><td class="border border-gray-300 px-4 py-2">$350 visit + $110 per sample</td></tr>
+          <tr><td class="border border-gray-300 px-4 py-2">Air quality testing</td><td class="border border-gray-300 px-4 py-2">$350 visit + $150 per air sample (from $650)</td></tr>
+          <tr><td class="border border-gray-300 px-4 py-2">Commercial inspection</td><td class="border border-gray-300 px-4 py-2">From $749, quoted per building</td></tr>
+        </tbody>
+      </table>
+      <p class="mb-4">Every ASADS inspection is done by an InterNACHI Certified Professional Inspector (CPI&reg;) and includes a written digital report with photos and priority ratings. Call (647) 801-9311 or book online.</p>
 
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">What to Look for Beyond Price</h2>
       <p class="mb-4">The cheapest inspection is rarely the best value. Consider:</p>

@@ -2551,5 +2551,46 @@
         "href": "/locations/home-inspection-cambridge"
       }
     ]
+  },
+  "asbestos-testing/toronto": {
+    "heading": "Asbestos Testing in Toronto: What Each Era of Toronto Home Contains",
+    "paragraphs": [
+      "Toronto's housing spans every period when asbestos was used. Victorian and Edwardian homes in the Annex, Cabbagetown, Leslieville and Roncesvalles often have asbestos pipe wrap on old boiler and hot-water heating pipes, and vermiculite poured into attics during later insulation upgrades. The post-war bungalows of North York, Scarborough and Etobicoke, built from the late 1940s to the 1960s, commonly have vinyl floor tiles, textured ceilings and drywall joint compound from the asbestos era.",
+      "Toronto's 1960s to 1980s apartment towers and condos are a separate case. Popcorn ceilings, vinyl floor tiles and their adhesive, and plaster or drywall compound in these buildings can contain asbestos. In a condo, testing inside your unit is your decision, but work on common elements goes through the condominium corporation, so check with management before renovating.",
+      "A Toronto asbestos visit is $350, plus $110 for each material sampled. Samples are wetted before cutting, the spot is sealed afterwards, and the samples are analysed by EMSL Canada, an accredited laboratory. Standard results take 48 to 72 hours. You receive a written report listing each material, where it was taken, and whether asbestos was detected.",
+      "Planning a renovation? Contractors working in Toronto homes must identify asbestos under Ontario Regulation 278/05 before they disturb suspect materials, so testing before work starts prevents delays. If asbestos is found, the report recommends removal or management by a qualified abatement contractor. ASADS tests and reports only, and does not do removal work."
+    ],
+    "questions": [
+      [
+        "Do I need asbestos testing before renovating my Toronto home?",
+        "If the home was built before about 1990 and the work will cut, sand or remove ceilings, floors, drywall, plaster or pipe insulation, testing first is strongly advised. Contractors are required to identify asbestos before disturbing suspect materials."
+      ],
+      [
+        "Can you test inside a Toronto condo unit?",
+        "Yes. We sample materials inside your unit, such as popcorn ceilings, floor tiles or drywall compound. Materials in common areas are the condominium corporation's responsibility."
+      ],
+      [
+        "How much does asbestos testing cost in Toronto?",
+        "The site visit is $350 plus $110 per sample, plus HST. Testing one material is $460 and three materials is $680. Faster lab turnaround can be arranged for an extra fee."
+      ]
+    ],
+    "links": [
+      {
+        "label": "Asbestos testing in Ontario",
+        "href": "/services/asbestos-testing"
+      },
+      {
+        "label": "Asbestos testing in North York",
+        "href": "/services/asbestos-testing/north-york"
+      },
+      {
+        "label": "Asbestos testing in East York",
+        "href": "/services/asbestos-testing/east-york"
+      },
+      {
+        "label": "Home inspection in Toronto",
+        "href": "/locations/home-inspection-toronto"
+      }
+    ]
   }
 }

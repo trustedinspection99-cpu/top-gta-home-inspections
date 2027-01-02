@@ -24,10 +24,10 @@ export default function AsbestosTesting() {
           <div className="bg-red-50 border-l-4 border-red-500 p-5 rounded-r-xl">
             <h4 className="text-red-900 font-bold flex items-center gap-2">
               <ShieldCheck className="text-red-600" size={20} />
-              Legal Compliance Alert
+              Ontario Asbestos Rules
             </h4>
             <p className="text-red-800 text-sm mt-1">
-              Under <strong>Ontario Regulation 278/05</strong>, testing for asbestos is mandatory before any renovation, demolition, or repair of buildings constructed before 1990. Failure to comply can lead to WSIB fines and health liability.
+              Under <strong>Ontario Regulation 278/05</strong>, before contractors or workers renovate, repair or demolish part of a building, materials that may contain asbestos must be identified, usually by lab testing. Homes and buildings built before 1990 are the most likely to contain asbestos.
             </p>
           </div>
 
@@ -48,13 +48,13 @@ export default function AsbestosTesting() {
             </div>
             <div className="p-5 bg-slate-50 rounded-xl border border-slate-200 shadow-sm text-center">
               <HardHat className="mx-auto text-primary mb-2" size={32} />
-              <h4 className="font-bold text-slate-900">WSIB & O.Reg 278/05 Compliant</h4>
+              <h4 className="font-bold text-slate-900">Safe Sampling</h4>
               <p className="text-xs text-slate-600">An InterNACHI Certified Professional Inspector using wet sampling and HEPA equipment to limit fibre release.</p>
             </div>
           </div>
 
           <p>
-            Our inspectors identify suspect materials and perform <strong>wet-sampling</strong> techniques to ensure zero fiber release. From <strong>Zonolite vermiculite</strong> in attics to <strong>vinyl floor tiles</strong>, we provide comprehensive documentation for pre-purchase buyers, renovations, or commercial compliance. Same-day reporting is available for urgent inspections across Toronto, Mississauga, Brampton, Markham, Oshawa, and North York.
+            Our inspectors identify suspect materials and use <strong>wet-sampling</strong> techniques to limit fibre release. From <strong>Zonolite vermiculite</strong> in attics to <strong>vinyl floor tiles</strong>, we provide comprehensive documentation for pre-purchase buyers, renovations, or commercial compliance. We serve Toronto, Mississauga, Brampton, Markham, Oshawa, North York and the rest of the GTA and southern Ontario.
           </p>
 
           <div>
@@ -66,7 +66,7 @@ export default function AsbestosTesting() {
                 "If popcorn ceilings, floor tiles, or pipe insulation are deteriorating",
                 "Before insurance renewals on older buildings",
                 "Pre-demolition environmental assessment",
-                "When workers will disturb suspect materials (legally required to protect workers under WSIB)",
+                "When workers will disturb suspect materials (contractors are required to identify asbestos under O. Reg. 278/05)",
               ].map((item) => (
                 <li key={item} className="flex items-start gap-3">
                   <ShieldCheck className="text-orange-500 flex-shrink-0 mt-0.5" size={18} />
@@ -121,41 +121,41 @@ export default function AsbestosTesting() {
             <div className="space-y-4">
               {[
                 {
-                  city: "Asbestos Testing — Brampton",
-                  body: "Brampton experienced explosive residential growth from the 1960s through the 1990s. The older areas of downtown Brampton, Bramalea, and early Springdale developments are full of homes with popcorn ceilings, vinyl floor tiles, and pipe insulation from the asbestos era. Pre-1985 bungalows in Brampton commonly have Zonolite vermiculite in attics. O.Reg 278/05 requires testing before any renovation — and Brampton's active renovation and resale market means demand for certified inspections is high.",
+                  city: "Asbestos Testing — Brampton", href: "/services/asbestos-testing/brampton",
+                  body: "Brampton experienced explosive residential growth from the 1960s through the 1990s. The older areas of downtown Brampton, Bramalea, and early Springdale developments are full of homes with popcorn ceilings, vinyl floor tiles, and pipe insulation from the asbestos era. Pre-1985 bungalows in Brampton commonly have Zonolite vermiculite in attics. Testing before a renovation tells you and your contractor which materials contain asbestos before anything is disturbed.",
                 },
                 {
-                  city: "Asbestos Testing — Markham",
+                  city: "Asbestos Testing — Markham", href: "/services/asbestos-testing/markham",
                   body: "Markham's heritage areas — Unionville, Old Markham Village, and Thornhill — include pre-1980 homes where asbestos-containing materials are common. The older bungalow stock east of Warden Avenue and in the Cornell and Milliken Park areas often contains stipple ceiling texture, vinyl floor tile adhesive, and pipe lagging. Buyers of pre-1985 Markham homes should always include asbestos sampling as part of their due diligence.",
                 },
                 {
-                  city: "Asbestos Testing — Mississauga",
+                  city: "Asbestos Testing — Mississauga", href: "/services/asbestos-testing/mississauga",
                   body: "Mississauga's Port Credit, Lakeview, Cooksville, and Malton neighbourhoods have significant stocks of pre-1985 housing. Asbestos was used extensively in floor tiles, acoustic ceiling coatings, and HVAC duct insulation in this era. The city's rapid 1970s development boom means a large proportion of detached and semi-detached homes in these areas require pre-renovation testing.",
                 },
                 {
-                  city: "Asbestos Testing — Toronto",
-                  body: "Toronto's older boroughs — Etobicoke, North York, Scarborough, and East York — contain some of the GTA's highest concentrations of asbestos-era construction. Post-war bungalows from the 1950s and 1960s, apartment towers from the 1970s, and commercial properties throughout the core frequently test positive for asbestos in ceiling textures, floor underlayment, and insulation systems. Our Toronto inspectors are specialists in navigating pre-demolition asbestos surveys for both residential and light commercial properties.",
+                  city: "Asbestos Testing — Toronto", href: "/services/asbestos-testing/toronto",
+                  body: "Toronto's older boroughs — Etobicoke, North York, Scarborough, and East York — contain some of the GTA's highest concentrations of asbestos-era construction. Post-war bungalows from the 1950s and 1960s, apartment towers from the 1970s, and commercial properties throughout the core frequently test positive for asbestos in ceiling textures, floor underlayment, and insulation systems. ASADS tests homes, condos and light commercial properties across Toronto before renovation, demolition or purchase.",
                 },
                 {
-                  city: "Asbestos Testing — Vaughan",
-                  body: "Vaughan's older residential communities — Woodbridge, Concord, and Maple — contain a significant stock of pre-1990 homes where asbestos testing is legally required before renovation. Woodbridge bungalows and split-levels from the 1960s and 1970s commonly contain vermiculite attic insulation, vinyl floor tile adhesive, and stipple ceiling texture. The Concord and Jane–Rutherford corridor includes older commercial and light-industrial buildings where asbestos-containing pipe insulation, floor leveling compound, and fireproofing spray are recurring findings. O.Reg 278/05 testing is mandatory before any renovation or demolition — and Vaughan's active renovation market means demand for same-day certified inspection is high.",
+                  city: "Asbestos Testing — Vaughan", href: "/services/asbestos-testing/vaughan",
+                  body: "Vaughan's older residential communities — Woodbridge, Concord, and Maple — contain a significant stock of pre-1990 homes where asbestos testing before renovation is strongly advised. Woodbridge bungalows and split-levels from the 1960s and 1970s commonly contain vermiculite attic insulation, vinyl floor tile adhesive, and stipple ceiling texture. The Concord and Jane–Rutherford corridor includes older commercial and light-industrial buildings where asbestos-containing pipe insulation, floor leveling compound, and fireproofing spray are recurring findings. Contractors must identify asbestos under O. Reg. 278/05 before renovation or demolition work, so testing early avoids delays.",
                 },
                 {
-                  city: "Asbestos Testing — Oakville",
+                  city: "Asbestos Testing — Oakville", href: "/services/asbestos-testing/oakville",
                   body: "Oakville's older neighbourhoods — South Oakville, Kerr Village, Bronte, and Old Oakville near the lakeshore — contain pre-1975 homes where asbestos was used extensively in pipe insulation, acoustic ceiling coatings, and floor tile underlayment. The city's premium resale market regularly sees pre-purchase asbestos sampling requests on heritage and century-home properties. Buyers of Oakville homes built before 1980 should include asbestos assessment in their due diligence, particularly in properties being considered for renovation where materials will be disturbed.",
                 },
                 {
-                  city: "Asbestos Testing — Burlington",
-                  body: "Burlington's Aldershot, downtown core, and waterfront neighbourhoods contain a high concentration of pre-1985 bungalows and split-levels where asbestos sampling is standard pre-renovation protocol. Pipe wrap on older boilers and hydronic heating systems is a consistent finding in Burlington's 1950s and 1960s housing. The city's significant condominium and apartment stock from the 1970s and 1980s also requires pre-renovation designated substance surveys before any unit renovation or common-area mechanical work. ASADS provides rapid-turnaround asbestos testing across Burlington with same-day scheduling.",
+                  city: "Asbestos Testing — Burlington", href: "/services/asbestos-testing/burlington",
+                  body: "Burlington's Aldershot, downtown core, and waterfront neighbourhoods contain a high concentration of pre-1985 bungalows and split-levels where asbestos sampling before renovation is common. Pipe wrap on older boilers and hydronic heating systems is a consistent finding in Burlington's 1950s and 1960s housing. The city's significant condominium and apartment stock from the 1970s and 1980s also requires pre-renovation designated substance surveys before any unit renovation or common-area mechanical work. ASADS provides asbestos testing across Burlington with accredited lab results.",
                 },
                 {
-                  city: "Asbestos Testing — Oshawa & Durham Region",
-                  body: "Oshawa and Durham Region's industrial and residential heritage means asbestos testing needs are high across multiple property types. Oshawa's post-war residential neighbourhoods — Lakeview, Farewell, and the streets surrounding the GM plant corridor — contain bungalows from the 1950s through 1970s with vermiculite insulation, popcorn ceilings, and vinyl floor tiles. Durham Region also has a significant inventory of former industrial and light-manufacturing buildings where asbestos-containing fireproofing spray, pipe insulation, and floor leveling compound require pre-demolition Type 2 and Type 3 surveys under O.Reg 278/05. ASADS serves all of Durham Region including Whitby, Ajax, Pickering, Oshawa, Clarington, and Bowmanville.",
+                  city: "Asbestos Testing — Oshawa & Durham Region", href: "/services/asbestos-testing/oshawa",
+                  body: "Oshawa and Durham Region's industrial and residential heritage means asbestos testing needs are high across multiple property types. Oshawa's post-war residential neighbourhoods — Lakeview, Farewell, and the streets surrounding the GM plant corridor — contain bungalows from the 1950s through 1970s with vermiculite insulation, popcorn ceilings, and vinyl floor tiles. Durham Region also has a significant inventory of former industrial and light-manufacturing buildings where asbestos-containing fireproofing spray, pipe insulation, and floor leveling compound need an asbestos survey before demolition or renovation. ASADS serves all of Durham Region including Whitby, Ajax, Pickering, Oshawa, Clarington, and Bowmanville.",
                 },
               ].map((item) => (
                 <div key={item.city} className="p-4 bg-orange-50 border border-orange-100 rounded-xl">
-                  <h4 className="font-bold text-slate-900 mb-1">{item.city}</h4>
-                  <p className="text-sm text-slate-700">{item.body}</p>
+                  <h4 className="font-bold text-slate-900 mb-1"><a href={item.href} className="hover:underline">{item.city}</a></h4>
+                  <p className="text-sm text-slate-700">{item.body} <a href={item.href} className="text-orange-700 underline font-medium">See {item.city.replace("Asbestos Testing — ", "")} asbestos testing</a></p>
                 </div>
               ))}
             </div>
@@ -202,12 +202,12 @@ export default function AsbestosTesting() {
                 {
                   step: "1",
                   title: "Visual Assessment",
-                  body: "Our WSIB-certified inspector identifies suspect materials and documents their location, condition (friable vs non-friable), and extent.",
+                  body: "Our InterNACHI Certified Professional Inspector identifies suspect materials and documents their location, condition (friable vs non-friable), and extent.",
                 },
                 {
                   step: "2",
                   title: "Safe Sample Collection",
-                  body: "Using O.Reg 278/05 protocols, we collect small samples using proper PPE. The area is HEPA-vacuumed and sealed after sampling.",
+                  body: "We wet the material and collect small samples using proper PPE. The area is HEPA-vacuumed and sealed after sampling.",
                 },
                 {
                   step: "3",
@@ -251,7 +251,7 @@ export default function AsbestosTesting() {
       features={[
         {
           title: "O.Reg 278/05 Inventory",
-          description: "Mandatory asbestos inventory reports required for demolition, renovation permits, and pre-purchase documentation."
+          description: "Asbestos inventory reports for renovation and demolition work, and documentation for buyers."
         },
         {
           title: "Safe Wet-Sampling",
@@ -267,14 +267,13 @@ export default function AsbestosTesting() {
         },
       ]}
       benefits={[
-        "WSIB Certified Inspectors",
-        "NVLAP & AIHA Accredited Labs",
+        "InterNACHI Certified Professional Inspector",
+        "NVLAP-Accredited Lab (EMSL Canada)",
         "Detailed Asbestos Inventory Reports",
         "OHSA Compliance Support",
-        "Mesothelioma Risk Mitigation",
         "Permit Documentation Ready",
         "Unbiased 3rd Party Analysis",
-        "Same-Day Emergency Service Across GTA",
+        "Serving the GTA and Southern Ontario",
       ]}
       faqs={[
         // Added 2026-12-07 (owner approved step 2): direct answers to Google's "People also ask" questions
@@ -304,7 +303,7 @@ export default function AsbestosTesting() {
         },
         {
           question: "How do I identify 'Zonolite' vermiculite?",
-          answer: "Zonolite is a type of attic insulation often containing asbestos fibers. It is highly friable and must be sampled by certified inspectors using safe wet techniques."
+          answer: "Zonolite is a type of attic insulation often containing asbestos fibers. It is highly friable and should only be sampled by a trained inspector using wet techniques."
         },
         {
           question: "What is the difference between PLM and TEM testing?",
