@@ -5,3 +5,4 @@ Disallow: /admin/
 Crawl-delay: 1
 
 Sitemap: https://www.asads.ca/sitemap.xml
+Sitemap: https://www.asads.ca/sitemap-priority.xml
