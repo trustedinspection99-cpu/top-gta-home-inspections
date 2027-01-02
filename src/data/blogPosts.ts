@@ -3730,6 +3730,7 @@ export const blogPostsData: BlogPost[] = [
     category: "Home Inspection Tips",
     date: "2026-04-12",
     readTime: "7 min read",
+    image: "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800&h=500&fit=crop",
     author: "ASADS Home Inspection",
     excerpt: "Home inspection costs in Ontario range from $450 to $700+ depending on home size and add-on services. Here's the complete 2027 price breakdown.",
     content: `
@@ -3835,6 +3836,7 @@ export const blogPostsData: BlogPost[] = [
     category: "Asbestos & Hazardous Materials",
     date: "2026-04-12",
     readTime: "7 min read",
+    image: "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800&h=500&fit=crop",
     author: "ASADS Home Inspection",
     excerpt: "Canada banned asbestos in 2018, but homes built before 1990 still commonly contain it. Here's what Ontario homeowners need to know.",
     content: `
@@ -3933,6 +3935,7 @@ export const blogPostsData: BlogPost[] = [
     category: "Mold & Air Quality",
     date: "2026-04-12",
     readTime: "7 min read",
+    image: "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800&h=500&fit=crop",
     author: "ASADS Home Inspection",
     excerpt: "Mold removal in Ontario ranges from $500 for small bathroom patches to $25,000+ for extensive attic or basement contamination. Here's the full breakdown.",
     content: `

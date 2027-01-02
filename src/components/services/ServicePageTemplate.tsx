@@ -125,18 +125,7 @@ export function ServicePageTemplate({
       "priceValidUntil": new Date(new Date().setFullYear(new Date().getFullYear() + 1)).toISOString().split('T')[0],
       "availability": "https://schema.org/InStock"
     },
-    "termsOfService": getCanonicalUrl("/terms"),
-    "hasOfferCatalog": {
-      "@type": "OfferCatalog",
-      "name": `${title} Checklist`,
-      "itemListElement": whatWeInspect.slice(0, 10).map((item, index) => ({
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": item
-        }
-      }))
-    }
+    "termsOfService": getCanonicalUrl("/terms")
   };
 
 

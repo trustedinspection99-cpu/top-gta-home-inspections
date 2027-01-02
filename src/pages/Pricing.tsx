@@ -9,7 +9,7 @@ import { InlineBookingForm } from "@/components/InlineBookingForm";
 const mainInspections = [
   {
     title: "Pre-Purchase Inspection",
-    description: "Complete home evaluation before buying — satisfaction guaranteed",
+    description: "Complete home evaluation before buying",
     prices: [
       { size: "Condo/Apartment", price: "$399" },
       { size: "Up to 2,000 sq ft", price: "$450" },
@@ -169,6 +169,8 @@ export default function Pricing() {
       "name": "Home Inspection Pricing",
       "itemListElement": mainInspections.map((inspection) => ({
         "@type": "Offer",
+        "price": Math.min(...inspection.prices.filter(p => /\d/.test(p.price)).map(p => Number(p.price.replace(/[^0-9]/g, '')))),
+        "priceCurrency": "CAD",
         "itemOffered": {
           "@type": "Service",
           "name": inspection.title,
