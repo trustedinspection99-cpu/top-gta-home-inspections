@@ -137,7 +137,7 @@ export function LocationPageTemplate({
   const pageTitle = rawPageTitle.length > 60 ? rawPageTitle.slice(0, 57) + "..." : rawPageTitle;
   const rawPageDescription =
     metaDescription ||
-    `Professional home inspection services in ${city}. Certified inspectors, same-day reports, and comprehensive inspections. Call ${phoneNumber}.`;
+    `Professional home inspection services in ${city}. InterNACHI Certified Professional Inspector, written digital reports with photos. Call ${phoneNumber}.`;
   const pageDescription = rawPageDescription.length > 160 ? rawPageDescription.slice(0, 157) + "..." : rawPageDescription;
 
   // LocalBusiness Schema
@@ -289,14 +289,14 @@ export function LocationPageTemplate({
 
       {/* Hero with inline booking form */}
       <HeroBookingSection
-        badge={`Top Rated Home Inspector in ${city} · InterNACHI Certified Professional Inspector (CPI®)`}
+        badge={`ASADS Home Inspection · InterNACHI Certified Professional Inspector (CPI®)`}
         title={KEEP_INSPECTOR_H1.has(slug) ? `${city} Home Inspector` : `Home Inspection in ${city}`}
         subtitle={
           <>
             {description}
             <span className="block mt-3 text-blue-200 text-sm">
               <Clock className="inline h-4 w-4 mr-1" />2–4 Hour Inspections &nbsp;·&nbsp;
-              <FileText className="inline h-4 w-4 mr-1" />Same-Day Report &nbsp;·&nbsp;
+              <FileText className="inline h-4 w-4 mr-1" />Digital Report with Photos &nbsp;·&nbsp;
               <Shield className="inline h-4 w-4 mr-1" />$2M Liability Insured
             </span>
           </>
@@ -328,12 +328,12 @@ export function LocationPageTemplate({
               $2M Liability Insured
             </div>
             <div className="flex items-center gap-2 font-semibold">
-              <Star className="w-5 h-5 text-yellow-500 fill-yellow-500" />
-              <span>Rated by clients on Google</span>
+              <Star className="w-5 h-5 text-primary" />
+              <span>InterNACHI CPI®</span>
             </div>
             <div className="flex items-center gap-2 font-semibold">
               <Clock className="w-5 h-5 text-primary" />
-              Same-Day Report
+              Digital Report with Photos
             </div>
           </div>
         </div>
@@ -518,7 +518,7 @@ export function LocationPageTemplate({
                     </div>
                   ))}
                 </div>
-                <p className="mt-4 text-sm text-muted-foreground">400+ checkpoints total · Delivered as a same-day digital PDF report with photos</p>
+                <p className="mt-4 text-sm text-muted-foreground">Delivered as a written digital report with photos and priority ratings</p>
               </div>
 
               {/* Specialty Services */}
@@ -599,7 +599,7 @@ export function LocationPageTemplate({
               <Card className="border-none shadow-xl bg-slate-50 sticky top-24">
                 <CardContent className="p-6">
                   <h3 className="text-xl font-bold mb-1">Book in {city}</h3>
-                  <p className="text-sm text-slate-600 mb-4">Same-day availability · 7 days a week</p>
+                  <p className="text-sm text-slate-600 mb-4">Book online or by phone</p>
                   <InlineBookingForm city={city} />
                   <p className="mt-3 text-center text-sm text-slate-500">Or call <a href={`tel:${phoneNumber}`} className="text-primary font-bold">{phoneNumber}</a></p>
                 </CardContent>
@@ -623,7 +623,7 @@ export function LocationPageTemplate({
               </div>
               <div className="bg-background p-6 rounded-xl border border-border/50">
                 <h3 className="font-bold text-lg mb-2">How long does a home inspection take in {city}?</h3>
-                <p className="text-muted-foreground">A thorough home inspection typically takes 2-4 hours depending on the property size and condition. You'll receive a same-day digital report with photos and detailed findings.</p>
+                <p className="text-muted-foreground">A thorough home inspection typically takes 2-4 hours depending on the property size and condition. You receive a written digital report with photos and detailed findings after the inspection.</p>
               </div>
               <div className="bg-background p-6 rounded-xl border border-border/50">
                 <h3 className="font-bold text-lg mb-2">What areas of {city} do you serve?</h3>
@@ -643,11 +643,11 @@ export function LocationPageTemplate({
               </div>
               <div className="bg-background p-6 rounded-xl border border-border/50">
                 <h3 className="font-bold text-lg mb-2">How soon can I get a home inspection in {city}?</h3>
-                <p className="text-muted-foreground">ASADS offers same-day and next-day home inspection booking in {city}, available 7 days a week including evenings. Book online in minutes or call {phoneNumber} for immediate scheduling confirmation.</p>
+                <p className="text-muted-foreground">Book online or call {phoneNumber}. We schedule around your offer and closing dates whenever the calendar allows.</p>
               </div>
               <div className="bg-background p-6 rounded-xl border border-border/50">
                 <h3 className="font-bold text-lg mb-2">Do you provide a written report after the {city} home inspection?</h3>
-                <p className="text-muted-foreground">Yes. Every inspection includes a detailed digital PDF report with photos, prioritized findings, maintenance recommendations, and repair cost guidance — delivered the same day as the inspection, typically within 2–4 hours of completion.</p>
+                <p className="text-muted-foreground">Yes. Every inspection includes a written digital report with photos, prioritized findings and maintenance recommendations, sent after the inspection.</p>
               </div>
             </div>
           </div>
@@ -662,7 +662,7 @@ export function LocationPageTemplate({
               Ready to Book Your {city} Home Inspection?
             </h2>
             <p className="text-xl text-primary-foreground/90 mb-8">
-              Get peace of mind with a thorough professional inspection. Book online or call today for same-day scheduling.
+              Get peace of mind with a thorough professional inspection. Book online or call today to schedule.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Button asChild size="lg" variant="secondary">

@@ -7663,6 +7663,159 @@ export const blogPostsData: BlogPost[] = [
       <p class="mb-4">Book <a href="/services/air-quality" class="text-primary underline">air quality testing</a> or call (647) 801-9311. Read more: <a href="/blog/home-indoor-air-quality-ontario" class="text-primary underline">home indoor air quality in Ontario</a>. Sources: Health Canada, Residential indoor air quality guidelines; Health Canada, Radon.</p>
     `,
   },
+  {
+    id: 125,
+    slug: "what-does-a-home-inspector-look-for-ontario",
+    title: "What Does a Home Inspector Look For in Ontario? The Problems That Matter",
+    metaTitle: "What Does a Home Inspector Look For? Ontario Guide | ASADS",
+    metaDescription: "What a home inspector looks for in an Ontario house: water, roof, foundation, electrical, plumbing, heating and safety issues, and what is not checked.",
+    excerpt: "Home inspectors look for the problems that are costly, unsafe or hard to see in a showing: water getting in, roof and foundation issues, older wiring and plumbing, and safety hazards.",
+    category: "Home Inspection",
+    author: "ASADS Home Inspection",
+    date: "2027-01-01",
+    readTime: "6 min read",
+    image: "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800&h=500&fit=crop",
+    featured: false,
+    content: `
+      <div class="bg-blue-50 border-l-4 border-blue-600 p-4 mb-6 rounded"><p class="mb-0"><strong>Quick answer:</strong> A home inspector looks for problems that are unsafe, costly to fix or hidden from a normal viewing. In Ontario that usually means signs of water getting in, the age and condition of the roof, foundation cracks, older wiring (knob-and-tube, aluminum, fuse panels), older plumbing (galvanized steel, Poly B, KITEC), the age of the furnace and water heater, and safety items such as smoke and carbon monoxide alarms. The inspection is visual and non-invasive.</p></div>
+      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Water and moisture</h2>
+      <p class="mb-4">Water does more damage to Ontario homes than almost anything else, so inspectors spend a lot of time looking for it. They check for staining on ceilings and walls, efflorescence and damp patches on basement walls, grading that slopes toward the house, downspouts that drain beside the foundation, and gaps around windows and doors. A moisture meter and, where used, a thermal camera help find wet areas behind finishes without opening walls.</p>
+      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Roof, attic and exterior</h2>
+      <ul class="list-disc pl-6 mb-4 space-y-2">
+        <li>Shingles that are curling, cracked or missing, and signs the roof is near the end of its life</li>
+        <li>Flashing at chimneys, skylights and roof-to-wall joints</li>
+        <li>Attic ventilation, insulation levels and signs of condensation or past leaks</li>
+        <li>Siding, brick and caulking, decks, railings and steps</li>
+      </ul>
+      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Structure and foundation</h2>
+      <p class="mb-4">Inspectors note cracks in poured or block foundations, sagging floors or roof lines, and signs of past movement. Many cracks are minor shrinkage cracks; the report says when a crack or movement is worth evaluation by a structural engineer.</p>
+      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Electrical</h2>
+      <p class="mb-4">Inspectors open the main panel where it is safe to do so and look for fuse panels, double-tapped breakers, missing GFCI protection near water, and wiring types insurers often ask about, such as knob-and-tube and aluminum branch wiring. Problems are referred to a licensed electrician.</p>
+      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Plumbing</h2>
+      <p class="mb-4">Supply and drain pipes are identified where visible. Materials that matter in Ontario include galvanized steel, <a href="/blog/polybutylene-pipes-ontario" class="text-primary underline">Poly B (polybutylene)</a> and KITEC. Inspectors also check water pressure, drainage, signs of leaks under sinks and the age of the water heater.</p>
+      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Heating and cooling</h2>
+      <p class="mb-4">The furnace, air conditioner or heat pump is run using normal controls, and its age is estimated from the data plate. Older equipment is flagged so buyers can budget for replacement.</p>
+      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Safety items</h2>
+      <ul class="list-disc pl-6 mb-4 space-y-2">
+        <li>Smoke and carbon monoxide alarms</li>
+        <li>Handrails and guards on stairs and decks</li>
+        <li>Fire separation between an attached garage and the house</li>
+        <li>Materials that may contain asbestos in older homes, such as vermiculite insulation or old flooring</li>
+      </ul>
+      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">What a home inspector does not check</h2>
+      <p class="mb-4">A standard home inspection is visual. It does not open walls, confirm building code compliance, or test for mould, asbestos or air quality unless those tests are booked. If the inspector sees signs of a possible problem, the report recommends further evaluation or testing.</p>
+      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Home inspection with ASADS</h2>
+      <p class="mb-4">ASADS Home Inspection is run by Haroon Choudhry, an InterNACHI Certified Professional Inspector (CPI®). A house inspection is $450 + HST up to 2,000 sq ft, and condos are $399 + HST. Mould, air quality and asbestos testing can be added at the same visit. See <a href="/blog/what-does-home-inspection-include" class="text-primary underline">what a home inspection includes</a>, the <a href="/blog/home-inspection-checklist-ontario-2026" class="text-primary underline">Ontario home inspection checklist</a>, or <a href="/booking" class="text-primary underline">book an inspection</a>.</p>
+    `,
+  },
+  {
+    id: 126,
+    slug: "how-long-does-a-home-inspection-take",
+    title: "How Long Does a Home Inspection Take in Ontario?",
+    metaTitle: "How Long Does a Home Inspection Take? Ontario | ASADS",
+    metaDescription: "How long a home inspection takes in Ontario: about 1.5 to 2.5 hours for a condo and 2.5 to 4 hours for a house, plus extra time for mould or asbestos sampling.",
+    excerpt: "A condo inspection usually takes 1.5 to 2.5 hours and a house 2.5 to 4 hours. Size, age, condition and add-on testing all change the time.",
+    category: "Home Inspection",
+    author: "ASADS Home Inspection",
+    date: "2027-01-01",
+    readTime: "4 min read",
+    image: "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800&h=500&fit=crop",
+    featured: false,
+    content: `
+      <div class="bg-blue-50 border-l-4 border-blue-600 p-4 mb-6 rounded"><p class="mb-0"><strong>Quick answer:</strong> Most home inspections in Ontario take 2.5 to 4 hours for a detached house and 1.5 to 2.5 hours for a condo. Larger, older or vacant homes with many systems take longer, and adding mould, air quality or asbestos sampling adds time at the same visit. The written report follows the inspection.</p></div>
+      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Typical times</h2>
+      <ul class="list-disc pl-6 mb-4 space-y-2">
+        <li><strong>Condo apartment:</strong> about 1.5 to 2.5 hours</li>
+        <li><strong>Townhouse or semi:</strong> about 2 to 3 hours</li>
+        <li><strong>Detached house up to 2,000 sq ft:</strong> about 2.5 to 3.5 hours</li>
+        <li><strong>Larger or older houses:</strong> 3.5 to 4 hours or more</li>
+      </ul>
+      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">What makes an inspection longer</h2>
+      <ul class="list-disc pl-6 mb-4 space-y-2">
+        <li>Size and number of storeys, finished basements and attics</li>
+        <li>Age: older homes often have more systems and past renovations to look at</li>
+        <li>Extra items such as a second furnace, a detached garage, a pool area or a basement unit</li>
+        <li>Add-on testing: air samples for mould, or asbestos samples from suspect materials</li>
+        <li>Weather and access: a snow-covered roof or locked areas can limit what is seen</li>
+      </ul>
+      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Should you attend?</h2>
+      <p class="mb-4">Yes, if you can. Many buyers join for the last part of the inspection so the inspector can walk them through the main findings, show where the shut-offs are and answer questions. You do not need to follow the inspector for the whole visit.</p>
+      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">How long until you get the report?</h2>
+      <p class="mb-4">The report is written after the inspection and includes photos and priority ratings. If lab samples are taken, those results come separately, once the laboratory has analysed them.</p>
+      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Booking with ASADS</h2>
+      <p class="mb-4">ASADS Home Inspection inspects houses and condos across Ontario. A house inspection is $450 + HST up to 2,000 sq ft, and condos are $399 + HST. Read <a href="/blog/what-does-home-inspection-include" class="text-primary underline">what a home inspection includes</a>, see <a href="/pricing" class="text-primary underline">prices</a>, or <a href="/booking" class="text-primary underline">book online</a>.</p>
+    `,
+  },
+  {
+    id: 127,
+    slug: "do-i-need-a-home-inspection-ontario",
+    title: "Do I Need a Home Inspection When Buying a House in Ontario?",
+    metaTitle: "Do I Need a Home Inspection in Ontario? | ASADS",
+    metaDescription: "A home inspection is not required by law to buy a house in Ontario, but it is how most buyers find costly problems before they close. When it matters most.",
+    excerpt: "Ontario law does not require a home inspection, and lenders usually don't either. But skipping it means buying without knowing the condition of the roof, foundation, wiring and plumbing.",
+    category: "Home Inspection",
+    author: "ASADS Home Inspection",
+    date: "2027-01-01",
+    readTime: "5 min read",
+    image: "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800&h=500&fit=crop",
+    featured: false,
+    content: `
+      <div class="bg-blue-50 border-l-4 border-blue-600 p-4 mb-6 rounded"><p class="mb-0"><strong>Quick answer:</strong> No law requires a home inspection to buy a house in Ontario, and most mortgage lenders do not require one either. It is still strongly recommended: an inspection shows the condition of the roof, foundation, electrical, plumbing and heating before you are committed, so you can negotiate, budget or walk away.</p></div>
+      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Why most buyers still get one</h2>
+      <ul class="list-disc pl-6 mb-4 space-y-2">
+        <li>Problems such as water getting into the basement, an old roof or outdated wiring can cost thousands to fix</li>
+        <li>An inspection condition in your offer lets you renegotiate or cancel if something serious is found</li>
+        <li>You learn how the house works and what to maintain, and which systems are near the end of their life</li>
+        <li>Some insurers ask about the age and type of wiring, plumbing, roof and heating, which the report documents</li>
+      </ul>
+      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">When buyers waive the inspection condition</h2>
+      <p class="mb-4">In competitive markets buyers sometimes make offers without an inspection condition. If you plan to do that, a <strong>pre-offer inspection</strong> before you submit the offer still lets you see the condition of the home first. Some sellers also provide a <a href="/services/pre-listing" class="text-primary underline">pre-listing inspection</a> report, which you can read before you offer; it was commissioned by the seller, so many buyers still book their own.</p>
+      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">New homes and condos</h2>
+      <p class="mb-4">New builds have Tarion warranty coverage, but buyers still benefit from an independent look before the pre-delivery walk-through. See <a href="/services/pdi-inspection" class="text-primary underline">PDI inspections</a>. For resale condos, a <a href="/services/condo" class="text-primary underline">condo inspection</a> covers everything inside the unit; common elements are reviewed through the status certificate.</p>
+      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">What an inspection does not replace</h2>
+      <p class="mb-4">A home inspection is a visual, non-invasive review. It is not a code inspection, an appraisal or a guarantee. If the inspector sees signs of a possible problem, such as mould or suspected asbestos, the report recommends testing or evaluation by a specialist.</p>
+      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Home inspection with ASADS</h2>
+      <p class="mb-4">ASADS Home Inspection is run by Haroon Choudhry, an InterNACHI Certified Professional Inspector (CPI®). Houses are $450 + HST up to 2,000 sq ft and condos $399 + HST, with mould, air quality and asbestos testing available at the same visit. See <a href="/blog/how-to-choose-home-inspector-ontario" class="text-primary underline">how to choose a home inspector</a> or <a href="/booking" class="text-primary underline">book an inspection</a>.</p>
+    `,
+  },
+  {
+    id: 128,
+    slug: "can-i-refuse-a-home-insurance-inspection-ontario",
+    title: "Can I Refuse a Home Insurance Inspection in Ontario?",
+    metaTitle: "Can I Refuse a Home Insurance Inspection? Ontario | ASADS",
+    metaDescription: "You can say no to an insurer's home inspection in Ontario, but the insurer can then decline, change or not renew your policy. What they check and your options.",
+    excerpt: "You can refuse, but the insurer decides whether to insure the home. Here's what insurers inspect, what refusing can mean, and how an independent report can help.",
+    category: "Home Inspection",
+    author: "ASADS Home Inspection",
+    date: "2027-01-01",
+    readTime: "5 min read",
+    image: "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800&h=500&fit=crop",
+    featured: false,
+    content: `
+      <div class="bg-blue-50 border-l-4 border-blue-600 p-4 mb-6 rounded"><p class="mb-0"><strong>Quick answer:</strong> Yes, you can refuse an inspection requested by your home insurer, but the insurer is not required to insure the home without it. Refusing can lead to a declined application, a policy that is changed or not renewed, or exclusions. Read your policy and talk to your broker first; this article is general information, not legal or insurance advice.</p></div>
+      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Why insurers ask for an inspection</h2>
+      <p class="mb-4">Insurers use inspections to confirm the details they price the policy on. Common triggers are an older home, a recent purchase, a claim, a renovation, or features they consider higher risk, such as knob-and-tube or aluminum wiring, a fuse panel, galvanized or Poly B plumbing, an oil tank, wood heating, or an older roof.</p>
+      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">What an insurance inspection usually looks at</h2>
+      <ul class="list-disc pl-6 mb-4 space-y-2">
+        <li>Roof covering and its approximate age and condition</li>
+        <li>Electrical panel and the type of wiring that can be seen</li>
+        <li>Plumbing materials and signs of leaks</li>
+        <li>Heating equipment and its age, and any fuel oil tank</li>
+        <li>Exterior condition, and safety items such as smoke and carbon monoxide alarms</li>
+      </ul>
+      <p class="mb-4">Some insurers send their own inspector or ask you for photos; others accept a report from an independent inspector. Ask which they accept before booking anything.</p>
+      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">What can happen if you refuse</h2>
+      <ul class="list-disc pl-6 mb-4 space-y-2">
+        <li>A new application may be declined</li>
+        <li>At renewal, the insurer may not renew, or may change the coverage or premium</li>
+        <li>Your broker may need to find another insurer, which can take time</li>
+      </ul>
+      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Options if you are worried about the inspection</h2>
+      <p class="mb-4">Ask your broker exactly what the insurer wants documented. If a known issue is likely to come up, such as active knob-and-tube wiring, it may be better to have a licensed trade assess or correct it first. An independent inspection report goes to you first, so you can see the findings before deciding what to share with your broker.</p>
+      <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Insurance inspections with ASADS</h2>
+      <p class="mb-4">ASADS Home Inspection provides <a href="/services/insurance-inspection" class="text-primary underline">insurance home inspections</a> that document the roof, electrical, plumbing, heating and visible water issues insurers ask about. The insurer decides on coverage; the report records what was visible on the day. Read more: <a href="/blog/insurance-home-inspection-ontario" class="text-primary underline">insurance home inspections in Ontario</a>, or call (647) 801-9311.</p>
+    `,
+  },
 ];
 
 // Helper function to get blog post metadata (for listing pages)
