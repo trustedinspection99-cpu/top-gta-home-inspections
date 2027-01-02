@@ -170,6 +170,8 @@ function extractServiceDefs(content) {
 
 const serviceDefs = extractServiceDefs(serviceCityRaw);
 const titleOverrides = JSON.parse(readFileSync(resolve(ROOT, 'src/data/serviceCityTitleOverrides.json'), 'utf8'));
+const descOverrides = JSON.parse(readFileSync(resolve(ROOT, 'src/data/serviceCityDescOverrides.json'), 'utf8'));
+const h1Overrides = JSON.parse(readFileSync(resolve(ROOT, 'src/data/serviceCityH1Overrides.json'), 'utf8'));
 
 // Extract FAQ arrays per service slug from serviceCityData.ts
 function extractServiceFaqsMap(content) {
@@ -226,7 +228,7 @@ serviceDefs.forEach(svc => {
     const city = loc.city;
     const rawTitle = titleOverrides[`${svc.slug}/${loc.citySlug}`] ?? svc.title.replace(/\{city\}/g, city);
     const title = rawTitle.length > 60 ? rawTitle.slice(0, 57) + '...' : rawTitle;
-    const rawDesc = svc.desc.replace(/\{city\}/g, city);
+    const rawDesc = descOverrides[`${svc.slug}/${loc.citySlug}`] ?? svc.desc.replace(/\{city\}/g, city);
     const desc  = rawDesc.length > 160 ? rawDesc.slice(0, 157) + '...' : rawDesc;
     pages.push({
       path: `/services/${svc.slug}/${loc.citySlug}`,
@@ -516,7 +518,7 @@ for (const page of pages) {
   // City pages: plain 'Home Inspection in {City}' heading, except Toronto, Oakville and Brampton (owner approved 2027-01-01)
   const locSlug = page.path.startsWith('/locations/') ? page.path.slice(11) : '';
   const keepH1 = new Set(['home-inspection-toronto', 'home-inspection-oakville', 'home-inspection-brampton']);
-  const h1 = esc(locSlug && !keepH1.has(locSlug) && locationCity(locSlug) ? `Home Inspection in ${locationCity(locSlug)}` : page.title);
+  const h1 = esc(h1Overrides[page.path] || (locSlug && !keepH1.has(locSlug) && locationCity(locSlug) ? `Home Inspection in ${locationCity(locSlug)}` : page.title));
   let html = baseHtml;
 
   // Use function replacements throughout — prevents $ in dynamic content

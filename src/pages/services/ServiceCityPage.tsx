@@ -9,6 +9,7 @@ import { InlineBookingForm } from "@/components/InlineBookingForm";
 import { serviceBySlug } from "@/data/serviceCityData";
 import { locationData } from "@/data/locationData";
 import titleOverrides from "@/data/serviceCityTitleOverrides.json";
+import descOverrides from "@/data/serviceCityDescOverrides.json";
 import locationOnlySlugs from "@/data/locationOnlySlugs.json";
 import { getCityExtra } from "@/data/serviceCityExtras";
 import { nearestCities } from "@/lib/nearbyCities";
@@ -96,7 +97,7 @@ export default function ServiceCityPage() {
   const canonical = getCanonicalUrl(`/services/${service.slug}/${citySlug}`);
   const rawTitle = (titleOverrides as Record<string, string>)[`${service.slug}/${citySlug}`] ?? fill(service.metaTitleTemplate, city);
   const metaTitle = rawTitle.length > 60 ? rawTitle.slice(0, 57) + "…" : rawTitle;
-  const rawDesc = fill(service.metaDescTemplate, city);
+  const rawDesc = (descOverrides as Record<string, string>)[`${service.slug}/${citySlug}`] ?? fill(service.metaDescTemplate, city);
   const metaDesc = rawDesc.length > 160 ? rawDesc.slice(0, 157) + "…" : rawDesc;
   const heroTitle = fill(service.heroTitle, city);
   const whyItMatters = fill(service.whyItMatters, city);
