@@ -5,6 +5,7 @@
  * mold callers often book air quality testing.
  */
 import localServicePages from "./localServicePages.json";
+import { locationData } from "./locationData";
 
 export interface CityExtra {
   heading: string;
@@ -151,14 +152,15 @@ const serviceWide: Record<string, (city: string) => CityExtra> = {
 };
 
 /**
- * Main city pages (owner approved 2027-01-01): the pre-purchase, pre-listing and new construction pages
- * for these cities always link to /locations/home-inspection-{city}, so Google treats it as the main page
+ * City pages (owner approved 2027-01-01, all cities): the pre-purchase, pre-listing and new construction pages
+ * for every city with a city page always link to /locations/home-inspection-{city}, so Google treats it as the main page
  * for "home inspection {city}". Toronto and Oakville keep the pre-purchase page as their main page.
  */
-const MAIN_CITY_HUBS: Record<string, string> = {
-  mississauga: "Mississauga", hamilton: "Hamilton", kitchener: "Kitchener", cambridge: "Cambridge",
-  waterloo: "Waterloo", guelph: "Guelph", burlington: "Burlington", brampton: "Brampton",
-};
+const MAIN_CITY_HUBS: Record<string, string> = Object.fromEntries(
+  locationData
+    .map((l) => [l.slug.replace(/^home-inspection-/, ""), l.city] as const)
+    .filter(([c]) => c !== "toronto" && c !== "oakville"),
+);
 const HUB_KINDS: Record<string, string> = { "pre-purchase": "pre-purchase inspections", "pre-listing": "pre-listing inspections", "new-construction": "new construction inspections" };
 
 export function getCityExtra(serviceSlug: string, citySlug: string, city: string): CityExtra | undefined {

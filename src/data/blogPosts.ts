@@ -1963,9 +1963,9 @@ export const blogPostsData: BlogPost[] = [
   {
     id: 35,
     slug: "home-inspection-brampton-guide",
-    title: "Home Inspection Brampton: Local Risks Every Buyer Should Know",
-    metaTitle: "Home Inspection Brampton | Certified Home Inspector | ASADS",
-    metaDescription: "Buying a home in Brampton? Learn about clay soil foundation risks, 2000s subdivision issues, and why a certified home inspector in Brampton is essential.",
+    title: "Buying in Brampton: What Home Inspections Find",
+    metaTitle: "Buying in Brampton: What Home Inspections Find | ASADS",
+    metaDescription: "What home inspections find in Brampton: clay soil and foundation movement, 2000s subdivision issues and basement units. A guide for buyers.",
     excerpt: "Brampton's rapid growth has produced thousands of subdivision homes with shared risks—clay soil movement, plumbing concerns, and builder-grade finishes. Know what to inspect.",
     category: "City Guides",
     author: "ASADS Team",
@@ -1974,6 +1974,7 @@ export const blogPostsData: BlogPost[] = [
     image: "https://images.unsplash.com/photo-1570129477492-45c003edd2be?w=800&h=500&fit=crop",
     featured: false,
     content: `
+      <p class="mb-4"><strong>Booking an inspection?</strong> See <a href="/locations/home-inspection-brampton" class="text-primary underline">home inspection in Brampton</a> for prices, what is included and booking.</p>
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Home Inspection in Brampton: One of Ontario's Fastest-Growing Cities</h2>
       <p class="mb-4">Brampton has grown at a remarkable pace over the past three decades, evolving from a mid-sized town into one of Canada's largest cities. That growth has produced a housing stock dominated by subdivisions built in waves from the 1990s through the 2010s, with pockets of older housing in Brampton's historic downtown and the Bramalea area. A home inspection in Brampton requires specific local knowledge—particularly regarding soil conditions, construction-era plumbing, and the unique issues that come with rapid suburban development.</p>
 
@@ -2012,9 +2013,9 @@ export const blogPostsData: BlogPost[] = [
   {
     id: 36,
     slug: "home-inspection-markham-guide",
-    title: "Home Inspection Markham: Heritage Homes to Modern Subdivisions",
-    metaTitle: "Home Inspection Markham | Certified Home Inspector | ASADS",
-    metaDescription: "Need a home inspection in Markham? From heritage Unionville to Cornell's new builds, ASADS certified inspectors know every era of Markham housing. Book now.",
+    title: "Buying in Markham: What Home Inspections Find",
+    metaTitle: "Buying in Markham: What Home Inspections Find | ASADS",
+    metaDescription: "What home inspections find in Markham, from heritage Unionville to Cornell's new builds: issues by housing era. A guide for buyers.",
     excerpt: "Markham's housing spans heritage Unionville streetscapes to Cornell's master-planned streets. A Markham home inspector needs to understand all of it.",
     category: "City Guides",
     author: "ASADS Team",
@@ -2023,6 +2024,7 @@ export const blogPostsData: BlogPost[] = [
     image: "https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=800&h=500&fit=crop",
     featured: false,
     content: `
+      <p class="mb-4"><strong>Booking an inspection?</strong> See <a href="/locations/home-inspection-markham" class="text-primary underline">home inspection in Markham</a> for prices, what is included and booking.</p>
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Home Inspection in Markham: A City of Contrasts</h2>
       <p class="mb-4">Markham is one of the GTA's most desirable cities, blending preserved heritage streetscapes with master-planned new communities and a thriving tech sector. Whether you are purchasing a Victorian-era home on Unionville's Main Street, a 1980s detached in Markham Village, or a brand-new townhouse in Cornell, a thorough home inspection in Markham is essential. The diversity of Markham's housing stock means inspection findings vary dramatically depending on neighbourhood and construction era.</p>
 
@@ -2056,9 +2058,9 @@ export const blogPostsData: BlogPost[] = [
   {
     id: 37,
     slug: "home-inspection-vaughan-guide",
-    title: "Home Inspection Vaughan: McMansions, Condos, and Clay Soil Risks",
-    metaTitle: "Home Inspection Vaughan | Certified Home Inspector | ASADS",
-    metaDescription: "Searching for a certified home inspector in Vaughan? ASADS covers Woodbridge, Maple, Thornhill, and VMC condos. Book a Vaughan home inspection today.",
+    title: "Buying in Vaughan: What Home Inspections Find",
+    metaTitle: "Buying in Vaughan: What Home Inspections Find | ASADS",
+    metaDescription: "What home inspections find in Vaughan: Woodbridge and Maple houses, Thornhill, VMC condos and clay soil. A guide for buyers.",
     excerpt: "Vaughan's Woodbridge Italian-built homes, Maple clay soil issues, and VMC condo towers each present distinct inspection challenges. Here's what buyers need to know.",
     category: "City Guides",
     author: "ASADS Team",
@@ -2067,6 +2069,7 @@ export const blogPostsData: BlogPost[] = [
     image: "https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=800&h=500&fit=crop",
     featured: false,
     content: `
+      <p class="mb-4"><strong>Booking an inspection?</strong> See <a href="/locations/home-inspection-vaughan" class="text-primary underline">home inspection in Vaughan</a> for prices, what is included and booking.</p>
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Home Inspection in Vaughan: Understanding a Premium and Complex Market</h2>
       <p class="mb-4">Vaughan is one of York Region's most prestigious housing markets, known for its large detached homes, well-appointed interiors, and strong community identity. But prestige does not equal perfection, and a home inspection in Vaughan regularly uncovers significant deficiencies hidden behind high-end finishes. Whether you are buying in Woodbridge, Maple, Thornhill, or the emerging Vaughan Metropolitan Centre condo corridor, a certified home inspector in Vaughan is your most important ally.</p>
 
@@ -2240,9 +2243,9 @@ export const blogPostsData: BlogPost[] = [
   {
     id: 41,
     slug: "home-inspection-barrie-guide",
-    title: "Home Inspection Barrie: Growing City, Hidden Risks",
-    metaTitle: "Home Inspection Barrie | Certified Home Inspector | ASADS",
-    metaDescription: "Need a home inspection in Barrie? ASADS covers radon risks, newer north-end builds, and older Allandale homes. Book your Barrie inspection today.",
+    title: "Buying in Barrie: What Home Inspections Find",
+    metaTitle: "Buying in Barrie: What Home Inspections Find | ASADS",
+    metaDescription: "What home inspections find in Barrie: newer north-end builds, older Allandale homes and common defects by era. A guide for buyers.",
     excerpt: "Barrie is growing fast along the GO corridor, but new homes have issues too. Radon gas, Allandale's older stock, and north-end subdivision defects require a certified Barrie home inspector.",
     category: "City Guides",
     author: "ASADS Team",
@@ -2251,6 +2254,7 @@ export const blogPostsData: BlogPost[] = [
     image: "https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=800&h=500&fit=crop",
     featured: false,
     content: `
+      <p class="mb-4"><strong>Booking an inspection?</strong> See <a href="/locations/home-inspection-barrie" class="text-primary underline">home inspection in Barrie</a> for prices, what is included and booking.</p>
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Home Inspection in Barrie: Ontario's Fastest-Growing City</h2>
       <p class="mb-4">Barrie has transformed from a regional service centre into one of Ontario's fastest-growing communities, fuelled by GO Transit expansion, remote work flexibility, and housing affordability relative to the GTA. This growth has produced thousands of new homes in Barrie's north end while leaving a significant stock of older properties in established neighbourhoods like Allandale, the downtown core, and the waterfront. A home inspection in Barrie must account for both the age-related deficiencies of older homes and the construction-quality concerns that come with rapid suburban development.</p>
 
@@ -2378,9 +2382,9 @@ export const blogPostsData: BlogPost[] = [
   {
     id: 44,
     slug: "home-inspection-oshawa-guide",
-    title: "Home Inspection Oshawa: GM Legacy Homes and Older Downtown Stock",
-    metaTitle: "Home Inspection Oshawa | Certified Home Inspector | ASADS",
-    metaDescription: "Oshawa home inspection by ASADS. Knob-and-tube wiring, 1940s–60s downtown homes, and aging basement systems—certified Oshawa home inspectors you can trust.",
+    title: "Buying in Oshawa: What Home Inspections Find",
+    metaTitle: "Buying in Oshawa: What Home Inspections Find | ASADS",
+    metaDescription: "What home inspections find in Oshawa: knob-and-tube wiring, 1940s to 60s downtown homes and aging basements. A guide for buyers.",
     excerpt: "Oshawa's manufacturing heritage produced thousands of 1940s–60s worker homes now showing their age. Knob-and-tube wiring and older plumbing are extremely common findings.",
     category: "City Guides",
     author: "ASADS Team",
@@ -2389,6 +2393,7 @@ export const blogPostsData: BlogPost[] = [
     image: "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800&h=500&fit=crop",
     featured: false,
     content: `
+      <p class="mb-4"><strong>Booking an inspection?</strong> See <a href="/locations/home-inspection-oshawa" class="text-primary underline">home inspection in Oshawa</a> for prices, what is included and booking.</p>
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Home Inspection in Oshawa: Understanding the Automotive City's Housing Stock</h2>
       <p class="mb-4">Oshawa's identity was shaped by General Motors, which established its Canadian operations there in the early 20th century. The auto plant drove decades of residential construction to house workers and their families, producing a dense stock of modest, well-built homes in the city's downtown core and surrounding neighbourhoods from the 1920s through the 1960s. Today, with GM's presence reduced and the city diversifying its economy through Durham College and Ontario Tech University, Oshawa is attracting a new wave of buyers—many of them drawn by relatively affordable prices compared to the GTA. A thorough home inspection in Oshawa is essential for these buyers, because affordability often comes with the hidden costs of aging systems that need replacement.</p>
 
@@ -2423,9 +2428,9 @@ export const blogPostsData: BlogPost[] = [
   {
     id: 45,
     slug: "home-inspection-ajax-guide",
-    title: "Home Inspection Ajax: Commuter City, Waterfront Community, Growing Suburb",
-    metaTitle: "Home Inspection Ajax | Certified Home Inspector | ASADS",
-    metaDescription: "Ajax home inspection by ASADS. Port Whitby waterfront, 1980s–90s suburban stock, and newer north Ajax builds—certified inspectors serving all Ajax communities.",
+    title: "Buying in Ajax: What Home Inspections Find",
+    metaTitle: "Buying in Ajax: What Home Inspections Find | ASADS",
+    metaDescription: "What home inspections find in Ajax: waterfront homes, 1980s and 90s suburban houses and newer north Ajax builds. A guide for buyers.",
     excerpt: "Ajax grew rapidly as a GTA commuter community. Its 1980s–90s housing stock is reaching a maintenance inflection point, and newer north Ajax builds have their own concerns.",
     category: "City Guides",
     author: "ASADS Team",
@@ -2434,6 +2439,7 @@ export const blogPostsData: BlogPost[] = [
     image: "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800&h=500&fit=crop",
     featured: false,
     content: `
+      <p class="mb-4"><strong>Booking an inspection?</strong> See <a href="/locations/home-inspection-ajax" class="text-primary underline">home inspection in Ajax</a> for prices, what is included and booking.</p>
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Home Inspection in Ajax: What Every Buyer Should Know</h2>
       <p class="mb-4">Ajax is one of Durham Region's most established communities, developing as a planned post-war industrial town and evolving into a sought-after GTA commuter suburb. Its housing stock is concentrated in two major eras: the 1980s–90s suburban expansion that produced the bulk of Ajax's detached and semi-detached homes, and the more recent north Ajax developments from the 2000s–2010s. A home inspection in Ajax is essential in both eras—the older stock is reaching a critical maintenance inflection point, while newer developments have their own construction-quality concerns.</p>
 
@@ -2474,9 +2480,9 @@ export const blogPostsData: BlogPost[] = [
   {
     id: 46,
     slug: "home-inspection-whitby-guide",
-    title: "Home Inspection Whitby: Heritage Downtown to Suburban Growth Corridors",
-    metaTitle: "Home Inspection Whitby | Certified Home Inspector | ASADS",
-    metaDescription: "Whitby home inspection by ASADS. Downtown heritage, Blue Grass Meadows, Pringle Creek & suburban growth — certified inspectors with local expertise.",
+    title: "Buying in Whitby: What Home Inspections Find",
+    metaTitle: "Buying in Whitby: What Home Inspections Find | ASADS",
+    metaDescription: "What home inspections find in Whitby: downtown heritage homes, Blue Grass Meadows, Pringle Creek and newer suburbs. A guide for buyers.",
     excerpt: "Whitby spans a heritage downtown core and rapidly growing suburban neighbourhoods. Each area has distinct inspection concerns that every Whitby buyer should understand.",
     category: "City Guides",
     author: "ASADS Team",
@@ -2485,6 +2491,7 @@ export const blogPostsData: BlogPost[] = [
     image: "https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=800&h=500&fit=crop",
     featured: false,
     content: `
+      <p class="mb-4"><strong>Booking an inspection?</strong> See <a href="/locations/home-inspection-whitby" class="text-primary underline">home inspection in Whitby</a> for prices, what is included and booking.</p>
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Home Inspection in Whitby: A Community of Many Eras</h2>
       <p class="mb-4">Whitby is one of Durham Region's most diverse communities in terms of housing age and style. Its downtown core preserves a Victorian-era streetscape with homes dating to the mid-19th century. Surrounding neighbourhoods like Blue Grass Meadows and Pringle Creek represent post-war and 1970s–80s residential development. And the city's northern and eastern edges are home to newer subdivisions built from the 1990s through the present. A home inspection in Whitby needs to be calibrated to the specific era and neighbourhood of the property being purchased—there is no one-size-fits-all approach in this city.</p>
 
@@ -2516,9 +2523,9 @@ export const blogPostsData: BlogPost[] = [
   {
     id: 47,
     slug: "home-inspection-richmond-hill-guide",
-    title: "Home Inspection Richmond Hill: Mill Pond Heritage to Bayview Hill Estates",
-    metaTitle: "Home Inspection Richmond Hill | Certified Home Inspector | ASADS",
-    metaDescription: "Richmond Hill home inspection by ASADS. Mill Pond older homes, Bayview Hill estates, 1990s–2000s builds & growing condo market — certified inspectors.",
+    title: "Buying in Richmond Hill: What Home Inspections Find",
+    metaTitle: "Buying in Richmond Hill: What Home Inspections Find | ASADS",
+    metaDescription: "What home inspections find in Richmond Hill: Mill Pond older homes, Bayview Hill estates, 1990s and 2000s builds and condos. A guide for buyers.",
     excerpt: "Richmond Hill's housing ranges from Mill Pond heritage properties to Bayview Hill luxury estates and a growing condo market. Each era requires a different inspection approach.",
     category: "City Guides",
     author: "ASADS Team",
@@ -2527,6 +2534,7 @@ export const blogPostsData: BlogPost[] = [
     image: "https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=800&h=500&fit=crop",
     featured: false,
     content: `
+      <p class="mb-4"><strong>Booking an inspection?</strong> See <a href="/locations/home-inspection-richmond-hill" class="text-primary underline">home inspection in Richmond Hill</a> for prices, what is included and booking.</p>
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Home Inspection in Richmond Hill: A Premium York Region Market</h2>
       <p class="mb-4">Richmond Hill occupies a premier position in York Region's real estate hierarchy, offering a combination of excellent schools, transit access, and a wide range of housing types from entry-level condos to multi-million-dollar estates. A home inspection in Richmond Hill must account for the city's substantial range of housing eras and styles. Whether you are purchasing an older Mill Pond-area home, a 1990s Bayview Hill estate, or a newer condo near Yonge Street, a certified home inspector in Richmond Hill provides the information you need to buy with confidence.</p>
 
@@ -2561,9 +2569,9 @@ export const blogPostsData: BlogPost[] = [
   {
     id: 48,
     slug: "home-inspection-newmarket-guide",
-    title: "Home Inspection Newmarket: Main Street Heritage to Summerhill Estates",
-    metaTitle: "Home Inspection Newmarket | Certified Home Inspector | ASADS",
-    metaDescription: "Newmarket home inspection by ASADS. Heritage Main Street, Stonehaven, Summerhill Estates & older downtown asbestos risk — certified inspectors.",
+    title: "Buying in Newmarket: What Home Inspections Find",
+    metaTitle: "Buying in Newmarket: What Home Inspections Find | ASADS",
+    metaDescription: "What home inspections find in Newmarket: Main Street heritage homes, Stonehaven, Summerhill Estates and older asbestos risks. A guide for buyers.",
     excerpt: "Newmarket's revitalized heritage Main Street district, established Stonehaven community, and upscale Summerhill Estates each require a distinct inspection approach.",
     category: "City Guides",
     author: "ASADS Team",
@@ -2572,6 +2580,7 @@ export const blogPostsData: BlogPost[] = [
     image: "https://images.unsplash.com/photo-1621905252507-b35492cc74b4?w=800&h=500&fit=crop",
     featured: false,
     content: `
+      <p class="mb-4"><strong>Booking an inspection?</strong> See <a href="/locations/home-inspection-newmarket" class="text-primary underline">home inspection in Newmarket</a> for prices, what is included and booking.</p>
       <h2 class="font-heading text-2xl font-bold mt-8 mb-4">Home Inspection in Newmarket: York Region's Hidden Gem</h2>
       <p class="mb-4">Newmarket has quietly become one of York Region's most desirable communities, combining a beautifully preserved heritage Main Street with established residential neighbourhoods and upscale newer communities. Its housing market draws buyers from across the GTA who value the combination of small-town character, excellent schools, and GO Transit access. A home inspection in Newmarket is as important here as anywhere in Ontario—and the city's mix of housing eras means that a certified home inspector in Newmarket needs to be equally comfortable with century homes and modern construction.</p>
 

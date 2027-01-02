@@ -88,6 +88,10 @@ export function serviceCityBody(serviceSlug, citySlug, { includeExtra = true } =
 }
 
 /** Body for /locations/home-inspection-:city. Returns '' if unknown. */
+export function locationCity(fullSlug) {
+  return locBySlug[fullSlug]?.city || '';
+}
+
 export function locationBody(fullSlug) {
   const d = locBySlug[fullSlug];
   if (!d) return '';

@@ -657,7 +657,7 @@ export const locationData: LocationData[] = [
     slug: "home-inspection-oshawa",
     city: "Oshawa",
     region: "Durham Region",
-    metaTitle: "Home Inspector Oshawa | Infrared & Mold Testing | ASADS",
+    metaTitle: "Home Inspection Oshawa | Inspector From $450 | ASADS",
     metaDescription: "Pre-purchase home inspection Oshawa from $450. Infrared imaging, same-day booking & detailed PDF report. Serving Lakeview, Central Oshawa, O'Neill & Pinecrest.",
     description: "Oshawa's trusted certified inspector providing comprehensive buyer pre-purchase inspections, thermal imaging diagnostics & mold/asbestos testing.",
     neighborhoods: [
@@ -700,7 +700,7 @@ export const locationData: LocationData[] = [
     slug: "home-inspection-barrie",
     city: "Barrie",
     region: "Simcoe County",
-    metaTitle: "Home Inspector Barrie | Book Today From $450 | ASADS",
+    metaTitle: "Home Inspection Barrie | Inspector From $450 | ASADS",
     metaDescription: "Barrie home inspector from $450. Pre-purchase, mold, asbestos, thermal imaging, same-day report. Certified ASADS inspector serving all Barrie neighbourhoods.",
     description: "Barrie certified home inspector for Lake Simcoe waterfront inspections, Allandale heritage homes, new construction warranty reviews & thermal imaging.",
     neighborhoods: [
@@ -823,7 +823,7 @@ export const locationData: LocationData[] = [
     slug: "home-inspection-newmarket",
     city: "Newmarket",
     region: "York Region",
-    metaTitle: "Home Inspectors Newmarket | Pre-Purchase | ASADS",
+    metaTitle: "Home Inspection Newmarket | Inspector From $450 | ASADS",
     metaDescription: "Pre-purchase home inspection Newmarket from $450. Infrared imaging, same-day booking & detailed PDF report. Serving Downtown Newmarket, Stonehaven & Glenway.",
     description: "Newmarket's trusted certified inspector specializing in buyer pre-purchase inspections, thermal imaging diagnostics & seller pre-listing services.",
     neighborhoods: [
@@ -1465,7 +1465,7 @@ export const locationData: LocationData[] = [
     slug: "home-inspection-king-city",
     city: "King City",
     region: "York Region",
-    metaTitle: "Home Inspection King City | Licensed & Insured | ASADS",
+    metaTitle: "Home Inspection King City | Inspector From $450 | ASADS",
     metaDescription: "Pre-purchase home inspection King City from $450. Infrared imaging, same-day booking & detailed PDF report. Serving King City, Nobleton & Schomberg.",
     description: "King City's premier certified inspector for estate pre-purchase inspections, private systems & thermal imaging diagnostics.",
     neighborhoods: ["King City", "Nobleton", "Schomberg", "Pottageville", "Kettleby", "Snowball"],
@@ -1625,7 +1625,7 @@ export const locationData: LocationData[] = [
     slug: "home-inspection-east-gwillimbury",
     city: "East Gwillimbury",
     region: "York Region",
-    metaTitle: "Home Inspection East Gwillimbury | Licensed & Insured",
+    metaTitle: "Home Inspection East Gwillimbury | From $450 | ASADS",
     metaDescription: "Home inspections in East Gwillimbury, Holland Landing, Mount Albert, Sharon and Queensville. Infrared imaging, well water testing, same-day report.",
     description: "Home inspections across East Gwillimbury: Holland Landing, Mount Albert, Sharon and Queensville, including rural homes on private wells.",
     neighborhoods: ["Holland Landing", "Mount Albert", "Sharon", "Queensville", "River Drive Park"],
@@ -3087,7 +3087,7 @@ export const locationData: LocationData[] = [
     slug: "home-inspection-welland",
     city: "Welland",
     region: "Hamilton-Niagara Region",
-    metaTitle: "Home Inspector Welland | Book Today From $450 | ASADS",
+    metaTitle: "Home Inspection Welland | Inspector From $450 | ASADS",
     metaDescription: "Book home inspection Welland from $450. Certified inspector, canal district experts, thermal imaging, same-day report. Canal Bank, Dain City & Crowland.",
     description: "Welland's trusted certified inspector for 1940s-60s canal district properties, foundation assessment, mold and air quality testing, new construction warranty reviews & thermal imaging.",
     neighborhoods: [

@@ -86,8 +86,8 @@ const featuredServices = [
   { name: "Lead Paint Testing", slug: "lead-paint-testing" },
 ];
 
-// City pages whose heading matches the search "home inspection {city}" (owner approved 2027-01-01)
-const INSPECTION_H1 = new Set(["home-inspection-mississauga", "home-inspection-hamilton", "home-inspection-kitchener", "home-inspection-cambridge", "home-inspection-waterloo", "home-inspection-guelph", "home-inspection-burlington"]);
+// City pages keep "{City} Home Inspector" only where another page or the current title is the main one (owner 2027-01-01)
+const KEEP_INSPECTOR_H1 = new Set(["home-inspection-toronto", "home-inspection-oakville", "home-inspection-brampton"]);
 
 export function LocationPageTemplate({
   city,
@@ -289,7 +289,7 @@ export function LocationPageTemplate({
       {/* Hero with inline booking form */}
       <HeroBookingSection
         badge={`Top Rated Home Inspector in ${city} · InterNACHI Certified Professional Inspector (CPI®)`}
-        title={INSPECTION_H1.has(slug) ? `Home Inspection in ${city}` : `${city} Home Inspector`}
+        title={KEEP_INSPECTOR_H1.has(slug) ? `${city} Home Inspector` : `Home Inspection in ${city}`}
         subtitle={
           <>
             {description}
